@@ -3501,7 +3501,7 @@ class AppLocalizationsPs extends AppLocalizations {
 
   @override
   String calendar_write_body(Object mosqueName) {
-    return 'د $mosqueName د لمانځه وختونه ستاسو په تلیفون کې یو کلیز ته ور اضافه کړئ. MAWAQIT هر ځل چې اپلیکیشن پرانیزئ، راتلونکې 60 ورځې تازه ساتي.';
+    return 'د $mosqueName د لمانځه وختونه ستاسو د تلیفون په یوه کلیز کې ورزیات کړئ. MAWAQIT راتلونکې ۱۲ میاشتې تازه ساتي.';
   }
 
   @override

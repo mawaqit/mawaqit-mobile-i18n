@@ -3501,7 +3501,7 @@ class AppLocalizationsSr extends AppLocalizations {
 
   @override
   String calendar_write_body(Object mosqueName) {
-    return 'Dodajte vremena namaza džamije $mosqueName u kalendar na svom telefonu. MAWAQIT održava narednih 60 dana ažurnim svaki put kada otvorite aplikaciju.';
+    return 'Dodajte vremena namaza za $mosqueName u kalendar na telefonu. MAWAQIT ažurira narednih 12 meseci.';
   }
 
   @override

@@ -3506,7 +3506,7 @@ class AppLocalizationsPl extends AppLocalizations {
 
   @override
   String calendar_write_body(Object mosqueName) {
-    return 'Dodaj czasy modlitw meczetu $mosqueName do kalendarza w telefonie. MAWAQIT aktualizuje najbliższe 60 dni za każdym razem, gdy otwierasz aplikację.';
+    return 'Dodaj godziny modlitw $mosqueName do kalendarza w swoim telefonie. MAWAQIT aktualizuje najbliższe 12 miesięcy.';
   }
 
   @override

@@ -3504,7 +3504,7 @@ class AppLocalizationsFi extends AppLocalizations {
 
   @override
   String calendar_write_body(Object mosqueName) {
-    return 'Lisää moskeijan $mosqueName rukousajat puhelimesi kalenteriin. MAWAQIT pitää seuraavat 60 päivää ajan tasalla aina, kun avaat sovelluksen.';
+    return 'Lisää kohteen $mosqueName rukousajat puhelimesi kalenteriin. MAWAQIT pitää seuraavat 12 kuukautta ajan tasalla.';
   }
 
   @override

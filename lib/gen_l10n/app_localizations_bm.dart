@@ -3501,7 +3501,7 @@ class AppLocalizationsBm extends AppLocalizations {
 
   @override
   String calendar_write_body(Object mosqueName) {
-    return 'Add the prayer times of $mosqueName to a calendar on your phone. MAWAQIT keeps the next 60 days up to date every time you open the app.';
+    return 'Add the prayer times of $mosqueName to a calendar on your phone. MAWAQIT keeps the next 12 months up to date.';
   }
 
   @override

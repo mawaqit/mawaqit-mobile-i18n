@@ -3500,7 +3500,7 @@ class AppLocalizationsSi extends AppLocalizations {
 
   @override
   String calendar_write_body(Object mosqueName) {
-    return '$mosqueName හි සලාත් වේලාවන් ඔබේ දුරකථනයේ දින දර්ශනයකට එක් කරන්න. ඔබ යෙදුම විවෘත කරන සෑම විටම MAWAQIT ඉදිරි දින 60 යාවත්කාලීනව තබයි.';
+    return '$mosqueName හි සලාත් වේලාවන් ඔබගේ දුරකථනයේ දින දර්ශනයකට එක් කරන්න. MAWAQIT ඉදිරි මාස 12 යාවත්කාලීනව තබා ගනී.';
   }
 
   @override

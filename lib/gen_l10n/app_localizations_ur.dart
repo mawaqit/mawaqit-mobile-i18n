@@ -3495,7 +3495,7 @@ class AppLocalizationsUr extends AppLocalizations {
 
   @override
   String calendar_write_body(Object mosqueName) {
-    return '$mosqueName کے نماز کے اوقات اپنے فون کے کسی کیلنڈر میں شامل کریں۔ جب بھی آپ ایپ کھولتے ہیں، مواقيت اگلے 60 دنوں کو تازہ رکھتا ہے۔';
+    return '$mosqueName کے نماز کے اوقات اپنے فون کے کسی کیلنڈر میں شامل کریں۔ مواقیت اگلے 12 مہینوں کو تازہ رکھتا ہے۔';
   }
 
   @override

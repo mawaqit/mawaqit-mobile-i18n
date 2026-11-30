@@ -3506,7 +3506,7 @@ class AppLocalizationsUg extends AppLocalizations {
 
   @override
   String calendar_write_body(Object mosqueName) {
-    return '$mosqueName نىڭ ناماز ۋاقىتلىرىنى تېلېفونىڭىزدىكى بىر كالېندارغا قوشۇڭ. ئەپنى ھەر قېتىم ئاچقىنىڭىزدا مەۋاقىت كېيىنكى 60 كۈننى يېڭىلاپ تۇرىدۇ.';
+    return '$mosqueName نىڭ ناماز ۋاقىتلىرىنى تېلېفونىڭىزدىكى بىر كالېندارغا قوشۇڭ. مەۋاقىت كېيىنكى 12 ئاينى يېڭىلاپ تۇرىدۇ.';
   }
 
   @override

@@ -3500,7 +3500,7 @@ class AppLocalizationsLo extends AppLocalizations {
 
   @override
   String calendar_write_body(Object mosqueName) {
-    return 'ເພີ່ມເວລາລະໝາດຂອງ $mosqueName ໃສ່ປະຕິທິນໃນໂທລະສັບຂອງທ່ານ. MAWAQIT ຈະອັບເດດ 60 ມື້ຂ້າງໜ້າທຸກຄັ້ງທີ່ທ່ານເປີດແອັບ.';
+    return 'ເພີ່ມເວລາລະໝາດຂອງ $mosqueName ໃສ່ປະຕິທິນໃນໂທລະສັບຂອງທ່ານ. MAWAQIT ຮັກສາ 12 ເດືອນຂ້າງໜ້າໃຫ້ເປັນປັດຈຸບັນ.';
   }
 
   @override

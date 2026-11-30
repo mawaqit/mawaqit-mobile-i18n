@@ -3506,7 +3506,7 @@ class AppLocalizationsTa extends AppLocalizations {
 
   @override
   String calendar_write_body(Object mosqueName) {
-    return '$mosqueName தொழுகை நேரங்களை உங்கள் தொலைபேசியில் உள்ள ஒரு நாட்காட்டியில் சேர்க்கவும். ஒவ்வொரு முறை ஆப்ஸைத் திறக்கும்போதும் MAWAQIT அடுத்த 60 நாட்களைப் புதுப்பித்து வைக்கும்.';
+    return '$mosqueName இன் தொழுகை நேரங்களை உங்கள் தொலைபேசியில் உள்ள ஒரு நாட்காட்டியில் சேர்க்கவும். MAWAQIT அடுத்த 12 மாதங்களைப் புதுப்பித்து வைத்திருக்கும்.';
   }
 
   @override

@@ -3543,7 +3543,7 @@ class AppLocalizationsSq extends AppLocalizations {
 
   @override
   String calendar_write_body(Object mosqueName) {
-    return 'Shto kohët e namazit të $mosqueName në një kalendar në telefonin tënd. MAWAQIT i mban të përditësuara 60 ditët e ardhshme sa herë që hap aplikacionin.';
+    return 'Shtoni oraret e namazit të $mosqueName në një kalendar në telefonin tuaj. MAWAQIT i mban të përditësuara 12 muajt e ardhshëm.';
   }
 
   @override

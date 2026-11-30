@@ -3473,7 +3473,7 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String calendar_write_body(Object mosqueName) {
-    return 'أضف مواقيت صلاة $mosqueName إلى تقويم على هاتفك. يُبقي تطبيق مواقيت الأيام الستين القادمة محدّثة في كل مرة تفتح فيها التطبيق.';
+    return 'أضف مواقيت صلاة $mosqueName إلى تقويم على هاتفك. يُبقي تطبيق مواقيت الأشهر الاثني عشر القادمة محدّثة.';
   }
 
   @override
