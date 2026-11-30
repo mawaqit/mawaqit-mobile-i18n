@@ -2176,7 +2176,7 @@
     "@calendar_subscription_open_failed": {
         "description": "Error shown when no app can open the calendar subscription link."
     },
-    "calendar_write_body": "Tambah waktu solat {mosqueName} ke kalendar dalam telefon anda. MAWAQIT mengemas kini 60 hari akan datang setiap kali anda membuka aplikasi.",
+    "calendar_write_body": "Tambahkan waktu solat {mosqueName} ke kalendar pada telefon anda. MAWAQIT memastikan 12 bulan akan datang sentiasa dikemas kini.",
     "@calendar_write_body": {
         "description": "Add to calendar sheet, Android: first sentence. The app writes the prayers into a calendar on the phone. {mosqueName} is the mosque's name, e.g. Grande Mosquée de Paris."
     },
