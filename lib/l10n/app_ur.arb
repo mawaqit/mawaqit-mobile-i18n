@@ -1,5 +1,5 @@
 {
-    "@@locale": "ur",
+    "@@locale": "ur-PK",
     "bottomNavbar_mawaqit": "مواقیت",
     "@bottomNavbar_mawaqit": {
         "description": "_",
@@ -2176,7 +2176,7 @@
     "@calendar_subscription_open_failed": {
         "description": "Error shown when no app can open the calendar subscription link."
     },
-    "calendar_write_body": "{mosqueName} کے نماز کے اوقات اپنے فون کے کسی کیلنڈر میں شامل کریں۔ جب بھی آپ ایپ کھولتے ہیں، مواقيت اگلے 60 دنوں کو تازہ رکھتا ہے۔",
+    "calendar_write_body": "{mosqueName} کے نماز کے اوقات اپنے فون کے کسی کیلنڈر میں شامل کریں۔ مواقیت اگلے 12 مہینوں کو تازہ رکھتا ہے۔",
     "@calendar_write_body": {
         "description": "Add to calendar sheet, Android: first sentence. The app writes the prayers into a calendar on the phone. {mosqueName} is the mosque's name, e.g. Grande Mosquée de Paris."
     },
