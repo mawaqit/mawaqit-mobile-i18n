@@ -1,5 +1,5 @@
 {
-    "@@locale": "sv",
+    "@@locale": "sv-SE",
     "bottomNavbar_mawaqit": "MAWAQIT",
     "@bottomNavbar_mawaqit": {
         "description": "_",
@@ -2176,7 +2176,7 @@
     "@calendar_subscription_open_failed": {
         "description": "Error shown when no app can open the calendar subscription link."
     },
-    "calendar_write_body": "Lägg till bönetiderna för {mosqueName} i en kalender på din telefon. MAWAQIT håller de kommande 60 dagarna uppdaterade varje gång du öppnar appen.",
+    "calendar_write_body": "Lägg till bönetiderna för {mosqueName} i en kalender på din telefon. MAWAQIT håller de kommande 12 månaderna uppdaterade.",
     "@calendar_write_body": {
         "description": "Add to calendar sheet, Android: first sentence. The app writes the prayers into a calendar on the phone. {mosqueName} is the mosque's name, e.g. Grande Mosquée de Paris."
     },
