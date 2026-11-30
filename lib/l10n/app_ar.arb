@@ -2176,7 +2176,7 @@
     "@calendar_subscription_open_failed": {
         "description": "Error shown when no app can open the calendar subscription link."
     },
-    "calendar_write_body": "أضف مواقيت صلاة {mosqueName} إلى تقويم على هاتفك. يُبقي تطبيق مواقيت الأيام الستين القادمة محدّثة في كل مرة تفتح فيها التطبيق.",
+    "calendar_write_body": "أضف مواقيت صلاة {mosqueName} إلى تقويم على هاتفك. يُبقي تطبيق مواقيت الأشهر الاثني عشر القادمة محدّثة.",
     "@calendar_write_body": {
         "description": "Add to calendar sheet, Android: first sentence. The app writes the prayers into a calendar on the phone. {mosqueName} is the mosque's name, e.g. Grande Mosquée de Paris."
     },
