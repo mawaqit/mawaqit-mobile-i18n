@@ -1,5 +1,5 @@
 {
-    "@@locale": "pt",
+    "@@locale": "pt-PT",
     "bottomNavbar_mawaqit": "MAWAQIT",
     "@bottomNavbar_mawaqit": {
         "description": "_",
@@ -2176,7 +2176,7 @@
     "@calendar_subscription_open_failed": {
         "description": "Error shown when no app can open the calendar subscription link."
     },
-    "calendar_write_body": "Adicione os horários de oração de {mosqueName} a um calendário no seu telemóvel. O MAWAQIT mantém os próximos 60 dias atualizados sempre que abre a aplicação.",
+    "calendar_write_body": "Adicione os horários de oração de {mosqueName} a um calendário do seu telemóvel. O MAWAQIT mantém os próximos 12 meses atualizados.",
     "@calendar_write_body": {
         "description": "Add to calendar sheet, Android: first sentence. The app writes the prayers into a calendar on the phone. {mosqueName} is the mosque's name, e.g. Grande Mosquée de Paris."
     },
