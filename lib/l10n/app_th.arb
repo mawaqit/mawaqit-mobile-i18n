@@ -2176,7 +2176,7 @@
     "@calendar_subscription_open_failed": {
         "description": "Error shown when no app can open the calendar subscription link."
     },
-    "calendar_write_body": "เพิ่มเวลาละหมาดของ {mosqueName} ลงในปฏิทินบนโทรศัพท์ของคุณ MAWAQIT จะอัปเดต 60 วันข้างหน้าทุกครั้งที่คุณเปิดแอป",
+    "calendar_write_body": "เพิ่มเวลาละหมาดของ {mosqueName} ลงในปฏิทินบนโทรศัพท์ของคุณ MAWAQIT จะอัปเดต 12 เดือนข้างหน้าให้เป็นปัจจุบันเสมอ",
     "@calendar_write_body": {
         "description": "Add to calendar sheet, Android: first sentence. The app writes the prayers into a calendar on the phone. {mosqueName} is the mosque's name, e.g. Grande Mosquée de Paris."
     },
