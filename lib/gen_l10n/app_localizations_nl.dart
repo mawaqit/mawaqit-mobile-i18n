@@ -3524,7 +3524,7 @@ class AppLocalizationsNl extends AppLocalizations {
 
   @override
   String calendar_write_body(Object mosqueName) {
-    return 'Voeg de gebedstijden van $mosqueName toe aan een agenda op uw telefoon. MAWAQIT houdt de komende 60 dagen bij telkens wanneer u de app opent.';
+    return 'Voeg de gebedstijden van $mosqueName toe aan een agenda op uw telefoon. MAWAQIT houdt de komende 12 maanden up-to-date.';
   }
 
   @override

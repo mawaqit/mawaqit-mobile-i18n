@@ -3538,7 +3538,7 @@ class AppLocalizationsIt extends AppLocalizations {
 
   @override
   String calendar_write_body(Object mosqueName) {
-    return 'Aggiungi gli orari di preghiera di $mosqueName a un calendario del tuo telefono. MAWAQIT mantiene aggiornati i prossimi 60 giorni ogni volta che apri l\'app.';
+    return 'Aggiungi gli orari di preghiera di $mosqueName a un calendario del tuo telefono. MAWAQIT mantiene aggiornati i prossimi 12 mesi.';
   }
 
   @override

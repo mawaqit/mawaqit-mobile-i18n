@@ -2176,7 +2176,7 @@
     "@calendar_subscription_open_failed": {
         "description": "Error shown when no app can open the calendar subscription link."
     },
-    "calendar_write_body": "اوقات نماز {mosqueName} را به یکی از تقویم‌های گوشی خود اضافه کنید. مواقیت هر بار که برنامه را باز می‌کنید، 60 روز آینده را به‌روز نگه می‌دارد.",
+    "calendar_write_body": "اوقات نماز {mosqueName} را به یک تقویم در گوشی خود اضافه کنید. مواقیت ۱۲ ماه آینده را به‌روز نگه می‌دارد.",
     "@calendar_write_body": {
         "description": "Add to calendar sheet, Android: first sentence. The app writes the prayers into a calendar on the phone. {mosqueName} is the mosque's name, e.g. Grande Mosquée de Paris."
     },

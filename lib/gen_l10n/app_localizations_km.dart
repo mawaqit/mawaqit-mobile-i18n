@@ -3503,7 +3503,7 @@ class AppLocalizationsKm extends AppLocalizations {
 
   @override
   String calendar_write_body(Object mosqueName) {
-    return 'បន្ថែមម៉ោងសឡាតរបស់ $mosqueName ទៅប្រតិទិនមួយនៅលើទូរសព្ទរបស់អ្នក។ MAWAQIT រក្សា 60 ថ្ងៃខាងមុខឱ្យទាន់សម័យរាល់ពេលអ្នកបើកកម្មវិធី។';
+    return 'បន្ថែមម៉ោងសឡាតរបស់ $mosqueName ទៅប្រតិទិនមួយនៅលើទូរសព្ទរបស់អ្នក។ MAWAQIT រក្សា 12 ខែខាងមុខឱ្យទាន់សម័យ។';
   }
 
   @override

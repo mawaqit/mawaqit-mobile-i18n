@@ -3511,7 +3511,7 @@ class AppLocalizationsKu extends AppLocalizations {
 
   @override
   String calendar_write_body(Object mosqueName) {
-    return 'کاتەکانی نوێژی $mosqueName زیاد بکە بۆ ڕۆژژمێرێک لە مۆبایلەکەتدا. مەواقیت هەر جارێک ئەپەکە بکەیتەوە، 60 ڕۆژی داهاتوو نوێ دەکاتەوە.';
+    return 'کاتەکانی نوێژی $mosqueName بۆ ڕۆژژمێرێک لە مۆبایلەکەت زیاد بکە. مەواقیت ١٢ مانگی داهاتوو نوێ دەهێڵێتەوە.';
   }
 
   @override

@@ -3490,7 +3490,7 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String calendar_write_body(Object mosqueName) {
-    return 'اوقات نماز $mosqueName را به یکی از تقویم‌های گوشی خود اضافه کنید. مواقیت هر بار که برنامه را باز می‌کنید، 60 روز آینده را به‌روز نگه می‌دارد.';
+    return 'اوقات نماز $mosqueName را به یک تقویم در گوشی خود اضافه کنید. مواقیت ۱۲ ماه آینده را به‌روز نگه می‌دارد.';
   }
 
   @override
@@ -7206,7 +7206,7 @@ class AppLocalizationsFaAf extends AppLocalizationsFa {
 
   @override
   String calendar_write_body(Object mosqueName) {
-    return 'اوقات نماز $mosqueName را به یکی از تقویم‌های تلفن خود اضافه کنید. مواقیت هر بار که اپلیکیشن را باز می‌کنید، 60 روز آینده را تازه نگه می‌دارد.';
+    return 'اوقات نماز $mosqueName را به یک تقویم در تیلفون خود اضافه کنید. مواقیت ۱۲ ماه آینده را به‌روز نگه می‌دارد.';
   }
 
   @override

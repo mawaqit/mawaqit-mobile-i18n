@@ -2176,7 +2176,7 @@
     "@calendar_subscription_open_failed": {
         "description": "Error shown when no app can open the calendar subscription link."
     },
-    "calendar_write_body": "Добавьте время молитв мечети {mosqueName} в календарь на телефоне. MAWAQIT обновляет ближайшие 60 дней при каждом открытии приложения.",
+    "calendar_write_body": "Добавьте время намаза {mosqueName} в календарь на телефоне. MAWAQIT поддерживает актуальными ближайшие 12 месяцев.",
     "@calendar_write_body": {
         "description": "Add to calendar sheet, Android: first sentence. The app writes the prayers into a calendar on the phone. {mosqueName} is the mosque's name, e.g. Grande Mosquée de Paris."
     },

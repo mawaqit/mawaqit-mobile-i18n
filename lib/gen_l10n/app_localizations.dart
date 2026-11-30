@@ -6620,7 +6620,7 @@ abstract class AppLocalizations {
   /// Add to calendar sheet, Android: first sentence. The app writes the prayers into a calendar on the phone. {mosqueName} is the mosque's name, e.g. Grande Mosquée de Paris.
   ///
   /// In en, this message translates to:
-  /// **'Add the prayer times of {mosqueName} to a calendar on your phone. MAWAQIT keeps the next 60 days up to date every time you open the app.'**
+  /// **'Add the prayer times of {mosqueName} to a calendar on your phone. MAWAQIT keeps the next 12 months up to date.'**
   String calendar_write_body(Object mosqueName);
 
   /// Add to calendar sheet, Android: main button; asks for calendar access, then writes the prayers.

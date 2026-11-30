@@ -3509,7 +3509,7 @@ class AppLocalizationsBg extends AppLocalizations {
 
   @override
   String calendar_write_body(Object mosqueName) {
-    return 'Добавете времената за молитва на $mosqueName в календар на телефона си. MAWAQIT поддържа следващите 60 дни актуални всеки път, когато отворите приложението.';
+    return 'Добавете времената за молитва на $mosqueName в календар на телефона си. MAWAQIT поддържа следващите 12 месеца актуални.';
   }
 
   @override

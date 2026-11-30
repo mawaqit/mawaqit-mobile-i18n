@@ -2176,7 +2176,7 @@
     "@calendar_subscription_open_failed": {
         "description": "Error shown when no app can open the calendar subscription link."
     },
-    "calendar_write_body": "Add hozzá a(z) {mosqueName} imaidőit a telefonod egyik naptárához. A MAWAQIT minden alkalommal naprakészen tartja a következő 60 napot, amikor megnyitod az alkalmazást.",
+    "calendar_write_body": "Add hozzá a(z) {mosqueName} imaidőit a telefonod egyik naptárához. A MAWAQIT naprakészen tartja a következő 12 hónapot.",
     "@calendar_write_body": {
         "description": "Add to calendar sheet, Android: first sentence. The app writes the prayers into a calendar on the phone. {mosqueName} is the mosque's name, e.g. Grande Mosquée de Paris."
     },

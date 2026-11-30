@@ -3504,7 +3504,7 @@ class AppLocalizationsHi extends AppLocalizations {
 
   @override
   String calendar_write_body(Object mosqueName) {
-    return '$mosqueName के नमाज़ के समय अपने फ़ोन के किसी कैलेंडर में जोड़ें। हर बार ऐप खोलने पर MAWAQIT अगले 60 दिनों को अपडेट रखता है।';
+    return '$mosqueName के नमाज़ के समय अपने फ़ोन के किसी कैलेंडर में जोड़ें। MAWAQIT अगले 12 महीनों को अपडेट रखता है।';
   }
 
   @override

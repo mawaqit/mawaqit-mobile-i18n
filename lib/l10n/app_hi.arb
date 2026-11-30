@@ -2176,7 +2176,7 @@
     "@calendar_subscription_open_failed": {
         "description": "Error shown when no app can open the calendar subscription link."
     },
-    "calendar_write_body": "{mosqueName} के नमाज़ के समय अपने फ़ोन के किसी कैलेंडर में जोड़ें। हर बार ऐप खोलने पर MAWAQIT अगले 60 दिनों को अपडेट रखता है।",
+    "calendar_write_body": "{mosqueName} के नमाज़ के समय अपने फ़ोन के किसी कैलेंडर में जोड़ें। MAWAQIT अगले 12 महीनों को अपडेट रखता है।",
     "@calendar_write_body": {
         "description": "Add to calendar sheet, Android: first sentence. The app writes the prayers into a calendar on the phone. {mosqueName} is the mosque's name, e.g. Grande Mosquée de Paris."
     },

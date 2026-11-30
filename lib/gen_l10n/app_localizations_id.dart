@@ -3507,7 +3507,7 @@ class AppLocalizationsId extends AppLocalizations {
 
   @override
   String calendar_write_body(Object mosqueName) {
-    return 'Tambahkan jadwal salat $mosqueName ke kalender di ponsel Anda. MAWAQIT memperbarui 60 hari ke depan setiap kali Anda membuka aplikasi.';
+    return 'Tambahkan jadwal salat $mosqueName ke kalender di ponsel Anda. MAWAQIT menjaga 12 bulan ke depan tetap terbaru.';
   }
 
   @override

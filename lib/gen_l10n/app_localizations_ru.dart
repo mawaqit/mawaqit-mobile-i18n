@@ -3521,7 +3521,7 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String calendar_write_body(Object mosqueName) {
-    return 'Добавьте время молитв мечети $mosqueName в календарь на телефоне. MAWAQIT обновляет ближайшие 60 дней при каждом открытии приложения.';
+    return 'Добавьте время намаза $mosqueName в календарь на телефоне. MAWAQIT поддерживает актуальными ближайшие 12 месяцев.';
   }
 
   @override

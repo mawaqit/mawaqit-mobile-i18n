@@ -3503,7 +3503,7 @@ class AppLocalizationsAz extends AppLocalizations {
 
   @override
   String calendar_write_body(Object mosqueName) {
-    return '$mosqueName namaz vaxtlarını telefonunuzdakı təqvimə əlavə edin. Tətbiqi hər açdığınızda MAWAQIT növbəti 60 günü yeniləyir.';
+    return '$mosqueName namaz vaxtlarını telefonunuzdakı təqvimə əlavə edin. MAWAQIT növbəti 12 ayı aktual saxlayır.';
   }
 
   @override

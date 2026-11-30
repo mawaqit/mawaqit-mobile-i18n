@@ -3524,7 +3524,7 @@ class AppLocalizationsHu extends AppLocalizations {
 
   @override
   String calendar_write_body(Object mosqueName) {
-    return 'Add hozzá a(z) $mosqueName imaidőit a telefonod egyik naptárához. A MAWAQIT minden alkalommal naprakészen tartja a következő 60 napot, amikor megnyitod az alkalmazást.';
+    return 'Add hozzá a(z) $mosqueName imaidőit a telefonod egyik naptárához. A MAWAQIT naprakészen tartja a következő 12 hónapot.';
   }
 
   @override

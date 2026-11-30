@@ -3498,7 +3498,7 @@ class AppLocalizationsSv extends AppLocalizations {
 
   @override
   String calendar_write_body(Object mosqueName) {
-    return 'Lägg till bönetiderna för $mosqueName i en kalender på din telefon. MAWAQIT håller de kommande 60 dagarna uppdaterade varje gång du öppnar appen.';
+    return 'Lägg till bönetiderna för $mosqueName i en kalender på din telefon. MAWAQIT håller de kommande 12 månaderna uppdaterade.';
   }
 
   @override
