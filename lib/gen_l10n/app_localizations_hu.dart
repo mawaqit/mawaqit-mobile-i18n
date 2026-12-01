@@ -3725,7 +3725,7 @@ class AppLocalizationsHu extends AppLocalizations {
 
   @override
   String get wt_adhan_bell =>
-      'Koppints a csengőre az Imaértesítések megnyitásához.';
+      'Koppints a csengőre, hogy kiválaszd ennek az imának az adhánját.';
 
   @override
   String get wt_adhan_option =>
@@ -3733,7 +3733,7 @@ class AppLocalizationsHu extends AppLocalizations {
 
   @override
   String get wt_pre_prayer_bell =>
-      'Koppints a csengőre ima előtti értesítés beállításához.';
+      'Koppints a csengőre, hogy emlékeztetőt kapj ezen ima előtt.';
 
   @override
   String get wt_pre_prayer_setting =>
@@ -3741,9 +3741,9 @@ class AppLocalizationsHu extends AppLocalizations {
 
   @override
   String get wt_full_adhan_bell =>
-      'Koppints egy imára hívásra beállított ima csengőjére.';
+      'Koppints a csengőre, hogy ennél az imánál a teljes adhánt halld.';
 
   @override
   String get wt_full_adhan_switch =>
-      'Kapcsold be a „Teljes adhán lejátszása” opciót, hogy a teljes adhánt halld.';
+      'Kapcsold be, hogy imaidőben a teljes adhánt halld.';
 }

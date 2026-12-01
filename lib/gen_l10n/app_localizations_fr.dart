@@ -3757,7 +3757,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get wt_adhan_bell =>
-      'Touchez la cloche pour ouvrir les notifications de prière.';
+      'Touchez la cloche pour choisir l’adhan de cette prière.';
 
   @override
   String get wt_adhan_option =>
@@ -3765,7 +3765,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get wt_pre_prayer_bell =>
-      'Touchez la cloche pour régler une notification avant prière.';
+      'Touchez la cloche pour recevoir un rappel avant cette prière.';
 
   @override
   String get wt_pre_prayer_setting =>
@@ -3773,9 +3773,9 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get wt_full_adhan_bell =>
-      'Touchez la cloche d’une prière réglée sur Adhan.';
+      'Touchez la cloche pour entendre l’adhan en entier pour cette prière.';
 
   @override
   String get wt_full_adhan_switch =>
-      'Activez « Lire l’adhan en entier » pour entendre tout l’adhan.';
+      'Activez cette option pour entendre l’adhan en entier à l’heure de la prière.';
 }

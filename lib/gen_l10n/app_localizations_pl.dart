@@ -3710,7 +3710,7 @@ class AppLocalizationsPl extends AppLocalizations {
 
   @override
   String get wt_adhan_bell =>
-      'Stuknij dzwonek, aby otworzyć „Notyfikacja modlitw”.';
+      'Stuknij dzwonek, aby wybrać adhan dla tej modlitwy.';
 
   @override
   String get wt_adhan_option =>
@@ -3718,16 +3718,17 @@ class AppLocalizationsPl extends AppLocalizations {
 
   @override
   String get wt_pre_prayer_bell =>
-      'Stuknij dzwonek, aby ustawić powiadomienie przed modlitwą.';
+      'Stuknij dzwonek, aby dostać przypomnienie przed tą modlitwą.';
 
   @override
   String get wt_pre_prayer_setting =>
       'Włącz „Przed Adanem”, aby dostać powiadomienie przed modlitwą.';
 
   @override
-  String get wt_full_adhan_bell => 'Stuknij dzwonek modlitwy z Adanem.';
+  String get wt_full_adhan_bell =>
+      'Stuknij dzwonek, aby usłyszeć cały adhan przy tej modlitwie.';
 
   @override
   String get wt_full_adhan_switch =>
-      'Włącz „Odtwórz pełny adhan”, aby usłyszeć cały adhan.';
+      'Włącz to, aby w porze modlitwy usłyszeć cały adhan.';
 }

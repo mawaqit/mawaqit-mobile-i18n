@@ -3705,7 +3705,8 @@ class AppLocalizationsId extends AppLocalizations {
   String get wt_layout_choices => 'Pilih tata letakmu: 360, kisi, atau daftar.';
 
   @override
-  String get wt_adhan_bell => 'Ketuk lonceng untuk membuka Pemberitahuan doa.';
+  String get wt_adhan_bell =>
+      'Ketuk lonceng untuk memilih adzan untuk shalat ini.';
 
   @override
   String get wt_adhan_option =>
@@ -3713,16 +3714,17 @@ class AppLocalizationsId extends AppLocalizations {
 
   @override
   String get wt_pre_prayer_bell =>
-      'Ketuk lonceng untuk mengatur pemberitahuan sebelum shalat.';
+      'Ketuk lonceng untuk mendapat pengingat sebelum shalat ini.';
 
   @override
   String get wt_pre_prayer_setting =>
       'Aktifkan “Sebelum Adzan” agar diberi tahu sebelum shalat.';
 
   @override
-  String get wt_full_adhan_bell => 'Ketuk lonceng shalat yang memakai Adzan.';
+  String get wt_full_adhan_bell =>
+      'Ketuk lonceng untuk mendengar adzan lengkap di shalat ini.';
 
   @override
   String get wt_full_adhan_switch =>
-      'Aktifkan “Putar adzan lengkap” untuk mendengar adzan secara utuh.';
+      'Aktifkan ini untuk mendengar adzan lengkap saat waktu shalat.';
 }

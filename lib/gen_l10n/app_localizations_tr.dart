@@ -3688,23 +3688,24 @@ class AppLocalizationsTr extends AppLocalizations {
   String get wt_layout_choices => 'Düzenini seç: 360, ızgara veya liste.';
 
   @override
-  String get wt_adhan_bell => 'Namaz bildirimini açmak için zile dokun.';
+  String get wt_adhan_bell => 'Bu namazın ezanını seçmek için zile dokun.';
 
   @override
   String get wt_adhan_option => 'Namaz vaktinde duymak için “Ezanı” seç.';
 
   @override
   String get wt_pre_prayer_bell =>
-      'Namaz öncesi bildirim ayarlamak için zile dokun.';
+      'Bu namazdan önce hatırlatma almak için zile dokun.';
 
   @override
   String get wt_pre_prayer_setting =>
       'Namazdan önce bildirim almak için “Ezandan önce” seçeneğini aç.';
 
   @override
-  String get wt_full_adhan_bell => 'Ezanlı bir namazın ziline dokun.';
+  String get wt_full_adhan_bell =>
+      'Bu namazda ezanın tamamını duymak için zile dokun.';
 
   @override
   String get wt_full_adhan_switch =>
-      'Ezanın tamamını duymak için “Tam ezanı çal” seçeneğini aç.';
+      'Namaz vaktinde ezanın tamamını duymak için bunu aç.';
 }

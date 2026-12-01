@@ -3672,22 +3672,23 @@ class AppLocalizationsAr extends AppLocalizations {
   String get wt_layout_choices => 'اختر النمط: 360 أو شبكة أو قائمة.';
 
   @override
-  String get wt_adhan_bell => 'اضغط على الجرس لفتح إشعارات الصلاة.';
+  String get wt_adhan_bell => 'اضغط على الجرس لاختيار الأذان لهذه الصلاة.';
 
   @override
   String get wt_adhan_option => 'اختر «أذان» لتسمعه عند حلول وقت الصلاة.';
 
   @override
-  String get wt_pre_prayer_bell => 'اضغط على الجرس لضبط إشعارات قبل الصلاة.';
+  String get wt_pre_prayer_bell => 'اضغط على الجرس لتلقي تذكير قبل هذه الصلاة.';
 
   @override
   String get wt_pre_prayer_setting =>
       'فعّل «قبل الأذان» ليصلك إشعار قبل الصلاة.';
 
   @override
-  String get wt_full_adhan_bell => 'اضغط على جرس صلاة مضبوطة على الأذان.';
+  String get wt_full_adhan_bell =>
+      'اضغط على الجرس لتسمع الأذان كاملاً لهذه الصلاة.';
 
   @override
   String get wt_full_adhan_switch =>
-      'فعّل «تشغيل الأذان كاملاً» لتسمع الأذان كاملاً.';
+      'فعّل هذا الخيار لتسمع الأذان كاملاً عند وقت الصلاة.';
 }

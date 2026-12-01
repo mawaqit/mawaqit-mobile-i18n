@@ -3697,7 +3697,8 @@ class AppLocalizationsSv extends AppLocalizations {
   String get wt_layout_choices => 'Välj din layout: 360, rutnät eller lista.';
 
   @override
-  String get wt_adhan_bell => 'Tryck på klockan för att öppna ”Bön notiser”.';
+  String get wt_adhan_bell =>
+      'Tryck på klockan för att välja böneutrop för den här bönen.';
 
   @override
   String get wt_adhan_option =>
@@ -3705,16 +3706,17 @@ class AppLocalizationsSv extends AppLocalizations {
 
   @override
   String get wt_pre_prayer_bell =>
-      'Tryck på klockan för att ställa in en notis före bönen.';
+      'Tryck på klockan för att få en påminnelse före den här bönen.';
 
   @override
   String get wt_pre_prayer_setting =>
       'Slå på ”Före adhan” för att få en notis före bönen.';
 
   @override
-  String get wt_full_adhan_bell => 'Tryck på klockan för en bön med böneutrop.';
+  String get wt_full_adhan_bell =>
+      'Tryck på klockan för att höra hela böneutropet för den här bönen.';
 
   @override
   String get wt_full_adhan_switch =>
-      'Slå på ”Spela upp hela böneutrop” för att höra hela böneutropet.';
+      'Slå på detta för att höra hela böneutropet vid bönetiden.';
 }

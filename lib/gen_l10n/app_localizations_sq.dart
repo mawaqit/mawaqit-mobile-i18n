@@ -3742,7 +3742,8 @@ class AppLocalizationsSq extends AppLocalizations {
   String get wt_layout_choices => 'Zgjidh pamjen: 360, rrjetë ose listë.';
 
   @override
-  String get wt_adhan_bell => 'Prek zilen për të hapur “Njoftimet për namaz”.';
+  String get wt_adhan_bell =>
+      'Prek zilen për të zgjedhur ezanin për këtë namaz.';
 
   @override
   String get wt_adhan_option =>
@@ -3750,16 +3751,17 @@ class AppLocalizationsSq extends AppLocalizations {
 
   @override
   String get wt_pre_prayer_bell =>
-      'Prek zilen për të vendosur një njoftim para kohës së namazit.';
+      'Prek zilen për të marrë një kujtesë para këtij namazi.';
 
   @override
   String get wt_pre_prayer_setting =>
       'Aktivizo “Para ezanit” për të marrë njoftim para namazit.';
 
   @override
-  String get wt_full_adhan_bell => 'Prek zilen e një namazi me ezan.';
+  String get wt_full_adhan_bell =>
+      'Prek zilen për të dëgjuar gjithë ezanin për këtë namaz.';
 
   @override
   String get wt_full_adhan_switch =>
-      'Aktivizo “Dëgjoni ezanin e plotë” për të dëgjuar gjithë ezanin.';
+      'Aktivizoje për të dëgjuar gjithë ezanin në kohën e namazit.';
 }

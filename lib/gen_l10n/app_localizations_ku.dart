@@ -3711,7 +3711,7 @@ class AppLocalizationsKu extends AppLocalizations {
 
   @override
   String get wt_adhan_bell =>
-      'بۆ کردنەوەی ئاگادارییەکانی بانگ، دەست لە زەنگەکە بدە.';
+      'دەست لە زەنگەکە بدە بۆ هەڵبژاردنی بانگ بۆ ئەم نوێژە.';
 
   @override
   String get wt_adhan_option =>
@@ -3719,7 +3719,7 @@ class AppLocalizationsKu extends AppLocalizations {
 
   @override
   String get wt_pre_prayer_bell =>
-      'بۆ دانانی ئاگاداریی پێش بانگ، دەست لە زەنگەکە بدە.';
+      'دەست لە زەنگەکە بدە بۆ وەرگرتنی بیرخستنەوە پێش ئەم نوێژە.';
 
   @override
   String get wt_pre_prayer_setting =>
@@ -3727,9 +3727,9 @@ class AppLocalizationsKu extends AppLocalizations {
 
   @override
   String get wt_full_adhan_bell =>
-      'دەست لە زەنگی نوێژێک بدە کە بانگی بۆ دانراوە.';
+      'دەست لە زەنگەکە بدە بۆ بیستنی هەموو بانگەکە بۆ ئەم نوێژە.';
 
   @override
   String get wt_full_adhan_switch =>
-      '«ئەذانی تەواو پخش بکە» چالاک بکە بۆ گوێگرتن لە هەموو بانگەکە.';
+      'ئەمە چالاک بکە بۆ ئەوەی لە کاتی نوێژدا هەموو بانگەکە ببیستیت.';
 }

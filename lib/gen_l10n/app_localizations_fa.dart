@@ -3689,7 +3689,8 @@ class AppLocalizationsFa extends AppLocalizations {
       'چیدمان خود را انتخاب کنید: 360، شبکه‌ای یا فهرست.';
 
   @override
-  String get wt_adhan_bell => 'برای باز کردن هشدارهای نماز روی زنگ ضربه بزنید.';
+  String get wt_adhan_bell =>
+      'روی زنگ ضربه بزنید تا اذان این نماز را انتخاب کنید.';
 
   @override
   String get wt_adhan_option =>
@@ -3697,18 +3698,19 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get wt_pre_prayer_bell =>
-      'برای تنظیم هشدار قبل از اذان روی زنگ ضربه بزنید.';
+      'روی زنگ ضربه بزنید تا پیش از این نماز یادآوری دریافت کنید.';
 
   @override
   String get wt_pre_prayer_setting =>
       'برای دریافت هشدار پیش از نماز، «پیش از اذان» را روشن کنید.';
 
   @override
-  String get wt_full_adhan_bell => 'روی زنگ نمازی که اذان دارد ضربه بزنید.';
+  String get wt_full_adhan_bell =>
+      'روی زنگ ضربه بزنید تا اذان این نماز را کامل بشنوید.';
 
   @override
   String get wt_full_adhan_switch =>
-      'برای شنیدن کل اذان، «پخش کامل اذان» را روشن کنید.';
+      'این گزینه را روشن کنید تا در وقت نماز اذان را کامل بشنوید.';
 }
 
 /// The translations for Persian, as used in Afghanistan (`fa_AF`).
@@ -7405,23 +7407,25 @@ class AppLocalizationsFaAf extends AppLocalizationsFa {
   String get wt_layout_choices => 'Choose your layout: 360, grid or list.';
 
   @override
-  String get wt_adhan_bell => 'Tap the bell to open Prayer Notifications.';
+  String get wt_adhan_bell =>
+      'Tap the bell to choose the Adhan for this prayer.';
 
   @override
   String get wt_adhan_option => 'Choose Adhan to hear it at prayer time.';
 
   @override
   String get wt_pre_prayer_bell =>
-      'Tap the bell to set a Pre-Prayer notification.';
+      'Tap the bell to get a reminder before this prayer.';
 
   @override
   String get wt_pre_prayer_setting =>
       'Turn on Before Adhan to be notified before the prayer.';
 
   @override
-  String get wt_full_adhan_bell => 'Tap the bell of a prayer with Adhan.';
+  String get wt_full_adhan_bell =>
+      'Tap the bell to hear the full Adhan for this prayer.';
 
   @override
   String get wt_full_adhan_switch =>
-      'Turn on Play full Adhan to hear the whole Adhan.';
+      'Turn this on to hear the full Adhan at prayer time.';
 }
