@@ -3561,7 +3561,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get duas_player_background_videos => 'سىنلار';
 
   @override
-  String get duas_player_background_still => 'تۇراقلىق';
+  String get duas_player_background_still => 'مۇقىم رەسىم';
 
   @override
   String get duas_player_atmosphere => 'كەيپىيات';
@@ -3959,4 +3959,31 @@ class AppLocalizationsUg extends AppLocalizations {
 
   @override
   String get azkar_progress_reset => 'ئىلگىرىلەش ئەسلىگە قايتۇرۇلدى';
+
+  @override
+  String get duas_player_back_10 => '10 سېكۇنت كەينىگە';
+
+  @override
+  String get duas_player_forward_10 => '10 سېكۇنت ئالدىغا';
+
+  @override
+  String get duas_film_theme_mix => 'ئارىلاش';
+
+  @override
+  String get duas_film_theme_sky => 'ئاسمان';
+
+  @override
+  String get duas_film_theme_water => 'سۇ';
+
+  @override
+  String get duas_film_theme_mountains => 'تاغلار';
+
+  @override
+  String get duas_film_theme_rain => 'يامغۇر';
+
+  @override
+  String get duas_film_theme_nature => 'تەبىئەت';
+
+  @override
+  String get duas_player_replay => 'قايتا قويۇش';
 }

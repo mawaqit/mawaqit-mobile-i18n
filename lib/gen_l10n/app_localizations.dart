@@ -6716,7 +6716,7 @@ abstract class AppLocalizations {
   /// Duas & Ruqyah player background choice: the drawn scene, not moving.
   ///
   /// In en, this message translates to:
-  /// **'Still'**
+  /// **'Still image'**
   String get duas_player_background_still;
 
   /// Duas & Ruqyah player option, read by screen readers: which drawn scene is used as the background.
@@ -7402,6 +7402,60 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Progress reset'**
   String get azkar_progress_reset;
+
+  /// Duas & Ruqyah player, read by screen readers: the button that goes back 10 seconds in the recording.
+  ///
+  /// In en, this message translates to:
+  /// **'Back 10 seconds'**
+  String get duas_player_back_10;
+
+  /// Duas & Ruqyah player, read by screen readers: the button that goes forward 10 seconds in the recording.
+  ///
+  /// In en, this message translates to:
+  /// **'Forward 10 seconds'**
+  String get duas_player_forward_10;
+
+  /// Duas & Ruqyah player, name of a background video theme shown under its tile: videos from all the themes mixed together.
+  ///
+  /// In en, this message translates to:
+  /// **'Mix'**
+  String get duas_film_theme_mix;
+
+  /// Duas & Ruqyah player, name of a background video theme shown under its tile: videos of the sky and clouds.
+  ///
+  /// In en, this message translates to:
+  /// **'Sky'**
+  String get duas_film_theme_sky;
+
+  /// Duas & Ruqyah player, name of a background video theme shown under its tile: videos of the sea, lakes and rivers.
+  ///
+  /// In en, this message translates to:
+  /// **'Water'**
+  String get duas_film_theme_water;
+
+  /// Duas & Ruqyah player, name of a background video theme shown under its tile: videos of mountains.
+  ///
+  /// In en, this message translates to:
+  /// **'Mountains'**
+  String get duas_film_theme_mountains;
+
+  /// Duas & Ruqyah player, name of a background video theme shown under its tile: videos of rain.
+  ///
+  /// In en, this message translates to:
+  /// **'Rain'**
+  String get duas_film_theme_rain;
+
+  /// Duas & Ruqyah player, name of a background video theme shown under its tile: videos of forests, fields and other nature.
+  ///
+  /// In en, this message translates to:
+  /// **'Nature'**
+  String get duas_film_theme_nature;
+
+  /// Duas & Ruqyah player, read by screen readers: the play button after the recording has ended; it plays the dua again from the start.
+  ///
+  /// In en, this message translates to:
+  /// **'Play again'**
+  String get duas_player_replay;
 }
 
 class _AppLocalizationsDelegate

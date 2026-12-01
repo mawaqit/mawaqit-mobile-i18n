@@ -3550,7 +3550,7 @@ class AppLocalizationsUr extends AppLocalizations {
   String get duas_player_background_videos => 'ویڈیوز';
 
   @override
-  String get duas_player_background_still => 'ساکن';
+  String get duas_player_background_still => 'ساکن تصویر';
 
   @override
   String get duas_player_atmosphere => 'ماحول';
@@ -3948,4 +3948,31 @@ class AppLocalizationsUr extends AppLocalizations {
 
   @override
   String get azkar_progress_reset => 'پیش رفت ری سیٹ ہو گئی';
+
+  @override
+  String get duas_player_back_10 => '10 سیکنڈ پیچھے';
+
+  @override
+  String get duas_player_forward_10 => '10 سیکنڈ آگے';
+
+  @override
+  String get duas_film_theme_mix => 'ملا جلا';
+
+  @override
+  String get duas_film_theme_sky => 'آسمان';
+
+  @override
+  String get duas_film_theme_water => 'پانی';
+
+  @override
+  String get duas_film_theme_mountains => 'پہاڑ';
+
+  @override
+  String get duas_film_theme_rain => 'بارش';
+
+  @override
+  String get duas_film_theme_nature => 'فطرت';
+
+  @override
+  String get duas_player_replay => 'دوبارہ چلائیں';
 }

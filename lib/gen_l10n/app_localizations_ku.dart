@@ -3565,7 +3565,7 @@ class AppLocalizationsKu extends AppLocalizations {
   String get duas_player_background_videos => 'ڤیدیۆکان';
 
   @override
-  String get duas_player_background_still => 'جێگیر';
+  String get duas_player_background_still => 'وێنەی جێگیر';
 
   @override
   String get duas_player_atmosphere => 'کەشوهەوا';
@@ -3965,4 +3965,31 @@ class AppLocalizationsKu extends AppLocalizations {
 
   @override
   String get azkar_progress_reset => 'پێشکەوتن سفر کرایەوە';
+
+  @override
+  String get duas_player_back_10 => '10 چرکە بۆ دواوە';
+
+  @override
+  String get duas_player_forward_10 => '10 چرکە بۆ پێشەوە';
+
+  @override
+  String get duas_film_theme_mix => 'تێکەڵ';
+
+  @override
+  String get duas_film_theme_sky => 'ئاسمان';
+
+  @override
+  String get duas_film_theme_water => 'ئاو';
+
+  @override
+  String get duas_film_theme_mountains => 'شاخەکان';
+
+  @override
+  String get duas_film_theme_rain => 'باران';
+
+  @override
+  String get duas_film_theme_nature => 'سروشت';
+
+  @override
+  String get duas_player_replay => 'دووبارە لێدانەوە';
 }

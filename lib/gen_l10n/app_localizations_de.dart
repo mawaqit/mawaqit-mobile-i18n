@@ -4002,4 +4002,31 @@ class AppLocalizationsDe extends AppLocalizations {
 
   @override
   String get azkar_progress_reset => 'Fortschritt zurückgesetzt';
+
+  @override
+  String get duas_player_back_10 => '10 Sekunden zurück';
+
+  @override
+  String get duas_player_forward_10 => '10 Sekunden vor';
+
+  @override
+  String get duas_film_theme_mix => 'Gemischt';
+
+  @override
+  String get duas_film_theme_sky => 'Himmel';
+
+  @override
+  String get duas_film_theme_water => 'Wasser';
+
+  @override
+  String get duas_film_theme_mountains => 'Berge';
+
+  @override
+  String get duas_film_theme_rain => 'Regen';
+
+  @override
+  String get duas_film_theme_nature => 'Natur';
+
+  @override
+  String get duas_player_replay => 'Erneut abspielen';
 }

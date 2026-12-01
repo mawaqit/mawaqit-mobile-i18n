@@ -2240,7 +2240,7 @@
     "@duas_player_background_videos": {
         "description": "Duas & Ruqyah player background choice: calm nature videos."
     },
-    "duas_player_background_still": "Diam",
+    "duas_player_background_still": "Gambar diam",
     "@duas_player_background_still": {
         "description": "Duas & Ruqyah player background choice: the drawn scene, not moving."
     },
@@ -2784,5 +2784,41 @@
     "azkar_progress_reset": "Progres diatur ulang",
     "@azkar_progress_reset": {
         "description": "Azkar reader, Reading settings sheet: Snackbar"
+    },
+    "duas_player_back_10": "Mundur 10 detik",
+    "@duas_player_back_10": {
+        "description": "Duas & Ruqyah player, read by screen readers: the button that goes back 10 seconds in the recording."
+    },
+    "duas_player_forward_10": "Maju 10 detik",
+    "@duas_player_forward_10": {
+        "description": "Duas & Ruqyah player, read by screen readers: the button that goes forward 10 seconds in the recording."
+    },
+    "duas_film_theme_mix": "Campuran",
+    "@duas_film_theme_mix": {
+        "description": "Duas & Ruqyah player, name of a background video theme shown under its tile: videos from all the themes mixed together."
+    },
+    "duas_film_theme_sky": "Langit",
+    "@duas_film_theme_sky": {
+        "description": "Duas & Ruqyah player, name of a background video theme shown under its tile: videos of the sky and clouds."
+    },
+    "duas_film_theme_water": "Air",
+    "@duas_film_theme_water": {
+        "description": "Duas & Ruqyah player, name of a background video theme shown under its tile: videos of the sea, lakes and rivers."
+    },
+    "duas_film_theme_mountains": "Pegunungan",
+    "@duas_film_theme_mountains": {
+        "description": "Duas & Ruqyah player, name of a background video theme shown under its tile: videos of mountains."
+    },
+    "duas_film_theme_rain": "Hujan",
+    "@duas_film_theme_rain": {
+        "description": "Duas & Ruqyah player, name of a background video theme shown under its tile: videos of rain."
+    },
+    "duas_film_theme_nature": "Alam",
+    "@duas_film_theme_nature": {
+        "description": "Duas & Ruqyah player, name of a background video theme shown under its tile: videos of forests, fields and other nature."
+    },
+    "duas_player_replay": "Putar lagi",
+    "@duas_player_replay": {
+        "description": "Duas & Ruqyah player, read by screen readers: the play button after the recording has ended; it plays the dua again from the start."
     }
 }

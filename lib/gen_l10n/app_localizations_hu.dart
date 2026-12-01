@@ -3977,4 +3977,31 @@ class AppLocalizationsHu extends AppLocalizations {
 
   @override
   String get azkar_progress_reset => 'Előrehaladás visszaállítva';
+
+  @override
+  String get duas_player_back_10 => '10 másodperccel vissza';
+
+  @override
+  String get duas_player_forward_10 => '10 másodperccel előre';
+
+  @override
+  String get duas_film_theme_mix => 'Vegyes';
+
+  @override
+  String get duas_film_theme_sky => 'Ég';
+
+  @override
+  String get duas_film_theme_water => 'Víz';
+
+  @override
+  String get duas_film_theme_mountains => 'Hegyek';
+
+  @override
+  String get duas_film_theme_rain => 'Eső';
+
+  @override
+  String get duas_film_theme_nature => 'Természet';
+
+  @override
+  String get duas_player_replay => 'Lejátszás újra';
 }
