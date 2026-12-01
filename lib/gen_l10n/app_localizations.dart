@@ -6988,6 +6988,420 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Turn this on to hear the full Adhan at prayer time.'**
   String get wt_full_adhan_switch;
+
+  /// Azkar home: Search field hint
+  ///
+  /// In en, this message translates to:
+  /// **'Search azkar'**
+  String get azkar_search_hint;
+
+  /// Azkar home: Card label, shown in capitals
+  ///
+  /// In en, this message translates to:
+  /// **'Suggested for you'**
+  String get azkar_suggested_for_you;
+
+  /// Azkar home: Card label for the next set, shown in capitals
+  ///
+  /// In en, this message translates to:
+  /// **'Coming up'**
+  String get azkar_coming_up;
+
+  /// Azkar home: Screen reader, arrow button
+  ///
+  /// In en, this message translates to:
+  /// **'Previous suggestion'**
+  String get azkar_previous_suggestion;
+
+  /// Azkar home: Screen reader, arrow button
+  ///
+  /// In en, this message translates to:
+  /// **'Next suggestion'**
+  String get azkar_next_suggestion;
+
+  /// Azkar home: Section title
+  ///
+  /// In en, this message translates to:
+  /// **'Your favorites'**
+  String get azkar_your_favorites;
+
+  /// Azkar home: Section title
+  ///
+  /// In en, this message translates to:
+  /// **'Most popular'**
+  String get azkar_most_popular;
+
+  /// Azkar home: Link next to a section title
+  ///
+  /// In en, this message translates to:
+  /// **'See all'**
+  String get azkar_see_all;
+
+  /// Azkar home: Button when there are no favorites
+  ///
+  /// In en, this message translates to:
+  /// **'Add favorites'**
+  String get azkar_add_favorites;
+
+  /// Azkar home: Empty favorites text
+  ///
+  /// In en, this message translates to:
+  /// **'Tap the star on any set of azkar to keep it here.'**
+  String get azkar_favorites_empty_hint;
+
+  /// Azkar home: Badge on the Ruqyah card
+  ///
+  /// In en, this message translates to:
+  /// **'Coming soon'**
+  String get azkar_coming_soon;
+
+  /// Azkar home: Ruqyah card subtitle
+  ///
+  /// In en, this message translates to:
+  /// **'Read and listen, in a future update.'**
+  String get azkar_ruqyah_line;
+
+  /// Azkar home: Message when the card is tapped
+  ///
+  /// In en, this message translates to:
+  /// **'Ruqyah is coming soon.'**
+  String get azkar_ruqyah_coming_soon;
+
+  /// Azkar home: short name of a set of azkar on a tile. Arabic: الاستيقاظ
+  ///
+  /// In en, this message translates to:
+  /// **'Waking up'**
+  String get azkar_short_waking_up;
+
+  /// Azkar home: short name of a set of azkar on a tile. Arabic: الصباح
+  ///
+  /// In en, this message translates to:
+  /// **'Morning'**
+  String get azkar_short_morning;
+
+  /// Azkar home: short name of a set of azkar on a tile. Arabic: المساء
+  ///
+  /// In en, this message translates to:
+  /// **'Evening'**
+  String get azkar_short_evening;
+
+  /// Azkar home: short name of a set of azkar on a tile. Arabic: قبل النوم
+  ///
+  /// In en, this message translates to:
+  /// **'Before sleep'**
+  String get azkar_short_before_sleep;
+
+  /// Azkar home: short name of a set of azkar on a tile. Arabic: الصلاة على النبي
+  ///
+  /// In en, this message translates to:
+  /// **'Salawat on the Prophet'**
+  String get azkar_short_salawat;
+
+  /// Azkar home: short name of a set of azkar on a tile. Arabic: عند الذبح
+  ///
+  /// In en, this message translates to:
+  /// **'At the sacrifice'**
+  String get azkar_short_sacrifice;
+
+  /// Azkar home: short name of a set of azkar on a tile. Arabic: التسبيح والتكبير
+  ///
+  /// In en, this message translates to:
+  /// **'Tasbih & Takbir'**
+  String get azkar_short_tasbih_takbir;
+
+  /// Azkar home: short name of a set of azkar on a tile. Arabic: دعاء يوم عرفة
+  ///
+  /// In en, this message translates to:
+  /// **'Day of Arafah'**
+  String get azkar_short_arafah;
+
+  /// Azkar home: short name of a set of azkar on a tile. Arabic: دعاء الإفطار
+  ///
+  /// In en, this message translates to:
+  /// **'Breaking the fast'**
+  String get azkar_short_breaking_fast;
+
+  /// Azkar home: short name of a set of azkar on a tile. Arabic: رؤية الهلال
+  ///
+  /// In en, this message translates to:
+  /// **'Sighting the new moon'**
+  String get azkar_short_new_moon;
+
+  /// Azkar home: short name of a set of azkar on a tile. Arabic: الاستغفار والتوبة
+  ///
+  /// In en, this message translates to:
+  /// **'Seeking forgiveness'**
+  String get azkar_short_forgiveness;
+
+  /// Azkar home: short name of a set of azkar on a tile. Arabic: دعاء الكرب
+  ///
+  /// In en, this message translates to:
+  /// **'In anguish'**
+  String get azkar_short_anguish;
+
+  /// Azkar home: short name of a set of azkar on a tile. Arabic: دعاء السفر
+  ///
+  /// In en, this message translates to:
+  /// **'For travel'**
+  String get azkar_short_travel;
+
+  /// Azkar home: short name of a set of azkar on a tile. Arabic: الهم والحزن
+  ///
+  /// In en, this message translates to:
+  /// **'Worry & grief'**
+  String get azkar_short_worry;
+
+  /// All azkar list: Filter chip: every group
+  ///
+  /// In en, this message translates to:
+  /// **'All'**
+  String get azkar_group_all;
+
+  /// All azkar list: Group chip and header
+  ///
+  /// In en, this message translates to:
+  /// **'Daily routine'**
+  String get azkar_group_daily;
+
+  /// All azkar list: group name (filter chip and section header)
+  ///
+  /// In en, this message translates to:
+  /// **'At night'**
+  String get azkar_group_night;
+
+  /// All azkar list: group name (filter chip and section header)
+  ///
+  /// In en, this message translates to:
+  /// **'Dhikr & forgiveness'**
+  String get azkar_group_dhikr;
+
+  /// All azkar list: group name (filter chip and section header)
+  ///
+  /// In en, this message translates to:
+  /// **'Home, dress & purity'**
+  String get azkar_group_home;
+
+  /// All azkar list: group name (filter chip and section header)
+  ///
+  /// In en, this message translates to:
+  /// **'Distress & protection'**
+  String get azkar_group_hardship;
+
+  /// All azkar list: group name (filter chip and section header)
+  ///
+  /// In en, this message translates to:
+  /// **'Food & fasting'**
+  String get azkar_group_food;
+
+  /// All azkar list: group name (filter chip and section header)
+  ///
+  /// In en, this message translates to:
+  /// **'Travel'**
+  String get azkar_group_travel;
+
+  /// All azkar list: group name (filter chip and section header)
+  ///
+  /// In en, this message translates to:
+  /// **'Family & social life'**
+  String get azkar_group_social;
+
+  /// All azkar list: group name (filter chip and section header)
+  ///
+  /// In en, this message translates to:
+  /// **'Illness & bereavement'**
+  String get azkar_group_illness;
+
+  /// All azkar list: group name (filter chip and section header)
+  ///
+  /// In en, this message translates to:
+  /// **'Rain, wind & nature'**
+  String get azkar_group_weather;
+
+  /// All azkar list: group name (filter chip and section header)
+  ///
+  /// In en, this message translates to:
+  /// **'Hajj & Umrah'**
+  String get azkar_group_hajj;
+
+  /// All azkar list: Switch
+  ///
+  /// In en, this message translates to:
+  /// **'Show favorites only'**
+  String get azkar_show_favorites_only;
+
+  /// All azkar list: Empty state title
+  ///
+  /// In en, this message translates to:
+  /// **'No favorites yet'**
+  String get azkar_no_favorites;
+
+  /// All azkar list: Empty search; {query} is what was typed
+  ///
+  /// In en, this message translates to:
+  /// **'No azkar match \"{query}\"'**
+  String azkar_no_results(String query);
+
+  /// All azkar list: Number of azkar in a set (ICU plural)
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, one{{count} zikr} other{{count} azkar}}'**
+  String azkar_count(int count);
+
+  /// All azkar list: Progress under a set name
+  ///
+  /// In en, this message translates to:
+  /// **'{done} of {total} done'**
+  String azkar_done_of(int done, int total);
+
+  /// Azkar reader: Set or zikr finished
+  ///
+  /// In en, this message translates to:
+  /// **'Completed'**
+  String get azkar_completed;
+
+  /// Azkar reader: Set not started
+  ///
+  /// In en, this message translates to:
+  /// **'Start'**
+  String get azkar_start;
+
+  /// Azkar reader: Finished set, open again
+  ///
+  /// In en, this message translates to:
+  /// **'Read again'**
+  String get azkar_read_again;
+
+  /// Azkar reader: Counter pill
+  ///
+  /// In en, this message translates to:
+  /// **'Tap to count'**
+  String get azkar_tap_to_count;
+
+  /// Azkar reader: Counter pill for a zikr said once
+  ///
+  /// In en, this message translates to:
+  /// **'Mark as read'**
+  String get azkar_mark_as_read;
+
+  /// Azkar reader: Screen reader on page change
+  ///
+  /// In en, this message translates to:
+  /// **'Zikr {current} of {total}'**
+  String azkar_zikr_position(int current, int total);
+
+  /// Azkar reader: Screen reader, button
+  ///
+  /// In en, this message translates to:
+  /// **'Previous zikr'**
+  String get azkar_previous_zikr;
+
+  /// Azkar reader: Screen reader, button
+  ///
+  /// In en, this message translates to:
+  /// **'Next zikr'**
+  String get azkar_next_zikr;
+
+  /// Azkar reader: Screen reader after an extra tap
+  ///
+  /// In en, this message translates to:
+  /// **'Already done. Go to the next zikr.'**
+  String get azkar_already_complete;
+
+  /// Azkar reader: Note on the last zikr (ICU plural)
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, one{{count} earlier zikr isn\'t finished} other{{count} earlier azkar aren\'t finished}}'**
+  String azkar_earlier_open(int count);
+
+  /// Azkar reader: Button in that note
+  ///
+  /// In en, this message translates to:
+  /// **'Review'**
+  String get azkar_review;
+
+  /// Azkar reader: Screen reader, share button
+  ///
+  /// In en, this message translates to:
+  /// **'Share this zikr'**
+  String get azkar_share_zikr;
+
+  /// Azkar reader: Screen reader, star
+  ///
+  /// In en, this message translates to:
+  /// **'Add to favorites'**
+  String get azkar_add_to_favorites;
+
+  /// Azkar reader: Screen reader, star
+  ///
+  /// In en, this message translates to:
+  /// **'Remove from favorites'**
+  String get azkar_remove_from_favorites;
+
+  /// Azkar reader: Snackbar
+  ///
+  /// In en, this message translates to:
+  /// **'Removed from favorites'**
+  String get azkar_removed_from_favorites;
+
+  /// Azkar reader: Snackbar action
+  ///
+  /// In en, this message translates to:
+  /// **'Undo'**
+  String get azkar_undo;
+
+  /// Azkar reader, Reading settings sheet: Sheet title
+  ///
+  /// In en, this message translates to:
+  /// **'Reading settings'**
+  String get azkar_reading_settings;
+
+  /// Azkar reader, Reading settings sheet: Size row label
+  ///
+  /// In en, this message translates to:
+  /// **'Arabic text'**
+  String get azkar_arabic_text;
+
+  /// Azkar reader, Reading settings sheet: Size row label
+  ///
+  /// In en, this message translates to:
+  /// **'Translation text'**
+  String get azkar_translation_text;
+
+  /// Azkar reader, Reading settings sheet: Screen reader, minus button
+  ///
+  /// In en, this message translates to:
+  /// **'Smaller text'**
+  String get azkar_smaller_text;
+
+  /// Azkar reader, Reading settings sheet: Screen reader, plus button
+  ///
+  /// In en, this message translates to:
+  /// **'Larger text'**
+  String get azkar_larger_text;
+
+  /// Azkar reader, Reading settings sheet: Row in settings
+  ///
+  /// In en, this message translates to:
+  /// **'Reset progress'**
+  String get azkar_reset_progress;
+
+  /// Azkar reader, Reading settings sheet: Row subtitle when disabled
+  ///
+  /// In en, this message translates to:
+  /// **'Nothing to reset yet'**
+  String get azkar_nothing_to_reset;
+
+  /// Azkar reader, Reading settings sheet: {name} is the set name
+  ///
+  /// In en, this message translates to:
+  /// **'This clears your counts in {name}. You\'ll start again from the first zikr.'**
+  String azkar_reset_body(String name);
+
+  /// Azkar reader, Reading settings sheet: Snackbar
+  ///
+  /// In en, this message translates to:
+  /// **'Progress reset'**
+  String get azkar_progress_reset;
 }
 
 class _AppLocalizationsDelegate
