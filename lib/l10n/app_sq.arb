@@ -2441,7 +2441,7 @@
     "@wt_layout_choices": {
         "description": "Feature walkthrough, session 2, part 2: tooltip over the 360 / grid / list buttons in the side layout panel. Reuses the term \"Layout\" (key layout)."
     },
-    "wt_adhan_bell": "Tap the bell to choose the Adhan for this prayer.",
+    "wt_adhan_bell": "Prek zilen për të zgjedhur ezanin për këtë namaz.",
     "@wt_adhan_bell": {
         "description": "Feature walkthrough, session 3, part 1: tooltip on the bell of the next prayer on Home. \"This prayer\" is the highlighted one. The bell opens the sheet where the Adhan is chosen."
     },
@@ -2449,7 +2449,7 @@
     "@wt_adhan_option": {
         "description": "Feature walkthrough, session 3, part 2: tooltip on the Adhan choice in the Prayer Notifications sheet. \"Adhan\" is that choice's label (key adhan)."
     },
-    "wt_pre_prayer_bell": "Tap the bell to get a reminder before this prayer.",
+    "wt_pre_prayer_bell": "Prek zilen për të marrë një kujtesë para këtij namazi.",
     "@wt_pre_prayer_bell": {
         "description": "Feature walkthrough, session 4, part 1: tooltip on the bell of the next prayer on Home. \"This prayer\" is the highlighted one. The reminder is the Before Adhan notification set in the sheet."
     },
@@ -2457,11 +2457,11 @@
     "@wt_pre_prayer_setting": {
         "description": "Feature walkthrough, session 4, part 2: tooltip on the Before Adhan switch in the sheet. \"Before Adhan\" is that switch's label (key before_adhan)."
     },
-    "wt_full_adhan_bell": "Tap the bell to hear the full Adhan for this prayer.",
+    "wt_full_adhan_bell": "Prek zilen për të dëgjuar gjithë ezanin për këtë namaz.",
     "@wt_full_adhan_bell": {
         "description": "Feature walkthrough, session 5, part 1 (iOS 26+): tooltip on the bell of a prayer set to Adhan. \"This prayer\" is the highlighted one. \"Full Adhan\" means the whole call to prayer, not the short notification sound."
     },
-    "wt_full_adhan_switch": "Turn this on to hear the full Adhan at prayer time.",
+    "wt_full_adhan_switch": "Aktivizoje për të dëgjuar gjithë ezanin në kohën e namazit.",
     "@wt_full_adhan_switch": {
         "description": "Feature walkthrough, session 5, part 2 (iOS 26+): tooltip on the Play full Adhan switch. Turning it on plays nothing now: the whole Adhan plays at the next prayer time. \"Full Adhan\" means the whole call to prayer."
     }
