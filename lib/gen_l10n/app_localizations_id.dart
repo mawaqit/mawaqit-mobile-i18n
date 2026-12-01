@@ -3562,7 +3562,7 @@ class AppLocalizationsId extends AppLocalizations {
   String get duas_player_background_videos => 'Video';
 
   @override
-  String get duas_player_background_still => 'Diam';
+  String get duas_player_background_still => 'Gambar diam';
 
   @override
   String get duas_player_atmosphere => 'Suasana';
@@ -3958,4 +3958,31 @@ class AppLocalizationsId extends AppLocalizations {
 
   @override
   String get azkar_progress_reset => 'Progres diatur ulang';
+
+  @override
+  String get duas_player_back_10 => 'Mundur 10 detik';
+
+  @override
+  String get duas_player_forward_10 => 'Maju 10 detik';
+
+  @override
+  String get duas_film_theme_mix => 'Campuran';
+
+  @override
+  String get duas_film_theme_sky => 'Langit';
+
+  @override
+  String get duas_film_theme_water => 'Air';
+
+  @override
+  String get duas_film_theme_mountains => 'Pegunungan';
+
+  @override
+  String get duas_film_theme_rain => 'Hujan';
+
+  @override
+  String get duas_film_theme_nature => 'Alam';
+
+  @override
+  String get duas_player_replay => 'Putar lagi';
 }

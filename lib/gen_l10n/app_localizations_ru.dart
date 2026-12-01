@@ -3576,7 +3576,7 @@ class AppLocalizationsRu extends AppLocalizations {
   String get duas_player_background_videos => 'Видео';
 
   @override
-  String get duas_player_background_still => 'Статичный';
+  String get duas_player_background_still => 'Неподвижное изображение';
 
   @override
   String get duas_player_atmosphere => 'Атмосфера';
@@ -3984,4 +3984,31 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get azkar_progress_reset => 'Прогресс сброшен';
+
+  @override
+  String get duas_player_back_10 => 'Назад на 10 секунд';
+
+  @override
+  String get duas_player_forward_10 => 'Вперёд на 10 секунд';
+
+  @override
+  String get duas_film_theme_mix => 'Микс';
+
+  @override
+  String get duas_film_theme_sky => 'Небо';
+
+  @override
+  String get duas_film_theme_water => 'Вода';
+
+  @override
+  String get duas_film_theme_mountains => 'Горы';
+
+  @override
+  String get duas_film_theme_rain => 'Дождь';
+
+  @override
+  String get duas_film_theme_nature => 'Природа';
+
+  @override
+  String get duas_player_replay => 'Воспроизвести снова';
 }

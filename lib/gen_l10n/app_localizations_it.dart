@@ -3593,7 +3593,7 @@ class AppLocalizationsIt extends AppLocalizations {
   String get duas_player_background_videos => 'Video';
 
   @override
-  String get duas_player_background_still => 'Statico';
+  String get duas_player_background_still => 'Immagine fissa';
 
   @override
   String get duas_player_atmosphere => 'Atmosfera';
@@ -3995,4 +3995,31 @@ class AppLocalizationsIt extends AppLocalizations {
 
   @override
   String get azkar_progress_reset => 'Progressi azzerati';
+
+  @override
+  String get duas_player_back_10 => 'Indietro di 10 secondi';
+
+  @override
+  String get duas_player_forward_10 => 'Avanti di 10 secondi';
+
+  @override
+  String get duas_film_theme_mix => 'Misto';
+
+  @override
+  String get duas_film_theme_sky => 'Cielo';
+
+  @override
+  String get duas_film_theme_water => 'Acqua';
+
+  @override
+  String get duas_film_theme_mountains => 'Montagne';
+
+  @override
+  String get duas_film_theme_rain => 'Pioggia';
+
+  @override
+  String get duas_film_theme_nature => 'Natura';
+
+  @override
+  String get duas_player_replay => 'Riproduci di nuovo';
 }

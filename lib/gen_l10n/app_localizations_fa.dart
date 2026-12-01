@@ -3544,7 +3544,7 @@ class AppLocalizationsFa extends AppLocalizations {
   String get duas_player_background_videos => 'ویدیوها';
 
   @override
-  String get duas_player_background_still => 'ثابت';
+  String get duas_player_background_still => 'تصویر ثابت';
 
   @override
   String get duas_player_atmosphere => 'حال‌وهوا';
@@ -3942,6 +3942,33 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get azkar_progress_reset => 'پیشرفت بازنشانی شد';
+
+  @override
+  String get duas_player_back_10 => '10 ثانیه به عقب';
+
+  @override
+  String get duas_player_forward_10 => '10 ثانیه به جلو';
+
+  @override
+  String get duas_film_theme_mix => 'ترکیبی';
+
+  @override
+  String get duas_film_theme_sky => 'آسمان';
+
+  @override
+  String get duas_film_theme_water => 'آب';
+
+  @override
+  String get duas_film_theme_mountains => 'کوهستان';
+
+  @override
+  String get duas_film_theme_rain => 'باران';
+
+  @override
+  String get duas_film_theme_nature => 'طبیعت';
+
+  @override
+  String get duas_player_replay => 'پخش دوباره';
 }
 
 /// The translations for Persian, as used in Afghanistan (`fa_AF`).
@@ -7493,7 +7520,7 @@ class AppLocalizationsFaAf extends AppLocalizationsFa {
   String get duas_player_background_videos => 'Videos';
 
   @override
-  String get duas_player_background_still => 'Still';
+  String get duas_player_background_still => 'Still image';
 
   @override
   String get duas_player_atmosphere => 'Atmosphere';
@@ -7891,4 +7918,31 @@ class AppLocalizationsFaAf extends AppLocalizationsFa {
 
   @override
   String get azkar_progress_reset => 'Progress reset';
+
+  @override
+  String get duas_player_back_10 => 'Back 10 seconds';
+
+  @override
+  String get duas_player_forward_10 => 'Forward 10 seconds';
+
+  @override
+  String get duas_film_theme_mix => 'Mix';
+
+  @override
+  String get duas_film_theme_sky => 'Sky';
+
+  @override
+  String get duas_film_theme_water => 'Water';
+
+  @override
+  String get duas_film_theme_mountains => 'Mountains';
+
+  @override
+  String get duas_film_theme_rain => 'Rain';
+
+  @override
+  String get duas_film_theme_nature => 'Nature';
+
+  @override
+  String get duas_player_replay => 'Play again';
 }
