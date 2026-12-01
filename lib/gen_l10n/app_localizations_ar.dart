@@ -3693,132 +3693,132 @@ class AppLocalizationsAr extends AppLocalizations {
       'فعّل هذا الخيار لتسمع الأذان كاملاً عند وقت الصلاة.';
 
   @override
-  String get azkar_search_hint => 'Search azkar';
+  String get azkar_search_hint => 'ابحث في الأذكار';
 
   @override
-  String get azkar_suggested_for_you => 'Suggested for you';
+  String get azkar_suggested_for_you => 'مقترح لك';
 
   @override
-  String get azkar_coming_up => 'Coming up';
+  String get azkar_coming_up => 'التالي';
 
   @override
-  String get azkar_previous_suggestion => 'Previous suggestion';
+  String get azkar_previous_suggestion => 'الاقتراح السابق';
 
   @override
-  String get azkar_next_suggestion => 'Next suggestion';
+  String get azkar_next_suggestion => 'الاقتراح التالي';
 
   @override
-  String get azkar_your_favorites => 'Your favorites';
+  String get azkar_your_favorites => 'أذكارك المفضلة';
 
   @override
-  String get azkar_most_popular => 'Most popular';
+  String get azkar_most_popular => 'الأكثر شيوعًا';
 
   @override
-  String get azkar_see_all => 'See all';
+  String get azkar_see_all => 'عرض الكل';
 
   @override
-  String get azkar_add_favorites => 'Add favorites';
+  String get azkar_add_favorites => 'إضافة إلى المفضلة';
 
   @override
   String get azkar_favorites_empty_hint =>
-      'Tap the star on any set of azkar to keep it here.';
+      'اضغط على النجمة في أي مجموعة أذكار لحفظها هنا.';
 
   @override
-  String get azkar_coming_soon => 'Coming soon';
+  String get azkar_coming_soon => 'قريبًا';
 
   @override
-  String get azkar_ruqyah_line => 'Read and listen, in a future update.';
+  String get azkar_ruqyah_line => 'قراءة واستماع، في تحديث قادم.';
 
   @override
-  String get azkar_ruqyah_coming_soon => 'Ruqyah is coming soon.';
+  String get azkar_ruqyah_coming_soon => 'الرقية الشرعية قريبًا.';
 
   @override
-  String get azkar_short_waking_up => 'Waking up';
+  String get azkar_short_waking_up => 'الاستيقاظ';
 
   @override
-  String get azkar_short_morning => 'Morning';
+  String get azkar_short_morning => 'الصباح';
 
   @override
-  String get azkar_short_evening => 'Evening';
+  String get azkar_short_evening => 'المساء';
 
   @override
-  String get azkar_short_before_sleep => 'Before sleep';
+  String get azkar_short_before_sleep => 'قبل النوم';
 
   @override
-  String get azkar_short_salawat => 'Salawat on the Prophet';
+  String get azkar_short_salawat => 'الصلاة على النبي';
 
   @override
-  String get azkar_short_sacrifice => 'At the sacrifice';
+  String get azkar_short_sacrifice => 'عند الذبح';
 
   @override
-  String get azkar_short_tasbih_takbir => 'Tasbih & Takbir';
+  String get azkar_short_tasbih_takbir => 'التسبيح والتكبير';
 
   @override
-  String get azkar_short_arafah => 'Day of Arafah';
+  String get azkar_short_arafah => 'دعاء يوم عرفة';
 
   @override
-  String get azkar_short_breaking_fast => 'Breaking the fast';
+  String get azkar_short_breaking_fast => 'دعاء الإفطار';
 
   @override
-  String get azkar_short_new_moon => 'Sighting the new moon';
+  String get azkar_short_new_moon => 'رؤية الهلال';
 
   @override
-  String get azkar_short_forgiveness => 'Seeking forgiveness';
+  String get azkar_short_forgiveness => 'الاستغفار والتوبة';
 
   @override
-  String get azkar_short_anguish => 'In anguish';
+  String get azkar_short_anguish => 'دعاء الكرب';
 
   @override
-  String get azkar_short_travel => 'For travel';
+  String get azkar_short_travel => 'دعاء السفر';
 
   @override
-  String get azkar_short_worry => 'Worry & grief';
+  String get azkar_short_worry => 'الهم والحزن';
 
   @override
-  String get azkar_group_all => 'All';
+  String get azkar_group_all => 'الكل';
 
   @override
-  String get azkar_group_daily => 'Daily routine';
+  String get azkar_group_daily => 'الأذكار اليومية';
 
   @override
-  String get azkar_group_night => 'At night';
+  String get azkar_group_night => 'في الليل';
 
   @override
-  String get azkar_group_dhikr => 'Dhikr & forgiveness';
+  String get azkar_group_dhikr => 'الذكر والاستغفار';
 
   @override
-  String get azkar_group_home => 'Home, dress & purity';
+  String get azkar_group_home => 'البيت واللباس والطهارة';
 
   @override
-  String get azkar_group_hardship => 'Distress & protection';
+  String get azkar_group_hardship => 'الكرب والتحصين';
 
   @override
-  String get azkar_group_food => 'Food & fasting';
+  String get azkar_group_food => 'الطعام والصيام';
 
   @override
-  String get azkar_group_travel => 'Travel';
+  String get azkar_group_travel => 'السفر';
 
   @override
-  String get azkar_group_social => 'Family & social life';
+  String get azkar_group_social => 'الأسرة والحياة الاجتماعية';
 
   @override
-  String get azkar_group_illness => 'Illness & bereavement';
+  String get azkar_group_illness => 'المرض والعزاء';
 
   @override
-  String get azkar_group_weather => 'Rain, wind & nature';
+  String get azkar_group_weather => 'المطر والريح والطبيعة';
 
   @override
-  String get azkar_group_hajj => 'Hajj & Umrah';
+  String get azkar_group_hajj => 'الحج والعمرة';
 
   @override
-  String get azkar_show_favorites_only => 'Show favorites only';
+  String get azkar_show_favorites_only => 'عرض المفضلة فقط';
 
   @override
-  String get azkar_no_favorites => 'No favorites yet';
+  String get azkar_no_favorites => 'لا توجد مفضلات بعد';
 
   @override
   String azkar_no_results(String query) {
-    return 'No azkar match \"$query\"';
+    return 'لا توجد أذكار تطابق «$query»';
   }
 
   @override
@@ -3826,101 +3826,109 @@ class AppLocalizationsAr extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count azkar',
-      one: '$count zikr',
+      other: '$count ذكر',
+      many: '$count ذكرًا',
+      few: '$count أذكار',
+      two: 'ذكران',
+      one: 'ذكر واحد',
+      zero: '$count ذكر',
     );
     return '$_temp0';
   }
 
   @override
   String azkar_done_of(int done, int total) {
-    return '$done of $total done';
+    return 'تم $done من $total';
   }
 
   @override
-  String get azkar_completed => 'Completed';
+  String get azkar_completed => 'مكتمل';
 
   @override
-  String get azkar_start => 'Start';
+  String get azkar_start => 'ابدأ';
 
   @override
-  String get azkar_read_again => 'Read again';
+  String get azkar_read_again => 'اقرأ مجددًا';
 
   @override
-  String get azkar_tap_to_count => 'Tap to count';
+  String get azkar_tap_to_count => 'اضغط للعد';
 
   @override
-  String get azkar_mark_as_read => 'Mark as read';
+  String get azkar_mark_as_read => 'تحديد كمقروء';
 
   @override
   String azkar_zikr_position(int current, int total) {
-    return 'Zikr $current of $total';
+    return 'الذكر $current من $total';
   }
 
   @override
-  String get azkar_previous_zikr => 'Previous zikr';
+  String get azkar_previous_zikr => 'الذكر السابق';
 
   @override
-  String get azkar_next_zikr => 'Next zikr';
+  String get azkar_next_zikr => 'الذكر التالي';
 
   @override
-  String get azkar_already_complete => 'Already done. Go to the next zikr.';
+  String get azkar_already_complete => 'تم بالفعل. انتقل إلى الذكر التالي.';
 
   @override
   String azkar_earlier_open(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count earlier azkar aren\'t finished',
-      one: '$count earlier zikr isn\'t finished',
+      other: '$count ذكر سابق غير مكتمل',
+      many: '$count ذكرًا سابقًا غير مكتمل',
+      few: '$count أذكار سابقة غير مكتملة',
+      two: 'ذكران سابقان غير مكتملين',
+      one: 'ذكر سابق واحد غير مكتمل',
+      zero: '$count ذكر سابق غير مكتمل',
     );
     return '$_temp0';
   }
 
   @override
-  String get azkar_review => 'Review';
+  String get azkar_review => 'مراجعة';
 
   @override
-  String get azkar_share_zikr => 'Share this zikr';
+  String get azkar_share_zikr => 'مشاركة هذا الذكر';
 
   @override
-  String get azkar_add_to_favorites => 'Add to favorites';
+  String get azkar_add_to_favorites => 'إضافة إلى المفضلة';
 
   @override
-  String get azkar_remove_from_favorites => 'Remove from favorites';
+  String get azkar_remove_from_favorites => 'إزالة من المفضلة';
 
   @override
-  String get azkar_removed_from_favorites => 'Removed from favorites';
+  String get azkar_removed_from_favorites => 'تمت الإزالة من المفضلة';
 
   @override
-  String get azkar_undo => 'Undo';
+  String get azkar_undo => 'تراجع';
 
   @override
-  String get azkar_reading_settings => 'Reading settings';
+  String get azkar_reading_settings => 'إعدادات القراءة';
 
   @override
-  String get azkar_arabic_text => 'Arabic text';
+  String get azkar_arabic_text => 'النص العربي';
 
   @override
-  String get azkar_translation_text => 'Translation text';
+  String get azkar_translation_text => 'نص الترجمة';
 
   @override
-  String get azkar_smaller_text => 'Smaller text';
+  String get azkar_smaller_text => 'تصغير النص';
 
   @override
-  String get azkar_larger_text => 'Larger text';
+  String get azkar_larger_text => 'تكبير النص';
 
   @override
-  String get azkar_reset_progress => 'Reset progress';
+  String get azkar_reset_progress => 'إعادة تعيين التقدم';
 
   @override
-  String get azkar_nothing_to_reset => 'Nothing to reset yet';
+  String get azkar_nothing_to_reset => 'لا يوجد ما يُعاد تعيينه بعد';
 
   @override
   String azkar_reset_body(String name) {
-    return 'This clears your counts in $name. You\'ll start again from the first zikr.';
+    return 'سيؤدي هذا إلى مسح عدّاتك في $name. وستبدأ من جديد من الذكر الأول.';
   }
 
   @override
-  String get azkar_progress_reset => 'Progress reset';
+  String get azkar_progress_reset => 'تمت إعادة تعيين التقدم';
 }
