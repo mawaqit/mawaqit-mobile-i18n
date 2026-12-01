@@ -2464,5 +2464,325 @@
     "wt_full_adhan_switch": "ئەمە چالاک بکە بۆ ئەوەی لە کاتی نوێژدا هەموو بانگەکە ببیستیت.",
     "@wt_full_adhan_switch": {
         "description": "Feature walkthrough, session 5, part 2 (iOS 26+): tooltip on the Play full Adhan switch. Turning it on plays nothing now: the whole Adhan plays at the next prayer time. \"Full Adhan\" means the whole call to prayer."
+    },
+    "azkar_search_hint": "گەڕان لە ئەذکاردا",
+    "@azkar_search_hint": {
+        "description": "Azkar home: Search field hint"
+    },
+    "azkar_suggested_for_you": "پێشنیار بۆ تۆ",
+    "@azkar_suggested_for_you": {
+        "description": "Azkar home: Card label, shown in capitals"
+    },
+    "azkar_coming_up": "دواتر",
+    "@azkar_coming_up": {
+        "description": "Azkar home: Card label for the next set, shown in capitals"
+    },
+    "azkar_previous_suggestion": "پێشنیاری پێشوو",
+    "@azkar_previous_suggestion": {
+        "description": "Azkar home: Screen reader, arrow button"
+    },
+    "azkar_next_suggestion": "پێشنیاری دواتر",
+    "@azkar_next_suggestion": {
+        "description": "Azkar home: Screen reader, arrow button"
+    },
+    "azkar_your_favorites": "دڵخوازەکانت",
+    "@azkar_your_favorites": {
+        "description": "Azkar home: Section title"
+    },
+    "azkar_most_popular": "بەناوبانگترین",
+    "@azkar_most_popular": {
+        "description": "Azkar home: Section title"
+    },
+    "azkar_see_all": "بینینی هەمووی",
+    "@azkar_see_all": {
+        "description": "Azkar home: Link next to a section title"
+    },
+    "azkar_add_favorites": "زیادکردنی دڵخواز",
+    "@azkar_add_favorites": {
+        "description": "Azkar home: Button when there are no favorites"
+    },
+    "azkar_favorites_empty_hint": "کرتە لە ئەستێرەی هەر کۆمەڵە ئەذکارێک بکە بۆ ئەوەی لێرە بمێنێتەوە.",
+    "@azkar_favorites_empty_hint": {
+        "description": "Azkar home: Empty favorites text"
+    },
+    "azkar_coming_soon": "بەم زووانە",
+    "@azkar_coming_soon": {
+        "description": "Azkar home: Badge on the Ruqyah card"
+    },
+    "azkar_ruqyah_line": "خوێندنەوە و گوێگرتن، لە نوێکردنەوەیەکی داهاتوودا.",
+    "@azkar_ruqyah_line": {
+        "description": "Azkar home: Ruqyah card subtitle"
+    },
+    "azkar_ruqyah_coming_soon": "ڕوقیە بەم زووانە دێت.",
+    "@azkar_ruqyah_coming_soon": {
+        "description": "Azkar home: Message when the card is tapped"
+    },
+    "azkar_short_waking_up": "لە خەو هەستان",
+    "@azkar_short_waking_up": {
+        "description": "Azkar home: short name of a set of azkar on a tile. Arabic: الاستيقاظ"
+    },
+    "azkar_short_morning": "بەیانی",
+    "@azkar_short_morning": {
+        "description": "Azkar home: short name of a set of azkar on a tile. Arabic: الصباح"
+    },
+    "azkar_short_evening": "ئێوارە",
+    "@azkar_short_evening": {
+        "description": "Azkar home: short name of a set of azkar on a tile. Arabic: المساء"
+    },
+    "azkar_short_before_sleep": "پێش خەوتن",
+    "@azkar_short_before_sleep": {
+        "description": "Azkar home: short name of a set of azkar on a tile. Arabic: قبل النوم"
+    },
+    "azkar_short_salawat": "سەڵاوات لەسەر پێغەمبەر",
+    "@azkar_short_salawat": {
+        "description": "Azkar home: short name of a set of azkar on a tile. Arabic: الصلاة على النبي"
+    },
+    "azkar_short_sacrifice": "لە کاتی سەربڕین",
+    "@azkar_short_sacrifice": {
+        "description": "Azkar home: short name of a set of azkar on a tile. Arabic: عند الذبح"
+    },
+    "azkar_short_tasbih_takbir": "تەسبیح و تەکبیر",
+    "@azkar_short_tasbih_takbir": {
+        "description": "Azkar home: short name of a set of azkar on a tile. Arabic: التسبيح والتكبير"
+    },
+    "azkar_short_arafah": "ڕۆژی عەرەفە",
+    "@azkar_short_arafah": {
+        "description": "Azkar home: short name of a set of azkar on a tile. Arabic: دعاء يوم عرفة"
+    },
+    "azkar_short_breaking_fast": "کاتی بەربانگ",
+    "@azkar_short_breaking_fast": {
+        "description": "Azkar home: short name of a set of azkar on a tile. Arabic: دعاء الإفطار"
+    },
+    "azkar_short_new_moon": "بینینی مانگی نوێ",
+    "@azkar_short_new_moon": {
+        "description": "Azkar home: short name of a set of azkar on a tile. Arabic: رؤية الهلال"
+    },
+    "azkar_short_forgiveness": "داوای لێخۆشبوون",
+    "@azkar_short_forgiveness": {
+        "description": "Azkar home: short name of a set of azkar on a tile. Arabic: الاستغفار والتوبة"
+    },
+    "azkar_short_anguish": "لە کاتی تەنگانەدا",
+    "@azkar_short_anguish": {
+        "description": "Azkar home: short name of a set of azkar on a tile. Arabic: دعاء الكرب"
+    },
+    "azkar_short_travel": "بۆ سەفەر",
+    "@azkar_short_travel": {
+        "description": "Azkar home: short name of a set of azkar on a tile. Arabic: دعاء السفر"
+    },
+    "azkar_short_worry": "خەم و پەژارە",
+    "@azkar_short_worry": {
+        "description": "Azkar home: short name of a set of azkar on a tile. Arabic: الهم والحزن"
+    },
+    "azkar_group_all": "هەمووی",
+    "@azkar_group_all": {
+        "description": "All azkar list: Filter chip: every group"
+    },
+    "azkar_group_daily": "ڕۆتینی ڕۆژانە",
+    "@azkar_group_daily": {
+        "description": "All azkar list: Group chip and header"
+    },
+    "azkar_group_night": "شەوان",
+    "@azkar_group_night": {
+        "description": "All azkar list: group name (filter chip and section header)"
+    },
+    "azkar_group_dhikr": "زیکر و داوای لێخۆشبوون",
+    "@azkar_group_dhikr": {
+        "description": "All azkar list: group name (filter chip and section header)"
+    },
+    "azkar_group_home": "ماڵ، جل و پاکی",
+    "@azkar_group_home": {
+        "description": "All azkar list: group name (filter chip and section header)"
+    },
+    "azkar_group_hardship": "تەنگانە و پاراستن",
+    "@azkar_group_hardship": {
+        "description": "All azkar list: group name (filter chip and section header)"
+    },
+    "azkar_group_food": "خواردن و ڕۆژوو",
+    "@azkar_group_food": {
+        "description": "All azkar list: group name (filter chip and section header)"
+    },
+    "azkar_group_travel": "سەفەر",
+    "@azkar_group_travel": {
+        "description": "All azkar list: group name (filter chip and section header)"
+    },
+    "azkar_group_social": "خێزان و ژیانی کۆمەڵایەتی",
+    "@azkar_group_social": {
+        "description": "All azkar list: group name (filter chip and section header)"
+    },
+    "azkar_group_illness": "نەخۆشی و پرسە",
+    "@azkar_group_illness": {
+        "description": "All azkar list: group name (filter chip and section header)"
+    },
+    "azkar_group_weather": "باران، با و سروشت",
+    "@azkar_group_weather": {
+        "description": "All azkar list: group name (filter chip and section header)"
+    },
+    "azkar_group_hajj": "حەج و عومرە",
+    "@azkar_group_hajj": {
+        "description": "All azkar list: group name (filter chip and section header)"
+    },
+    "azkar_show_favorites_only": "تەنها دڵخوازەکان پیشان بدە",
+    "@azkar_show_favorites_only": {
+        "description": "All azkar list: Switch"
+    },
+    "azkar_no_favorites": "هێشتا هیچ دڵخوازێک نییە",
+    "@azkar_no_favorites": {
+        "description": "All azkar list: Empty state title"
+    },
+    "azkar_no_results": "هیچ ئەذکارێک لەگەڵ «{query}» ناگونجێت",
+    "@azkar_no_results": {
+        "description": "All azkar list: Empty search; {query} is what was typed",
+        "placeholders": {
+            "query": {
+                "type": "String",
+                "example": "sleep"
+            }
+        }
+    },
+    "azkar_count": "{count, plural, one{{count} زیکر} other{{count} زیکر}}",
+    "@azkar_count": {
+        "description": "All azkar list: Number of azkar in a set (ICU plural)",
+        "placeholders": {
+            "count": {
+                "type": "int",
+                "example": "3"
+            }
+        }
+    },
+    "azkar_done_of": "{done} لە {total} تەواوبوو",
+    "@azkar_done_of": {
+        "description": "All azkar list: Progress under a set name",
+        "placeholders": {
+            "done": {
+                "type": "int",
+                "example": "2"
+            },
+            "total": {
+                "type": "int",
+                "example": "23"
+            }
+        }
+    },
+    "azkar_completed": "تەواوبوو",
+    "@azkar_completed": {
+        "description": "Azkar reader: Set or zikr finished"
+    },
+    "azkar_start": "دەستپێکردن",
+    "@azkar_start": {
+        "description": "Azkar reader: Set not started"
+    },
+    "azkar_read_again": "دووبارە بیخوێنەوە",
+    "@azkar_read_again": {
+        "description": "Azkar reader: Finished set, open again"
+    },
+    "azkar_tap_to_count": "کرتە بکە بۆ ژماردن",
+    "@azkar_tap_to_count": {
+        "description": "Azkar reader: Counter pill"
+    },
+    "azkar_mark_as_read": "وەک خوێندراو نیشانی بکە",
+    "@azkar_mark_as_read": {
+        "description": "Azkar reader: Counter pill for a zikr said once"
+    },
+    "azkar_zikr_position": "زیکری {current} لە {total}",
+    "@azkar_zikr_position": {
+        "description": "Azkar reader: Screen reader on page change",
+        "placeholders": {
+            "current": {
+                "type": "int",
+                "example": "2"
+            },
+            "total": {
+                "type": "int",
+                "example": "23"
+            }
+        }
+    },
+    "azkar_previous_zikr": "زیکری پێشوو",
+    "@azkar_previous_zikr": {
+        "description": "Azkar reader: Screen reader, button"
+    },
+    "azkar_next_zikr": "زیکری دواتر",
+    "@azkar_next_zikr": {
+        "description": "Azkar reader: Screen reader, button"
+    },
+    "azkar_already_complete": "پێشتر تەواوبووە. بڕۆ بۆ زیکری دواتر.",
+    "@azkar_already_complete": {
+        "description": "Azkar reader: Screen reader after an extra tap"
+    },
+    "azkar_earlier_open": "{count, plural, one{{count} زیکری پێشوو تەواو نەبووە} other{{count} زیکری پێشوو تەواو نەبوون}}",
+    "@azkar_earlier_open": {
+        "description": "Azkar reader: Note on the last zikr (ICU plural)",
+        "placeholders": {
+            "count": {
+                "type": "int",
+                "example": "3"
+            }
+        }
+    },
+    "azkar_review": "پێداچوونەوە",
+    "@azkar_review": {
+        "description": "Azkar reader: Button in that note"
+    },
+    "azkar_share_zikr": "ئەم زیکرە هاوبەش بکە",
+    "@azkar_share_zikr": {
+        "description": "Azkar reader: Screen reader, share button"
+    },
+    "azkar_add_to_favorites": "زیادکردن بۆ دڵخوازەکان",
+    "@azkar_add_to_favorites": {
+        "description": "Azkar reader: Screen reader, star"
+    },
+    "azkar_remove_from_favorites": "لابردن لە دڵخوازەکان",
+    "@azkar_remove_from_favorites": {
+        "description": "Azkar reader: Screen reader, star"
+    },
+    "azkar_removed_from_favorites": "لە دڵخوازەکان لابرا",
+    "@azkar_removed_from_favorites": {
+        "description": "Azkar reader: Snackbar"
+    },
+    "azkar_undo": "پاشگەزبوونەوە",
+    "@azkar_undo": {
+        "description": "Azkar reader: Snackbar action"
+    },
+    "azkar_reading_settings": "ڕێکخستنەکانی خوێندنەوە",
+    "@azkar_reading_settings": {
+        "description": "Azkar reader, Reading settings sheet: Sheet title"
+    },
+    "azkar_arabic_text": "دەقی عەرەبی",
+    "@azkar_arabic_text": {
+        "description": "Azkar reader, Reading settings sheet: Size row label"
+    },
+    "azkar_translation_text": "دەقی وەرگێڕان",
+    "@azkar_translation_text": {
+        "description": "Azkar reader, Reading settings sheet: Size row label"
+    },
+    "azkar_smaller_text": "نووسینی بچووکتر",
+    "@azkar_smaller_text": {
+        "description": "Azkar reader, Reading settings sheet: Screen reader, minus button"
+    },
+    "azkar_larger_text": "نووسینی گەورەتر",
+    "@azkar_larger_text": {
+        "description": "Azkar reader, Reading settings sheet: Screen reader, plus button"
+    },
+    "azkar_reset_progress": "سفرکردنەوەی پێشکەوتن",
+    "@azkar_reset_progress": {
+        "description": "Azkar reader, Reading settings sheet: Row in settings"
+    },
+    "azkar_nothing_to_reset": "هێشتا هیچ شتێک نییە بۆ سفرکردنەوە",
+    "@azkar_nothing_to_reset": {
+        "description": "Azkar reader, Reading settings sheet: Row subtitle when disabled"
+    },
+    "azkar_reset_body": "ئەمە ژماردنەکانت لە {name} دەسڕێتەوە. دووبارە لە یەکەم زیکرەوە دەست پێدەکەیتەوە.",
+    "@azkar_reset_body": {
+        "description": "Azkar reader, Reading settings sheet: {name} is the set name",
+        "placeholders": {
+            "name": {
+                "type": "String",
+                "example": "Morning"
+            }
+        }
+    },
+    "azkar_progress_reset": "پێشکەوتن سفر کرایەوە",
+    "@azkar_progress_reset": {
+        "description": "Azkar reader, Reading settings sheet: Snackbar"
     }
 }

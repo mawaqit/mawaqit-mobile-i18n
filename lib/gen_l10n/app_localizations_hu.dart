@@ -3748,132 +3748,133 @@ class AppLocalizationsHu extends AppLocalizations {
       'Kapcsold be, hogy imaidőben a teljes adhánt halld.';
 
   @override
-  String get azkar_search_hint => 'Search azkar';
+  String get azkar_search_hint => 'Azkár keresése';
 
   @override
-  String get azkar_suggested_for_you => 'Suggested for you';
+  String get azkar_suggested_for_you => 'Neked ajánlott';
 
   @override
-  String get azkar_coming_up => 'Coming up';
+  String get azkar_coming_up => 'Következik';
 
   @override
-  String get azkar_previous_suggestion => 'Previous suggestion';
+  String get azkar_previous_suggestion => 'Előző javaslat';
 
   @override
-  String get azkar_next_suggestion => 'Next suggestion';
+  String get azkar_next_suggestion => 'Következő javaslat';
 
   @override
-  String get azkar_your_favorites => 'Your favorites';
+  String get azkar_your_favorites => 'Kedvenceid';
 
   @override
-  String get azkar_most_popular => 'Most popular';
+  String get azkar_most_popular => 'Legnépszerűbb';
 
   @override
-  String get azkar_see_all => 'See all';
+  String get azkar_see_all => 'Összes';
 
   @override
-  String get azkar_add_favorites => 'Add favorites';
+  String get azkar_add_favorites => 'Kedvencek hozzáadása';
 
   @override
   String get azkar_favorites_empty_hint =>
-      'Tap the star on any set of azkar to keep it here.';
+      'Koppints a csillagra bármelyik azkár-gyűjteménynél, hogy itt tartsd.';
 
   @override
-  String get azkar_coming_soon => 'Coming soon';
+  String get azkar_coming_soon => 'Hamarosan';
 
   @override
-  String get azkar_ruqyah_line => 'Read and listen, in a future update.';
+  String get azkar_ruqyah_line =>
+      'Olvasás és hallgatás egy későbbi frissítésben.';
 
   @override
-  String get azkar_ruqyah_coming_soon => 'Ruqyah is coming soon.';
+  String get azkar_ruqyah_coming_soon => 'A ruqja hamarosan érkezik.';
 
   @override
-  String get azkar_short_waking_up => 'Waking up';
+  String get azkar_short_waking_up => 'Ébredéskor';
 
   @override
-  String get azkar_short_morning => 'Morning';
+  String get azkar_short_morning => 'Reggel';
 
   @override
-  String get azkar_short_evening => 'Evening';
+  String get azkar_short_evening => 'Este';
 
   @override
-  String get azkar_short_before_sleep => 'Before sleep';
+  String get azkar_short_before_sleep => 'Alvás előtt';
 
   @override
-  String get azkar_short_salawat => 'Salawat on the Prophet';
+  String get azkar_short_salawat => 'Szalavát a Prófétára';
 
   @override
-  String get azkar_short_sacrifice => 'At the sacrifice';
+  String get azkar_short_sacrifice => 'Áldozatkor';
 
   @override
-  String get azkar_short_tasbih_takbir => 'Tasbih & Takbir';
+  String get azkar_short_tasbih_takbir => 'Taszbíh és takbír';
 
   @override
-  String get azkar_short_arafah => 'Day of Arafah';
+  String get azkar_short_arafah => 'Arafa napja';
 
   @override
-  String get azkar_short_breaking_fast => 'Breaking the fast';
+  String get azkar_short_breaking_fast => 'Böjtszegéskor';
 
   @override
-  String get azkar_short_new_moon => 'Sighting the new moon';
+  String get azkar_short_new_moon => 'Az újhold láttán';
 
   @override
-  String get azkar_short_forgiveness => 'Seeking forgiveness';
+  String get azkar_short_forgiveness => 'Bocsánatkérés';
 
   @override
-  String get azkar_short_anguish => 'In anguish';
+  String get azkar_short_anguish => 'Szorongásban';
 
   @override
-  String get azkar_short_travel => 'For travel';
+  String get azkar_short_travel => 'Utazáskor';
 
   @override
-  String get azkar_short_worry => 'Worry & grief';
+  String get azkar_short_worry => 'Aggódás és bánat';
 
   @override
-  String get azkar_group_all => 'All';
+  String get azkar_group_all => 'Mind';
 
   @override
-  String get azkar_group_daily => 'Daily routine';
+  String get azkar_group_daily => 'Napi rutin';
 
   @override
-  String get azkar_group_night => 'At night';
+  String get azkar_group_night => 'Éjszaka';
 
   @override
-  String get azkar_group_dhikr => 'Dhikr & forgiveness';
+  String get azkar_group_dhikr => 'Zikr és bocsánatkérés';
 
   @override
-  String get azkar_group_home => 'Home, dress & purity';
+  String get azkar_group_home => 'Otthon, öltözet, tisztaság';
 
   @override
-  String get azkar_group_hardship => 'Distress & protection';
+  String get azkar_group_hardship => 'Nehézség és védelem';
 
   @override
-  String get azkar_group_food => 'Food & fasting';
+  String get azkar_group_food => 'Étel és böjt';
 
   @override
-  String get azkar_group_travel => 'Travel';
+  String get azkar_group_travel => 'Utazás';
 
   @override
-  String get azkar_group_social => 'Family & social life';
+  String get azkar_group_social => 'Család és társas élet';
 
   @override
-  String get azkar_group_illness => 'Illness & bereavement';
+  String get azkar_group_illness => 'Betegség és gyász';
 
   @override
-  String get azkar_group_weather => 'Rain, wind & nature';
+  String get azkar_group_weather => 'Eső, szél és természet';
 
   @override
-  String get azkar_group_hajj => 'Hajj & Umrah';
+  String get azkar_group_hajj => 'Haddzs és umra';
 
   @override
-  String get azkar_show_favorites_only => 'Show favorites only';
+  String get azkar_show_favorites_only => 'Csak a kedvencek';
 
   @override
-  String get azkar_no_favorites => 'No favorites yet';
+  String get azkar_no_favorites => 'Még nincsenek kedvencek';
 
   @override
   String azkar_no_results(String query) {
-    return 'No azkar match \"$query\"';
+    return 'Nincs „$query” kifejezésnek megfelelő azkár';
   }
 
   @override
@@ -3881,101 +3882,99 @@ class AppLocalizationsHu extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count azkar',
-      one: '$count zikr',
+      other: '$count zikr',
     );
     return '$_temp0';
   }
 
   @override
   String azkar_done_of(int done, int total) {
-    return '$done of $total done';
+    return '$done/$total kész';
   }
 
   @override
-  String get azkar_completed => 'Completed';
+  String get azkar_completed => 'Befejezve';
 
   @override
-  String get azkar_start => 'Start';
+  String get azkar_start => 'Kezdés';
 
   @override
-  String get azkar_read_again => 'Read again';
+  String get azkar_read_again => 'Újraolvasás';
 
   @override
-  String get azkar_tap_to_count => 'Tap to count';
+  String get azkar_tap_to_count => 'Koppints a számláláshoz';
 
   @override
-  String get azkar_mark_as_read => 'Mark as read';
+  String get azkar_mark_as_read => 'Megjelölés olvasottként';
 
   @override
   String azkar_zikr_position(int current, int total) {
-    return 'Zikr $current of $total';
+    return 'Zikr: $current/$total';
   }
 
   @override
-  String get azkar_previous_zikr => 'Previous zikr';
+  String get azkar_previous_zikr => 'Előző zikr';
 
   @override
-  String get azkar_next_zikr => 'Next zikr';
+  String get azkar_next_zikr => 'Következő zikr';
 
   @override
-  String get azkar_already_complete => 'Already done. Go to the next zikr.';
+  String get azkar_already_complete => 'Ez már kész. Lépj a következő zikrre.';
 
   @override
   String azkar_earlier_open(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count earlier azkar aren\'t finished',
-      one: '$count earlier zikr isn\'t finished',
+      other: '$count korábbi zikr nincs befejezve',
     );
     return '$_temp0';
   }
 
   @override
-  String get azkar_review => 'Review';
+  String get azkar_review => 'Áttekintés';
 
   @override
-  String get azkar_share_zikr => 'Share this zikr';
+  String get azkar_share_zikr => 'Zikr megosztása';
 
   @override
-  String get azkar_add_to_favorites => 'Add to favorites';
+  String get azkar_add_to_favorites => 'Hozzáadás a kedvencekhez';
 
   @override
-  String get azkar_remove_from_favorites => 'Remove from favorites';
+  String get azkar_remove_from_favorites => 'Eltávolítás a kedvencek közül';
 
   @override
-  String get azkar_removed_from_favorites => 'Removed from favorites';
+  String get azkar_removed_from_favorites => 'Eltávolítva a kedvencek közül';
 
   @override
-  String get azkar_undo => 'Undo';
+  String get azkar_undo => 'Visszavonás';
 
   @override
-  String get azkar_reading_settings => 'Reading settings';
+  String get azkar_reading_settings => 'Olvasási beállítások';
 
   @override
-  String get azkar_arabic_text => 'Arabic text';
+  String get azkar_arabic_text => 'Arab szöveg';
 
   @override
-  String get azkar_translation_text => 'Translation text';
+  String get azkar_translation_text => 'Fordítás';
 
   @override
-  String get azkar_smaller_text => 'Smaller text';
+  String get azkar_smaller_text => 'Kisebb szöveg';
 
   @override
-  String get azkar_larger_text => 'Larger text';
+  String get azkar_larger_text => 'Nagyobb szöveg';
 
   @override
-  String get azkar_reset_progress => 'Reset progress';
+  String get azkar_reset_progress => 'Előrehaladás visszaállítása';
 
   @override
-  String get azkar_nothing_to_reset => 'Nothing to reset yet';
+  String get azkar_nothing_to_reset => 'Még nincs mit visszaállítani';
 
   @override
   String azkar_reset_body(String name) {
-    return 'This clears your counts in $name. You\'ll start again from the first zikr.';
+    return 'Ez törli a számlálásaidat itt: $name. Újra az első zikrtől kezded.';
   }
 
   @override
-  String get azkar_progress_reset => 'Progress reset';
+  String get azkar_progress_reset => 'Előrehaladás visszaállítva';
 }

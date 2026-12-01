@@ -2464,5 +2464,325 @@
     "wt_full_adhan_switch": "Activez cette option pour entendre l’adhan en entier à l’heure de la prière.",
     "@wt_full_adhan_switch": {
         "description": "Feature walkthrough, session 5, part 2 (iOS 26+): tooltip on the Play full Adhan switch. Turning it on plays nothing now: the whole Adhan plays at the next prayer time. \"Full Adhan\" means the whole call to prayer."
+    },
+    "azkar_search_hint": "Rechercher des Azkar",
+    "@azkar_search_hint": {
+        "description": "Azkar home: Search field hint"
+    },
+    "azkar_suggested_for_you": "Suggéré pour vous",
+    "@azkar_suggested_for_you": {
+        "description": "Azkar home: Card label, shown in capitals"
+    },
+    "azkar_coming_up": "À venir",
+    "@azkar_coming_up": {
+        "description": "Azkar home: Card label for the next set, shown in capitals"
+    },
+    "azkar_previous_suggestion": "Suggestion précédente",
+    "@azkar_previous_suggestion": {
+        "description": "Azkar home: Screen reader, arrow button"
+    },
+    "azkar_next_suggestion": "Suggestion suivante",
+    "@azkar_next_suggestion": {
+        "description": "Azkar home: Screen reader, arrow button"
+    },
+    "azkar_your_favorites": "Vos favoris",
+    "@azkar_your_favorites": {
+        "description": "Azkar home: Section title"
+    },
+    "azkar_most_popular": "Les plus populaires",
+    "@azkar_most_popular": {
+        "description": "Azkar home: Section title"
+    },
+    "azkar_see_all": "Tout voir",
+    "@azkar_see_all": {
+        "description": "Azkar home: Link next to a section title"
+    },
+    "azkar_add_favorites": "Ajouter des favoris",
+    "@azkar_add_favorites": {
+        "description": "Azkar home: Button when there are no favorites"
+    },
+    "azkar_favorites_empty_hint": "Touchez l’étoile d’une série d’Azkar pour la retrouver ici.",
+    "@azkar_favorites_empty_hint": {
+        "description": "Azkar home: Empty favorites text"
+    },
+    "azkar_coming_soon": "Bientôt",
+    "@azkar_coming_soon": {
+        "description": "Azkar home: Badge on the Ruqyah card"
+    },
+    "azkar_ruqyah_line": "À lire et à écouter dans une prochaine mise à jour.",
+    "@azkar_ruqyah_line": {
+        "description": "Azkar home: Ruqyah card subtitle"
+    },
+    "azkar_ruqyah_coming_soon": "La Roqya arrive bientôt.",
+    "@azkar_ruqyah_coming_soon": {
+        "description": "Azkar home: Message when the card is tapped"
+    },
+    "azkar_short_waking_up": "Au réveil",
+    "@azkar_short_waking_up": {
+        "description": "Azkar home: short name of a set of azkar on a tile. Arabic: الاستيقاظ"
+    },
+    "azkar_short_morning": "Matin",
+    "@azkar_short_morning": {
+        "description": "Azkar home: short name of a set of azkar on a tile. Arabic: الصباح"
+    },
+    "azkar_short_evening": "Soir",
+    "@azkar_short_evening": {
+        "description": "Azkar home: short name of a set of azkar on a tile. Arabic: المساء"
+    },
+    "azkar_short_before_sleep": "Avant de dormir",
+    "@azkar_short_before_sleep": {
+        "description": "Azkar home: short name of a set of azkar on a tile. Arabic: قبل النوم"
+    },
+    "azkar_short_salawat": "Salat sur le Prophète",
+    "@azkar_short_salawat": {
+        "description": "Azkar home: short name of a set of azkar on a tile. Arabic: الصلاة على النبي"
+    },
+    "azkar_short_sacrifice": "Lors du sacrifice",
+    "@azkar_short_sacrifice": {
+        "description": "Azkar home: short name of a set of azkar on a tile. Arabic: عند الذبح"
+    },
+    "azkar_short_tasbih_takbir": "Tasbih et Takbir",
+    "@azkar_short_tasbih_takbir": {
+        "description": "Azkar home: short name of a set of azkar on a tile. Arabic: التسبيح والتكبير"
+    },
+    "azkar_short_arafah": "Jour d’Arafat",
+    "@azkar_short_arafah": {
+        "description": "Azkar home: short name of a set of azkar on a tile. Arabic: دعاء يوم عرفة"
+    },
+    "azkar_short_breaking_fast": "Rupture du jeûne",
+    "@azkar_short_breaking_fast": {
+        "description": "Azkar home: short name of a set of azkar on a tile. Arabic: دعاء الإفطار"
+    },
+    "azkar_short_new_moon": "Voir le croissant",
+    "@azkar_short_new_moon": {
+        "description": "Azkar home: short name of a set of azkar on a tile. Arabic: رؤية الهلال"
+    },
+    "azkar_short_forgiveness": "Demande de pardon",
+    "@azkar_short_forgiveness": {
+        "description": "Azkar home: short name of a set of azkar on a tile. Arabic: الاستغفار والتوبة"
+    },
+    "azkar_short_anguish": "Dans l’angoisse",
+    "@azkar_short_anguish": {
+        "description": "Azkar home: short name of a set of azkar on a tile. Arabic: دعاء الكرب"
+    },
+    "azkar_short_travel": "En voyage",
+    "@azkar_short_travel": {
+        "description": "Azkar home: short name of a set of azkar on a tile. Arabic: دعاء السفر"
+    },
+    "azkar_short_worry": "Soucis et tristesse",
+    "@azkar_short_worry": {
+        "description": "Azkar home: short name of a set of azkar on a tile. Arabic: الهم والحزن"
+    },
+    "azkar_group_all": "Tous",
+    "@azkar_group_all": {
+        "description": "All azkar list: Filter chip: every group"
+    },
+    "azkar_group_daily": "Quotidien",
+    "@azkar_group_daily": {
+        "description": "All azkar list: Group chip and header"
+    },
+    "azkar_group_night": "La nuit",
+    "@azkar_group_night": {
+        "description": "All azkar list: group name (filter chip and section header)"
+    },
+    "azkar_group_dhikr": "Zikr et pardon",
+    "@azkar_group_dhikr": {
+        "description": "All azkar list: group name (filter chip and section header)"
+    },
+    "azkar_group_home": "Maison, habits et pureté",
+    "@azkar_group_home": {
+        "description": "All azkar list: group name (filter chip and section header)"
+    },
+    "azkar_group_hardship": "Détresse et protection",
+    "@azkar_group_hardship": {
+        "description": "All azkar list: group name (filter chip and section header)"
+    },
+    "azkar_group_food": "Repas et jeûne",
+    "@azkar_group_food": {
+        "description": "All azkar list: group name (filter chip and section header)"
+    },
+    "azkar_group_travel": "Voyage",
+    "@azkar_group_travel": {
+        "description": "All azkar list: group name (filter chip and section header)"
+    },
+    "azkar_group_social": "Famille et vie sociale",
+    "@azkar_group_social": {
+        "description": "All azkar list: group name (filter chip and section header)"
+    },
+    "azkar_group_illness": "Maladie et deuil",
+    "@azkar_group_illness": {
+        "description": "All azkar list: group name (filter chip and section header)"
+    },
+    "azkar_group_weather": "Pluie, vent et nature",
+    "@azkar_group_weather": {
+        "description": "All azkar list: group name (filter chip and section header)"
+    },
+    "azkar_group_hajj": "Hajj et Omra",
+    "@azkar_group_hajj": {
+        "description": "All azkar list: group name (filter chip and section header)"
+    },
+    "azkar_show_favorites_only": "Afficher seulement les favoris",
+    "@azkar_show_favorites_only": {
+        "description": "All azkar list: Switch"
+    },
+    "azkar_no_favorites": "Aucun favori pour l’instant",
+    "@azkar_no_favorites": {
+        "description": "All azkar list: Empty state title"
+    },
+    "azkar_no_results": "Aucun Azkar ne correspond à « {query} »",
+    "@azkar_no_results": {
+        "description": "All azkar list: Empty search; {query} is what was typed",
+        "placeholders": {
+            "query": {
+                "type": "String",
+                "example": "sleep"
+            }
+        }
+    },
+    "azkar_count": "{count, plural, one{{count} Zikr} other{{count} Azkar}}",
+    "@azkar_count": {
+        "description": "All azkar list: Number of azkar in a set (ICU plural)",
+        "placeholders": {
+            "count": {
+                "type": "int",
+                "example": "3"
+            }
+        }
+    },
+    "azkar_done_of": "{done} sur {total} terminés",
+    "@azkar_done_of": {
+        "description": "All azkar list: Progress under a set name",
+        "placeholders": {
+            "done": {
+                "type": "int",
+                "example": "2"
+            },
+            "total": {
+                "type": "int",
+                "example": "23"
+            }
+        }
+    },
+    "azkar_completed": "Terminé",
+    "@azkar_completed": {
+        "description": "Azkar reader: Set or zikr finished"
+    },
+    "azkar_start": "Commencer",
+    "@azkar_start": {
+        "description": "Azkar reader: Set not started"
+    },
+    "azkar_read_again": "Relire",
+    "@azkar_read_again": {
+        "description": "Azkar reader: Finished set, open again"
+    },
+    "azkar_tap_to_count": "Touchez pour compter",
+    "@azkar_tap_to_count": {
+        "description": "Azkar reader: Counter pill"
+    },
+    "azkar_mark_as_read": "Marquer comme lu",
+    "@azkar_mark_as_read": {
+        "description": "Azkar reader: Counter pill for a zikr said once"
+    },
+    "azkar_zikr_position": "Zikr {current} sur {total}",
+    "@azkar_zikr_position": {
+        "description": "Azkar reader: Screen reader on page change",
+        "placeholders": {
+            "current": {
+                "type": "int",
+                "example": "2"
+            },
+            "total": {
+                "type": "int",
+                "example": "23"
+            }
+        }
+    },
+    "azkar_previous_zikr": "Zikr précédent",
+    "@azkar_previous_zikr": {
+        "description": "Azkar reader: Screen reader, button"
+    },
+    "azkar_next_zikr": "Zikr suivant",
+    "@azkar_next_zikr": {
+        "description": "Azkar reader: Screen reader, button"
+    },
+    "azkar_already_complete": "Déjà fait. Passez au Zikr suivant.",
+    "@azkar_already_complete": {
+        "description": "Azkar reader: Screen reader after an extra tap"
+    },
+    "azkar_earlier_open": "{count, plural, one{{count} Zikr précédent n’est pas terminé} other{{count} Azkar précédents ne sont pas terminés}}",
+    "@azkar_earlier_open": {
+        "description": "Azkar reader: Note on the last zikr (ICU plural)",
+        "placeholders": {
+            "count": {
+                "type": "int",
+                "example": "3"
+            }
+        }
+    },
+    "azkar_review": "Revoir",
+    "@azkar_review": {
+        "description": "Azkar reader: Button in that note"
+    },
+    "azkar_share_zikr": "Partager ce Zikr",
+    "@azkar_share_zikr": {
+        "description": "Azkar reader: Screen reader, share button"
+    },
+    "azkar_add_to_favorites": "Ajouter aux favoris",
+    "@azkar_add_to_favorites": {
+        "description": "Azkar reader: Screen reader, star"
+    },
+    "azkar_remove_from_favorites": "Retirer des favoris",
+    "@azkar_remove_from_favorites": {
+        "description": "Azkar reader: Screen reader, star"
+    },
+    "azkar_removed_from_favorites": "Retiré des favoris",
+    "@azkar_removed_from_favorites": {
+        "description": "Azkar reader: Snackbar"
+    },
+    "azkar_undo": "Annuler",
+    "@azkar_undo": {
+        "description": "Azkar reader: Snackbar action"
+    },
+    "azkar_reading_settings": "Réglages de lecture",
+    "@azkar_reading_settings": {
+        "description": "Azkar reader, Reading settings sheet: Sheet title"
+    },
+    "azkar_arabic_text": "Texte arabe",
+    "@azkar_arabic_text": {
+        "description": "Azkar reader, Reading settings sheet: Size row label"
+    },
+    "azkar_translation_text": "Texte de la traduction",
+    "@azkar_translation_text": {
+        "description": "Azkar reader, Reading settings sheet: Size row label"
+    },
+    "azkar_smaller_text": "Texte plus petit",
+    "@azkar_smaller_text": {
+        "description": "Azkar reader, Reading settings sheet: Screen reader, minus button"
+    },
+    "azkar_larger_text": "Texte plus grand",
+    "@azkar_larger_text": {
+        "description": "Azkar reader, Reading settings sheet: Screen reader, plus button"
+    },
+    "azkar_reset_progress": "Réinitialiser la progression",
+    "@azkar_reset_progress": {
+        "description": "Azkar reader, Reading settings sheet: Row in settings"
+    },
+    "azkar_nothing_to_reset": "Rien à réinitialiser pour l’instant",
+    "@azkar_nothing_to_reset": {
+        "description": "Azkar reader, Reading settings sheet: Row subtitle when disabled"
+    },
+    "azkar_reset_body": "Vos compteurs pour {name} seront effacés. Vous recommencerez au premier Zikr.",
+    "@azkar_reset_body": {
+        "description": "Azkar reader, Reading settings sheet: {name} is the set name",
+        "placeholders": {
+            "name": {
+                "type": "String",
+                "example": "Morning"
+            }
+        }
+    },
+    "azkar_progress_reset": "Progression réinitialisée",
+    "@azkar_progress_reset": {
+        "description": "Azkar reader, Reading settings sheet: Snackbar"
     }
 }
