@@ -3725,7 +3725,7 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get wt_adhan_bell =>
-      'Нажмите на колокольчик, чтобы открыть «Уведомления о молитвах».';
+      'Tap the bell to choose the Adhan for this prayer.';
 
   @override
   String get wt_adhan_option =>
@@ -3733,16 +3733,17 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get wt_pre_prayer_bell =>
-      'Нажмите на колокольчик, чтобы настроить уведомление перед молитвой.';
+      'Tap the bell to get a reminder before this prayer.';
 
   @override
   String get wt_pre_prayer_setting =>
       'Включите «Перед азаном», чтобы получать уведомление перед молитвой.';
 
   @override
-  String get wt_full_adhan_bell => 'Нажмите на колокольчик молитвы с азаном.';
+  String get wt_full_adhan_bell =>
+      'Tap the bell to hear the full Adhan for this prayer.';
 
   @override
   String get wt_full_adhan_switch =>
-      'Включите «Воспроизвести полный азан», чтобы слышать азан целиком.';
+      'Turn this on to hear the full Adhan at prayer time.';
 }

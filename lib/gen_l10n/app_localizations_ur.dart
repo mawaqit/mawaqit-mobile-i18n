@@ -3694,7 +3694,8 @@ class AppLocalizationsUr extends AppLocalizations {
   String get wt_layout_choices => 'اپنا لےآؤٹ منتخب کریں: 360، گرڈ یا فہرست۔';
 
   @override
-  String get wt_adhan_bell => 'نماز کی اطلاع کھولنے کے لیے گھنٹی پر ٹیپ کریں۔';
+  String get wt_adhan_bell =>
+      'Tap the bell to choose the Adhan for this prayer.';
 
   @override
   String get wt_adhan_option =>
@@ -3702,16 +3703,17 @@ class AppLocalizationsUr extends AppLocalizations {
 
   @override
   String get wt_pre_prayer_bell =>
-      'نماز سے پہلے کی اطلاع سیٹ کرنے کے لیے گھنٹی پر ٹیپ کریں۔';
+      'Tap the bell to get a reminder before this prayer.';
 
   @override
   String get wt_pre_prayer_setting =>
       'نماز سے پہلے اطلاع پانے کے لیے ”اذان سے پہلے“ آن کریں۔';
 
   @override
-  String get wt_full_adhan_bell => 'اذان والی کسی نماز کی گھنٹی پر ٹیپ کریں۔';
+  String get wt_full_adhan_bell =>
+      'Tap the bell to hear the full Adhan for this prayer.';
 
   @override
   String get wt_full_adhan_switch =>
-      'پوری اذان سننے کے لیے ”مکمل اذان چلائیں“ آن کریں۔';
+      'Turn this on to hear the full Adhan at prayer time.';
 }

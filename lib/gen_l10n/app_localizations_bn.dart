@@ -3706,14 +3706,15 @@ class AppLocalizationsBn extends AppLocalizations {
   String get wt_layout_choices => 'আপনার লেআউট বেছে নিন: 360, গ্রিড বা তালিকা।';
 
   @override
-  String get wt_adhan_bell => 'প্রার্থনা বিজ্ঞপ্তি খুলতে ঘণ্টায় ট্যাপ করুন।';
+  String get wt_adhan_bell =>
+      'Tap the bell to choose the Adhan for this prayer.';
 
   @override
   String get wt_adhan_option => 'নামাজের সময় আযান শুনতে ‘আযান’ বেছে নিন।';
 
   @override
   String get wt_pre_prayer_bell =>
-      'প্রাক-নামাজ বিজ্ঞপ্তি সেট করতে ঘণ্টায় ট্যাপ করুন।';
+      'Tap the bell to get a reminder before this prayer.';
 
   @override
   String get wt_pre_prayer_setting =>
@@ -3721,9 +3722,9 @@ class AppLocalizationsBn extends AppLocalizations {
 
   @override
   String get wt_full_adhan_bell =>
-      'আযান সেট করা কোনো নামাজের ঘণ্টায় ট্যাপ করুন।';
+      'Tap the bell to hear the full Adhan for this prayer.';
 
   @override
   String get wt_full_adhan_switch =>
-      'পুরো আযান শুনতে ‘সম্পূর্ণ আজান চালান’ চালু করুন।';
+      'Turn this on to hear the full Adhan at prayer time.';
 }

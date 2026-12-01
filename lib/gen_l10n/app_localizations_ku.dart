@@ -3711,7 +3711,7 @@ class AppLocalizationsKu extends AppLocalizations {
 
   @override
   String get wt_adhan_bell =>
-      'بۆ کردنەوەی ئاگادارییەکانی بانگ، دەست لە زەنگەکە بدە.';
+      'Tap the bell to choose the Adhan for this prayer.';
 
   @override
   String get wt_adhan_option =>
@@ -3719,7 +3719,7 @@ class AppLocalizationsKu extends AppLocalizations {
 
   @override
   String get wt_pre_prayer_bell =>
-      'بۆ دانانی ئاگاداریی پێش بانگ، دەست لە زەنگەکە بدە.';
+      'Tap the bell to get a reminder before this prayer.';
 
   @override
   String get wt_pre_prayer_setting =>
@@ -3727,9 +3727,9 @@ class AppLocalizationsKu extends AppLocalizations {
 
   @override
   String get wt_full_adhan_bell =>
-      'دەست لە زەنگی نوێژێک بدە کە بانگی بۆ دانراوە.';
+      'Tap the bell to hear the full Adhan for this prayer.';
 
   @override
   String get wt_full_adhan_switch =>
-      '«ئەذانی تەواو پخش بکە» چالاک بکە بۆ گوێگرتن لە هەموو بانگەکە.';
+      'Turn this on to hear the full Adhan at prayer time.';
 }

@@ -3730,23 +3730,25 @@ class AppLocalizationsBs extends AppLocalizations {
   String get wt_layout_choices => 'Odaberi izgled: 360, mreža ili lista.';
 
   @override
-  String get wt_adhan_bell => 'Dodirni zvono da otvoriš „Obavijesti za namaz”.';
+  String get wt_adhan_bell =>
+      'Tap the bell to choose the Adhan for this prayer.';
 
   @override
   String get wt_adhan_option => 'Odaberi „Ezan” da ga čuješ u vrijeme namaza.';
 
   @override
   String get wt_pre_prayer_bell =>
-      'Dodirni zvono da postaviš obavijest prije nastupa namaskog vremena.';
+      'Tap the bell to get a reminder before this prayer.';
 
   @override
   String get wt_pre_prayer_setting =>
       'Uključi „Prije ezana” da dobiješ obavijest prije namaza.';
 
   @override
-  String get wt_full_adhan_bell => 'Dodirni zvono namaza s ezanom.';
+  String get wt_full_adhan_bell =>
+      'Tap the bell to hear the full Adhan for this prayer.';
 
   @override
   String get wt_full_adhan_switch =>
-      'Uključi „Reproduciraj cijeli ezan” da čuješ cijeli ezan.';
+      'Turn this on to hear the full Adhan at prayer time.';
 }
