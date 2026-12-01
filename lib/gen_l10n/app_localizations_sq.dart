@@ -3743,7 +3743,7 @@ class AppLocalizationsSq extends AppLocalizations {
 
   @override
   String get wt_adhan_bell =>
-      'Tap the bell to choose the Adhan for this prayer.';
+      'Prek zilen për të zgjedhur ezanin për këtë namaz.';
 
   @override
   String get wt_adhan_option =>
@@ -3751,7 +3751,7 @@ class AppLocalizationsSq extends AppLocalizations {
 
   @override
   String get wt_pre_prayer_bell =>
-      'Tap the bell to get a reminder before this prayer.';
+      'Prek zilen për të marrë një kujtesë para këtij namazi.';
 
   @override
   String get wt_pre_prayer_setting =>
@@ -3759,9 +3759,9 @@ class AppLocalizationsSq extends AppLocalizations {
 
   @override
   String get wt_full_adhan_bell =>
-      'Tap the bell to hear the full Adhan for this prayer.';
+      'Prek zilen për të dëgjuar gjithë ezanin për këtë namaz.';
 
   @override
   String get wt_full_adhan_switch =>
-      'Turn this on to hear the full Adhan at prayer time.';
+      'Aktivizoje për të dëgjuar gjithë ezanin në kohën e namazit.';
 }

@@ -3706,7 +3706,7 @@ class AppLocalizationsId extends AppLocalizations {
 
   @override
   String get wt_adhan_bell =>
-      'Tap the bell to choose the Adhan for this prayer.';
+      'Ketuk lonceng untuk memilih adzan untuk shalat ini.';
 
   @override
   String get wt_adhan_option =>
@@ -3714,7 +3714,7 @@ class AppLocalizationsId extends AppLocalizations {
 
   @override
   String get wt_pre_prayer_bell =>
-      'Tap the bell to get a reminder before this prayer.';
+      'Ketuk lonceng untuk mendapat pengingat sebelum shalat ini.';
 
   @override
   String get wt_pre_prayer_setting =>
@@ -3722,9 +3722,9 @@ class AppLocalizationsId extends AppLocalizations {
 
   @override
   String get wt_full_adhan_bell =>
-      'Tap the bell to hear the full Adhan for this prayer.';
+      'Ketuk lonceng untuk mendengar adzan lengkap di shalat ini.';
 
   @override
   String get wt_full_adhan_switch =>
-      'Turn this on to hear the full Adhan at prayer time.';
+      'Aktifkan ini untuk mendengar adzan lengkap saat waktu shalat.';
 }

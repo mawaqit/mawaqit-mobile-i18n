@@ -3708,14 +3708,14 @@ class AppLocalizationsUg extends AppLocalizations {
 
   @override
   String get wt_adhan_bell =>
-      'Tap the bell to choose the Adhan for this prayer.';
+      'بۇ نامازنىڭ ئەزانىنى تاللاش ئۈچۈن قوڭغۇراقنى چېكىڭ.';
 
   @override
   String get wt_adhan_option => 'ناماز ۋاقتىدا ئاڭلاش ئۈچۈن «ئەزان»نى تاللاڭ.';
 
   @override
   String get wt_pre_prayer_bell =>
-      'Tap the bell to get a reminder before this prayer.';
+      'بۇ نامازدىن بۇرۇن ئەسكەرتىش ئېلىش ئۈچۈن قوڭغۇراقنى چېكىڭ.';
 
   @override
   String get wt_pre_prayer_setting =>
@@ -3723,9 +3723,9 @@ class AppLocalizationsUg extends AppLocalizations {
 
   @override
   String get wt_full_adhan_bell =>
-      'Tap the bell to hear the full Adhan for this prayer.';
+      'بۇ نامازنىڭ تولۇق ئەزانىنى ئاڭلاش ئۈچۈن قوڭغۇراقنى چېكىڭ.';
 
   @override
   String get wt_full_adhan_switch =>
-      'Turn this on to hear the full Adhan at prayer time.';
+      'ناماز ۋاقتىدا تولۇق ئەزاننى ئاڭلاش ئۈچۈن بۇنى ئېچىڭ.';
 }

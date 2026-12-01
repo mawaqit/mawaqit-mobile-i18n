@@ -3690,7 +3690,7 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get wt_adhan_bell =>
-      'Tap the bell to choose the Adhan for this prayer.';
+      'روی زنگ ضربه بزنید تا اذان این نماز را انتخاب کنید.';
 
   @override
   String get wt_adhan_option =>
@@ -3698,7 +3698,7 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get wt_pre_prayer_bell =>
-      'Tap the bell to get a reminder before this prayer.';
+      'روی زنگ ضربه بزنید تا پیش از این نماز یادآوری دریافت کنید.';
 
   @override
   String get wt_pre_prayer_setting =>
@@ -3706,11 +3706,11 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get wt_full_adhan_bell =>
-      'Tap the bell to hear the full Adhan for this prayer.';
+      'روی زنگ ضربه بزنید تا اذان این نماز را کامل بشنوید.';
 
   @override
   String get wt_full_adhan_switch =>
-      'Turn this on to hear the full Adhan at prayer time.';
+      'این گزینه را روشن کنید تا در وقت نماز اذان را کامل بشنوید.';
 }
 
 /// The translations for Persian, as used in Afghanistan (`fa_AF`).
