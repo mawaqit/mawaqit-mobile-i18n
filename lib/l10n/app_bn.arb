@@ -2820,5 +2820,477 @@
     "duas_player_replay": "আবার চালান",
     "@duas_player_replay": {
         "description": "Duas & Ruqyah player, read by screen readers: the play button after the recording has ended; it plays the dua again from the start."
+    },
+    "azkar_short_getting_dressed": "Getting dressed",
+    "@azkar_short_getting_dressed": {
+        "description": "Short name of the azkar set 'Invocation when getting dressed' on the Azkar home"
+    },
+    "azkar_short_new_clothes": "New clothes",
+    "@azkar_short_new_clothes": {
+        "description": "Short name of the azkar set 'Invocation when putting on new clothes' on the Azkar home"
+    },
+    "azkar_short_others_new_clothes": "Others' new clothes",
+    "@azkar_short_others_new_clothes": {
+        "description": "Short name of the azkar set 'Invocations for someone who has put on new clothes' on the Azkar home"
+    },
+    "azkar_short_undressing": "Undressing",
+    "@azkar_short_undressing": {
+        "description": "Short name of the azkar set 'What to say when undressing' on the Azkar home"
+    },
+    "azkar_short_entering_toilet": "Entering the toilet",
+    "@azkar_short_entering_toilet": {
+        "description": "Short name of the azkar set 'Invocation for entering the restroom' on the Azkar home"
+    },
+    "azkar_short_leaving_toilet": "Leaving the toilet",
+    "@azkar_short_leaving_toilet": {
+        "description": "Short name of the azkar set 'Invocation for leaving the restroom' on the Azkar home"
+    },
+    "azkar_short_before_wudu": "Before wudu",
+    "@azkar_short_before_wudu": {
+        "description": "Short name of the azkar set 'What to say before performing ablution' on the Azkar home"
+    },
+    "azkar_short_after_wudu": "After wudu",
+    "@azkar_short_after_wudu": {
+        "description": "Short name of the azkar set 'What to say upon completing ablution' on the Azkar home"
+    },
+    "azkar_short_leaving_home": "Leaving home",
+    "@azkar_short_leaving_home": {
+        "description": "Short name of the azkar set 'What to say when leaving the home' on the Azkar home"
+    },
+    "azkar_short_entering_home": "Entering home",
+    "@azkar_short_entering_home": {
+        "description": "Short name of the azkar set 'What to say when entering the home' on the Azkar home"
+    },
+    "azkar_short_going_to_mosque": "Going to the mosque",
+    "@azkar_short_going_to_mosque": {
+        "description": "Short name of the azkar set 'Invocation for going to the mosque' on the Azkar home"
+    },
+    "azkar_short_entering_mosque": "Entering the mosque",
+    "@azkar_short_entering_mosque": {
+        "description": "Short name of the azkar set 'Invocation for entering the mosque' on the Azkar home"
+    },
+    "azkar_short_leaving_mosque": "Leaving the mosque",
+    "@azkar_short_leaving_mosque": {
+        "description": "Short name of the azkar set 'Invocation for leaving the mosque' on the Azkar home"
+    },
+    "azkar_short_adhan": "Hearing the Adhan",
+    "@azkar_short_adhan": {
+        "description": "Short name of the azkar set 'What to say upon hearing the Athan (call to prayer)' on the Azkar home"
+    },
+    "azkar_short_opening_prayer": "Opening the prayer",
+    "@azkar_short_opening_prayer": {
+        "description": "Short name of the azkar set 'Invocations for the beginning of the prayer' on the Azkar home"
+    },
+    "azkar_short_ruku": "In ruku",
+    "@azkar_short_ruku": {
+        "description": "Short name of the azkar set 'Invocations during Ruki' (bowing in prayer)' on the Azkar home"
+    },
+    "azkar_short_rising_from_ruku": "Rising from ruku",
+    "@azkar_short_rising_from_ruku": {
+        "description": "Short name of the azkar set 'Invocations for rising from the Ruki'' on the Azkar home"
+    },
+    "azkar_short_sujud": "In sujud",
+    "@azkar_short_sujud": {
+        "description": "Short name of the azkar set 'Invocations during Sujood' on the Azkar home"
+    },
+    "azkar_short_between_sujud": "Between two sujud",
+    "@azkar_short_between_sujud": {
+        "description": "Short name of the azkar set 'Invocations for sitting between two prostrations' on the Azkar home"
+    },
+    "azkar_short_sujud_tilawah": "Sujud at-Tilawah",
+    "@azkar_short_sujud_tilawah": {
+        "description": "Short name of the azkar set 'Supplications for prostrating due to recitation of the Qur'an' on the Azkar home"
+    },
+    "azkar_short_tashahhud": "Tashahhud",
+    "@azkar_short_tashahhud": {
+        "description": "Short name of the azkar set 'Invocation for At-Tashahhud (sitting in prayer)' on the Azkar home"
+    },
+    "azkar_short_salawat_in_prayer": "Salawat in prayer",
+    "@azkar_short_salawat_in_prayer": {
+        "description": "Short name of the azkar set 'How to recite blessings on the Prophet after the Tashahhud' on the Azkar home"
+    },
+    "azkar_short_before_salam": "Before the salam",
+    "@azkar_short_before_salam": {
+        "description": "Short name of the azkar set 'Invocations after the final Tash-ahhud and before ending the prayer' on the Azkar home"
+    },
+    "azkar_short_istikharah": "Istikharah",
+    "@azkar_short_istikharah": {
+        "description": "Short name of the azkar set 'Istikharah (seeking Allah's Counsel)' on the Azkar home"
+    },
+    "azkar_short_stirring_at_night": "Stirring at night",
+    "@azkar_short_stirring_at_night": {
+        "description": "Short name of the azkar set 'Invocation to say if you stir in the night' on the Azkar home"
+    },
+    "azkar_short_fright_in_sleep": "Fright in sleep",
+    "@azkar_short_fright_in_sleep": {
+        "description": "Short name of the azkar set 'What to say if you are afraid to go to sleep or feel lonely and depressed' on the Azkar home"
+    },
+    "azkar_short_dreams": "Good or bad dreams",
+    "@azkar_short_dreams": {
+        "description": "Short name of the azkar set 'What to do if you have a good dream or a bad dream' on the Azkar home"
+    },
+    "azkar_short_qunut_witr": "Qunut in Witr",
+    "@azkar_short_qunut_witr": {
+        "description": "Short name of the azkar set 'Invocations for Qunut in the Witr prayer' on the Azkar home"
+    },
+    "azkar_short_after_witr": "After Witr",
+    "@azkar_short_after_witr": {
+        "description": "Short name of the azkar set 'What to say immediately following the Witr prayer' on the Azkar home"
+    },
+    "azkar_short_facing_enemy": "Facing an enemy",
+    "@azkar_short_facing_enemy": {
+        "description": "Short name of the azkar set 'Invocations for when you meet an adversary or a powerful ruler.' on the Azkar home"
+    },
+    "azkar_short_fearing_ruler": "Fearing a ruler",
+    "@azkar_short_fearing_ruler": {
+        "description": "Short name of the azkar set 'Invocations against the oppression of rulers' on the Azkar home"
+    },
+    "azkar_short_against_enemy": "Against an enemy",
+    "@azkar_short_against_enemy": {
+        "description": "Short name of the azkar set 'Invocation against an enemy' on the Azkar home"
+    },
+    "azkar_short_fearing_people": "Fearing people",
+    "@azkar_short_fearing_people": {
+        "description": "Short name of the azkar set 'What to say if you fear people may harm you' on the Azkar home"
+    },
+    "azkar_short_doubts_in_faith": "Doubts in faith",
+    "@azkar_short_doubts_in_faith": {
+        "description": "Short name of the azkar set 'Invocations for if you are stricken by doubt in your faith' on the Azkar home"
+    },
+    "azkar_short_paying_debt": "Paying off debt",
+    "@azkar_short_paying_debt": {
+        "description": "Short name of the azkar set 'Invocations for the settling of a debt' on the Azkar home"
+    },
+    "azkar_short_whispers_in_prayer": "Whispers in prayer",
+    "@azkar_short_whispers_in_prayer": {
+        "description": "Short name of the azkar set 'Invocation against the distractions of Satan during the prayer and recitation of the Quran' on the Azkar home"
+    },
+    "azkar_short_difficulty": "Facing difficulty",
+    "@azkar_short_difficulty": {
+        "description": "Short name of the azkar set 'Invocation for when you find something becoming difficult for you' on the Azkar home"
+    },
+    "azkar_short_after_sin": "After a sin",
+    "@azkar_short_after_sin": {
+        "description": "Short name of the azkar set 'What to say and do if you commit a sin' on the Azkar home"
+    },
+    "azkar_short_warding_off_satan": "Warding off Satan",
+    "@azkar_short_warding_off_satan": {
+        "description": "Short name of the azkar set 'Invocations against the Devil and his promptings' on the Azkar home"
+    },
+    "azkar_short_setback": "Facing a setback",
+    "@azkar_short_setback": {
+        "description": "Short name of the azkar set 'Invocation for when something you dislike happens, or for when you fail to achieve what you attempt to do' on the Azkar home"
+    },
+    "azkar_short_new_baby": "A new baby",
+    "@azkar_short_new_baby": {
+        "description": "Short name of the azkar set 'Congratulations for new parents and how they should respond' on the Azkar home"
+    },
+    "azkar_short_protecting_children": "Protecting children",
+    "@azkar_short_protecting_children": {
+        "description": "Short name of the azkar set 'How to seek Allah's protection for children' on the Azkar home"
+    },
+    "azkar_short_visiting_sick": "Visiting the sick",
+    "@azkar_short_visiting_sick": {
+        "description": "Short name of the azkar set 'Invocations for visiting the sick' on the Azkar home"
+    },
+    "azkar_short_visiting_sick_reward": "Reward of visiting",
+    "@azkar_short_visiting_sick_reward": {
+        "description": "Short name of the azkar set 'The reward for visiting the sick' on the Azkar home"
+    },
+    "azkar_short_terminally_ill": "Terminally ill",
+    "@azkar_short_terminally_ill": {
+        "description": "Short name of the azkar set 'Invocations of the terminally ill' on the Azkar home"
+    },
+    "azkar_short_prompting_dying": "Prompting the dying",
+    "@azkar_short_prompting_dying": {
+        "description": "Short name of the azkar set 'What to encourage the dying person to say' on the Azkar home"
+    },
+    "azkar_short_calamity": "In calamity",
+    "@azkar_short_calamity": {
+        "description": "Short name of the azkar set 'Invocation for when tragedy strikes' on the Azkar home"
+    },
+    "azkar_short_closing_eyes": "Closing the eyes",
+    "@azkar_short_closing_eyes": {
+        "description": "Short name of the azkar set 'Invocation for closing the eyes of the dead' on the Azkar home"
+    },
+    "azkar_short_funeral_prayer": "Funeral prayer",
+    "@azkar_short_funeral_prayer": {
+        "description": "Short name of the azkar set 'Invocations for the dead in the Funeral prayer' on the Azkar home"
+    },
+    "azkar_short_child_funeral": "Funeral of a child",
+    "@azkar_short_child_funeral": {
+        "description": "Short name of the azkar set 'Invocations for a child in the Funeral prayer' on the Azkar home"
+    },
+    "azkar_short_condolences": "Condolences",
+    "@azkar_short_condolences": {
+        "description": "Short name of the azkar set 'Invocation for the bereaved' on the Azkar home"
+    },
+    "azkar_short_placing_in_grave": "Placing in the grave",
+    "@azkar_short_placing_in_grave": {
+        "description": "Short name of the azkar set 'Invocation to be recited when placing the dead in his grave' on the Azkar home"
+    },
+    "azkar_short_after_burial": "After burial",
+    "@azkar_short_after_burial": {
+        "description": "Short name of the azkar set 'Invocation to be recited after burying the dead' on the Azkar home"
+    },
+    "azkar_short_visiting_graves": "Visiting graves",
+    "@azkar_short_visiting_graves": {
+        "description": "Short name of the azkar set 'Invocation for visiting the graves' on the Azkar home"
+    },
+    "azkar_short_wind": "When wind blows",
+    "@azkar_short_wind": {
+        "description": "Short name of the azkar set 'Invocations for when the wind blows' on the Azkar home"
+    },
+    "azkar_short_thunder": "Hearing thunder",
+    "@azkar_short_thunder": {
+        "description": "Short name of the azkar set 'Invocation for when it thunder' on the Azkar home"
+    },
+    "azkar_short_praying_for_rain": "Praying for rain",
+    "@azkar_short_praying_for_rain": {
+        "description": "Short name of the azkar set 'Some invocations for rain' on the Azkar home"
+    },
+    "azkar_short_when_it_rains": "When it rains",
+    "@azkar_short_when_it_rains": {
+        "description": "Short name of the azkar set 'Invocation for when it rains' on the Azkar home"
+    },
+    "azkar_short_after_rain": "After rain",
+    "@azkar_short_after_rain": {
+        "description": "Short name of the azkar set 'Supplication after it rains' on the Azkar home"
+    },
+    "azkar_short_clear_skies": "For clear skies",
+    "@azkar_short_clear_skies": {
+        "description": "Short name of the azkar set 'Invocation for the withholding of the rain' on the Azkar home"
+    },
+    "azkar_short_before_eating": "Before eating",
+    "@azkar_short_before_eating": {
+        "description": "Short name of the azkar set 'Invocations before eating' on the Azkar home"
+    },
+    "azkar_short_after_eating": "After eating",
+    "@azkar_short_after_eating": {
+        "description": "Short name of the azkar set 'Invocations after eating' on the Azkar home"
+    },
+    "azkar_short_for_host": "For your host",
+    "@azkar_short_for_host": {
+        "description": "Short name of the azkar set 'A dinner guest's invocation for his host' on the Azkar home"
+    },
+    "azkar_short_given_drink": "Given a drink",
+    "@azkar_short_given_drink": {
+        "description": "Short name of the azkar set 'Invocation for someone who gives you drink or offers it to you' on the Azkar home"
+    },
+    "azkar_short_iftar_as_guest": "Iftar as a guest",
+    "@azkar_short_iftar_as_guest": {
+        "description": "Short name of the azkar set 'Invocation for a family who invites you to break your fast with them' on the Azkar home"
+    },
+    "azkar_short_invited_while_fasting": "Invited when fasting",
+    "@azkar_short_invited_while_fasting": {
+        "description": "Short name of the azkar set 'Invocation for someone who offers you food when you are fasting, which you decline' on the Azkar home"
+    },
+    "azkar_short_insulted_while_fasting": "Fasting & insulted",
+    "@azkar_short_insulted_while_fasting": {
+        "description": "Short name of the azkar set 'What to say when you are fasting and someone is rude to you' on the Azkar home"
+    },
+    "azkar_short_first_fruits": "First fruits",
+    "@azkar_short_first_fruits": {
+        "description": "Short name of the azkar set 'Invocation for when you see the first dates of the season' on the Azkar home"
+    },
+    "azkar_short_sneezing": "Sneezing",
+    "@azkar_short_sneezing": {
+        "description": "Short name of the azkar set 'Invocation for sneezing' on the Azkar home"
+    },
+    "azkar_short_non_muslim_sneezes": "Non-Muslim sneezes",
+    "@azkar_short_non_muslim_sneezes": {
+        "description": "Short name of the azkar set 'What to say to the disbeliever if he sneezes and praises Allah' on the Azkar home"
+    },
+    "azkar_short_newlyweds": "For newlyweds",
+    "@azkar_short_newlyweds": {
+        "description": "Short name of the azkar set 'Invocation for the groom' on the Azkar home"
+    },
+    "azkar_short_wedding_night": "Wedding night",
+    "@azkar_short_wedding_night": {
+        "description": "Short name of the azkar set 'The groom’s supplication on the wedding night or when buying an animal' on the Azkar home"
+    },
+    "azkar_short_before_intimacy": "Before intimacy",
+    "@azkar_short_before_intimacy": {
+        "description": "Short name of the azkar set 'Invocation to be recited before intercourse' on the Azkar home"
+    },
+    "azkar_short_anger": "When angry",
+    "@azkar_short_anger": {
+        "description": "Short name of the azkar set 'Invocation for anger' on the Azkar home"
+    },
+    "azkar_short_seeing_afflicted": "Seeing affliction",
+    "@azkar_short_seeing_afflicted": {
+        "description": "Short name of the azkar set 'What to say if you see someone afflicted by misfortune' on the Azkar home"
+    },
+    "azkar_short_in_gathering": "In a gathering",
+    "@azkar_short_in_gathering": {
+        "description": "Short name of the azkar set 'What to say while sitting in an assembly' on the Azkar home"
+    },
+    "azkar_short_ending_gathering": "Ending a gathering",
+    "@azkar_short_ending_gathering": {
+        "description": "Short name of the azkar set 'The Expiation of Assembly - Kaffaratul-Majlis' on the Azkar home"
+    },
+    "azkar_short_wished_forgiveness": "Wished forgiveness",
+    "@azkar_short_wished_forgiveness": {
+        "description": "Short name of the azkar set 'Invocation for someone who says: May Allah forgive you' on the Azkar home"
+    },
+    "azkar_short_thanking_someone": "Thanking someone",
+    "@azkar_short_thanking_someone": {
+        "description": "Short name of the azkar set 'Invocation for someone who does good to you' on the Azkar home"
+    },
+    "azkar_short_dajjal": "Against the Dajjal",
+    "@azkar_short_dajjal": {
+        "description": "Short name of the azkar set 'Invocation for Allah's protection from the False Messiah' on the Azkar home"
+    },
+    "azkar_short_loved_for_allah": "Loved for Allah",
+    "@azkar_short_loved_for_allah": {
+        "description": "Short name of the azkar set 'Invocation for someone who tells you I love you for the sake of Allah' on the Azkar home"
+    },
+    "azkar_short_offered_wealth": "Offered wealth",
+    "@azkar_short_offered_wealth": {
+        "description": "Short name of the azkar set 'Invocation for someone who offers you a share of his wealth' on the Azkar home"
+    },
+    "azkar_short_repaying_loan": "Repaying a loan",
+    "@azkar_short_repaying_loan": {
+        "description": "Short name of the azkar set 'Invocation (upon receipt of the loan) for someone who lends you money' on the Azkar home"
+    },
+    "azkar_short_fear_of_shirk": "Fear of shirk",
+    "@azkar_short_fear_of_shirk": {
+        "description": "Short name of the azkar set 'Invocation for fear of Shirk' on the Azkar home"
+    },
+    "azkar_short_wished_blessings": "Wished blessings",
+    "@azkar_short_wished_blessings": {
+        "description": "Short name of the azkar set 'Invocation for someone who tells you: May Allah bless you' on the Azkar home"
+    },
+    "azkar_short_bad_omens": "Bad omens",
+    "@azkar_short_bad_omens": {
+        "description": "Short name of the azkar set 'Invocation against evil portent' on the Azkar home"
+    },
+    "azkar_short_riding_vehicle": "Riding a vehicle",
+    "@azkar_short_riding_vehicle": {
+        "description": "Short name of the azkar set 'Invocation for riding in a vehicle or on an animal' on the Azkar home"
+    },
+    "azkar_short_entering_town": "Entering a town",
+    "@azkar_short_entering_town": {
+        "description": "Short name of the azkar set 'Invocation for entering a town or city' on the Azkar home"
+    },
+    "azkar_short_entering_market": "Entering the market",
+    "@azkar_short_entering_market": {
+        "description": "Short name of the azkar set 'Invocation for entering a market' on the Azkar home"
+    },
+    "azkar_short_vehicle_trouble": "Vehicle trouble",
+    "@azkar_short_vehicle_trouble": {
+        "description": "Short name of the azkar set 'Invocation for when your vehicle or mount begins to fail' on the Azkar home"
+    },
+    "azkar_short_traveler_farewell": "Traveler's farewell",
+    "@azkar_short_traveler_farewell": {
+        "description": "Short name of the azkar set 'The traveler's invocation for the one he leaves behind' on the Azkar home"
+    },
+    "azkar_short_farewell_to_traveler": "Farewell to traveler",
+    "@azkar_short_farewell_to_traveler": {
+        "description": "Short name of the azkar set 'The resident's invocations for the traveler' on the Azkar home"
+    },
+    "azkar_short_uphill_downhill": "Uphill & downhill",
+    "@azkar_short_uphill_downhill": {
+        "description": "Short name of the azkar set 'Glorifying and magnifying Allah on the journey' on the Azkar home"
+    },
+    "azkar_short_traveler_at_dawn": "Traveler at dawn",
+    "@azkar_short_traveler_at_dawn": {
+        "description": "Short name of the azkar set 'The traveler's invocation at dawn' on the Azkar home"
+    },
+    "azkar_short_stopping_to_rest": "Stopping to rest",
+    "@azkar_short_stopping_to_rest": {
+        "description": "Short name of the azkar set 'Invocation for a layover (stopping along the way) on the journey' on the Azkar home"
+    },
+    "azkar_short_return_from_travel": "Return from travel",
+    "@azkar_short_return_from_travel": {
+        "description": "Short name of the azkar set 'What to say upon returning from a Journey' on the Azkar home"
+    },
+    "azkar_short_good_or_bad_news": "Good or bad news",
+    "@azkar_short_good_or_bad_news": {
+        "description": "Short name of the azkar set 'What to say if something happens to please you or to displease you' on the Azkar home"
+    },
+    "azkar_short_spreading_salam": "Spreading salam",
+    "@azkar_short_spreading_salam": {
+        "description": "Short name of the azkar set 'Spreading the greetings of Salam (Peace)' on the Azkar home"
+    },
+    "azkar_short_non_muslim_salam": "Non-Muslim's salam",
+    "@azkar_short_non_muslim_salam": {
+        "description": "Short name of the azkar set 'How to reply to a disbeliever if he says Salam to you' on the Azkar home"
+    },
+    "azkar_short_rooster_donkey": "Rooster & donkey",
+    "@azkar_short_rooster_donkey": {
+        "description": "Short name of the azkar set 'Invocation upon hearing the cock's crow or the bray of a donkey' on the Azkar home"
+    },
+    "azkar_short_dogs_barking": "Dogs barking",
+    "@azkar_short_dogs_barking": {
+        "description": "Short name of the azkar set 'Invocation upon hearing a dog barking in the night' on the Azkar home"
+    },
+    "azkar_short_after_insulting": "After insulting",
+    "@azkar_short_after_insulting": {
+        "description": "Short name of the azkar set 'Invocation for someone you have spoken ill to' on the Azkar home"
+    },
+    "azkar_short_praising_someone": "Praising someone",
+    "@azkar_short_praising_someone": {
+        "description": "Short name of the azkar set 'How a Muslim should praise another Muslim' on the Azkar home"
+    },
+    "azkar_short_when_praised": "When praised",
+    "@azkar_short_when_praised": {
+        "description": "Short name of the azkar set 'What a Muslim should say when he is praised' on the Azkar home"
+    },
+    "azkar_short_talbiyah": "Talbiyah",
+    "@azkar_short_talbiyah": {
+        "description": "Short name of the azkar set 'The pilgrim's announcement of his arrival for Hajj or Umrah' on the Azkar home"
+    },
+    "azkar_short_black_stone": "Black Stone",
+    "@azkar_short_black_stone": {
+        "description": "Short name of the azkar set 'Saying Allahu Akbar when passing the Black Stone' on the Azkar home"
+    },
+    "azkar_short_yemeni_corner": "Yemeni Corner",
+    "@azkar_short_yemeni_corner": {
+        "description": "Short name of the azkar set 'Invocation to be recited between the Yemenite Corner and the Black Stone' on the Azkar home"
+    },
+    "azkar_short_safa_marwah": "Safa & Marwah",
+    "@azkar_short_safa_marwah": {
+        "description": "Short name of the azkar set 'Invocation to be recited while standing at Safa and Marwah' on the Azkar home"
+    },
+    "azkar_short_muzdalifah": "Muzdalifah",
+    "@azkar_short_muzdalifah": {
+        "description": "Short name of the azkar set 'Supplication to be recited at the sacred area of Muzdalifah' on the Azkar home"
+    },
+    "azkar_short_stoning_jamarat": "Stoning the Jamarat",
+    "@azkar_short_stoning_jamarat": {
+        "description": "Short name of the azkar set 'Saying Allahu Akbar while stoning the three pillars at Mina' on the Azkar home"
+    },
+    "azkar_short_amazement_joy": "Amazement & joy",
+    "@azkar_short_amazement_joy": {
+        "description": "Short name of the azkar set 'What to say when surprised or delighted' on the Azkar home"
+    },
+    "azkar_short_sujud_shukr": "Sujud ash-Shukr",
+    "@azkar_short_sujud_shukr": {
+        "description": "Short name of the azkar set 'What to say when something that pleases you happens' on the Azkar home"
+    },
+    "azkar_short_pain_in_body": "Pain in the body",
+    "@azkar_short_pain_in_body": {
+        "description": "Short name of the azkar set 'What to say when you feel a pain in your body' on the Azkar home"
+    },
+    "azkar_short_evil_eye": "Evil eye",
+    "@azkar_short_evil_eye": {
+        "description": "Short name of the azkar set 'What to say when you fear you may afflict something with the evil eye' on the Azkar home"
+    },
+    "azkar_short_when_startled": "When startled",
+    "@azkar_short_when_startled": {
+        "description": "Short name of the azkar set 'What to say when you feel frightened' on the Azkar home"
+    },
+    "azkar_short_repelling_devils": "Repelling devils",
+    "@azkar_short_repelling_devils": {
+        "description": "Short name of the azkar set 'What to say to foil the devil's plots' on the Azkar home"
+    },
+    "azkar_short_counting_tasbih": "Counting tasbih",
+    "@azkar_short_counting_tasbih": {
+        "description": "Short name of the azkar set 'How the Prophet glorified Allah' on the Azkar home"
+    },
+    "azkar_short_good_manners": "Good manners",
+    "@azkar_short_good_manners": {
+        "description": "Short name of the azkar set 'Types of goodness and good etiquette for community life' on the Azkar home"
     }
 }
