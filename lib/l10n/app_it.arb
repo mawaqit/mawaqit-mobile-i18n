@@ -3297,7 +3297,7 @@
     "@azkar_chip_eid_adha": {
         "description": "Chip on the Azkar home suggestion card during Eid al-Adha (10-13 Dhul Hijjah). Shown in capitals."
     },
-    "azkar_chip_friday": "Friday",
+    "azkar_chip_friday": "Venerdì",
     "@azkar_chip_friday": {
         "description": "Chip on the Azkar home suggestion card from Thursday Maghrib to Friday Maghrib. Shown in capitals."
     }
