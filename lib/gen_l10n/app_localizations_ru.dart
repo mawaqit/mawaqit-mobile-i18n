@@ -4365,4 +4365,10 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get azkar_short_good_manners => 'Добрые манеры';
+
+  @override
+  String get azkar_chip_eid_adha => 'Eid al-Adha';
+
+  @override
+  String get azkar_chip_friday => 'Friday';
 }

@@ -8164,6 +8164,18 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Good manners'**
   String get azkar_short_good_manners;
+
+  /// Chip on the Azkar home suggestion card during Eid al-Adha (10-13 Dhul Hijjah). Shown in capitals.
+  ///
+  /// In en, this message translates to:
+  /// **'Eid al-Adha'**
+  String get azkar_chip_eid_adha;
+
+  /// Chip on the Azkar home suggestion card from Thursday Maghrib to Friday Maghrib. Shown in capitals.
+  ///
+  /// In en, this message translates to:
+  /// **'Friday'**
+  String get azkar_chip_friday;
 }
 
 class _AppLocalizationsDelegate

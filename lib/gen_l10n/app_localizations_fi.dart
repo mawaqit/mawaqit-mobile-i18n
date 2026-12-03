@@ -4337,4 +4337,10 @@ class AppLocalizationsFi extends AppLocalizations {
 
   @override
   String get azkar_short_good_manners => 'Good manners';
+
+  @override
+  String get azkar_chip_eid_adha => 'Eid al-Adha';
+
+  @override
+  String get azkar_chip_friday => 'Friday';
 }
