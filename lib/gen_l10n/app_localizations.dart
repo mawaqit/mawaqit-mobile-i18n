@@ -97,7 +97,7 @@ import 'app_localizations_ur.dart';
 /// property.
 abstract class AppLocalizations {
   AppLocalizations(String locale)
-    : localeName = intl.Intl.canonicalizedLocale(locale.toString());
+      : localeName = intl.Intl.canonicalizedLocale(locale.toString());
 
   final String localeName;
 
@@ -120,11 +120,11 @@ abstract class AppLocalizations {
   /// of delegates is preferred or required.
   static const List<LocalizationsDelegate<dynamic>> localizationsDelegates =
       <LocalizationsDelegate<dynamic>>[
-        delegate,
-        GlobalMaterialLocalizations.delegate,
-        GlobalCupertinoLocalizations.delegate,
-        GlobalWidgetsLocalizations.delegate,
-      ];
+    delegate,
+    GlobalMaterialLocalizations.delegate,
+    GlobalCupertinoLocalizations.delegate,
+    GlobalWidgetsLocalizations.delegate,
+  ];
 
   /// A list of this localizations delegate's supported locales.
   static const List<Locale> supportedLocales = <Locale>[
@@ -164,7 +164,7 @@ abstract class AppLocalizations {
     Locale('th'),
     Locale('tr'),
     Locale('ug'),
-    Locale('ur'),
+    Locale('ur')
   ];
 
   /// _
@@ -5972,11 +5972,7 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'{total} of {maxTotal} · {enabled} of {maxEnabled} enabled'**
   String admin_announcementCounts(
-    int total,
-    int maxTotal,
-    int enabled,
-    int maxEnabled,
-  );
+      int total, int maxTotal, int enabled, int maxEnabled);
 
   /// No description provided for @beta.
   ///
@@ -7456,6 +7452,714 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Play again'**
   String get duas_player_replay;
+
+  /// Short name of the azkar set 'Invocation when getting dressed' on the Azkar home
+  ///
+  /// In en, this message translates to:
+  /// **'Getting dressed'**
+  String get azkar_short_getting_dressed;
+
+  /// Short name of the azkar set 'Invocation when putting on new clothes' on the Azkar home
+  ///
+  /// In en, this message translates to:
+  /// **'New clothes'**
+  String get azkar_short_new_clothes;
+
+  /// Short name of the azkar set 'Invocations for someone who has put on new clothes' on the Azkar home
+  ///
+  /// In en, this message translates to:
+  /// **'Others\' new clothes'**
+  String get azkar_short_others_new_clothes;
+
+  /// Short name of the azkar set 'What to say when undressing' on the Azkar home
+  ///
+  /// In en, this message translates to:
+  /// **'Undressing'**
+  String get azkar_short_undressing;
+
+  /// Short name of the azkar set 'Invocation for entering the restroom' on the Azkar home
+  ///
+  /// In en, this message translates to:
+  /// **'Entering the toilet'**
+  String get azkar_short_entering_toilet;
+
+  /// Short name of the azkar set 'Invocation for leaving the restroom' on the Azkar home
+  ///
+  /// In en, this message translates to:
+  /// **'Leaving the toilet'**
+  String get azkar_short_leaving_toilet;
+
+  /// Short name of the azkar set 'What to say before performing ablution' on the Azkar home
+  ///
+  /// In en, this message translates to:
+  /// **'Before wudu'**
+  String get azkar_short_before_wudu;
+
+  /// Short name of the azkar set 'What to say upon completing ablution' on the Azkar home
+  ///
+  /// In en, this message translates to:
+  /// **'After wudu'**
+  String get azkar_short_after_wudu;
+
+  /// Short name of the azkar set 'What to say when leaving the home' on the Azkar home
+  ///
+  /// In en, this message translates to:
+  /// **'Leaving home'**
+  String get azkar_short_leaving_home;
+
+  /// Short name of the azkar set 'What to say when entering the home' on the Azkar home
+  ///
+  /// In en, this message translates to:
+  /// **'Entering home'**
+  String get azkar_short_entering_home;
+
+  /// Short name of the azkar set 'Invocation for going to the mosque' on the Azkar home
+  ///
+  /// In en, this message translates to:
+  /// **'Going to the mosque'**
+  String get azkar_short_going_to_mosque;
+
+  /// Short name of the azkar set 'Invocation for entering the mosque' on the Azkar home
+  ///
+  /// In en, this message translates to:
+  /// **'Entering the mosque'**
+  String get azkar_short_entering_mosque;
+
+  /// Short name of the azkar set 'Invocation for leaving the mosque' on the Azkar home
+  ///
+  /// In en, this message translates to:
+  /// **'Leaving the mosque'**
+  String get azkar_short_leaving_mosque;
+
+  /// Short name of the azkar set 'What to say upon hearing the Athan (call to prayer)' on the Azkar home
+  ///
+  /// In en, this message translates to:
+  /// **'Hearing the Adhan'**
+  String get azkar_short_adhan;
+
+  /// Short name of the azkar set 'Invocations for the beginning of the prayer' on the Azkar home
+  ///
+  /// In en, this message translates to:
+  /// **'Opening the prayer'**
+  String get azkar_short_opening_prayer;
+
+  /// Short name of the azkar set 'Invocations during Ruki' (bowing in prayer)' on the Azkar home
+  ///
+  /// In en, this message translates to:
+  /// **'In ruku'**
+  String get azkar_short_ruku;
+
+  /// Short name of the azkar set 'Invocations for rising from the Ruki'' on the Azkar home
+  ///
+  /// In en, this message translates to:
+  /// **'Rising from ruku'**
+  String get azkar_short_rising_from_ruku;
+
+  /// Short name of the azkar set 'Invocations during Sujood' on the Azkar home
+  ///
+  /// In en, this message translates to:
+  /// **'In sujud'**
+  String get azkar_short_sujud;
+
+  /// Short name of the azkar set 'Invocations for sitting between two prostrations' on the Azkar home
+  ///
+  /// In en, this message translates to:
+  /// **'Between two sujud'**
+  String get azkar_short_between_sujud;
+
+  /// Short name of the azkar set 'Supplications for prostrating due to recitation of the Qur'an' on the Azkar home
+  ///
+  /// In en, this message translates to:
+  /// **'Sujud at-Tilawah'**
+  String get azkar_short_sujud_tilawah;
+
+  /// Short name of the azkar set 'Invocation for At-Tashahhud (sitting in prayer)' on the Azkar home
+  ///
+  /// In en, this message translates to:
+  /// **'Tashahhud'**
+  String get azkar_short_tashahhud;
+
+  /// Short name of the azkar set 'How to recite blessings on the Prophet after the Tashahhud' on the Azkar home
+  ///
+  /// In en, this message translates to:
+  /// **'Salawat in prayer'**
+  String get azkar_short_salawat_in_prayer;
+
+  /// Short name of the azkar set 'Invocations after the final Tash-ahhud and before ending the prayer' on the Azkar home
+  ///
+  /// In en, this message translates to:
+  /// **'Before the salam'**
+  String get azkar_short_before_salam;
+
+  /// Short name of the azkar set 'Istikharah (seeking Allah's Counsel)' on the Azkar home
+  ///
+  /// In en, this message translates to:
+  /// **'Istikharah'**
+  String get azkar_short_istikharah;
+
+  /// Short name of the azkar set 'Invocation to say if you stir in the night' on the Azkar home
+  ///
+  /// In en, this message translates to:
+  /// **'Stirring at night'**
+  String get azkar_short_stirring_at_night;
+
+  /// Short name of the azkar set 'What to say if you are afraid to go to sleep or feel lonely and depressed' on the Azkar home
+  ///
+  /// In en, this message translates to:
+  /// **'Fright in sleep'**
+  String get azkar_short_fright_in_sleep;
+
+  /// Short name of the azkar set 'What to do if you have a good dream or a bad dream' on the Azkar home
+  ///
+  /// In en, this message translates to:
+  /// **'Good or bad dreams'**
+  String get azkar_short_dreams;
+
+  /// Short name of the azkar set 'Invocations for Qunut in the Witr prayer' on the Azkar home
+  ///
+  /// In en, this message translates to:
+  /// **'Qunut in Witr'**
+  String get azkar_short_qunut_witr;
+
+  /// Short name of the azkar set 'What to say immediately following the Witr prayer' on the Azkar home
+  ///
+  /// In en, this message translates to:
+  /// **'After Witr'**
+  String get azkar_short_after_witr;
+
+  /// Short name of the azkar set 'Invocations for when you meet an adversary or a powerful ruler.' on the Azkar home
+  ///
+  /// In en, this message translates to:
+  /// **'Facing an enemy'**
+  String get azkar_short_facing_enemy;
+
+  /// Short name of the azkar set 'Invocations against the oppression of rulers' on the Azkar home
+  ///
+  /// In en, this message translates to:
+  /// **'Fearing a ruler'**
+  String get azkar_short_fearing_ruler;
+
+  /// Short name of the azkar set 'Invocation against an enemy' on the Azkar home
+  ///
+  /// In en, this message translates to:
+  /// **'Against an enemy'**
+  String get azkar_short_against_enemy;
+
+  /// Short name of the azkar set 'What to say if you fear people may harm you' on the Azkar home
+  ///
+  /// In en, this message translates to:
+  /// **'Fearing people'**
+  String get azkar_short_fearing_people;
+
+  /// Short name of the azkar set 'Invocations for if you are stricken by doubt in your faith' on the Azkar home
+  ///
+  /// In en, this message translates to:
+  /// **'Doubts in faith'**
+  String get azkar_short_doubts_in_faith;
+
+  /// Short name of the azkar set 'Invocations for the settling of a debt' on the Azkar home
+  ///
+  /// In en, this message translates to:
+  /// **'Paying off debt'**
+  String get azkar_short_paying_debt;
+
+  /// Short name of the azkar set 'Invocation against the distractions of Satan during the prayer and recitation of the Quran' on the Azkar home
+  ///
+  /// In en, this message translates to:
+  /// **'Whispers in prayer'**
+  String get azkar_short_whispers_in_prayer;
+
+  /// Short name of the azkar set 'Invocation for when you find something becoming difficult for you' on the Azkar home
+  ///
+  /// In en, this message translates to:
+  /// **'Facing difficulty'**
+  String get azkar_short_difficulty;
+
+  /// Short name of the azkar set 'What to say and do if you commit a sin' on the Azkar home
+  ///
+  /// In en, this message translates to:
+  /// **'After a sin'**
+  String get azkar_short_after_sin;
+
+  /// Short name of the azkar set 'Invocations against the Devil and his promptings' on the Azkar home
+  ///
+  /// In en, this message translates to:
+  /// **'Warding off Satan'**
+  String get azkar_short_warding_off_satan;
+
+  /// Short name of the azkar set 'Invocation for when something you dislike happens, or for when you fail to achieve what you attempt to do' on the Azkar home
+  ///
+  /// In en, this message translates to:
+  /// **'Facing a setback'**
+  String get azkar_short_setback;
+
+  /// Short name of the azkar set 'Congratulations for new parents and how they should respond' on the Azkar home
+  ///
+  /// In en, this message translates to:
+  /// **'A new baby'**
+  String get azkar_short_new_baby;
+
+  /// Short name of the azkar set 'How to seek Allah's protection for children' on the Azkar home
+  ///
+  /// In en, this message translates to:
+  /// **'Protecting children'**
+  String get azkar_short_protecting_children;
+
+  /// Short name of the azkar set 'Invocations for visiting the sick' on the Azkar home
+  ///
+  /// In en, this message translates to:
+  /// **'Visiting the sick'**
+  String get azkar_short_visiting_sick;
+
+  /// Short name of the azkar set 'The reward for visiting the sick' on the Azkar home
+  ///
+  /// In en, this message translates to:
+  /// **'Reward of visiting'**
+  String get azkar_short_visiting_sick_reward;
+
+  /// Short name of the azkar set 'Invocations of the terminally ill' on the Azkar home
+  ///
+  /// In en, this message translates to:
+  /// **'Terminally ill'**
+  String get azkar_short_terminally_ill;
+
+  /// Short name of the azkar set 'What to encourage the dying person to say' on the Azkar home
+  ///
+  /// In en, this message translates to:
+  /// **'Prompting the dying'**
+  String get azkar_short_prompting_dying;
+
+  /// Short name of the azkar set 'Invocation for when tragedy strikes' on the Azkar home
+  ///
+  /// In en, this message translates to:
+  /// **'In calamity'**
+  String get azkar_short_calamity;
+
+  /// Short name of the azkar set 'Invocation for closing the eyes of the dead' on the Azkar home
+  ///
+  /// In en, this message translates to:
+  /// **'Closing the eyes'**
+  String get azkar_short_closing_eyes;
+
+  /// Short name of the azkar set 'Invocations for the dead in the Funeral prayer' on the Azkar home
+  ///
+  /// In en, this message translates to:
+  /// **'Funeral prayer'**
+  String get azkar_short_funeral_prayer;
+
+  /// Short name of the azkar set 'Invocations for a child in the Funeral prayer' on the Azkar home
+  ///
+  /// In en, this message translates to:
+  /// **'Funeral of a child'**
+  String get azkar_short_child_funeral;
+
+  /// Short name of the azkar set 'Invocation for the bereaved' on the Azkar home
+  ///
+  /// In en, this message translates to:
+  /// **'Condolences'**
+  String get azkar_short_condolences;
+
+  /// Short name of the azkar set 'Invocation to be recited when placing the dead in his grave' on the Azkar home
+  ///
+  /// In en, this message translates to:
+  /// **'Placing in the grave'**
+  String get azkar_short_placing_in_grave;
+
+  /// Short name of the azkar set 'Invocation to be recited after burying the dead' on the Azkar home
+  ///
+  /// In en, this message translates to:
+  /// **'After burial'**
+  String get azkar_short_after_burial;
+
+  /// Short name of the azkar set 'Invocation for visiting the graves' on the Azkar home
+  ///
+  /// In en, this message translates to:
+  /// **'Visiting graves'**
+  String get azkar_short_visiting_graves;
+
+  /// Short name of the azkar set 'Invocations for when the wind blows' on the Azkar home
+  ///
+  /// In en, this message translates to:
+  /// **'When wind blows'**
+  String get azkar_short_wind;
+
+  /// Short name of the azkar set 'Invocation for when it thunder' on the Azkar home
+  ///
+  /// In en, this message translates to:
+  /// **'Hearing thunder'**
+  String get azkar_short_thunder;
+
+  /// Short name of the azkar set 'Some invocations for rain' on the Azkar home
+  ///
+  /// In en, this message translates to:
+  /// **'Praying for rain'**
+  String get azkar_short_praying_for_rain;
+
+  /// Short name of the azkar set 'Invocation for when it rains' on the Azkar home
+  ///
+  /// In en, this message translates to:
+  /// **'When it rains'**
+  String get azkar_short_when_it_rains;
+
+  /// Short name of the azkar set 'Supplication after it rains' on the Azkar home
+  ///
+  /// In en, this message translates to:
+  /// **'After rain'**
+  String get azkar_short_after_rain;
+
+  /// Short name of the azkar set 'Invocation for the withholding of the rain' on the Azkar home
+  ///
+  /// In en, this message translates to:
+  /// **'For clear skies'**
+  String get azkar_short_clear_skies;
+
+  /// Short name of the azkar set 'Invocations before eating' on the Azkar home
+  ///
+  /// In en, this message translates to:
+  /// **'Before eating'**
+  String get azkar_short_before_eating;
+
+  /// Short name of the azkar set 'Invocations after eating' on the Azkar home
+  ///
+  /// In en, this message translates to:
+  /// **'After eating'**
+  String get azkar_short_after_eating;
+
+  /// Short name of the azkar set 'A dinner guest's invocation for his host' on the Azkar home
+  ///
+  /// In en, this message translates to:
+  /// **'For your host'**
+  String get azkar_short_for_host;
+
+  /// Short name of the azkar set 'Invocation for someone who gives you drink or offers it to you' on the Azkar home
+  ///
+  /// In en, this message translates to:
+  /// **'Given a drink'**
+  String get azkar_short_given_drink;
+
+  /// Short name of the azkar set 'Invocation for a family who invites you to break your fast with them' on the Azkar home
+  ///
+  /// In en, this message translates to:
+  /// **'Iftar as a guest'**
+  String get azkar_short_iftar_as_guest;
+
+  /// Short name of the azkar set 'Invocation for someone who offers you food when you are fasting, which you decline' on the Azkar home
+  ///
+  /// In en, this message translates to:
+  /// **'Invited when fasting'**
+  String get azkar_short_invited_while_fasting;
+
+  /// Short name of the azkar set 'What to say when you are fasting and someone is rude to you' on the Azkar home
+  ///
+  /// In en, this message translates to:
+  /// **'Fasting & insulted'**
+  String get azkar_short_insulted_while_fasting;
+
+  /// Short name of the azkar set 'Invocation for when you see the first dates of the season' on the Azkar home
+  ///
+  /// In en, this message translates to:
+  /// **'First fruits'**
+  String get azkar_short_first_fruits;
+
+  /// Short name of the azkar set 'Invocation for sneezing' on the Azkar home
+  ///
+  /// In en, this message translates to:
+  /// **'Sneezing'**
+  String get azkar_short_sneezing;
+
+  /// Short name of the azkar set 'What to say to the disbeliever if he sneezes and praises Allah' on the Azkar home
+  ///
+  /// In en, this message translates to:
+  /// **'Non-Muslim sneezes'**
+  String get azkar_short_non_muslim_sneezes;
+
+  /// Short name of the azkar set 'Invocation for the groom' on the Azkar home
+  ///
+  /// In en, this message translates to:
+  /// **'For newlyweds'**
+  String get azkar_short_newlyweds;
+
+  /// Short name of the azkar set 'The groom’s supplication on the wedding night or when buying an animal' on the Azkar home
+  ///
+  /// In en, this message translates to:
+  /// **'Wedding night'**
+  String get azkar_short_wedding_night;
+
+  /// Short name of the azkar set 'Invocation to be recited before intercourse' on the Azkar home
+  ///
+  /// In en, this message translates to:
+  /// **'Before intimacy'**
+  String get azkar_short_before_intimacy;
+
+  /// Short name of the azkar set 'Invocation for anger' on the Azkar home
+  ///
+  /// In en, this message translates to:
+  /// **'When angry'**
+  String get azkar_short_anger;
+
+  /// Short name of the azkar set 'What to say if you see someone afflicted by misfortune' on the Azkar home
+  ///
+  /// In en, this message translates to:
+  /// **'Seeing affliction'**
+  String get azkar_short_seeing_afflicted;
+
+  /// Short name of the azkar set 'What to say while sitting in an assembly' on the Azkar home
+  ///
+  /// In en, this message translates to:
+  /// **'In a gathering'**
+  String get azkar_short_in_gathering;
+
+  /// Short name of the azkar set 'The Expiation of Assembly - Kaffaratul-Majlis' on the Azkar home
+  ///
+  /// In en, this message translates to:
+  /// **'Ending a gathering'**
+  String get azkar_short_ending_gathering;
+
+  /// Short name of the azkar set 'Invocation for someone who says: May Allah forgive you' on the Azkar home
+  ///
+  /// In en, this message translates to:
+  /// **'Wished forgiveness'**
+  String get azkar_short_wished_forgiveness;
+
+  /// Short name of the azkar set 'Invocation for someone who does good to you' on the Azkar home
+  ///
+  /// In en, this message translates to:
+  /// **'Thanking someone'**
+  String get azkar_short_thanking_someone;
+
+  /// Short name of the azkar set 'Invocation for Allah's protection from the False Messiah' on the Azkar home
+  ///
+  /// In en, this message translates to:
+  /// **'Against the Dajjal'**
+  String get azkar_short_dajjal;
+
+  /// Short name of the azkar set 'Invocation for someone who tells you I love you for the sake of Allah' on the Azkar home
+  ///
+  /// In en, this message translates to:
+  /// **'Loved for Allah'**
+  String get azkar_short_loved_for_allah;
+
+  /// Short name of the azkar set 'Invocation for someone who offers you a share of his wealth' on the Azkar home
+  ///
+  /// In en, this message translates to:
+  /// **'Offered wealth'**
+  String get azkar_short_offered_wealth;
+
+  /// Short name of the azkar set 'Invocation (upon receipt of the loan) for someone who lends you money' on the Azkar home
+  ///
+  /// In en, this message translates to:
+  /// **'Repaying a loan'**
+  String get azkar_short_repaying_loan;
+
+  /// Short name of the azkar set 'Invocation for fear of Shirk' on the Azkar home
+  ///
+  /// In en, this message translates to:
+  /// **'Fear of shirk'**
+  String get azkar_short_fear_of_shirk;
+
+  /// Short name of the azkar set 'Invocation for someone who tells you: May Allah bless you' on the Azkar home
+  ///
+  /// In en, this message translates to:
+  /// **'Wished blessings'**
+  String get azkar_short_wished_blessings;
+
+  /// Short name of the azkar set 'Invocation against evil portent' on the Azkar home
+  ///
+  /// In en, this message translates to:
+  /// **'Bad omens'**
+  String get azkar_short_bad_omens;
+
+  /// Short name of the azkar set 'Invocation for riding in a vehicle or on an animal' on the Azkar home
+  ///
+  /// In en, this message translates to:
+  /// **'Riding a vehicle'**
+  String get azkar_short_riding_vehicle;
+
+  /// Short name of the azkar set 'Invocation for entering a town or city' on the Azkar home
+  ///
+  /// In en, this message translates to:
+  /// **'Entering a town'**
+  String get azkar_short_entering_town;
+
+  /// Short name of the azkar set 'Invocation for entering a market' on the Azkar home
+  ///
+  /// In en, this message translates to:
+  /// **'Entering the market'**
+  String get azkar_short_entering_market;
+
+  /// Short name of the azkar set 'Invocation for when your vehicle or mount begins to fail' on the Azkar home
+  ///
+  /// In en, this message translates to:
+  /// **'Vehicle trouble'**
+  String get azkar_short_vehicle_trouble;
+
+  /// Short name of the azkar set 'The traveler's invocation for the one he leaves behind' on the Azkar home
+  ///
+  /// In en, this message translates to:
+  /// **'Traveler\'s farewell'**
+  String get azkar_short_traveler_farewell;
+
+  /// Short name of the azkar set 'The resident's invocations for the traveler' on the Azkar home
+  ///
+  /// In en, this message translates to:
+  /// **'Farewell to traveler'**
+  String get azkar_short_farewell_to_traveler;
+
+  /// Short name of the azkar set 'Glorifying and magnifying Allah on the journey' on the Azkar home
+  ///
+  /// In en, this message translates to:
+  /// **'Uphill & downhill'**
+  String get azkar_short_uphill_downhill;
+
+  /// Short name of the azkar set 'The traveler's invocation at dawn' on the Azkar home
+  ///
+  /// In en, this message translates to:
+  /// **'Traveler at dawn'**
+  String get azkar_short_traveler_at_dawn;
+
+  /// Short name of the azkar set 'Invocation for a layover (stopping along the way) on the journey' on the Azkar home
+  ///
+  /// In en, this message translates to:
+  /// **'Stopping to rest'**
+  String get azkar_short_stopping_to_rest;
+
+  /// Short name of the azkar set 'What to say upon returning from a Journey' on the Azkar home
+  ///
+  /// In en, this message translates to:
+  /// **'Return from travel'**
+  String get azkar_short_return_from_travel;
+
+  /// Short name of the azkar set 'What to say if something happens to please you or to displease you' on the Azkar home
+  ///
+  /// In en, this message translates to:
+  /// **'Good or bad news'**
+  String get azkar_short_good_or_bad_news;
+
+  /// Short name of the azkar set 'Spreading the greetings of Salam (Peace)' on the Azkar home
+  ///
+  /// In en, this message translates to:
+  /// **'Spreading salam'**
+  String get azkar_short_spreading_salam;
+
+  /// Short name of the azkar set 'How to reply to a disbeliever if he says Salam to you' on the Azkar home
+  ///
+  /// In en, this message translates to:
+  /// **'Non-Muslim\'s salam'**
+  String get azkar_short_non_muslim_salam;
+
+  /// Short name of the azkar set 'Invocation upon hearing the cock's crow or the bray of a donkey' on the Azkar home
+  ///
+  /// In en, this message translates to:
+  /// **'Rooster & donkey'**
+  String get azkar_short_rooster_donkey;
+
+  /// Short name of the azkar set 'Invocation upon hearing a dog barking in the night' on the Azkar home
+  ///
+  /// In en, this message translates to:
+  /// **'Dogs barking'**
+  String get azkar_short_dogs_barking;
+
+  /// Short name of the azkar set 'Invocation for someone you have spoken ill to' on the Azkar home
+  ///
+  /// In en, this message translates to:
+  /// **'After insulting'**
+  String get azkar_short_after_insulting;
+
+  /// Short name of the azkar set 'How a Muslim should praise another Muslim' on the Azkar home
+  ///
+  /// In en, this message translates to:
+  /// **'Praising someone'**
+  String get azkar_short_praising_someone;
+
+  /// Short name of the azkar set 'What a Muslim should say when he is praised' on the Azkar home
+  ///
+  /// In en, this message translates to:
+  /// **'When praised'**
+  String get azkar_short_when_praised;
+
+  /// Short name of the azkar set 'The pilgrim's announcement of his arrival for Hajj or Umrah' on the Azkar home
+  ///
+  /// In en, this message translates to:
+  /// **'Talbiyah'**
+  String get azkar_short_talbiyah;
+
+  /// Short name of the azkar set 'Saying Allahu Akbar when passing the Black Stone' on the Azkar home
+  ///
+  /// In en, this message translates to:
+  /// **'Black Stone'**
+  String get azkar_short_black_stone;
+
+  /// Short name of the azkar set 'Invocation to be recited between the Yemenite Corner and the Black Stone' on the Azkar home
+  ///
+  /// In en, this message translates to:
+  /// **'Yemeni Corner'**
+  String get azkar_short_yemeni_corner;
+
+  /// Short name of the azkar set 'Invocation to be recited while standing at Safa and Marwah' on the Azkar home
+  ///
+  /// In en, this message translates to:
+  /// **'Safa & Marwah'**
+  String get azkar_short_safa_marwah;
+
+  /// Short name of the azkar set 'Supplication to be recited at the sacred area of Muzdalifah' on the Azkar home
+  ///
+  /// In en, this message translates to:
+  /// **'Muzdalifah'**
+  String get azkar_short_muzdalifah;
+
+  /// Short name of the azkar set 'Saying Allahu Akbar while stoning the three pillars at Mina' on the Azkar home
+  ///
+  /// In en, this message translates to:
+  /// **'Stoning the Jamarat'**
+  String get azkar_short_stoning_jamarat;
+
+  /// Short name of the azkar set 'What to say when surprised or delighted' on the Azkar home
+  ///
+  /// In en, this message translates to:
+  /// **'Amazement & joy'**
+  String get azkar_short_amazement_joy;
+
+  /// Short name of the azkar set 'What to say when something that pleases you happens' on the Azkar home
+  ///
+  /// In en, this message translates to:
+  /// **'Sujud ash-Shukr'**
+  String get azkar_short_sujud_shukr;
+
+  /// Short name of the azkar set 'What to say when you feel a pain in your body' on the Azkar home
+  ///
+  /// In en, this message translates to:
+  /// **'Pain in the body'**
+  String get azkar_short_pain_in_body;
+
+  /// Short name of the azkar set 'What to say when you fear you may afflict something with the evil eye' on the Azkar home
+  ///
+  /// In en, this message translates to:
+  /// **'Evil eye'**
+  String get azkar_short_evil_eye;
+
+  /// Short name of the azkar set 'What to say when you feel frightened' on the Azkar home
+  ///
+  /// In en, this message translates to:
+  /// **'When startled'**
+  String get azkar_short_when_startled;
+
+  /// Short name of the azkar set 'What to say to foil the devil's plots' on the Azkar home
+  ///
+  /// In en, this message translates to:
+  /// **'Repelling devils'**
+  String get azkar_short_repelling_devils;
+
+  /// Short name of the azkar set 'How the Prophet glorified Allah' on the Azkar home
+  ///
+  /// In en, this message translates to:
+  /// **'Counting tasbih'**
+  String get azkar_short_counting_tasbih;
+
+  /// Short name of the azkar set 'Types of goodness and good etiquette for community life' on the Azkar home
+  ///
+  /// In en, this message translates to:
+  /// **'Good manners'**
+  String get azkar_short_good_manners;
 }
 
 class _AppLocalizationsDelegate
@@ -7469,43 +8173,43 @@ class _AppLocalizationsDelegate
 
   @override
   bool isSupported(Locale locale) => <String>[
-    'ar',
-    'az',
-    'bg',
-    'bm',
-    'bn',
-    'bs',
-    'de',
-    'en',
-    'es',
-    'fa',
-    'ff',
-    'fi',
-    'fr',
-    'hi',
-    'hu',
-    'id',
-    'it',
-    'km',
-    'ku',
-    'lo',
-    'ms',
-    'nl',
-    'pa',
-    'pl',
-    'ps',
-    'pt',
-    'ru',
-    'si',
-    'sq',
-    'sr',
-    'sv',
-    'ta',
-    'th',
-    'tr',
-    'ug',
-    'ur',
-  ].contains(locale.languageCode);
+        'ar',
+        'az',
+        'bg',
+        'bm',
+        'bn',
+        'bs',
+        'de',
+        'en',
+        'es',
+        'fa',
+        'ff',
+        'fi',
+        'fr',
+        'hi',
+        'hu',
+        'id',
+        'it',
+        'km',
+        'ku',
+        'lo',
+        'ms',
+        'nl',
+        'pa',
+        'pl',
+        'ps',
+        'pt',
+        'ru',
+        'si',
+        'sq',
+        'sr',
+        'sv',
+        'ta',
+        'th',
+        'tr',
+        'ug',
+        'ur'
+      ].contains(locale.languageCode);
 
   @override
   bool shouldReload(_AppLocalizationsDelegate old) => false;
@@ -7601,9 +8305,8 @@ AppLocalizations lookupAppLocalizations(Locale locale) {
   }
 
   throw FlutterError(
-    'AppLocalizations.delegate failed to load unsupported locale "$locale". This is likely '
-    'an issue with the localizations generation tool. Please file an issue '
-    'on GitHub with a reproducible sample app and the gen-l10n configuration '
-    'that was used.',
-  );
+      'AppLocalizations.delegate failed to load unsupported locale "$locale". This is likely '
+      'an issue with the localizations generation tool. Please file an issue '
+      'on GitHub with a reproducible sample app and the gen-l10n configuration '
+      'that was used.');
 }
