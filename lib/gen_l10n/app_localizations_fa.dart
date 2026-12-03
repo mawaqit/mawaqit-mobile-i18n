@@ -4325,10 +4325,10 @@ class AppLocalizationsFa extends AppLocalizations {
   String get azkar_short_good_manners => 'آداب نیک';
 
   @override
-  String get azkar_chip_eid_adha => 'Eid al-Adha';
+  String get azkar_chip_eid_adha => 'عید قربان';
 
   @override
-  String get azkar_chip_friday => 'Friday';
+  String get azkar_chip_friday => 'جمعه';
 }
 
 /// The translations for Persian, as used in Afghanistan (`fa_AF`).
@@ -8659,4 +8659,10 @@ class AppLocalizationsFaAf extends AppLocalizationsFa {
 
   @override
   String get azkar_short_good_manners => 'Good manners';
+
+  @override
+  String get azkar_chip_eid_adha => 'Eid al-Adha';
+
+  @override
+  String get azkar_chip_friday => 'Friday';
 }

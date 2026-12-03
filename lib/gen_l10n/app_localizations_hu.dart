@@ -4360,8 +4360,8 @@ class AppLocalizationsHu extends AppLocalizations {
   String get azkar_short_good_manners => 'Jó modor';
 
   @override
-  String get azkar_chip_eid_adha => 'Eid al-Adha';
+  String get azkar_chip_eid_adha => 'Áldozati ünnep';
 
   @override
-  String get azkar_chip_friday => 'Friday';
+  String get azkar_chip_friday => 'Péntek';
 }
