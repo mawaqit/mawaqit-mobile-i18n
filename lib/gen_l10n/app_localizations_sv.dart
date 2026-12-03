@@ -4337,5 +4337,5 @@ class AppLocalizationsSv extends AppLocalizations {
   String get azkar_chip_eid_adha => 'Eid al-Adha';
 
   @override
-  String get azkar_chip_friday => 'Friday';
+  String get azkar_chip_friday => 'Fredag';
 }

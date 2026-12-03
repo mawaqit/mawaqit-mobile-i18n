@@ -4314,8 +4314,8 @@ class AppLocalizationsAr extends AppLocalizations {
   String get azkar_short_good_manners => 'الآداب الجامعة';
 
   @override
-  String get azkar_chip_eid_adha => 'Eid al-Adha';
+  String get azkar_chip_eid_adha => 'عيد الأضحى';
 
   @override
-  String get azkar_chip_friday => 'Friday';
+  String get azkar_chip_friday => 'الجمعة';
 }

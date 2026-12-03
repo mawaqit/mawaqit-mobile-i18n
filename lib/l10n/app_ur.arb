@@ -3292,5 +3292,13 @@
     "azkar_short_good_manners": "جامع آداب",
     "@azkar_short_good_manners": {
         "description": "Short name of the azkar set 'Types of goodness and good etiquette for community life' on the Azkar home"
+    },
+    "azkar_chip_eid_adha": "عید الاضحی",
+    "@azkar_chip_eid_adha": {
+        "description": "Chip on the Azkar home suggestion card during Eid al-Adha (10-13 Dhul Hijjah). Shown in capitals."
+    },
+    "azkar_chip_friday": "جمعہ",
+    "@azkar_chip_friday": {
+        "description": "Chip on the Azkar home suggestion card from Thursday Maghrib to Friday Maghrib. Shown in capitals."
     }
 }
