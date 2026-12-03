@@ -3093,11 +3093,7 @@ class AppLocalizationsSi extends AppLocalizations {
 
   @override
   String admin_announcementCounts(
-    int total,
-    int maxTotal,
-    int enabled,
-    int maxEnabled,
-  ) {
+      int total, int maxTotal, int enabled, int maxEnabled) {
     return '$total of $maxTotal · $enabled of $maxEnabled enabled';
   }
 
@@ -3980,4 +3976,358 @@ class AppLocalizationsSi extends AppLocalizations {
 
   @override
   String get duas_player_replay => 'Play again';
+
+  @override
+  String get azkar_short_getting_dressed => 'Getting dressed';
+
+  @override
+  String get azkar_short_new_clothes => 'New clothes';
+
+  @override
+  String get azkar_short_others_new_clothes => 'Others\' new clothes';
+
+  @override
+  String get azkar_short_undressing => 'Undressing';
+
+  @override
+  String get azkar_short_entering_toilet => 'Entering the toilet';
+
+  @override
+  String get azkar_short_leaving_toilet => 'Leaving the toilet';
+
+  @override
+  String get azkar_short_before_wudu => 'Before wudu';
+
+  @override
+  String get azkar_short_after_wudu => 'After wudu';
+
+  @override
+  String get azkar_short_leaving_home => 'Leaving home';
+
+  @override
+  String get azkar_short_entering_home => 'Entering home';
+
+  @override
+  String get azkar_short_going_to_mosque => 'Going to the mosque';
+
+  @override
+  String get azkar_short_entering_mosque => 'Entering the mosque';
+
+  @override
+  String get azkar_short_leaving_mosque => 'Leaving the mosque';
+
+  @override
+  String get azkar_short_adhan => 'Hearing the Adhan';
+
+  @override
+  String get azkar_short_opening_prayer => 'Opening the prayer';
+
+  @override
+  String get azkar_short_ruku => 'In ruku';
+
+  @override
+  String get azkar_short_rising_from_ruku => 'Rising from ruku';
+
+  @override
+  String get azkar_short_sujud => 'In sujud';
+
+  @override
+  String get azkar_short_between_sujud => 'Between two sujud';
+
+  @override
+  String get azkar_short_sujud_tilawah => 'Sujud at-Tilawah';
+
+  @override
+  String get azkar_short_tashahhud => 'Tashahhud';
+
+  @override
+  String get azkar_short_salawat_in_prayer => 'Salawat in prayer';
+
+  @override
+  String get azkar_short_before_salam => 'Before the salam';
+
+  @override
+  String get azkar_short_istikharah => 'Istikharah';
+
+  @override
+  String get azkar_short_stirring_at_night => 'Stirring at night';
+
+  @override
+  String get azkar_short_fright_in_sleep => 'Fright in sleep';
+
+  @override
+  String get azkar_short_dreams => 'Good or bad dreams';
+
+  @override
+  String get azkar_short_qunut_witr => 'Qunut in Witr';
+
+  @override
+  String get azkar_short_after_witr => 'After Witr';
+
+  @override
+  String get azkar_short_facing_enemy => 'Facing an enemy';
+
+  @override
+  String get azkar_short_fearing_ruler => 'Fearing a ruler';
+
+  @override
+  String get azkar_short_against_enemy => 'Against an enemy';
+
+  @override
+  String get azkar_short_fearing_people => 'Fearing people';
+
+  @override
+  String get azkar_short_doubts_in_faith => 'Doubts in faith';
+
+  @override
+  String get azkar_short_paying_debt => 'Paying off debt';
+
+  @override
+  String get azkar_short_whispers_in_prayer => 'Whispers in prayer';
+
+  @override
+  String get azkar_short_difficulty => 'Facing difficulty';
+
+  @override
+  String get azkar_short_after_sin => 'After a sin';
+
+  @override
+  String get azkar_short_warding_off_satan => 'Warding off Satan';
+
+  @override
+  String get azkar_short_setback => 'Facing a setback';
+
+  @override
+  String get azkar_short_new_baby => 'A new baby';
+
+  @override
+  String get azkar_short_protecting_children => 'Protecting children';
+
+  @override
+  String get azkar_short_visiting_sick => 'Visiting the sick';
+
+  @override
+  String get azkar_short_visiting_sick_reward => 'Reward of visiting';
+
+  @override
+  String get azkar_short_terminally_ill => 'Terminally ill';
+
+  @override
+  String get azkar_short_prompting_dying => 'Prompting the dying';
+
+  @override
+  String get azkar_short_calamity => 'In calamity';
+
+  @override
+  String get azkar_short_closing_eyes => 'Closing the eyes';
+
+  @override
+  String get azkar_short_funeral_prayer => 'Funeral prayer';
+
+  @override
+  String get azkar_short_child_funeral => 'Funeral of a child';
+
+  @override
+  String get azkar_short_condolences => 'Condolences';
+
+  @override
+  String get azkar_short_placing_in_grave => 'Placing in the grave';
+
+  @override
+  String get azkar_short_after_burial => 'After burial';
+
+  @override
+  String get azkar_short_visiting_graves => 'Visiting graves';
+
+  @override
+  String get azkar_short_wind => 'When wind blows';
+
+  @override
+  String get azkar_short_thunder => 'Hearing thunder';
+
+  @override
+  String get azkar_short_praying_for_rain => 'Praying for rain';
+
+  @override
+  String get azkar_short_when_it_rains => 'When it rains';
+
+  @override
+  String get azkar_short_after_rain => 'After rain';
+
+  @override
+  String get azkar_short_clear_skies => 'For clear skies';
+
+  @override
+  String get azkar_short_before_eating => 'Before eating';
+
+  @override
+  String get azkar_short_after_eating => 'After eating';
+
+  @override
+  String get azkar_short_for_host => 'For your host';
+
+  @override
+  String get azkar_short_given_drink => 'Given a drink';
+
+  @override
+  String get azkar_short_iftar_as_guest => 'Iftar as a guest';
+
+  @override
+  String get azkar_short_invited_while_fasting => 'Invited when fasting';
+
+  @override
+  String get azkar_short_insulted_while_fasting => 'Fasting & insulted';
+
+  @override
+  String get azkar_short_first_fruits => 'First fruits';
+
+  @override
+  String get azkar_short_sneezing => 'Sneezing';
+
+  @override
+  String get azkar_short_non_muslim_sneezes => 'Non-Muslim sneezes';
+
+  @override
+  String get azkar_short_newlyweds => 'For newlyweds';
+
+  @override
+  String get azkar_short_wedding_night => 'Wedding night';
+
+  @override
+  String get azkar_short_before_intimacy => 'Before intimacy';
+
+  @override
+  String get azkar_short_anger => 'When angry';
+
+  @override
+  String get azkar_short_seeing_afflicted => 'Seeing affliction';
+
+  @override
+  String get azkar_short_in_gathering => 'In a gathering';
+
+  @override
+  String get azkar_short_ending_gathering => 'Ending a gathering';
+
+  @override
+  String get azkar_short_wished_forgiveness => 'Wished forgiveness';
+
+  @override
+  String get azkar_short_thanking_someone => 'Thanking someone';
+
+  @override
+  String get azkar_short_dajjal => 'Against the Dajjal';
+
+  @override
+  String get azkar_short_loved_for_allah => 'Loved for Allah';
+
+  @override
+  String get azkar_short_offered_wealth => 'Offered wealth';
+
+  @override
+  String get azkar_short_repaying_loan => 'Repaying a loan';
+
+  @override
+  String get azkar_short_fear_of_shirk => 'Fear of shirk';
+
+  @override
+  String get azkar_short_wished_blessings => 'Wished blessings';
+
+  @override
+  String get azkar_short_bad_omens => 'Bad omens';
+
+  @override
+  String get azkar_short_riding_vehicle => 'Riding a vehicle';
+
+  @override
+  String get azkar_short_entering_town => 'Entering a town';
+
+  @override
+  String get azkar_short_entering_market => 'Entering the market';
+
+  @override
+  String get azkar_short_vehicle_trouble => 'Vehicle trouble';
+
+  @override
+  String get azkar_short_traveler_farewell => 'Traveler\'s farewell';
+
+  @override
+  String get azkar_short_farewell_to_traveler => 'Farewell to traveler';
+
+  @override
+  String get azkar_short_uphill_downhill => 'Uphill & downhill';
+
+  @override
+  String get azkar_short_traveler_at_dawn => 'Traveler at dawn';
+
+  @override
+  String get azkar_short_stopping_to_rest => 'Stopping to rest';
+
+  @override
+  String get azkar_short_return_from_travel => 'Return from travel';
+
+  @override
+  String get azkar_short_good_or_bad_news => 'Good or bad news';
+
+  @override
+  String get azkar_short_spreading_salam => 'Spreading salam';
+
+  @override
+  String get azkar_short_non_muslim_salam => 'Non-Muslim\'s salam';
+
+  @override
+  String get azkar_short_rooster_donkey => 'Rooster & donkey';
+
+  @override
+  String get azkar_short_dogs_barking => 'Dogs barking';
+
+  @override
+  String get azkar_short_after_insulting => 'After insulting';
+
+  @override
+  String get azkar_short_praising_someone => 'Praising someone';
+
+  @override
+  String get azkar_short_when_praised => 'When praised';
+
+  @override
+  String get azkar_short_talbiyah => 'Talbiyah';
+
+  @override
+  String get azkar_short_black_stone => 'Black Stone';
+
+  @override
+  String get azkar_short_yemeni_corner => 'Yemeni Corner';
+
+  @override
+  String get azkar_short_safa_marwah => 'Safa & Marwah';
+
+  @override
+  String get azkar_short_muzdalifah => 'Muzdalifah';
+
+  @override
+  String get azkar_short_stoning_jamarat => 'Stoning the Jamarat';
+
+  @override
+  String get azkar_short_amazement_joy => 'Amazement & joy';
+
+  @override
+  String get azkar_short_sujud_shukr => 'Sujud ash-Shukr';
+
+  @override
+  String get azkar_short_pain_in_body => 'Pain in the body';
+
+  @override
+  String get azkar_short_evil_eye => 'Evil eye';
+
+  @override
+  String get azkar_short_when_startled => 'When startled';
+
+  @override
+  String get azkar_short_repelling_devils => 'Repelling devils';
+
+  @override
+  String get azkar_short_counting_tasbih => 'Counting tasbih';
+
+  @override
+  String get azkar_short_good_manners => 'Good manners';
 }
