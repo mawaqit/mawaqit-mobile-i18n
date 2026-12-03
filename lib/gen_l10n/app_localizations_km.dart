@@ -4342,4 +4342,12 @@ class AppLocalizationsKm extends AppLocalizations {
 
   @override
   String get azkar_chip_friday => 'Friday';
+
+  @override
+  String calendar_added_to(Object calendarName) {
+    return 'បានបន្ថែមទៅ $calendarName';
+  }
+
+  @override
+  String get calendar_change => 'ប្ដូរប្រតិទិន';
 }

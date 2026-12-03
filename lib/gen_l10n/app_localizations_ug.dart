@@ -4346,4 +4346,12 @@ class AppLocalizationsUg extends AppLocalizations {
 
   @override
   String get azkar_chip_friday => 'جۈمە';
+
+  @override
+  String calendar_added_to(Object calendarName) {
+    return '$calendarName غا قوشۇلدى';
+  }
+
+  @override
+  String get calendar_change => 'كالېندارنى ئالماشتۇرۇش';
 }

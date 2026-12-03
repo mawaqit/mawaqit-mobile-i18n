@@ -4327,4 +4327,12 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get azkar_chip_friday => 'Cuma';
+
+  @override
+  String calendar_added_to(Object calendarName) {
+    return '$calendarName takvimine eklendi';
+  }
+
+  @override
+  String get calendar_change => 'Takvimi değiştir';
 }

@@ -4352,4 +4352,12 @@ class AppLocalizationsKu extends AppLocalizations {
 
   @override
   String get azkar_chip_friday => 'هەینی';
+
+  @override
+  String calendar_added_to(Object calendarName) {
+    return 'زیادکرا بۆ $calendarName';
+  }
+
+  @override
+  String get calendar_change => 'گۆڕینی ڕۆژژمێر';
 }

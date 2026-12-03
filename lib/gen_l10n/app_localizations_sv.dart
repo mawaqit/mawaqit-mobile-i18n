@@ -4338,4 +4338,12 @@ class AppLocalizationsSv extends AppLocalizations {
 
   @override
   String get azkar_chip_friday => 'Fredag';
+
+  @override
+  String calendar_added_to(Object calendarName) {
+    return 'Tillagt i $calendarName';
+  }
+
+  @override
+  String get calendar_change => 'Byt kalender';
 }

@@ -4346,4 +4346,12 @@ class AppLocalizationsTa extends AppLocalizations {
 
   @override
   String get azkar_chip_friday => 'Friday';
+
+  @override
+  String calendar_added_to(Object calendarName) {
+    return '$calendarName இல் சேர்க்கப்பட்டது';
+  }
+
+  @override
+  String get calendar_change => 'நாட்காட்டியை மாற்று';
 }

@@ -4343,4 +4343,12 @@ class AppLocalizationsBn extends AppLocalizations {
 
   @override
   String get azkar_chip_friday => 'শুক্রবার';
+
+  @override
+  String calendar_added_to(Object calendarName) {
+    return '$calendarName-এ যোগ করা হয়েছে';
+  }
+
+  @override
+  String get calendar_change => 'ক্যালেন্ডার পরিবর্তন করুন';
 }

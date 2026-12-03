@@ -4335,4 +4335,12 @@ class AppLocalizationsUr extends AppLocalizations {
 
   @override
   String get azkar_chip_friday => 'جمعہ';
+
+  @override
+  String calendar_added_to(Object calendarName) {
+    return '$calendarName میں شامل کر دیا گیا';
+  }
+
+  @override
+  String get calendar_change => 'کیلنڈر تبدیل کریں';
 }
