@@ -4329,6 +4329,14 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get azkar_chip_friday => 'جمعه';
+
+  @override
+  String calendar_added_to(Object calendarName) {
+    return 'به $calendarName اضافه شد';
+  }
+
+  @override
+  String get calendar_change => 'تغییر تقویم';
 }
 
 /// The translations for Persian, as used in Afghanistan (`fa_AF`).
@@ -8665,4 +8673,12 @@ class AppLocalizationsFaAf extends AppLocalizationsFa {
 
   @override
   String get azkar_chip_friday => 'Friday';
+
+  @override
+  String calendar_added_to(Object calendarName) {
+    return 'به $calendarName اضافه شد';
+  }
+
+  @override
+  String get calendar_change => 'تغییر تقویم';
 }

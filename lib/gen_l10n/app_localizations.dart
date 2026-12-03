@@ -8176,6 +8176,18 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Friday'**
   String get azkar_chip_friday;
+
+  /// Add to calendar sheet, Android: shown once the mosque's prayers are in a calendar on the phone. {calendarName} is that calendar's name as the phone shows it, e.g. name@gmail.com or Family.
+  ///
+  /// In en, this message translates to:
+  /// **'Added to {calendarName}'**
+  String calendar_added_to(Object calendarName);
+
+  /// Add to calendar sheet, Android: button shown once the prayers are in a calendar; lets the user move them to another calendar on the phone.
+  ///
+  /// In en, this message translates to:
+  /// **'Change calendar'**
+  String get calendar_change;
 }
 
 class _AppLocalizationsDelegate
