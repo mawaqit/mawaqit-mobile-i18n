@@ -1,5 +1,5 @@
 {
-    "@@locale": "si",
+    "@@locale": "si-LK",
     "bottomNavbar_mawaqit": "MAWAQIT",
     "@bottomNavbar_mawaqit": {
         "description": "_",
@@ -3300,5 +3300,13 @@
     "azkar_chip_friday": "Friday",
     "@azkar_chip_friday": {
         "description": "Chip on the Azkar home suggestion card from Thursday Maghrib to Friday Maghrib. Shown in capitals."
+    },
+    "calendar_added_to": "{calendarName} වෙත එක් කළා",
+    "@calendar_added_to": {
+        "description": "Add to calendar sheet, Android: shown once the mosque's prayers are in a calendar on the phone. {calendarName} is that calendar's name as the phone shows it, e.g. name@gmail.com or Family."
+    },
+    "calendar_change": "දින දර්ශනය වෙනස් කරන්න",
+    "@calendar_change": {
+        "description": "Add to calendar sheet, Android: button shown once the prayers are in a calendar; lets the user move them to another calendar on the phone."
     }
 }
