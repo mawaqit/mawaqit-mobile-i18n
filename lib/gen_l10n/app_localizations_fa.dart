@@ -3085,7 +3085,11 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String admin_announcementCounts(
-      int total, int maxTotal, int enabled, int maxEnabled) {
+    int total,
+    int maxTotal,
+    int enabled,
+    int maxEnabled,
+  ) {
     return '$total از $maxTotal · $enabled از $maxEnabled فعال';
   }
 
@@ -7415,7 +7419,11 @@ class AppLocalizationsFaAf extends AppLocalizationsFa {
 
   @override
   String admin_announcementCounts(
-      int total, int maxTotal, int enabled, int maxEnabled) {
+    int total,
+    int maxTotal,
+    int enabled,
+    int maxEnabled,
+  ) {
     return '$total of $maxTotal · $enabled of $maxEnabled enabled';
   }
 
