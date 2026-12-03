@@ -3097,7 +3097,11 @@ class AppLocalizationsUg extends AppLocalizations {
 
   @override
   String admin_announcementCounts(
-      int total, int maxTotal, int enabled, int maxEnabled) {
+    int total,
+    int maxTotal,
+    int enabled,
+    int maxEnabled,
+  ) {
     return '$maxTotal دىن $total · $maxEnabled دىن $enabled ئاكتىپ';
   }
 
@@ -3984,356 +3988,356 @@ class AppLocalizationsUg extends AppLocalizations {
   String get duas_player_replay => 'قايتا قويۇش';
 
   @override
-  String get azkar_short_getting_dressed => 'Getting dressed';
+  String get azkar_short_getting_dressed => 'كىيىم كىيىش';
 
   @override
-  String get azkar_short_new_clothes => 'New clothes';
+  String get azkar_short_new_clothes => 'يېڭى كىيىم';
 
   @override
-  String get azkar_short_others_new_clothes => 'Others\' new clothes';
+  String get azkar_short_others_new_clothes => 'يېڭى كىيىم كىيگەنگە';
 
   @override
-  String get azkar_short_undressing => 'Undressing';
+  String get azkar_short_undressing => 'كىيىم سېلىش';
 
   @override
-  String get azkar_short_entering_toilet => 'Entering the toilet';
+  String get azkar_short_entering_toilet => 'ھاجەتخانىغا كىرىش';
 
   @override
-  String get azkar_short_leaving_toilet => 'Leaving the toilet';
+  String get azkar_short_leaving_toilet => 'ھاجەتخانىدىن چىقىش';
 
   @override
-  String get azkar_short_before_wudu => 'Before wudu';
+  String get azkar_short_before_wudu => 'تاھارەتتىن بۇرۇن';
 
   @override
-  String get azkar_short_after_wudu => 'After wudu';
+  String get azkar_short_after_wudu => 'تاھارەتتىن كېيىن';
 
   @override
-  String get azkar_short_leaving_home => 'Leaving home';
+  String get azkar_short_leaving_home => 'ئۆيدىن چىقىش';
 
   @override
-  String get azkar_short_entering_home => 'Entering home';
+  String get azkar_short_entering_home => 'ئۆيگە كىرىش';
 
   @override
-  String get azkar_short_going_to_mosque => 'Going to the mosque';
+  String get azkar_short_going_to_mosque => 'مەسچىتكە بېرىش';
 
   @override
-  String get azkar_short_entering_mosque => 'Entering the mosque';
+  String get azkar_short_entering_mosque => 'مەسچىتكە كىرىش';
 
   @override
-  String get azkar_short_leaving_mosque => 'Leaving the mosque';
+  String get azkar_short_leaving_mosque => 'مەسچىتتىن چىقىش';
 
   @override
-  String get azkar_short_adhan => 'Hearing the Adhan';
+  String get azkar_short_adhan => 'ئەزان ۋاقتىدا';
 
   @override
-  String get azkar_short_opening_prayer => 'Opening the prayer';
+  String get azkar_short_opening_prayer => 'ناماز باشلىنىشى';
 
   @override
-  String get azkar_short_ruku => 'In ruku';
+  String get azkar_short_ruku => 'رۇكۇدا';
 
   @override
-  String get azkar_short_rising_from_ruku => 'Rising from ruku';
+  String get azkar_short_rising_from_ruku => 'رۇكۇدىن تۇرۇش';
 
   @override
-  String get azkar_short_sujud => 'In sujud';
+  String get azkar_short_sujud => 'سەجدىدە';
 
   @override
-  String get azkar_short_between_sujud => 'Between two sujud';
+  String get azkar_short_between_sujud => 'ئىككى سەجدە ئارىسى';
 
   @override
-  String get azkar_short_sujud_tilawah => 'Sujud at-Tilawah';
+  String get azkar_short_sujud_tilawah => 'تىلاۋەت سەجدىسى';
 
   @override
-  String get azkar_short_tashahhud => 'Tashahhud';
+  String get azkar_short_tashahhud => 'تەشەھھۇد';
 
   @override
-  String get azkar_short_salawat_in_prayer => 'Salawat in prayer';
+  String get azkar_short_salawat_in_prayer => 'ئىبراھىمىي دۇرۇت';
 
   @override
-  String get azkar_short_before_salam => 'Before the salam';
+  String get azkar_short_before_salam => 'سالامدىن بۇرۇن';
 
   @override
-  String get azkar_short_istikharah => 'Istikharah';
+  String get azkar_short_istikharah => 'ئىستىخارە';
 
   @override
-  String get azkar_short_stirring_at_night => 'Stirring at night';
+  String get azkar_short_stirring_at_night => 'كېچىدە ئويغىنىش';
 
   @override
-  String get azkar_short_fright_in_sleep => 'Fright in sleep';
+  String get azkar_short_fright_in_sleep => 'ئۇيقۇدا قورقۇش';
 
   @override
-  String get azkar_short_dreams => 'Good or bad dreams';
+  String get azkar_short_dreams => 'ياخشى-يامان چۈش';
 
   @override
-  String get azkar_short_qunut_witr => 'Qunut in Witr';
+  String get azkar_short_qunut_witr => 'ۋىتىر قۇنۇتى';
 
   @override
-  String get azkar_short_after_witr => 'After Witr';
+  String get azkar_short_after_witr => 'ۋىتىردىن كېيىن';
 
   @override
-  String get azkar_short_facing_enemy => 'Facing an enemy';
+  String get azkar_short_facing_enemy => 'دۈشمەن بىلەن ئۇچرىشىش';
 
   @override
-  String get azkar_short_fearing_ruler => 'Fearing a ruler';
+  String get azkar_short_fearing_ruler => 'ھاكىم زۇلمى';
 
   @override
-  String get azkar_short_against_enemy => 'Against an enemy';
+  String get azkar_short_against_enemy => 'دۈشمەنگە قارشى';
 
   @override
-  String get azkar_short_fearing_people => 'Fearing people';
+  String get azkar_short_fearing_people => 'كىشىلەردىن قورقۇش';
 
   @override
-  String get azkar_short_doubts_in_faith => 'Doubts in faith';
+  String get azkar_short_doubts_in_faith => 'ئىماندىكى ۋەسۋەسە';
 
   @override
-  String get azkar_short_paying_debt => 'Paying off debt';
+  String get azkar_short_paying_debt => 'قەرز تۆلەش';
 
   @override
-  String get azkar_short_whispers_in_prayer => 'Whispers in prayer';
+  String get azkar_short_whispers_in_prayer => 'نامازدىكى ۋەسۋەسە';
 
   @override
-  String get azkar_short_difficulty => 'Facing difficulty';
+  String get azkar_short_difficulty => 'ئىش قىيىنلاشقاندا';
 
   @override
-  String get azkar_short_after_sin => 'After a sin';
+  String get azkar_short_after_sin => 'گۇناھتىن كېيىن';
 
   @override
-  String get azkar_short_warding_off_satan => 'Warding off Satan';
+  String get azkar_short_warding_off_satan => 'شەيتاننى قوغلاش';
 
   @override
-  String get azkar_short_setback => 'Facing a setback';
+  String get azkar_short_setback => 'مەغلۇبىيەتتە';
 
   @override
-  String get azkar_short_new_baby => 'A new baby';
+  String get azkar_short_new_baby => 'بوۋاق مۇبارەكلەش';
 
   @override
-  String get azkar_short_protecting_children => 'Protecting children';
+  String get azkar_short_protecting_children => 'بالىلارنى قوغداش';
 
   @override
-  String get azkar_short_visiting_sick => 'Visiting the sick';
+  String get azkar_short_visiting_sick => 'بىمار يوقلاش';
 
   @override
-  String get azkar_short_visiting_sick_reward => 'Reward of visiting';
+  String get azkar_short_visiting_sick_reward => 'يوقلاشنىڭ پەزىلىتى';
 
   @override
-  String get azkar_short_terminally_ill => 'Terminally ill';
+  String get azkar_short_terminally_ill => 'ئۈمىدسىز بىمار';
 
   @override
-  String get azkar_short_prompting_dying => 'Prompting the dying';
+  String get azkar_short_prompting_dying => 'جان ئۈزۈۋاتقانغا تەلقىن';
 
   @override
-  String get azkar_short_calamity => 'In calamity';
+  String get azkar_short_calamity => 'مۇسىبەتتە';
 
   @override
-  String get azkar_short_closing_eyes => 'Closing the eyes';
+  String get azkar_short_closing_eyes => 'مېيىتنىڭ كۆزىنى يۇمدۇرۇش';
 
   @override
-  String get azkar_short_funeral_prayer => 'Funeral prayer';
+  String get azkar_short_funeral_prayer => 'جىنازا نامىزى';
 
   @override
-  String get azkar_short_child_funeral => 'Funeral of a child';
+  String get azkar_short_child_funeral => 'بالا جىنازىسى';
 
   @override
-  String get azkar_short_condolences => 'Condolences';
+  String get azkar_short_condolences => 'تەزىيە';
 
   @override
-  String get azkar_short_placing_in_grave => 'Placing in the grave';
+  String get azkar_short_placing_in_grave => 'قەبرىگە قويۇش';
 
   @override
-  String get azkar_short_after_burial => 'After burial';
+  String get azkar_short_after_burial => 'دەپنەدىن كېيىن';
 
   @override
-  String get azkar_short_visiting_graves => 'Visiting graves';
+  String get azkar_short_visiting_graves => 'قەبرە زىيارىتى';
 
   @override
-  String get azkar_short_wind => 'When wind blows';
+  String get azkar_short_wind => 'شامال چىققاندا';
 
   @override
-  String get azkar_short_thunder => 'Hearing thunder';
+  String get azkar_short_thunder => 'گۈلدۈرماما';
 
   @override
-  String get azkar_short_praying_for_rain => 'Praying for rain';
+  String get azkar_short_praying_for_rain => 'يامغۇر تىلەش';
 
   @override
-  String get azkar_short_when_it_rains => 'When it rains';
+  String get azkar_short_when_it_rains => 'يامغۇر ياغقاندا';
 
   @override
-  String get azkar_short_after_rain => 'After rain';
+  String get azkar_short_after_rain => 'يامغۇردىن كېيىن';
 
   @override
-  String get azkar_short_clear_skies => 'For clear skies';
+  String get azkar_short_clear_skies => 'ھاۋا ئېچىلىشى ئۈچۈن';
 
   @override
-  String get azkar_short_before_eating => 'Before eating';
+  String get azkar_short_before_eating => 'تاماقتىن بۇرۇن';
 
   @override
-  String get azkar_short_after_eating => 'After eating';
+  String get azkar_short_after_eating => 'تاماقتىن كېيىن';
 
   @override
-  String get azkar_short_for_host => 'For your host';
+  String get azkar_short_for_host => 'ساھىبخانا ئۈچۈن';
 
   @override
-  String get azkar_short_given_drink => 'Given a drink';
+  String get azkar_short_given_drink => 'سۇ بەرگەنگە';
 
   @override
-  String get azkar_short_iftar_as_guest => 'Iftar as a guest';
+  String get azkar_short_iftar_as_guest => 'مېھمان بولۇپ ئىپتار';
 
   @override
-  String get azkar_short_invited_while_fasting => 'Invited when fasting';
+  String get azkar_short_invited_while_fasting => 'روزىدار تەكلىپ قىلىنسا';
 
   @override
-  String get azkar_short_insulted_while_fasting => 'Fasting & insulted';
+  String get azkar_short_insulted_while_fasting => 'روزىدارنى تىللىسا';
 
   @override
-  String get azkar_short_first_fruits => 'First fruits';
+  String get azkar_short_first_fruits => 'تۇنجى مېۋە';
 
   @override
-  String get azkar_short_sneezing => 'Sneezing';
+  String get azkar_short_sneezing => 'چۈشكۈرۈش';
 
   @override
-  String get azkar_short_non_muslim_sneezes => 'Non-Muslim sneezes';
+  String get azkar_short_non_muslim_sneezes => 'غەيرى مۇسۇلمان چۈشكۈرسە';
 
   @override
-  String get azkar_short_newlyweds => 'For newlyweds';
+  String get azkar_short_newlyweds => 'يېڭى نىكاھلانغانغا';
 
   @override
-  String get azkar_short_wedding_night => 'Wedding night';
+  String get azkar_short_wedding_night => 'توي كېچىسى';
 
   @override
-  String get azkar_short_before_intimacy => 'Before intimacy';
+  String get azkar_short_before_intimacy => 'يېقىنلىشىشتىن بۇرۇن';
 
   @override
-  String get azkar_short_anger => 'When angry';
+  String get azkar_short_anger => 'ئاچچىقلانغاندا';
 
   @override
-  String get azkar_short_seeing_afflicted => 'Seeing affliction';
+  String get azkar_short_seeing_afflicted => 'بالاغا ئۇچرىغاننى كۆرسە';
 
   @override
-  String get azkar_short_in_gathering => 'In a gathering';
+  String get azkar_short_in_gathering => 'سورۇندا';
 
   @override
-  String get azkar_short_ending_gathering => 'Ending a gathering';
+  String get azkar_short_ending_gathering => 'سورۇن كەففارىتى';
 
   @override
-  String get azkar_short_wished_forgiveness => 'Wished forgiveness';
+  String get azkar_short_wished_forgiveness => 'مەغپىرەت تىلىگەنگە';
 
   @override
-  String get azkar_short_thanking_someone => 'Thanking someone';
+  String get azkar_short_thanking_someone => 'ياخشىلىق قىلغانغا';
 
   @override
-  String get azkar_short_dajjal => 'Against the Dajjal';
+  String get azkar_short_dajjal => 'دەججالدىن ساقلىنىش';
 
   @override
-  String get azkar_short_loved_for_allah => 'Loved for Allah';
+  String get azkar_short_loved_for_allah => 'ئاللاھ ئۈچۈن سۆيگەنگە';
 
   @override
-  String get azkar_short_offered_wealth => 'Offered wealth';
+  String get azkar_short_offered_wealth => 'مال تەقدىم قىلغانغا';
 
   @override
-  String get azkar_short_repaying_loan => 'Repaying a loan';
+  String get azkar_short_repaying_loan => 'قەرز قايتۇرغاندا';
 
   @override
-  String get azkar_short_fear_of_shirk => 'Fear of shirk';
+  String get azkar_short_fear_of_shirk => 'شېرىكتىن قورقۇش';
 
   @override
-  String get azkar_short_wished_blessings => 'Wished blessings';
+  String get azkar_short_wished_blessings => 'بەرىكەت تىلىگەنگە';
 
   @override
-  String get azkar_short_bad_omens => 'Bad omens';
+  String get azkar_short_bad_omens => 'يامان پال';
 
   @override
-  String get azkar_short_riding_vehicle => 'Riding a vehicle';
+  String get azkar_short_riding_vehicle => 'ئۇلاغقا مىنىش';
 
   @override
-  String get azkar_short_entering_town => 'Entering a town';
+  String get azkar_short_entering_town => 'شەھەرگە كىرىش';
 
   @override
-  String get azkar_short_entering_market => 'Entering the market';
+  String get azkar_short_entering_market => 'بازارغا كىرىش';
 
   @override
-  String get azkar_short_vehicle_trouble => 'Vehicle trouble';
+  String get azkar_short_vehicle_trouble => 'ئۇلاغ پۇتلاشسا';
 
   @override
-  String get azkar_short_traveler_farewell => 'Traveler\'s farewell';
+  String get azkar_short_traveler_farewell => 'مۇساپىرنىڭ خوشلىشىشى';
 
   @override
-  String get azkar_short_farewell_to_traveler => 'Farewell to traveler';
+  String get azkar_short_farewell_to_traveler => 'مۇساپىرنى ئۇزىتىش';
 
   @override
-  String get azkar_short_uphill_downhill => 'Uphill & downhill';
+  String get azkar_short_uphill_downhill => 'ئېگىز-پەس يولدا';
 
   @override
-  String get azkar_short_traveler_at_dawn => 'Traveler at dawn';
+  String get azkar_short_traveler_at_dawn => 'سەھەردە مۇساپىر';
 
   @override
-  String get azkar_short_stopping_to_rest => 'Stopping to rest';
+  String get azkar_short_stopping_to_rest => 'سەپەردە قونۇش';
 
   @override
-  String get azkar_short_return_from_travel => 'Return from travel';
+  String get azkar_short_return_from_travel => 'سەپەردىن قايتىش';
 
   @override
-  String get azkar_short_good_or_bad_news => 'Good or bad news';
+  String get azkar_short_good_or_bad_news => 'خۇشاللىق ۋە ناخۇشلۇق';
 
   @override
-  String get azkar_short_spreading_salam => 'Spreading salam';
+  String get azkar_short_spreading_salam => 'سالامنى تارقىتىش';
 
   @override
-  String get azkar_short_non_muslim_salam => 'Non-Muslim\'s salam';
+  String get azkar_short_non_muslim_salam => 'غەيرى مۇسۇلماننىڭ سالامى';
 
   @override
-  String get azkar_short_rooster_donkey => 'Rooster & donkey';
+  String get azkar_short_rooster_donkey => 'خوراز ۋە ئېشەك';
 
   @override
-  String get azkar_short_dogs_barking => 'Dogs barking';
+  String get azkar_short_dogs_barking => 'ئىت قاۋىشى';
 
   @override
-  String get azkar_short_after_insulting => 'After insulting';
+  String get azkar_short_after_insulting => 'تىللىغان كىشىگە';
 
   @override
-  String get azkar_short_praising_someone => 'Praising someone';
+  String get azkar_short_praising_someone => 'باشقىنى ماختاش';
 
   @override
-  String get azkar_short_when_praised => 'When praised';
+  String get azkar_short_when_praised => 'ماختالغاندا';
 
   @override
-  String get azkar_short_talbiyah => 'Talbiyah';
+  String get azkar_short_talbiyah => 'تەلبىيە';
 
   @override
-  String get azkar_short_black_stone => 'Black Stone';
+  String get azkar_short_black_stone => 'ھەجەرۇل ئەسۋەد';
 
   @override
-  String get azkar_short_yemeni_corner => 'Yemeni Corner';
+  String get azkar_short_yemeni_corner => 'رۇكنى يەمانى';
 
   @override
-  String get azkar_short_safa_marwah => 'Safa & Marwah';
+  String get azkar_short_safa_marwah => 'سافا ۋە مەرۋە';
 
   @override
-  String get azkar_short_muzdalifah => 'Muzdalifah';
+  String get azkar_short_muzdalifah => 'مۇزدەلىفە';
 
   @override
-  String get azkar_short_stoning_jamarat => 'Stoning the Jamarat';
+  String get azkar_short_stoning_jamarat => 'جەمرەگە تاش ئېتىش';
 
   @override
-  String get azkar_short_amazement_joy => 'Amazement & joy';
+  String get azkar_short_amazement_joy => 'ھەيرانلىق ۋە خۇشاللىق';
 
   @override
-  String get azkar_short_sujud_shukr => 'Sujud ash-Shukr';
+  String get azkar_short_sujud_shukr => 'شۈكرى سەجدىسى';
 
   @override
-  String get azkar_short_pain_in_body => 'Pain in the body';
+  String get azkar_short_pain_in_body => 'بەدەندىكى ئاغرىق';
 
   @override
-  String get azkar_short_evil_eye => 'Evil eye';
+  String get azkar_short_evil_eye => 'كۆز تېگىش';
 
   @override
-  String get azkar_short_when_startled => 'When startled';
+  String get azkar_short_when_startled => 'قورققاندا';
 
   @override
-  String get azkar_short_repelling_devils => 'Repelling devils';
+  String get azkar_short_repelling_devils => 'شەيتانلارنىڭ ھىيلىسى';
 
   @override
-  String get azkar_short_counting_tasbih => 'Counting tasbih';
+  String get azkar_short_counting_tasbih => 'تەسبىھ ساناش';
 
   @override
-  String get azkar_short_good_manners => 'Good manners';
+  String get azkar_short_good_manners => 'ئومۇمىي ئەدەپلەر';
 }
