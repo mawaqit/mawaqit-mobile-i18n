@@ -8188,6 +8188,252 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Change calendar'**
   String get calendar_change;
+
+  /// Quran home: title of the dialog that removes the Continue reading card. "Continue reading" is the card's name (same text as continue_reading).
+  ///
+  /// In en, this message translates to:
+  /// **'Remove Continue reading?'**
+  String get quran_remove_continue_reading_title;
+
+  /// Quran home: body of the dialog that removes the Continue reading card. {place} is the reading place, e.g. "Al-Kahf, ayah 10".
+  ///
+  /// In en, this message translates to:
+  /// **'Your place at {place} will be hidden from the Quran home until you read again.'**
+  String quran_remove_continue_reading_body(String place);
+
+  /// Quran home: snackbar after the Continue reading card was removed.
+  ///
+  /// In en, this message translates to:
+  /// **'Continue reading removed'**
+  String get quran_continue_reading_removed;
+
+  /// Quran home: screen reader label of the × button on the Continue reading card.
+  ///
+  /// In en, this message translates to:
+  /// **'Remove Continue reading'**
+  String get quran_semantic_remove_continue_reading;
+
+  /// Quran home: screen reader label of the edit button on the Continue reading card; opens the Jump to ayah sheet.
+  ///
+  /// In en, this message translates to:
+  /// **'Change reading place'**
+  String get quran_semantic_change_reading_place;
+
+  /// Continue reading card and search ayah cards: position of an ayah in its surah, e.g. "Ayah 10 of 110".
+  ///
+  /// In en, this message translates to:
+  /// **'Ayah {ayah} of {total}'**
+  String quran_ayah_of(int ayah, int total);
+
+  /// Title of the sheet where the user picks a surah and ayah to open.
+  ///
+  /// In en, this message translates to:
+  /// **'Jump to ayah'**
+  String get quran_jump_to_ayah;
+
+  /// Juz rail, juz card headers and search chips, e.g. "Juz 30". A juz is one of the 30 parts of the Quran.
+  ///
+  /// In en, this message translates to:
+  /// **'Juz {number}'**
+  String quran_juz_number(int number);
+
+  /// Quran search: heading over a result that goes to a juz (one of the 30 parts of the Quran), next to the headings "Ayah" and "Surah".
+  ///
+  /// In en, this message translates to:
+  /// **'Juz'**
+  String get quran_juz;
+
+  /// Number of ayahs in a surah, on juz cards, surah rows and search results, e.g. "Al-Fatihah · 7 ayahs".
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, one{{count} ayah} other{{count} ayahs}}'**
+  String quran_ayah_count(int count);
+
+  /// Juz card: the ayahs of a surah that are in this juz, when the juz holds only part of the surah, e.g. "Ayahs 142–252".
+  ///
+  /// In en, this message translates to:
+  /// **'Ayahs {first}–{last}'**
+  String quran_ayah_range(int first, int last);
+
+  /// Bookmarks sheet: heading over the ayahs bookmarked today.
+  ///
+  /// In en, this message translates to:
+  /// **'Today'**
+  String get quran_bookmarks_today;
+
+  /// Bookmarks sheet: heading over the ayahs bookmarked earlier this week.
+  ///
+  /// In en, this message translates to:
+  /// **'This week'**
+  String get quran_bookmarks_this_week;
+
+  /// Bookmarks sheet: heading over the ayahs bookmarked before this week.
+  ///
+  /// In en, this message translates to:
+  /// **'Earlier'**
+  String get quran_bookmarks_earlier;
+
+  /// Bookmarks sheet: button that opens the Quran at a bookmarked ayah to continue reading there.
+  ///
+  /// In en, this message translates to:
+  /// **'Continue'**
+  String get quran_continue;
+
+  /// Bookmarks sheet: snackbar after an ayah bookmark was removed, e.g. "Removed Al-Baqarah, ayah 255".
+  ///
+  /// In en, this message translates to:
+  /// **'Removed {surah}, ayah {ayah}'**
+  String quran_bookmark_removed(String surah, int ayah);
+
+  /// Bookmarks sheet: snackbar action that puts the removed bookmark back.
+  ///
+  /// In en, this message translates to:
+  /// **'Undo'**
+  String get quran_undo;
+
+  /// Bookmarks sheet: empty state, under the title "No bookmarks".
+  ///
+  /// In en, this message translates to:
+  /// **'Bookmark an ayah while reading to see it here.'**
+  String get quran_no_ayah_bookmarks_body;
+
+  /// Quran search: hint in the search field. "2:255" is an example reference (surah 2, ayah 255); keep it as is.
+  ///
+  /// In en, this message translates to:
+  /// **'Surah, ayah, word or 2:255'**
+  String get quran_search_hint;
+
+  /// Quran search, first screen: heading over suggested surahs.
+  ///
+  /// In en, this message translates to:
+  /// **'Suggested surahs'**
+  String get quran_suggested_surahs;
+
+  /// Quran search, first screen: heading over the user's recent searches.
+  ///
+  /// In en, this message translates to:
+  /// **'Recent searches'**
+  String get quran_recent_searches;
+
+  /// Quran search: screen reader label of the × button on a recent search. {query} is that search text.
+  ///
+  /// In en, this message translates to:
+  /// **'Remove {query} from recent searches'**
+  String quran_semantic_remove_recent(String query);
+
+  /// Quran search, first screen: heading over the list of things the user can search by (the tips below).
+  ///
+  /// In en, this message translates to:
+  /// **'Search by'**
+  String get quran_search_by;
+
+  /// Quran search tip, next to the example "2:255" (surah number and ayah number).
+  ///
+  /// In en, this message translates to:
+  /// **'Surah and ayah'**
+  String get quran_search_tip_reference;
+
+  /// Quran search tip, next to the example "Kahf 10".
+  ///
+  /// In en, this message translates to:
+  /// **'Surah name and ayah'**
+  String get quran_search_tip_name_ayah;
+
+  /// Quran search tip, next to the example "yaseen": surah names are found however they are spelled.
+  ///
+  /// In en, this message translates to:
+  /// **'Any spelling of a surah'**
+  String get quran_search_tip_spelling;
+
+  /// Quran search tip, next to the example "juz 30". A juz is one of the 30 parts of the Quran.
+  ///
+  /// In en, this message translates to:
+  /// **'A juz'**
+  String get quran_search_tip_juz;
+
+  /// Quran search tip, next to an Arabic example word.
+  ///
+  /// In en, this message translates to:
+  /// **'Arabic words'**
+  String get quran_search_tip_arabic;
+
+  /// Quran search tip, next to the example word in quran_search_tip_translation_example: words from the Quran translation the user reads.
+  ///
+  /// In en, this message translates to:
+  /// **'Words in your translation'**
+  String get quran_search_tip_translation;
+
+  /// Quran search tip: an example word to search for in a Quran translation. Translate it as a common word in your language's Quran translation (lowercase if your language allows).
+  ///
+  /// In en, this message translates to:
+  /// **'patience'**
+  String get quran_search_tip_translation_example;
+
+  /// Quran search: link under the quick results that opens the full results.
+  ///
+  /// In en, this message translates to:
+  /// **'See all results'**
+  String get quran_see_all_results;
+
+  /// Quran search: number of ayahs that match the search.
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, one{{count} match} other{{count} matches}}'**
+  String quran_match_count(int count);
+
+  /// Quran search: number of surahs that match the search.
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, one{{count} surah} other{{count} surahs}}'**
+  String quran_surah_count(int count);
+
+  /// Quran search: counter on the swipeable ayah cards, e.g. "3 of 12".
+  ///
+  /// In en, this message translates to:
+  /// **'{current} of {total}'**
+  String quran_result_position(int current, int total);
+
+  /// Quran search: screen reader label of the arrow that shows the previous ayah card.
+  ///
+  /// In en, this message translates to:
+  /// **'Previous result'**
+  String get quran_semantic_previous_result;
+
+  /// Quran search: screen reader label of the arrow that shows the next ayah card.
+  ///
+  /// In en, this message translates to:
+  /// **'Next result'**
+  String get quran_semantic_next_result;
+
+  /// Quran search, full results: filter chip that shows every kind of match.
+  ///
+  /// In en, this message translates to:
+  /// **'All'**
+  String get quran_filter_all;
+
+  /// Quran search, full results: shown when the selected filter has no results.
+  ///
+  /// In en, this message translates to:
+  /// **'No results'**
+  String get quran_no_results;
+
+  /// Quran search: shown when nothing matches. {query} is what the user typed.
+  ///
+  /// In en, this message translates to:
+  /// **'No results for “{query}”'**
+  String quran_no_results_for(String query);
+
+  /// Quran search, no results screen: heading over the search tips.
+  ///
+  /// In en, this message translates to:
+  /// **'Try searching by'**
+  String get quran_try_searching_by;
+
+  /// Quran search: note shown when the Quran text is not downloaded yet. References are e.g. "2:255".
+  ///
+  /// In en, this message translates to:
+  /// **'Download the Quran to search inside the ayahs. Surah names and references still work.'**
+  String get quran_search_text_missing;
 }
 
 class _AppLocalizationsDelegate
