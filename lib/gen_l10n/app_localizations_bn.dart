@@ -4516,4 +4516,7 @@ class AppLocalizationsBn extends AppLocalizations {
   @override
   String get quran_search_text_missing =>
       'আয়াতের ভেতরে অনুসন্ধান করতে কুরআন ডাউনলোড করুন। সুরার নাম ও রেফারেন্স দিয়ে অনুসন্ধান এখনও কাজ করে।';
+
+  @override
+  String get not_available_for_warsh => 'ওয়ারশ রিওয়ায়াতে উপলব্ধ নেই';
 }

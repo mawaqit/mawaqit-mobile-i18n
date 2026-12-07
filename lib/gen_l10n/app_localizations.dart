@@ -8434,6 +8434,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Download the Quran to search inside the ayahs. Surah names and references still work.'**
   String get quran_search_text_missing;
+
+  /// Small note under the Transliteration switch in the Quran ayah list settings. The transliteration follows the Hafs reading, so the switch is greyed out while the Warsh rewaya (Quran reading) is selected. "Warsh" is the name of a Quran reading (rewaya): keep it as a name, do not translate it as a word.
+  ///
+  /// In en, this message translates to:
+  /// **'Not available for Warsh'**
+  String get not_available_for_warsh;
 }
 
 class _AppLocalizationsDelegate

@@ -4538,4 +4538,7 @@ class AppLocalizationsNl extends AppLocalizations {
   @override
   String get quran_search_text_missing =>
       'Download de Koran om in de verzen te zoeken. Soeranamen en verwijzingen werken nog steeds.';
+
+  @override
+  String get not_available_for_warsh => 'Niet beschikbaar voor Warsh';
 }

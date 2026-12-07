@@ -4517,4 +4517,7 @@ class AppLocalizationsId extends AppLocalizations {
   @override
   String get quran_search_text_missing =>
       'Unduh Quran untuk mencari di dalam ayat. Nama surah dan rujukan tetap bisa dicari.';
+
+  @override
+  String get not_available_for_warsh => 'Tidak tersedia untuk Warsh';
 }

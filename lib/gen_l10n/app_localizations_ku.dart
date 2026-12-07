@@ -4528,4 +4528,7 @@ class AppLocalizationsKu extends AppLocalizations {
   @override
   String get quran_search_text_missing =>
       'قورئان دابگرە بۆ گەڕان لەناو ئایەتەکاندا. گەڕان بە ناوی سورەتەکان و ژمارەکان هەر کار دەکات.';
+
+  @override
+  String get not_available_for_warsh => 'بۆ ڕیوایەتی وەرش بەردەست نییە';
 }

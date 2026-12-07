@@ -4502,4 +4502,7 @@ class AppLocalizationsTr extends AppLocalizations {
   @override
   String get quran_search_text_missing =>
       'Ayetlerin içinde aramak için Kur\'an\'ı indir. Sure adları ve ayet numaralarıyla arama yine çalışır.';
+
+  @override
+  String get not_available_for_warsh => 'Warsh rivayeti için mevcut değil';
 }

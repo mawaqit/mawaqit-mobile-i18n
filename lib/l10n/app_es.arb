@@ -1,5 +1,5 @@
 {
-    "@@locale": "es",
+    "@@locale": "es-ES",
     "bottomNavbar_mawaqit": "MAWAQIT",
     "@bottomNavbar_mawaqit": {
         "description": "_",
@@ -952,7 +952,7 @@
     "prayer_times_by_location": "Horarios de oración por ubicación",
     "already_in_list": "ya está en tu lista!",
     "got_it": "¡Entendido!",
-    "mushaf_warsh": "guerra",
+    "mushaf_warsh": "Warsh",
     "@mushaf_warsh": {
         "description": "-> mushaf_warsh"
     },
@@ -3554,5 +3554,9 @@
     "quran_search_text_missing": "Descarga el Corán para buscar dentro de los versículos. Los nombres de suras y las referencias siguen funcionando.",
     "@quran_search_text_missing": {
         "description": "Quran search: note shown when the Quran text is not downloaded yet. References are e.g. \"2:255\"."
+    },
+    "not_available_for_warsh": "No disponible para Warsh",
+    "@not_available_for_warsh": {
+        "description": "Small note under the Transliteration switch in the Quran ayah list settings. The transliteration follows the Hafs reading, so the switch is greyed out while the Warsh rewaya (Quran reading) is selected. \"Warsh\" is the name of a Quran reading (rewaya): keep it as a name, do not translate it as a word."
     }
 }

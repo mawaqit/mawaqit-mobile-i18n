@@ -4519,4 +4519,7 @@ class AppLocalizationsUg extends AppLocalizations {
   @override
   String get quran_search_text_missing =>
       'ئايەتلەرنىڭ ئىچىدىن ئىزدەش ئۈچۈن قۇرئاننى چۈشۈرۈڭ. سۈرە نامى ۋە نومۇر بىلەن ئىزدەش يەنىلا ئىشلەيدۇ.';
+
+  @override
+  String get not_available_for_warsh => 'ۋەرش رىۋايىتىدە يوق';
 }
