@@ -4339,127 +4339,124 @@ class AppLocalizationsFa extends AppLocalizations {
   String get calendar_change => 'تغییر تقویم';
 
   @override
-  String get quran_remove_continue_reading_title => 'Remove Continue reading?';
+  String get quran_remove_continue_reading_title => '«ادامه خواندن» حذف شود؟';
 
   @override
   String quran_remove_continue_reading_body(String place) {
-    return 'Your place at $place will be hidden from the Quran home until you read again.';
+    return 'محل خواندن شما ($place) تا زمانی که دوباره بخوانید از صفحه اصلی قرآن پنهان می‌شود.';
   }
 
   @override
-  String get quran_continue_reading_removed => 'Continue reading removed';
+  String get quran_continue_reading_removed => '«ادامه خواندن» حذف شد';
 
   @override
-  String get quran_semantic_remove_continue_reading =>
-      'Remove Continue reading';
+  String get quran_semantic_remove_continue_reading => 'حذف «ادامه خواندن»';
 
   @override
-  String get quran_semantic_change_reading_place => 'Change reading place';
+  String get quran_semantic_change_reading_place => 'تغییر محل خواندن';
 
   @override
   String quran_ayah_of(int ayah, int total) {
-    return 'Ayah $ayah of $total';
+    return 'آیه $ayah از $total';
   }
 
   @override
-  String get quran_jump_to_ayah => 'Jump to ayah';
+  String get quran_jump_to_ayah => 'رفتن به آیه';
 
   @override
   String quran_juz_number(int number) {
-    return 'Juz $number';
+    return 'جزء $number';
   }
 
   @override
-  String get quran_juz => 'Juz';
+  String get quran_juz => 'جزء';
 
   @override
   String quran_ayah_count(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count ayahs',
-      one: '$count ayah',
+      other: '$count آیه',
     );
     return '$_temp0';
   }
 
   @override
   String quran_ayah_range(int first, int last) {
-    return 'Ayahs $first–$last';
+    return 'آیات $first–$last';
   }
 
   @override
-  String get quran_bookmarks_today => 'Today';
+  String get quran_bookmarks_today => 'امروز';
 
   @override
-  String get quran_bookmarks_this_week => 'This week';
+  String get quran_bookmarks_this_week => 'این هفته';
 
   @override
-  String get quran_bookmarks_earlier => 'Earlier';
+  String get quran_bookmarks_earlier => 'قبل‌تر';
 
   @override
-  String get quran_continue => 'Continue';
+  String get quran_continue => 'ادامه';
 
   @override
   String quran_bookmark_removed(String surah, int ayah) {
-    return 'Removed $surah, ayah $ayah';
+    return '$surah، آیه $ayah حذف شد';
   }
 
   @override
-  String get quran_undo => 'Undo';
+  String get quran_undo => 'واگرد';
 
   @override
   String get quran_no_ayah_bookmarks_body =>
-      'Bookmark an ayah while reading to see it here.';
+      'هنگام خواندن، آیه‌ای را نشانک‌گذاری کنید تا اینجا نمایش داده شود.';
 
   @override
-  String get quran_search_hint => 'Surah, ayah, word or 2:255';
+  String get quran_search_hint => 'سوره، آیه، کلمه یا 2:255';
 
   @override
-  String get quran_suggested_surahs => 'Suggested surahs';
+  String get quran_suggested_surahs => 'سوره‌های پیشنهادی';
 
   @override
-  String get quran_recent_searches => 'Recent searches';
+  String get quran_recent_searches => 'جستجوهای اخیر';
 
   @override
   String quran_semantic_remove_recent(String query) {
-    return 'Remove $query from recent searches';
+    return 'حذف $query از جستجوهای اخیر';
   }
 
   @override
-  String get quran_search_by => 'Search by';
+  String get quran_search_by => 'جستجو بر اساس';
 
   @override
-  String get quran_search_tip_reference => 'Surah and ayah';
+  String get quran_search_tip_reference => 'سوره و آیه';
 
   @override
-  String get quran_search_tip_name_ayah => 'Surah name and ayah';
+  String get quran_search_tip_name_ayah => 'نام سوره و آیه';
 
   @override
-  String get quran_search_tip_spelling => 'Any spelling of a surah';
+  String get quran_search_tip_spelling => 'هر املایی از نام سوره';
 
   @override
-  String get quran_search_tip_juz => 'A juz';
+  String get quran_search_tip_juz => 'یک جزء';
 
   @override
-  String get quran_search_tip_arabic => 'Arabic words';
+  String get quran_search_tip_arabic => 'کلمات عربی';
 
   @override
-  String get quran_search_tip_translation => 'Words in your translation';
+  String get quran_search_tip_translation => 'کلمات ترجمه شما';
 
   @override
-  String get quran_search_tip_translation_example => 'patience';
+  String get quran_search_tip_translation_example => 'صبر';
 
   @override
-  String get quran_see_all_results => 'See all results';
+  String get quran_see_all_results => 'مشاهده همه نتایج';
 
   @override
   String quran_match_count(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count matches',
-      one: '$count match',
+      other: '$count نتیجه',
     );
     return '$_temp0';
   }
@@ -4469,40 +4466,39 @@ class AppLocalizationsFa extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count surahs',
-      one: '$count surah',
+      other: '$count سوره',
     );
     return '$_temp0';
   }
 
   @override
   String quran_result_position(int current, int total) {
-    return '$current of $total';
+    return '$current از $total';
   }
 
   @override
-  String get quran_semantic_previous_result => 'Previous result';
+  String get quran_semantic_previous_result => 'نتیجه قبلی';
 
   @override
-  String get quran_semantic_next_result => 'Next result';
+  String get quran_semantic_next_result => 'نتیجه بعدی';
 
   @override
-  String get quran_filter_all => 'All';
+  String get quran_filter_all => 'همه';
 
   @override
-  String get quran_no_results => 'No results';
+  String get quran_no_results => 'نتیجه‌ای یافت نشد';
 
   @override
   String quran_no_results_for(String query) {
-    return 'No results for “$query”';
+    return 'نتیجه‌ای برای «$query» یافت نشد';
   }
 
   @override
-  String get quran_try_searching_by => 'Try searching by';
+  String get quran_try_searching_by => 'جستجو بر اساس این موارد را امتحان کنید';
 
   @override
   String get quran_search_text_missing =>
-      'Download the Quran to search inside the ayahs. Surah names and references still work.';
+      'برای جستجو در متن آیات، قرآن را دانلود کنید. جستجو با نام سوره‌ها و شماره‌ها همچنان کار می‌کند.';
 }
 
 /// The translations for Persian, as used in Afghanistan (`fa_AF`).
@@ -8847,4 +8843,170 @@ class AppLocalizationsFaAf extends AppLocalizationsFa {
 
   @override
   String get calendar_change => 'تغییر تقویم';
+
+  @override
+  String get quran_remove_continue_reading_title => 'Remove Continue reading?';
+
+  @override
+  String quran_remove_continue_reading_body(String place) {
+    return 'Your place at $place will be hidden from the Quran home until you read again.';
+  }
+
+  @override
+  String get quran_continue_reading_removed => 'Continue reading removed';
+
+  @override
+  String get quran_semantic_remove_continue_reading =>
+      'Remove Continue reading';
+
+  @override
+  String get quran_semantic_change_reading_place => 'Change reading place';
+
+  @override
+  String quran_ayah_of(int ayah, int total) {
+    return 'Ayah $ayah of $total';
+  }
+
+  @override
+  String get quran_jump_to_ayah => 'Jump to ayah';
+
+  @override
+  String quran_juz_number(int number) {
+    return 'Juz $number';
+  }
+
+  @override
+  String get quran_juz => 'Juz';
+
+  @override
+  String quran_ayah_count(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count ayahs',
+      one: '$count ayah',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String quran_ayah_range(int first, int last) {
+    return 'Ayahs $first–$last';
+  }
+
+  @override
+  String get quran_bookmarks_today => 'Today';
+
+  @override
+  String get quran_bookmarks_this_week => 'This week';
+
+  @override
+  String get quran_bookmarks_earlier => 'Earlier';
+
+  @override
+  String get quran_continue => 'Continue';
+
+  @override
+  String quran_bookmark_removed(String surah, int ayah) {
+    return 'Removed $surah, ayah $ayah';
+  }
+
+  @override
+  String get quran_undo => 'Undo';
+
+  @override
+  String get quran_no_ayah_bookmarks_body =>
+      'Bookmark an ayah while reading to see it here.';
+
+  @override
+  String get quran_search_hint => 'Surah, ayah, word or 2:255';
+
+  @override
+  String get quran_suggested_surahs => 'Suggested surahs';
+
+  @override
+  String get quran_recent_searches => 'Recent searches';
+
+  @override
+  String quran_semantic_remove_recent(String query) {
+    return 'Remove $query from recent searches';
+  }
+
+  @override
+  String get quran_search_by => 'Search by';
+
+  @override
+  String get quran_search_tip_reference => 'Surah and ayah';
+
+  @override
+  String get quran_search_tip_name_ayah => 'Surah name and ayah';
+
+  @override
+  String get quran_search_tip_spelling => 'Any spelling of a surah';
+
+  @override
+  String get quran_search_tip_juz => 'A juz';
+
+  @override
+  String get quran_search_tip_arabic => 'Arabic words';
+
+  @override
+  String get quran_search_tip_translation => 'Words in your translation';
+
+  @override
+  String get quran_search_tip_translation_example => 'patience';
+
+  @override
+  String get quran_see_all_results => 'See all results';
+
+  @override
+  String quran_match_count(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count matches',
+      one: '$count match',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String quran_surah_count(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count surahs',
+      one: '$count surah',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String quran_result_position(int current, int total) {
+    return '$current of $total';
+  }
+
+  @override
+  String get quran_semantic_previous_result => 'Previous result';
+
+  @override
+  String get quran_semantic_next_result => 'Next result';
+
+  @override
+  String get quran_filter_all => 'All';
+
+  @override
+  String get quran_no_results => 'No results';
+
+  @override
+  String quran_no_results_for(String query) {
+    return 'No results for “$query”';
+  }
+
+  @override
+  String get quran_try_searching_by => 'Try searching by';
+
+  @override
+  String get quran_search_text_missing =>
+      'Download the Quran to search inside the ayahs. Surah names and references still work.';
 }
