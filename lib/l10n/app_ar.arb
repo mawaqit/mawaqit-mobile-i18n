@@ -3308,5 +3308,251 @@
     "calendar_change": "تغيير التقويم",
     "@calendar_change": {
         "description": "Add to calendar sheet, Android: button shown once the prayers are in a calendar; lets the user move them to another calendar on the phone."
+    },
+    "quran_remove_continue_reading_title": "Remove Continue reading?",
+    "@quran_remove_continue_reading_title": {
+        "description": "Quran home: title of the dialog that removes the Continue reading card. \"Continue reading\" is the card's name (same text as continue_reading)."
+    },
+    "quran_remove_continue_reading_body": "Your place at {place} will be hidden from the Quran home until you read again.",
+    "@quran_remove_continue_reading_body": {
+        "description": "Quran home: body of the dialog that removes the Continue reading card. {place} is the reading place, e.g. \"Al-Kahf, ayah 10\".",
+        "placeholders": {
+            "place": {
+                "type": "String",
+                "example": "Al-Kahf, ayah 10"
+            }
+        }
+    },
+    "quran_continue_reading_removed": "Continue reading removed",
+    "@quran_continue_reading_removed": {
+        "description": "Quran home: snackbar after the Continue reading card was removed."
+    },
+    "quran_semantic_remove_continue_reading": "Remove Continue reading",
+    "@quran_semantic_remove_continue_reading": {
+        "description": "Quran home: screen reader label of the × button on the Continue reading card."
+    },
+    "quran_semantic_change_reading_place": "Change reading place",
+    "@quran_semantic_change_reading_place": {
+        "description": "Quran home: screen reader label of the edit button on the Continue reading card; opens the Jump to ayah sheet."
+    },
+    "quran_ayah_of": "Ayah {ayah} of {total}",
+    "@quran_ayah_of": {
+        "description": "Continue reading card and search ayah cards: position of an ayah in its surah, e.g. \"Ayah 10 of 110\".",
+        "placeholders": {
+            "ayah": {
+                "type": "int",
+                "example": "10"
+            },
+            "total": {
+                "type": "int",
+                "example": "110"
+            }
+        }
+    },
+    "quran_jump_to_ayah": "Jump to ayah",
+    "@quran_jump_to_ayah": {
+        "description": "Title of the sheet where the user picks a surah and ayah to open."
+    },
+    "quran_juz_number": "Juz {number}",
+    "@quran_juz_number": {
+        "description": "Juz rail, juz card headers and search chips, e.g. \"Juz 30\". A juz is one of the 30 parts of the Quran.",
+        "placeholders": {
+            "number": {
+                "type": "int",
+                "example": "30"
+            }
+        }
+    },
+    "quran_juz": "Juz",
+    "@quran_juz": {
+        "description": "Quran search: heading over a result that goes to a juz (one of the 30 parts of the Quran), next to the headings \"Ayah\" and \"Surah\"."
+    },
+    "quran_ayah_count": "{count, plural, one{{count} ayah} other{{count} ayahs}}",
+    "@quran_ayah_count": {
+        "description": "Number of ayahs in a surah, on juz cards, surah rows and search results, e.g. \"Al-Fatihah · 7 ayahs\".",
+        "placeholders": {
+            "count": {
+                "type": "int",
+                "example": "7"
+            }
+        }
+    },
+    "quran_ayah_range": "Ayahs {first}–{last}",
+    "@quran_ayah_range": {
+        "description": "Juz card: the ayahs of a surah that are in this juz, when the juz holds only part of the surah, e.g. \"Ayahs 142–252\".",
+        "placeholders": {
+            "first": {
+                "type": "int",
+                "example": "142"
+            },
+            "last": {
+                "type": "int",
+                "example": "252"
+            }
+        }
+    },
+    "quran_bookmarks_today": "Today",
+    "@quran_bookmarks_today": {
+        "description": "Bookmarks sheet: heading over the ayahs bookmarked today."
+    },
+    "quran_bookmarks_this_week": "This week",
+    "@quran_bookmarks_this_week": {
+        "description": "Bookmarks sheet: heading over the ayahs bookmarked earlier this week."
+    },
+    "quran_bookmarks_earlier": "Earlier",
+    "@quran_bookmarks_earlier": {
+        "description": "Bookmarks sheet: heading over the ayahs bookmarked before this week."
+    },
+    "quran_continue": "Continue",
+    "@quran_continue": {
+        "description": "Bookmarks sheet: button that opens the Quran at a bookmarked ayah to continue reading there."
+    },
+    "quran_bookmark_removed": "Removed {surah}, ayah {ayah}",
+    "@quran_bookmark_removed": {
+        "description": "Bookmarks sheet: snackbar after an ayah bookmark was removed, e.g. \"Removed Al-Baqarah, ayah 255\".",
+        "placeholders": {
+            "surah": {
+                "type": "String",
+                "example": "Al-Baqarah"
+            },
+            "ayah": {
+                "type": "int",
+                "example": "255"
+            }
+        }
+    },
+    "quran_undo": "Undo",
+    "@quran_undo": {
+        "description": "Bookmarks sheet: snackbar action that puts the removed bookmark back."
+    },
+    "quran_no_ayah_bookmarks_body": "Bookmark an ayah while reading to see it here.",
+    "@quran_no_ayah_bookmarks_body": {
+        "description": "Bookmarks sheet: empty state, under the title \"No bookmarks\"."
+    },
+    "quran_search_hint": "Surah, ayah, word or 2:255",
+    "@quran_search_hint": {
+        "description": "Quran search: hint in the search field. \"2:255\" is an example reference (surah 2, ayah 255); keep it as is."
+    },
+    "quran_suggested_surahs": "Suggested surahs",
+    "@quran_suggested_surahs": {
+        "description": "Quran search, first screen: heading over suggested surahs."
+    },
+    "quran_recent_searches": "Recent searches",
+    "@quran_recent_searches": {
+        "description": "Quran search, first screen: heading over the user's recent searches."
+    },
+    "quran_semantic_remove_recent": "Remove {query} from recent searches",
+    "@quran_semantic_remove_recent": {
+        "description": "Quran search: screen reader label of the × button on a recent search. {query} is that search text.",
+        "placeholders": {
+            "query": {
+                "type": "String",
+                "example": "Kahf 10"
+            }
+        }
+    },
+    "quran_search_by": "Search by",
+    "@quran_search_by": {
+        "description": "Quran search, first screen: heading over the list of things the user can search by (the tips below)."
+    },
+    "quran_search_tip_reference": "Surah and ayah",
+    "@quran_search_tip_reference": {
+        "description": "Quran search tip, next to the example \"2:255\" (surah number and ayah number)."
+    },
+    "quran_search_tip_name_ayah": "Surah name and ayah",
+    "@quran_search_tip_name_ayah": {
+        "description": "Quran search tip, next to the example \"Kahf 10\"."
+    },
+    "quran_search_tip_spelling": "Any spelling of a surah",
+    "@quran_search_tip_spelling": {
+        "description": "Quran search tip, next to the example \"yaseen\": surah names are found however they are spelled."
+    },
+    "quran_search_tip_juz": "A juz",
+    "@quran_search_tip_juz": {
+        "description": "Quran search tip, next to the example \"juz 30\". A juz is one of the 30 parts of the Quran."
+    },
+    "quran_search_tip_arabic": "Arabic words",
+    "@quran_search_tip_arabic": {
+        "description": "Quran search tip, next to an Arabic example word."
+    },
+    "quran_search_tip_translation": "Words in your translation",
+    "@quran_search_tip_translation": {
+        "description": "Quran search tip, next to the example word in quran_search_tip_translation_example: words from the Quran translation the user reads."
+    },
+    "quran_search_tip_translation_example": "patience",
+    "@quran_search_tip_translation_example": {
+        "description": "Quran search tip: an example word to search for in a Quran translation. Translate it as a common word in your language's Quran translation (lowercase if your language allows)."
+    },
+    "quran_see_all_results": "See all results",
+    "@quran_see_all_results": {
+        "description": "Quran search: link under the quick results that opens the full results."
+    },
+    "quran_match_count": "{count, plural, one{{count} match} other{{count} matches}}",
+    "@quran_match_count": {
+        "description": "Quran search: number of ayahs that match the search.",
+        "placeholders": {
+            "count": {
+                "type": "int",
+                "example": "12"
+            }
+        }
+    },
+    "quran_surah_count": "{count, plural, one{{count} surah} other{{count} surahs}}",
+    "@quran_surah_count": {
+        "description": "Quran search: number of surahs that match the search.",
+        "placeholders": {
+            "count": {
+                "type": "int",
+                "example": "3"
+            }
+        }
+    },
+    "quran_result_position": "{current} of {total}",
+    "@quran_result_position": {
+        "description": "Quran search: counter on the swipeable ayah cards, e.g. \"3 of 12\".",
+        "placeholders": {
+            "current": {
+                "type": "int",
+                "example": "3"
+            },
+            "total": {
+                "type": "int",
+                "example": "12"
+            }
+        }
+    },
+    "quran_semantic_previous_result": "Previous result",
+    "@quran_semantic_previous_result": {
+        "description": "Quran search: screen reader label of the arrow that shows the previous ayah card."
+    },
+    "quran_semantic_next_result": "Next result",
+    "@quran_semantic_next_result": {
+        "description": "Quran search: screen reader label of the arrow that shows the next ayah card."
+    },
+    "quran_filter_all": "All",
+    "@quran_filter_all": {
+        "description": "Quran search, full results: filter chip that shows every kind of match."
+    },
+    "quran_no_results": "No results",
+    "@quran_no_results": {
+        "description": "Quran search, full results: shown when the selected filter has no results."
+    },
+    "quran_no_results_for": "No results for “{query}”",
+    "@quran_no_results_for": {
+        "description": "Quran search: shown when nothing matches. {query} is what the user typed.",
+        "placeholders": {
+            "query": {
+                "type": "String",
+                "example": "xyz"
+            }
+        }
+    },
+    "quran_try_searching_by": "Try searching by",
+    "@quran_try_searching_by": {
+        "description": "Quran search, no results screen: heading over the search tips."
+    },
+    "quran_search_text_missing": "Download the Quran to search inside the ayahs. Surah names and references still work.",
+    "@quran_search_text_missing": {
+        "description": "Quran search: note shown when the Quran text is not downloaded yet. References are e.g. \"2:255\"."
     }
 }
