@@ -3554,5 +3554,9 @@
     "quran_search_text_missing": "আয়াতের ভেতরে অনুসন্ধান করতে কুরআন ডাউনলোড করুন। সুরার নাম ও রেফারেন্স দিয়ে অনুসন্ধান এখনও কাজ করে।",
     "@quran_search_text_missing": {
         "description": "Quran search: note shown when the Quran text is not downloaded yet. References are e.g. \"2:255\"."
+    },
+    "not_available_for_warsh": "ওয়ারশ রিওয়ায়াতে উপলব্ধ নেই",
+    "@not_available_for_warsh": {
+        "description": "Small note under the Transliteration switch in the Quran ayah list settings. The transliteration follows the Hafs reading, so the switch is greyed out while the Warsh rewaya (Quran reading) is selected. \"Warsh\" is the name of a Quran reading (rewaya): keep it as a name, do not translate it as a word."
     }
 }
