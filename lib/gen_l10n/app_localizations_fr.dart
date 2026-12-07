@@ -4576,4 +4576,7 @@ class AppLocalizationsFr extends AppLocalizations {
   @override
   String get quran_search_text_missing =>
       'Téléchargez le Coran pour rechercher dans les versets. Les noms de sourates et les références fonctionnent toujours.';
+
+  @override
+  String get not_available_for_warsh => 'Non disponible pour Warsh';
 }

@@ -1387,7 +1387,7 @@ class AppLocalizationsPt extends AppLocalizations {
   String get got_it => 'Entendi!';
 
   @override
-  String get mushaf_warsh => 'Encantado';
+  String get mushaf_warsh => 'Warsh';
 
   @override
   String get mushaf_hafs => 'Cabanas de Mushaf';
@@ -4550,4 +4550,7 @@ class AppLocalizationsPt extends AppLocalizations {
   @override
   String get quran_search_text_missing =>
       'Transfira o Alcorão para pesquisar no texto dos versículos. Os nomes das suratas e as referências continuam a funcionar.';
+
+  @override
+  String get not_available_for_warsh => 'Não disponível para Warsh';
 }

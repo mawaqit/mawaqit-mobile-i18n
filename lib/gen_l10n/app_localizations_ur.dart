@@ -4510,4 +4510,7 @@ class AppLocalizationsUr extends AppLocalizations {
   @override
   String get quran_search_text_missing =>
       'آیات کے اندر تلاش کرنے کے لیے قرآن ڈاؤن لوڈ کریں۔ سورتوں کے نام اور حوالے پھر بھی کام کرتے ہیں۔';
+
+  @override
+  String get not_available_for_warsh => 'روایتِ ورش کے لیے دستیاب نہیں';
 }

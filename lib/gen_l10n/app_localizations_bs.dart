@@ -4551,4 +4551,7 @@ class AppLocalizationsBs extends AppLocalizations {
   @override
   String get quran_search_text_missing =>
       'Preuzmi Kur\'an da pretražuješ unutar ajeta. Nazivi sura i reference i dalje rade.';
+
+  @override
+  String get not_available_for_warsh => 'Nije dostupno za Warsh';
 }

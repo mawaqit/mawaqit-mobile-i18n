@@ -4552,4 +4552,7 @@ class AppLocalizationsRu extends AppLocalizations {
   @override
   String get quran_search_text_missing =>
       'Загрузите Коран, чтобы искать по тексту аятов. Поиск по названиям сур и ссылкам работает и без этого.';
+
+  @override
+  String get not_available_for_warsh => 'Недоступно для чтения Варш';
 }

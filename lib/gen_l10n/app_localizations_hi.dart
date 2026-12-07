@@ -4518,4 +4518,7 @@ class AppLocalizationsHi extends AppLocalizations {
   @override
   String get quran_search_text_missing =>
       'Download the Quran to search inside the ayahs. Surah names and references still work.';
+
+  @override
+  String get not_available_for_warsh => 'Not available for Warsh';
 }

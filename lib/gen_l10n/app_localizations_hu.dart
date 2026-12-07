@@ -1380,7 +1380,7 @@ class AppLocalizationsHu extends AppLocalizations {
   String get got_it => 'Megvan!';
 
   @override
-  String get mushaf_warsh => 'Wars';
+  String get mushaf_warsh => 'Warsh';
 
   @override
   String get mushaf_hafs => 'Hafsz';
@@ -4537,4 +4537,7 @@ class AppLocalizationsHu extends AppLocalizations {
   @override
   String get quran_search_text_missing =>
       'Töltsd le a Koránt, hogy az ájákban is kereshess. A szúranevek és hivatkozások így is működnek.';
+
+  @override
+  String get not_available_for_warsh => 'Warsh esetén nem érhető el';
 }

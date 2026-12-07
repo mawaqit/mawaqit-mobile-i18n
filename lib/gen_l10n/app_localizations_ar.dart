@@ -4503,4 +4503,7 @@ class AppLocalizationsAr extends AppLocalizations {
   @override
   String get quran_search_text_missing =>
       'حمّل القرآن للبحث داخل الآيات. البحث بأسماء السور والمراجع يعمل في جميع الأحوال.';
+
+  @override
+  String get not_available_for_warsh => 'غير متوفرة في رواية ورش';
 }

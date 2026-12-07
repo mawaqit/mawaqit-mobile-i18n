@@ -4511,4 +4511,7 @@ class AppLocalizationsSv extends AppLocalizations {
   @override
   String get quran_search_text_missing =>
       'Ladda ner Koranen för att söka i verserna. Surornas namn och hänvisningar fungerar ändå.';
+
+  @override
+  String get not_available_for_warsh => 'Inte tillgänglig för Warsh';
 }

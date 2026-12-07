@@ -4499,6 +4499,9 @@ class AppLocalizationsFa extends AppLocalizations {
   @override
   String get quran_search_text_missing =>
       'برای جستجو در متن آیات، قرآن را دانلود کنید. جستجو با نام سوره‌ها و شماره‌ها همچنان کار می‌کند.';
+
+  @override
+  String get not_available_for_warsh => 'برای روایت ورش در دسترس نیست';
 }
 
 /// The translations for Persian, as used in Afghanistan (`fa_AF`).
@@ -9009,4 +9012,7 @@ class AppLocalizationsFaAf extends AppLocalizationsFa {
   @override
   String get quran_search_text_missing =>
       'Download the Quran to search inside the ayahs. Surah names and references still work.';
+
+  @override
+  String get not_available_for_warsh => 'Not available for Warsh';
 }

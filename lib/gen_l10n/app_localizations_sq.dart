@@ -4559,4 +4559,7 @@ class AppLocalizationsSq extends AppLocalizations {
   @override
   String get quran_search_text_missing =>
       'Shkarko Kur\'anin për të kërkuar brenda ajeteve. Emrat e sureve dhe referencat funksionojnë gjithsesi.';
+
+  @override
+  String get not_available_for_warsh => 'Nuk ofrohet për Warsh';
 }
