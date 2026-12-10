@@ -1371,7 +1371,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get got_it => 'بىلدىم!';
 
   @override
-  String get mushaf_warsh => 'تەجۋىدلىك قۇرئان (ۋەرش)';
+  String get mushaf_warsh => 'ۋەرش';
 
   @override
   String get mushaf_hafs => 'تەجۋىدلىك قۇرئان (ھەفزە)';
@@ -4522,4 +4522,10 @@ class AppLocalizationsUg extends AppLocalizations {
 
   @override
   String get not_available_for_warsh => 'ۋەرش رىۋايىتىدە يوق';
+
+  @override
+  String get azkar_show_translation => 'Show translation';
+
+  @override
+  String get azkar_language_hint => 'Used for set titles and translation.';
 }

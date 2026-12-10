@@ -1370,7 +1370,7 @@ class AppLocalizationsSv extends AppLocalizations {
   String get got_it => 'Uppfattat!';
 
   @override
-  String get mushaf_warsh => 'Warsh\'';
+  String get mushaf_warsh => 'Warsh';
 
   @override
   String get mushaf_hafs => 'Hafs';
@@ -4514,4 +4514,10 @@ class AppLocalizationsSv extends AppLocalizations {
 
   @override
   String get not_available_for_warsh => 'Inte tillgänglig för Warsh';
+
+  @override
+  String get azkar_show_translation => 'Show translation';
+
+  @override
+  String get azkar_language_hint => 'Used for set titles and translation.';
 }

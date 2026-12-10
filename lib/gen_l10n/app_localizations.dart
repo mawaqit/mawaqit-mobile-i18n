@@ -8440,6 +8440,18 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Not available for Warsh'**
   String get not_available_for_warsh;
+
+  /// Switch in the azkar reader's Reading settings. Shows the translation under the Arabic text of each zikr.
+  ///
+  /// In en, this message translates to:
+  /// **'Show translation'**
+  String get azkar_show_translation;
+
+  /// Small line under "Language" in the azkar reader's Reading settings. The language picked there (English, French, German or Turkish) is used for the titles of the azkar sets and for the translation. "Set" means a set (collection) of azkar, such as Morning azkar.
+  ///
+  /// In en, this message translates to:
+  /// **'Used for set titles and translation.'**
+  String get azkar_language_hint;
 }
 
 class _AppLocalizationsDelegate
