@@ -1371,7 +1371,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get got_it => 'بىلدىم!';
 
   @override
-  String get mushaf_warsh => 'تەجۋىدلىك قۇرئان (ۋەرش)';
+  String get mushaf_warsh => 'ۋەرش';
 
   @override
   String get mushaf_hafs => 'تەجۋىدلىك قۇرئان (ھەفزە)';

@@ -1370,7 +1370,7 @@ class AppLocalizationsSv extends AppLocalizations {
   String get got_it => 'Uppfattat!';
 
   @override
-  String get mushaf_warsh => 'Warsh\'';
+  String get mushaf_warsh => 'Warsh';
 
   @override
   String get mushaf_hafs => 'Hafs';
