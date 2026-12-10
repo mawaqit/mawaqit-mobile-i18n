@@ -3558,5 +3558,13 @@
     "not_available_for_warsh": "Nuk ofrohet për Warsh",
     "@not_available_for_warsh": {
         "description": "Small note under the Transliteration switch in the Quran ayah list settings. The transliteration follows the Hafs reading, so the switch is greyed out while the Warsh rewaya (Quran reading) is selected. \"Warsh\" is the name of a Quran reading (rewaya): keep it as a name, do not translate it as a word."
+    },
+    "azkar_show_translation": "Show translation",
+    "@azkar_show_translation": {
+        "description": "Switch in the azkar reader's Reading settings. Shows the translation under the Arabic text of each zikr."
+    },
+    "azkar_language_hint": "Used for set titles and translation.",
+    "@azkar_language_hint": {
+        "description": "Small line under \"Language\" in the azkar reader's Reading settings. The language picked there (English, French, German or Turkish) is used for the titles of the azkar sets and for the translation. \"Set\" means a set (collection) of azkar, such as Morning azkar."
     }
 }
