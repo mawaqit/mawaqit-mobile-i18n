@@ -4502,6 +4502,12 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get not_available_for_warsh => 'برای روایت ورش در دسترس نیست';
+
+  @override
+  String get azkar_show_translation => 'Show translation';
+
+  @override
+  String get azkar_language_hint => 'Used for set titles and translation.';
 }
 
 /// The translations for Persian, as used in Afghanistan (`fa_AF`).

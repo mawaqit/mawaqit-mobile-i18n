@@ -4521,4 +4521,10 @@ class AppLocalizationsHi extends AppLocalizations {
 
   @override
   String get not_available_for_warsh => 'Not available for Warsh';
+
+  @override
+  String get azkar_show_translation => 'Show translation';
+
+  @override
+  String get azkar_language_hint => 'Used for set titles and translation.';
 }
