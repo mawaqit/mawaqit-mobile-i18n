@@ -4555,8 +4555,9 @@ class AppLocalizationsPt extends AppLocalizations {
   String get not_available_for_warsh => 'Não disponível para Warsh';
 
   @override
-  String get azkar_show_translation => 'Show translation';
+  String get azkar_show_translation => 'Mostrar tradução';
 
   @override
-  String get azkar_language_hint => 'Used for set titles and translation.';
+  String get azkar_language_hint =>
+      'Usado nos títulos das séries e na tradução.';
 }

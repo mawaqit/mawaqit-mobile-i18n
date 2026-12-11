@@ -4521,8 +4521,9 @@ class AppLocalizationsBn extends AppLocalizations {
   String get not_available_for_warsh => 'ওয়ারশ রিওয়ায়াতে উপলব্ধ নেই';
 
   @override
-  String get azkar_show_translation => 'Show translation';
+  String get azkar_show_translation => 'অনুবাদ দেখান';
 
   @override
-  String get azkar_language_hint => 'Used for set titles and translation.';
+  String get azkar_language_hint =>
+      'সেটের শিরোনাম ও অনুবাদের জন্য ব্যবহৃত হয়।';
 }

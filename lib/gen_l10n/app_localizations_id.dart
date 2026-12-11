@@ -4522,8 +4522,8 @@ class AppLocalizationsId extends AppLocalizations {
   String get not_available_for_warsh => 'Tidak tersedia untuk Warsh';
 
   @override
-  String get azkar_show_translation => 'Show translation';
+  String get azkar_show_translation => 'Tampilkan terjemahan';
 
   @override
-  String get azkar_language_hint => 'Used for set titles and translation.';
+  String get azkar_language_hint => 'Dipakai untuk judul set dan terjemahan.';
 }

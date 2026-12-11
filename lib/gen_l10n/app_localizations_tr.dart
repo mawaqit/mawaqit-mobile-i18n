@@ -4507,8 +4507,9 @@ class AppLocalizationsTr extends AppLocalizations {
   String get not_available_for_warsh => 'Warsh rivayeti için mevcut değil';
 
   @override
-  String get azkar_show_translation => 'Show translation';
+  String get azkar_show_translation => 'Çeviriyi göster';
 
   @override
-  String get azkar_language_hint => 'Used for set titles and translation.';
+  String get azkar_language_hint =>
+      'Grup başlıkları ve çeviri için kullanılır.';
 }

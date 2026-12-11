@@ -4516,8 +4516,9 @@ class AppLocalizationsSv extends AppLocalizations {
   String get not_available_for_warsh => 'Inte tillgänglig för Warsh';
 
   @override
-  String get azkar_show_translation => 'Show translation';
+  String get azkar_show_translation => 'Visa översättning';
 
   @override
-  String get azkar_language_hint => 'Used for set titles and translation.';
+  String get azkar_language_hint =>
+      'Används för samlingarnas titlar och översättningen.';
 }

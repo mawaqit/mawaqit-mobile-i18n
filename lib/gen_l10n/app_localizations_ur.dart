@@ -4515,8 +4515,9 @@ class AppLocalizationsUr extends AppLocalizations {
   String get not_available_for_warsh => 'روایتِ ورش کے لیے دستیاب نہیں';
 
   @override
-  String get azkar_show_translation => 'Show translation';
+  String get azkar_show_translation => 'ترجمہ دکھائیں';
 
   @override
-  String get azkar_language_hint => 'Used for set titles and translation.';
+  String get azkar_language_hint =>
+      'مجموعوں کے عنوانات اور ترجمے کے لیے استعمال ہوتی ہے۔';
 }

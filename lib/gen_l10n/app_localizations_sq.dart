@@ -4564,8 +4564,9 @@ class AppLocalizationsSq extends AppLocalizations {
   String get not_available_for_warsh => 'Nuk ofrohet për Warsh';
 
   @override
-  String get azkar_show_translation => 'Show translation';
+  String get azkar_show_translation => 'Shfaq përkthimin';
 
   @override
-  String get azkar_language_hint => 'Used for set titles and translation.';
+  String get azkar_language_hint =>
+      'Përdoret për titujt e grupeve dhe për përkthimin.';
 }

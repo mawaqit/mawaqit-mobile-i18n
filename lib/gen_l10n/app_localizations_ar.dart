@@ -4508,8 +4508,8 @@ class AppLocalizationsAr extends AppLocalizations {
   String get not_available_for_warsh => 'غير متوفرة في رواية ورش';
 
   @override
-  String get azkar_show_translation => 'Show translation';
+  String get azkar_show_translation => 'إظهار الترجمة';
 
   @override
-  String get azkar_language_hint => 'Used for set titles and translation.';
+  String get azkar_language_hint => 'تُستخدم لعناوين المجموعات والترجمة.';
 }

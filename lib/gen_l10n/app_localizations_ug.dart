@@ -4524,8 +4524,9 @@ class AppLocalizationsUg extends AppLocalizations {
   String get not_available_for_warsh => 'ۋەرش رىۋايىتىدە يوق';
 
   @override
-  String get azkar_show_translation => 'Show translation';
+  String get azkar_show_translation => 'تەرجىمىنى كۆرسىتىش';
 
   @override
-  String get azkar_language_hint => 'Used for set titles and translation.';
+  String get azkar_language_hint =>
+      'توپلارنىڭ ماۋزۇسى ۋە تەرجىمە ئۈچۈن ئىشلىتىلىدۇ.';
 }
