@@ -4557,8 +4557,9 @@ class AppLocalizationsRu extends AppLocalizations {
   String get not_available_for_warsh => 'Недоступно для чтения Варш';
 
   @override
-  String get azkar_show_translation => 'Show translation';
+  String get azkar_show_translation => 'Показывать перевод';
 
   @override
-  String get azkar_language_hint => 'Used for set titles and translation.';
+  String get azkar_language_hint =>
+      'Используется для названий наборов и перевода.';
 }

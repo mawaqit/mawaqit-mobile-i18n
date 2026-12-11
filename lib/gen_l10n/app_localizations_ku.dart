@@ -4533,8 +4533,9 @@ class AppLocalizationsKu extends AppLocalizations {
   String get not_available_for_warsh => 'بۆ ڕیوایەتی وەرش بەردەست نییە';
 
   @override
-  String get azkar_show_translation => 'Show translation';
+  String get azkar_show_translation => 'وەرگێڕان پیشان بدە';
 
   @override
-  String get azkar_language_hint => 'Used for set titles and translation.';
+  String get azkar_language_hint =>
+      'بۆ ناونیشانی کۆمەڵەکان و وەرگێڕان بەکاردێت.';
 }
