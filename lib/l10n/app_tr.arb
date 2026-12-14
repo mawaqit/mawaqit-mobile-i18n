@@ -3585,11 +3585,23 @@
     },
     "azkar_reminder_every_day_at": "Her gün {time}",
     "@azkar_reminder_every_day_at": {
-        "description": "Azkar reminders (#3276): reminder row subtitle, e.g. \"Every day at 10:30 PM\". {time} is a clock time. Keep the placeholder."
+        "description": "Azkar reminders (#3276): reminder row subtitle, e.g. \"Every day at 10:30 PM\". {time} is a clock time. Keep the placeholder.",
+        "placeholders": {
+            "time": {
+                "type": "String",
+                "example": "7:17 AM"
+            }
+        }
     },
     "azkar_reminder_after_prayer": "{prayer} namazından sonra",
     "@azkar_reminder_after_prayer": {
-        "description": "Azkar reminders (#3276): option in the reminder time sheet, e.g. \"After Fajr\". {prayer} is a prayer name. Keep the placeholder."
+        "description": "Azkar reminders (#3276): option in the reminder time sheet, e.g. \"After Fajr\". {prayer} is a prayer name. Keep the placeholder.",
+        "placeholders": {
+            "prayer": {
+                "type": "String",
+                "example": "Fajr"
+            }
+        }
     },
     "azkar_reminders_may_be_late": "Hatırlatmalar birkaç dakika gecikebilir.",
     "@azkar_reminders_may_be_late": {
@@ -3617,11 +3629,27 @@
     },
     "azkar_reminder_after_prayer_at": "{prayer} namazından sonra · {time}",
     "@azkar_reminder_after_prayer_at": {
-        "description": "Azkar reminders (#3276): reminder row subtitle, e.g. \"After Fajr · 7:17 AM\". {prayer} is a prayer name, {time} is a clock time. Keep both placeholders."
+        "description": "Azkar reminders (#3276): reminder row subtitle, e.g. \"After Fajr · 7:17 AM\". {prayer} is a prayer name, {time} is a clock time. Keep both placeholders.",
+        "placeholders": {
+            "prayer": {
+                "type": "String",
+                "example": "Fajr"
+            },
+            "time": {
+                "type": "String",
+                "example": "7:17 AM"
+            }
+        }
     },
     "azkar_reminder_every_friday_at": "Her Cuma {time}",
     "@azkar_reminder_every_friday_at": {
-        "description": "Azkar reminders (#3276): reminder row subtitle, e.g. \"Every Friday at 10:00 AM\". {time} is a clock time. Keep the placeholder."
+        "description": "Azkar reminders (#3276): reminder row subtitle, e.g. \"Every Friday at 10:00 AM\". {time} is a clock time. Keep the placeholder.",
+        "placeholders": {
+            "time": {
+                "type": "String",
+                "example": "7:17 AM"
+            }
+        }
     },
     "azkar_reminder_at_set_time": "Belirli bir saatte",
     "@azkar_reminder_at_set_time": {
@@ -3654,5 +3682,13 @@
     "prayer_notifications_run_out_body": "Sonraki namazlarını planlamak için MAWAQIT'i aç.",
     "@prayer_notifications_run_out_body": {
         "description": "iPhone only (#3276): text under \"Prayer notifications end tomorrow\". Opening the app schedules the next prayer notifications."
+    },
+    "layout_360": "360",
+    "@layout_360": {
+        "description": "Home view menu: the name of the 360 dial layout, listed with Grid and List (keys grid, list). Keep the number 360; write it in your language's usual digits."
+    },
+    "edit_home": "Ana ekranı düzenle",
+    "@edit_home": {
+        "description": "Home view menu item, under 360 / Grid / List: opens the sheet where the user chooses what the Home screen shows. Keep it short, like a menu item."
     }
 }
