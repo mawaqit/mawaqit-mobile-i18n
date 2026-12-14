@@ -3112,11 +3112,7 @@ class AppLocalizationsNl extends AppLocalizations {
 
   @override
   String admin_announcementCounts(
-    int total,
-    int maxTotal,
-    int enabled,
-    int maxEnabled,
-  ) {
+      int total, int maxTotal, int enabled, int maxEnabled) {
     return '$total van $maxTotal · $enabled van $maxEnabled ingeschakeld';
   }
 
@@ -4548,4 +4544,87 @@ class AppLocalizationsNl extends AppLocalizations {
   @override
   String get azkar_language_hint =>
       'Gebruikt voor de titels van de reeksen en de vertaling.';
+
+  @override
+  String get azkar_reminder_settings => 'Herinneringsinstellingen';
+
+  @override
+  String get azkar_reminders => 'Azkar-herinneringen';
+
+  @override
+  String get azkar_reminders_daily => 'Dagelijks';
+
+  @override
+  String get azkar_reminders_weekly => 'Wekelijks';
+
+  @override
+  String azkar_reminder_every_day_at(String time) {
+    return 'Elke dag om $time';
+  }
+
+  @override
+  String azkar_reminder_after_prayer(String prayer) {
+    return 'Na $prayer';
+  }
+
+  @override
+  String get azkar_reminders_may_be_late =>
+      'Herinneringen kunnen een paar minuten later binnenkomen.';
+
+  @override
+  String get azkar_reminder_morning_title => 'Ochtend-azkar';
+
+  @override
+  String get azkar_reminder_evening_title => 'Avond-azkar';
+
+  @override
+  String get azkar_reminder_evening_body =>
+      'Sluit je dag af met het gedenken van Allah.';
+
+  @override
+  String get azkar_reminder_morning_body =>
+      'Begin je dag met het gedenken van Allah.';
+
+  @override
+  String get azkar_reminders_subtitle =>
+      'Krijg een melding wanneer het tijd is om te lezen';
+
+  @override
+  String azkar_reminder_after_prayer_at(String prayer, String time) {
+    return 'Na $prayer · $time';
+  }
+
+  @override
+  String azkar_reminder_every_friday_at(String time) {
+    return 'Elke vrijdag om $time';
+  }
+
+  @override
+  String get azkar_reminder_at_set_time => 'Op een vast tijdstip';
+
+  @override
+  String get azkar_reminder_before_sleep_title => 'Azkar voor het slapen';
+
+  @override
+  String get azkar_reminder_before_sleep_body =>
+      'Neem een paar minuten om Allah te gedenken voordat je gaat rusten.';
+
+  @override
+  String get azkar_reminder_salawat_title => 'Salawat op de Profeet ﷺ';
+
+  @override
+  String get azkar_reminder_salawat_body =>
+      'Het is vrijdag. Zend zegeningen over de Profeet ﷺ.';
+
+  @override
+  String get azkar_reminders_channel_description =>
+      'Dagelijkse en vrijdagse herinneringen om je azkar te lezen';
+
+  @override
+  String get prayer_notifications_run_out_title =>
+      'Gebedsmeldingen stoppen morgen';
+
+  @override
+  String get prayer_notifications_run_out_body =>
+      'Open MAWAQIT om je volgende gebeden in te plannen.';
 }

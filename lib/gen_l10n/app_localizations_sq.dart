@@ -3134,11 +3134,7 @@ class AppLocalizationsSq extends AppLocalizations {
 
   @override
   String admin_announcementCounts(
-    int total,
-    int maxTotal,
-    int enabled,
-    int maxEnabled,
-  ) {
+      int total, int maxTotal, int enabled, int maxEnabled) {
     return '$total nga $maxTotal · $enabled nga $maxEnabled aktive';
   }
 
@@ -4569,4 +4565,87 @@ class AppLocalizationsSq extends AppLocalizations {
   @override
   String get azkar_language_hint =>
       'Përdoret për titujt e grupeve dhe për përkthimin.';
+
+  @override
+  String get azkar_reminder_settings => 'Preferencat e kujtesave';
+
+  @override
+  String get azkar_reminders => 'Kujtesat e dhikrit';
+
+  @override
+  String get azkar_reminders_daily => 'Ditore';
+
+  @override
+  String get azkar_reminders_weekly => 'Javore';
+
+  @override
+  String azkar_reminder_every_day_at(String time) {
+    return 'Çdo ditë në $time';
+  }
+
+  @override
+  String azkar_reminder_after_prayer(String prayer) {
+    return 'Pas namazit: $prayer';
+  }
+
+  @override
+  String get azkar_reminders_may_be_late =>
+      'Kujtesat mund të vijnë disa minuta me vonesë.';
+
+  @override
+  String get azkar_reminder_morning_title => 'Dhikri i mëngjesit';
+
+  @override
+  String get azkar_reminder_evening_title => 'Dhikri i mbrëmjes';
+
+  @override
+  String get azkar_reminder_evening_body =>
+      'Përfundo ditën me përmendjen e Allahut.';
+
+  @override
+  String get azkar_reminder_morning_body =>
+      'Fillo ditën me përmendjen e Allahut.';
+
+  @override
+  String get azkar_reminders_subtitle =>
+      'Merr një njoftim kur të jetë koha për të lexuar';
+
+  @override
+  String azkar_reminder_after_prayer_at(String prayer, String time) {
+    return 'Pas namazit: $prayer · $time';
+  }
+
+  @override
+  String azkar_reminder_every_friday_at(String time) {
+    return 'Çdo të premte në $time';
+  }
+
+  @override
+  String get azkar_reminder_at_set_time => 'Në një orë të caktuar';
+
+  @override
+  String get azkar_reminder_before_sleep_title => 'Dhikri para gjumit';
+
+  @override
+  String get azkar_reminder_before_sleep_body =>
+      'Ndaj disa minuta për përmendjen e Allahut para se të pushosh.';
+
+  @override
+  String get azkar_reminder_salawat_title => 'Salavat për Profetin ﷺ';
+
+  @override
+  String get azkar_reminder_salawat_body =>
+      'Është e premte. Dërgo salavat për Profetin ﷺ.';
+
+  @override
+  String get azkar_reminders_channel_description =>
+      'Kujtesa ditore dhe të së premtes për të lexuar dhikrin';
+
+  @override
+  String get prayer_notifications_run_out_title =>
+      'Njoftimet e namazit përfundojnë nesër';
+
+  @override
+  String get prayer_notifications_run_out_body =>
+      'Hap MAWAQIT për të planifikuar namazet e ardhshme.';
 }

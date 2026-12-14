@@ -3116,11 +3116,7 @@ class AppLocalizationsBs extends AppLocalizations {
 
   @override
   String admin_announcementCounts(
-    int total,
-    int maxTotal,
-    int enabled,
-    int maxEnabled,
-  ) {
+      int total, int maxTotal, int enabled, int maxEnabled) {
     return '$total od $maxTotal · $enabled od $maxEnabled aktivno';
   }
 
@@ -4560,4 +4556,85 @@ class AppLocalizationsBs extends AppLocalizations {
 
   @override
   String get azkar_language_hint => 'Koristi se za naslove skupina i prijevod.';
+
+  @override
+  String get azkar_reminder_settings => 'Postavke podsjetnika';
+
+  @override
+  String get azkar_reminders => 'Podsjetnici za zikr';
+
+  @override
+  String get azkar_reminders_daily => 'Dnevni';
+
+  @override
+  String get azkar_reminders_weekly => 'Sedmični';
+
+  @override
+  String azkar_reminder_every_day_at(String time) {
+    return 'Svaki dan u $time';
+  }
+
+  @override
+  String azkar_reminder_after_prayer(String prayer) {
+    return 'Nakon $prayer namaza';
+  }
+
+  @override
+  String get azkar_reminders_may_be_late =>
+      'Podsjetnici mogu stići nekoliko minuta kasnije.';
+
+  @override
+  String get azkar_reminder_morning_title => 'Jutarnji zikr';
+
+  @override
+  String get azkar_reminder_evening_title => 'Večernji zikr';
+
+  @override
+  String get azkar_reminder_evening_body => 'Završi dan spominjanjem Allaha.';
+
+  @override
+  String get azkar_reminder_morning_body => 'Započni dan spominjanjem Allaha.';
+
+  @override
+  String get azkar_reminders_subtitle =>
+      'Primi obavijest kada dođe vrijeme za učenje';
+
+  @override
+  String azkar_reminder_after_prayer_at(String prayer, String time) {
+    return 'Nakon $prayer namaza · $time';
+  }
+
+  @override
+  String azkar_reminder_every_friday_at(String time) {
+    return 'Svakog petka u $time';
+  }
+
+  @override
+  String get azkar_reminder_at_set_time => 'U određeno vrijeme';
+
+  @override
+  String get azkar_reminder_before_sleep_title => 'Zikr prije spavanja';
+
+  @override
+  String get azkar_reminder_before_sleep_body =>
+      'Odvoji nekoliko minuta za spominjanje Allaha prije odmora.';
+
+  @override
+  String get azkar_reminder_salawat_title => 'Salavat na Poslanika ﷺ';
+
+  @override
+  String get azkar_reminder_salawat_body =>
+      'Petak je. Donosi salavat na Poslanika ﷺ.';
+
+  @override
+  String get azkar_reminders_channel_description =>
+      'Dnevni i petkom podsjetnici za učenje zikra';
+
+  @override
+  String get prayer_notifications_run_out_title =>
+      'Obavijesti o namazu prestaju sutra';
+
+  @override
+  String get prayer_notifications_run_out_body =>
+      'Otvori MAWAQIT da zakažeš sljedeće namaze.';
 }

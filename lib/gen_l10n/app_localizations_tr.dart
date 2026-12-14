@@ -3080,11 +3080,7 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String admin_announcementCounts(
-    int total,
-    int maxTotal,
-    int enabled,
-    int maxEnabled,
-  ) {
+      int total, int maxTotal, int enabled, int maxEnabled) {
     return '$maxTotal içinden $total · $maxEnabled içinden $enabled etkin';
   }
 
@@ -4512,4 +4508,84 @@ class AppLocalizationsTr extends AppLocalizations {
   @override
   String get azkar_language_hint =>
       'Grup başlıkları ve çeviri için kullanılır.';
+
+  @override
+  String get azkar_reminder_settings => 'Hatırlatma ayarları';
+
+  @override
+  String get azkar_reminders => 'Zikir hatırlatmaları';
+
+  @override
+  String get azkar_reminders_daily => 'Günlük';
+
+  @override
+  String get azkar_reminders_weekly => 'Haftalık';
+
+  @override
+  String azkar_reminder_every_day_at(String time) {
+    return 'Her gün $time';
+  }
+
+  @override
+  String azkar_reminder_after_prayer(String prayer) {
+    return '$prayer namazından sonra';
+  }
+
+  @override
+  String get azkar_reminders_may_be_late =>
+      'Hatırlatmalar birkaç dakika gecikebilir.';
+
+  @override
+  String get azkar_reminder_morning_title => 'Sabah zikirleri';
+
+  @override
+  String get azkar_reminder_evening_title => 'Akşam zikirleri';
+
+  @override
+  String get azkar_reminder_evening_body => 'Günü Allah\'ı anarak bitir.';
+
+  @override
+  String get azkar_reminder_morning_body => 'Güne Allah\'ı anarak başla.';
+
+  @override
+  String get azkar_reminders_subtitle => 'Okuma vakti geldiğinde bildirim al';
+
+  @override
+  String azkar_reminder_after_prayer_at(String prayer, String time) {
+    return '$prayer namazından sonra · $time';
+  }
+
+  @override
+  String azkar_reminder_every_friday_at(String time) {
+    return 'Her Cuma $time';
+  }
+
+  @override
+  String get azkar_reminder_at_set_time => 'Belirli bir saatte';
+
+  @override
+  String get azkar_reminder_before_sleep_title => 'Uyku öncesi zikirler';
+
+  @override
+  String get azkar_reminder_before_sleep_body =>
+      'Dinlenmeden önce birkaç dakikanı Allah\'ı anmaya ayır.';
+
+  @override
+  String get azkar_reminder_salawat_title => 'Peygamberimize salavat ﷺ';
+
+  @override
+  String get azkar_reminder_salawat_body =>
+      'Bugün Cuma. Peygamberimize ﷺ salavat getir.';
+
+  @override
+  String get azkar_reminders_channel_description =>
+      'Zikirlerini okuman için günlük ve Cuma hatırlatmaları';
+
+  @override
+  String get prayer_notifications_run_out_title =>
+      'Namaz bildirimleri yarın bitiyor';
+
+  @override
+  String get prayer_notifications_run_out_body =>
+      'Sonraki namazlarını planlamak için MAWAQIT\'i aç.';
 }

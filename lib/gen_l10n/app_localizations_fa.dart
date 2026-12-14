@@ -3085,11 +3085,7 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String admin_announcementCounts(
-    int total,
-    int maxTotal,
-    int enabled,
-    int maxEnabled,
-  ) {
+      int total, int maxTotal, int enabled, int maxEnabled) {
     return '$total از $maxTotal · $enabled از $maxEnabled فعال';
   }
 
@@ -4509,6 +4505,88 @@ class AppLocalizationsFa extends AppLocalizations {
   @override
   String get azkar_language_hint =>
       'برای عنوان مجموعه‌ها و ترجمه به کار می‌رود.';
+
+  @override
+  String get azkar_reminder_settings => 'تنظیمات یادآوری';
+
+  @override
+  String get azkar_reminders => 'یادآوری اذکار';
+
+  @override
+  String get azkar_reminders_daily => 'روزانه';
+
+  @override
+  String get azkar_reminders_weekly => 'هفتگی';
+
+  @override
+  String azkar_reminder_every_day_at(String time) {
+    return 'هر روز ساعت $time';
+  }
+
+  @override
+  String azkar_reminder_after_prayer(String prayer) {
+    return 'بعد از نماز $prayer';
+  }
+
+  @override
+  String get azkar_reminders_may_be_late =>
+      'ممکن است یادآوری‌ها با چند دقیقه تأخیر برسند.';
+
+  @override
+  String get azkar_reminder_morning_title => 'اذکار صبح';
+
+  @override
+  String get azkar_reminder_evening_title => 'اذکار شامگاه';
+
+  @override
+  String get azkar_reminder_evening_body =>
+      'روز خود را با یاد خدا به پایان برسانید.';
+
+  @override
+  String get azkar_reminder_morning_body => 'روز خود را با یاد خدا آغاز کنید.';
+
+  @override
+  String get azkar_reminders_subtitle =>
+      'وقتی زمان خواندن رسید، اعلان دریافت کنید';
+
+  @override
+  String azkar_reminder_after_prayer_at(String prayer, String time) {
+    return 'بعد از نماز $prayer · $time';
+  }
+
+  @override
+  String azkar_reminder_every_friday_at(String time) {
+    return 'هر جمعه ساعت $time';
+  }
+
+  @override
+  String get azkar_reminder_at_set_time => 'در ساعت مشخص';
+
+  @override
+  String get azkar_reminder_before_sleep_title => 'اذکار پیش از خواب';
+
+  @override
+  String get azkar_reminder_before_sleep_body =>
+      'پیش از استراحت، چند دقیقه به یاد خدا باشید.';
+
+  @override
+  String get azkar_reminder_salawat_title => 'صلوات بر پیامبر ﷺ';
+
+  @override
+  String get azkar_reminder_salawat_body =>
+      'امروز جمعه است. بر پیامبر ﷺ صلوات بفرستید.';
+
+  @override
+  String get azkar_reminders_channel_description =>
+      'یادآوری‌های روزانه و جمعه برای خواندن اذکار';
+
+  @override
+  String get prayer_notifications_run_out_title =>
+      'اعلان‌های نماز فردا تمام می‌شوند';
+
+  @override
+  String get prayer_notifications_run_out_body =>
+      'برای زمان‌بندی نمازهای بعدی، MAWAQIT را باز کنید.';
 }
 
 /// The translations for Persian, as used in Afghanistan (`fa_AF`).
@@ -7599,11 +7677,7 @@ class AppLocalizationsFaAf extends AppLocalizationsFa {
 
   @override
   String admin_announcementCounts(
-    int total,
-    int maxTotal,
-    int enabled,
-    int maxEnabled,
-  ) {
+      int total, int maxTotal, int enabled, int maxEnabled) {
     return '$total of $maxTotal · $enabled of $maxEnabled enabled';
   }
 
@@ -9028,4 +9102,87 @@ class AppLocalizationsFaAf extends AppLocalizationsFa {
 
   @override
   String get azkar_language_hint => 'Used for set titles and translation.';
+
+  @override
+  String get azkar_reminder_settings => 'Reminder settings';
+
+  @override
+  String get azkar_reminders => 'Azkar reminders';
+
+  @override
+  String get azkar_reminders_daily => 'Daily';
+
+  @override
+  String get azkar_reminders_weekly => 'Weekly';
+
+  @override
+  String azkar_reminder_every_day_at(String time) {
+    return 'Every day at $time';
+  }
+
+  @override
+  String azkar_reminder_after_prayer(String prayer) {
+    return 'After $prayer';
+  }
+
+  @override
+  String get azkar_reminders_may_be_late =>
+      'Reminders may arrive a few minutes late.';
+
+  @override
+  String get azkar_reminder_morning_title => 'Morning azkar';
+
+  @override
+  String get azkar_reminder_evening_title => 'Evening azkar';
+
+  @override
+  String get azkar_reminder_evening_body =>
+      'End your day with the remembrance of Allah.';
+
+  @override
+  String get azkar_reminder_morning_body =>
+      'Start your day with the remembrance of Allah.';
+
+  @override
+  String get azkar_reminders_subtitle =>
+      'Get a notification when it\'s time to read';
+
+  @override
+  String azkar_reminder_after_prayer_at(String prayer, String time) {
+    return 'After $prayer · $time';
+  }
+
+  @override
+  String azkar_reminder_every_friday_at(String time) {
+    return 'Every Friday at $time';
+  }
+
+  @override
+  String get azkar_reminder_at_set_time => 'At a set time';
+
+  @override
+  String get azkar_reminder_before_sleep_title => 'Azkar before sleep';
+
+  @override
+  String get azkar_reminder_before_sleep_body =>
+      'Take a few minutes of remembrance before you rest.';
+
+  @override
+  String get azkar_reminder_salawat_title => 'Salawat on the Prophet ﷺ';
+
+  @override
+  String get azkar_reminder_salawat_body =>
+      'It\'s Friday. Send blessings upon the Prophet ﷺ.';
+
+  @override
+  String get azkar_reminders_channel_description =>
+      'Daily and Friday reminders to read your azkar';
+
+  @override
+  String get prayer_notifications_run_out_title =>
+      'Prayer notifications end tomorrow';
+
+  @override
+  String get prayer_notifications_run_out_body =>
+      'Open MAWAQIT to schedule your next prayers.';
 }

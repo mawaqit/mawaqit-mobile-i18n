@@ -3059,11 +3059,7 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String admin_announcementCounts(
-    int total,
-    int maxTotal,
-    int enabled,
-    int maxEnabled,
-  ) {
+      int total, int maxTotal, int enabled, int maxEnabled) {
     return '$total من $maxTotal · $enabled من $maxEnabled مفعّل';
   }
 
@@ -4512,4 +4508,83 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get azkar_language_hint => 'تُستخدم لعناوين المجموعات والترجمة.';
+
+  @override
+  String get azkar_reminder_settings => 'إعدادات التذكير';
+
+  @override
+  String get azkar_reminders => 'تذكيرات الأذكار';
+
+  @override
+  String get azkar_reminders_daily => 'يومية';
+
+  @override
+  String get azkar_reminders_weekly => 'أسبوعية';
+
+  @override
+  String azkar_reminder_every_day_at(String time) {
+    return 'كل يوم الساعة $time';
+  }
+
+  @override
+  String azkar_reminder_after_prayer(String prayer) {
+    return 'بعد $prayer';
+  }
+
+  @override
+  String get azkar_reminders_may_be_late =>
+      'قد تصل التذكيرات متأخرة ببضع دقائق.';
+
+  @override
+  String get azkar_reminder_morning_title => 'أذكار الصباح';
+
+  @override
+  String get azkar_reminder_evening_title => 'أذكار المساء';
+
+  @override
+  String get azkar_reminder_evening_body => 'اختم يومك بذكر الله.';
+
+  @override
+  String get azkar_reminder_morning_body => 'ابدأ يومك بذكر الله.';
+
+  @override
+  String get azkar_reminders_subtitle => 'احصل على إشعار عند حلول وقت القراءة';
+
+  @override
+  String azkar_reminder_after_prayer_at(String prayer, String time) {
+    return 'بعد $prayer · $time';
+  }
+
+  @override
+  String azkar_reminder_every_friday_at(String time) {
+    return 'كل جمعة الساعة $time';
+  }
+
+  @override
+  String get azkar_reminder_at_set_time => 'في وقت محدد';
+
+  @override
+  String get azkar_reminder_before_sleep_title => 'أذكار النوم';
+
+  @override
+  String get azkar_reminder_before_sleep_body =>
+      'خصّص بضع دقائق لذكر الله قبل أن ترتاح.';
+
+  @override
+  String get azkar_reminder_salawat_title => 'الصلاة على النبي ﷺ';
+
+  @override
+  String get azkar_reminder_salawat_body =>
+      'إنه يوم الجمعة. أكثِر من الصلاة على النبي ﷺ.';
+
+  @override
+  String get azkar_reminders_channel_description =>
+      'تذكيرات يومية وتذكير يوم الجمعة لقراءة أذكارك';
+
+  @override
+  String get prayer_notifications_run_out_title => 'تنتهي إشعارات الصلاة غدًا';
+
+  @override
+  String get prayer_notifications_run_out_body =>
+      'افتح MAWAQIT لجدولة صلواتك القادمة.';
 }
