@@ -3585,11 +3585,23 @@
     },
     "azkar_reminder_every_day_at": "Every day at {time}",
     "@azkar_reminder_every_day_at": {
-        "description": "Azkar reminders (#3276): reminder row subtitle, e.g. \"Every day at 10:30 PM\". {time} is a clock time. Keep the placeholder."
+        "description": "Azkar reminders (#3276): reminder row subtitle, e.g. \"Every day at 10:30 PM\". {time} is a clock time. Keep the placeholder.",
+        "placeholders": {
+            "time": {
+                "type": "String",
+                "example": "7:17 AM"
+            }
+        }
     },
     "azkar_reminder_after_prayer": "After {prayer}",
     "@azkar_reminder_after_prayer": {
-        "description": "Azkar reminders (#3276): option in the reminder time sheet, e.g. \"After Fajr\". {prayer} is a prayer name. Keep the placeholder."
+        "description": "Azkar reminders (#3276): option in the reminder time sheet, e.g. \"After Fajr\". {prayer} is a prayer name. Keep the placeholder.",
+        "placeholders": {
+            "prayer": {
+                "type": "String",
+                "example": "Fajr"
+            }
+        }
     },
     "azkar_reminders_may_be_late": "Reminders may arrive a few minutes late.",
     "@azkar_reminders_may_be_late": {
@@ -3617,11 +3629,27 @@
     },
     "azkar_reminder_after_prayer_at": "After {prayer} · {time}",
     "@azkar_reminder_after_prayer_at": {
-        "description": "Azkar reminders (#3276): reminder row subtitle, e.g. \"After Fajr · 7:17 AM\". {prayer} is a prayer name, {time} is a clock time. Keep both placeholders."
+        "description": "Azkar reminders (#3276): reminder row subtitle, e.g. \"After Fajr · 7:17 AM\". {prayer} is a prayer name, {time} is a clock time. Keep both placeholders.",
+        "placeholders": {
+            "prayer": {
+                "type": "String",
+                "example": "Fajr"
+            },
+            "time": {
+                "type": "String",
+                "example": "7:17 AM"
+            }
+        }
     },
     "azkar_reminder_every_friday_at": "Every Friday at {time}",
     "@azkar_reminder_every_friday_at": {
-        "description": "Azkar reminders (#3276): reminder row subtitle, e.g. \"Every Friday at 10:00 AM\". {time} is a clock time. Keep the placeholder."
+        "description": "Azkar reminders (#3276): reminder row subtitle, e.g. \"Every Friday at 10:00 AM\". {time} is a clock time. Keep the placeholder.",
+        "placeholders": {
+            "time": {
+                "type": "String",
+                "example": "7:17 AM"
+            }
+        }
     },
     "azkar_reminder_at_set_time": "At a set time",
     "@azkar_reminder_at_set_time": {
