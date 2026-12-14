@@ -3682,5 +3682,13 @@
     "prayer_notifications_run_out_body": "Open MAWAQIT to schedule your next prayers.",
     "@prayer_notifications_run_out_body": {
         "description": "iPhone only (#3276): text under \"Prayer notifications end tomorrow\". Opening the app schedules the next prayer notifications."
+    },
+    "layout_360": "360",
+    "@layout_360": {
+        "description": "Home view menu: the name of the 360 dial layout, listed with Grid and List (keys grid, list). Keep the number 360; write it in your language's usual digits."
+    },
+    "edit_home": "Edit Home",
+    "@edit_home": {
+        "description": "Home view menu item, under 360 / Grid / List: opens the sheet where the user chooses what the Home screen shows. Keep it short, like a menu item."
     }
 }
