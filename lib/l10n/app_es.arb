@@ -3566,5 +3566,93 @@
     "azkar_language_hint": "Se usa para los títulos de las series y la traducción.",
     "@azkar_language_hint": {
         "description": "Small line under \"Language\" in the azkar reader's Reading settings. The language picked there (English, French, German or Turkish) is used for the titles of the azkar sets and for the translation. \"Set\" means a set (collection) of azkar, such as Morning azkar."
+    },
+    "azkar_reminder_settings": "Ajustes de recordatorios",
+    "@azkar_reminder_settings": {
+        "description": "Azkar reminders (#3276): page title, opened from the bell on the Azkar tab."
+    },
+    "azkar_reminders": "Recordatorios de azkar",
+    "@azkar_reminders": {
+        "description": "Azkar reminders (#3276): main switch on the Reminder settings page. Also the name of the reminders category in Android's notification settings."
+    },
+    "azkar_reminders_daily": "Diarios",
+    "@azkar_reminders_daily": {
+        "description": "Azkar reminders (#3276): section title above the Morning, Evening and Before sleep reminders."
+    },
+    "azkar_reminders_weekly": "Semanales",
+    "@azkar_reminders_weekly": {
+        "description": "Azkar reminders (#3276): section title above the Friday reminder."
+    },
+    "azkar_reminder_every_day_at": "Todos los días a las {time}",
+    "@azkar_reminder_every_day_at": {
+        "description": "Azkar reminders (#3276): reminder row subtitle, e.g. \"Every day at 10:30 PM\". {time} is a clock time. Keep the placeholder."
+    },
+    "azkar_reminder_after_prayer": "Después de {prayer}",
+    "@azkar_reminder_after_prayer": {
+        "description": "Azkar reminders (#3276): option in the reminder time sheet, e.g. \"After Fajr\". {prayer} is a prayer name. Keep the placeholder."
+    },
+    "azkar_reminders_may_be_late": "Los recordatorios pueden llegar unos minutos tarde.",
+    "@azkar_reminders_may_be_late": {
+        "description": "Azkar reminders (#3276): Android only, shown on the Reminder settings page when the phone doesn't allow exact alarms."
+    },
+    "azkar_reminder_morning_title": "Azkar de la mañana",
+    "@azkar_reminder_morning_title": {
+        "description": "Azkar reminders (#3276): notification title of the morning reminder."
+    },
+    "azkar_reminder_evening_title": "Azkar de la tarde",
+    "@azkar_reminder_evening_title": {
+        "description": "Azkar reminders (#3276): notification title of the evening reminder."
+    },
+    "azkar_reminder_evening_body": "Termina tu día con el recuerdo de Allah.",
+    "@azkar_reminder_evening_body": {
+        "description": "Azkar reminders (#3276): notification text of the evening reminder, under the title \"Evening azkar\"."
+    },
+    "azkar_reminder_morning_body": "Empieza tu día con el recuerdo de Allah.",
+    "@azkar_reminder_morning_body": {
+        "description": "Azkar reminders (#3276): notification text of the morning reminder, under the title \"Morning azkar\"."
+    },
+    "azkar_reminders_subtitle": "Recibe una notificación cuando sea hora de leer",
+    "@azkar_reminders_subtitle": {
+        "description": "Azkar reminders (#3276): text under the main switch on the Reminder settings page."
+    },
+    "azkar_reminder_after_prayer_at": "Después de {prayer} · {time}",
+    "@azkar_reminder_after_prayer_at": {
+        "description": "Azkar reminders (#3276): reminder row subtitle, e.g. \"After Fajr · 7:17 AM\". {prayer} is a prayer name, {time} is a clock time. Keep both placeholders."
+    },
+    "azkar_reminder_every_friday_at": "Todos los viernes a las {time}",
+    "@azkar_reminder_every_friday_at": {
+        "description": "Azkar reminders (#3276): reminder row subtitle, e.g. \"Every Friday at 10:00 AM\". {time} is a clock time. Keep the placeholder."
+    },
+    "azkar_reminder_at_set_time": "A una hora fija",
+    "@azkar_reminder_at_set_time": {
+        "description": "Azkar reminders (#3276): option in the reminder time sheet. Choosing it opens a time picker."
+    },
+    "azkar_reminder_before_sleep_title": "Azkar antes de dormir",
+    "@azkar_reminder_before_sleep_title": {
+        "description": "Azkar reminders (#3276): notification title of the before-sleep reminder."
+    },
+    "azkar_reminder_before_sleep_body": "Dedica unos minutos al recuerdo de Allah antes de descansar.",
+    "@azkar_reminder_before_sleep_body": {
+        "description": "Azkar reminders (#3276): notification text of the before-sleep reminder, under the title \"Azkar before sleep\"."
+    },
+    "azkar_reminder_salawat_title": "Salawat al Profeta ﷺ",
+    "@azkar_reminder_salawat_title": {
+        "description": "Azkar reminders (#3276): notification title of the Friday reminder. Keep the ﷺ sign."
+    },
+    "azkar_reminder_salawat_body": "Es viernes. Envía bendiciones al Profeta ﷺ.",
+    "@azkar_reminder_salawat_body": {
+        "description": "Azkar reminders (#3276): notification text of the Friday reminder. Keep the ﷺ sign."
+    },
+    "azkar_reminders_channel_description": "Recordatorios diarios y de los viernes para leer tus azkar",
+    "@azkar_reminders_channel_description": {
+        "description": "Azkar reminders (#3276): Android notification settings, the description under the \"Azkar reminders\" category."
+    },
+    "prayer_notifications_run_out_title": "Las notificaciones de oración terminan mañana",
+    "@prayer_notifications_run_out_title": {
+        "description": "iPhone only (#3276): notification title, sent when the app hasn't been opened for days and its scheduled prayer notifications are about to run out."
+    },
+    "prayer_notifications_run_out_body": "Abre MAWAQIT para programar tus próximas oraciones.",
+    "@prayer_notifications_run_out_body": {
+        "description": "iPhone only (#3276): text under \"Prayer notifications end tomorrow\". Opening the app schedules the next prayer notifications."
     }
 }

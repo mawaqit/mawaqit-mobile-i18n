@@ -4538,4 +4538,86 @@ class AppLocalizationsKu extends AppLocalizations {
   @override
   String get azkar_language_hint =>
       'بۆ ناونیشانی کۆمەڵەکان و وەرگێڕان بەکاردێت.';
+
+  @override
+  String get azkar_reminder_settings => 'ڕێکخستنەکانی بیرخستنەوە';
+
+  @override
+  String get azkar_reminders => 'بیرخستنەوەی ئەذکار';
+
+  @override
+  String get azkar_reminders_daily => 'ڕۆژانە';
+
+  @override
+  String get azkar_reminders_weekly => 'هەفتانە';
+
+  @override
+  String azkar_reminder_every_day_at(String time) {
+    return 'هەموو ڕۆژێک کاتژمێر $time';
+  }
+
+  @override
+  String azkar_reminder_after_prayer(String prayer) {
+    return 'دوای نوێژی $prayer';
+  }
+
+  @override
+  String get azkar_reminders_may_be_late =>
+      'لەوانەیە بیرخستنەوەکان چەند خولەکێک دوا بکەون.';
+
+  @override
+  String get azkar_reminder_morning_title => 'ئەذکاری بەیانیان';
+
+  @override
+  String get azkar_reminder_evening_title => 'ئەذکاری ئێواران';
+
+  @override
+  String get azkar_reminder_evening_body =>
+      'ڕۆژەکەت بە یادی خوا کۆتایی پێ بهێنە.';
+
+  @override
+  String get azkar_reminder_morning_body => 'ڕۆژەکەت بە یادی خوا دەست پێ بکە.';
+
+  @override
+  String get azkar_reminders_subtitle =>
+      'کاتێک کاتی خوێندنەوە هات، ئاگادارییەک وەربگرە';
+
+  @override
+  String azkar_reminder_after_prayer_at(String prayer, String time) {
+    return 'دوای نوێژی $prayer · $time';
+  }
+
+  @override
+  String azkar_reminder_every_friday_at(String time) {
+    return 'هەموو هەینییەک کاتژمێر $time';
+  }
+
+  @override
+  String get azkar_reminder_at_set_time => 'لە کاتێکی دیاریکراودا';
+
+  @override
+  String get azkar_reminder_before_sleep_title => 'ئەذکاری پێش خەوتن';
+
+  @override
+  String get azkar_reminder_before_sleep_body =>
+      'پێش پشوودان چەند خولەکێک یادی خوا بکە.';
+
+  @override
+  String get azkar_reminder_salawat_title => 'سەڵاوات لەسەر پێغەمبەر ﷺ';
+
+  @override
+  String get azkar_reminder_salawat_body =>
+      'ئەمڕۆ هەینییە. سەڵاوات لەسەر پێغەمبەر ﷺ بدە.';
+
+  @override
+  String get azkar_reminders_channel_description =>
+      'بیرخستنەوەی ڕۆژانە و هەینی بۆ خوێندنی ئەذکارەکانت';
+
+  @override
+  String get prayer_notifications_run_out_title =>
+      'ئاگادارییەکانی نوێژ سبەی کۆتاییان دێت';
+
+  @override
+  String get prayer_notifications_run_out_body =>
+      'MAWAQIT بکەرەوە بۆ ڕێکخستنی نوێژەکانی داهاتوو.';
 }

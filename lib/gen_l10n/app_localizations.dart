@@ -8452,6 +8452,138 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Used for set titles and translation.'**
   String get azkar_language_hint;
+
+  /// Azkar reminders (#3276): page title, opened from the bell on the Azkar tab.
+  ///
+  /// In en, this message translates to:
+  /// **'Reminder settings'**
+  String get azkar_reminder_settings;
+
+  /// Azkar reminders (#3276): main switch on the Reminder settings page. Also the name of the reminders category in Android's notification settings.
+  ///
+  /// In en, this message translates to:
+  /// **'Azkar reminders'**
+  String get azkar_reminders;
+
+  /// Azkar reminders (#3276): section title above the Morning, Evening and Before sleep reminders.
+  ///
+  /// In en, this message translates to:
+  /// **'Daily'**
+  String get azkar_reminders_daily;
+
+  /// Azkar reminders (#3276): section title above the Friday reminder.
+  ///
+  /// In en, this message translates to:
+  /// **'Weekly'**
+  String get azkar_reminders_weekly;
+
+  /// Azkar reminders (#3276): reminder row subtitle, e.g. "Every day at 10:30 PM". {time} is a clock time. Keep the placeholder.
+  ///
+  /// In en, this message translates to:
+  /// **'Every day at {time}'**
+  String azkar_reminder_every_day_at(String time);
+
+  /// Azkar reminders (#3276): option in the reminder time sheet, e.g. "After Fajr". {prayer} is a prayer name. Keep the placeholder.
+  ///
+  /// In en, this message translates to:
+  /// **'After {prayer}'**
+  String azkar_reminder_after_prayer(String prayer);
+
+  /// Azkar reminders (#3276): Android only, shown on the Reminder settings page when the phone doesn't allow exact alarms.
+  ///
+  /// In en, this message translates to:
+  /// **'Reminders may arrive a few minutes late.'**
+  String get azkar_reminders_may_be_late;
+
+  /// Azkar reminders (#3276): notification title of the morning reminder.
+  ///
+  /// In en, this message translates to:
+  /// **'Morning azkar'**
+  String get azkar_reminder_morning_title;
+
+  /// Azkar reminders (#3276): notification title of the evening reminder.
+  ///
+  /// In en, this message translates to:
+  /// **'Evening azkar'**
+  String get azkar_reminder_evening_title;
+
+  /// Azkar reminders (#3276): notification text of the evening reminder, under the title "Evening azkar".
+  ///
+  /// In en, this message translates to:
+  /// **'End your day with the remembrance of Allah.'**
+  String get azkar_reminder_evening_body;
+
+  /// Azkar reminders (#3276): notification text of the morning reminder, under the title "Morning azkar".
+  ///
+  /// In en, this message translates to:
+  /// **'Start your day with the remembrance of Allah.'**
+  String get azkar_reminder_morning_body;
+
+  /// Azkar reminders (#3276): text under the main switch on the Reminder settings page.
+  ///
+  /// In en, this message translates to:
+  /// **'Get a notification when it\'s time to read'**
+  String get azkar_reminders_subtitle;
+
+  /// Azkar reminders (#3276): reminder row subtitle, e.g. "After Fajr · 7:17 AM". {prayer} is a prayer name, {time} is a clock time. Keep both placeholders.
+  ///
+  /// In en, this message translates to:
+  /// **'After {prayer} · {time}'**
+  String azkar_reminder_after_prayer_at(String prayer, String time);
+
+  /// Azkar reminders (#3276): reminder row subtitle, e.g. "Every Friday at 10:00 AM". {time} is a clock time. Keep the placeholder.
+  ///
+  /// In en, this message translates to:
+  /// **'Every Friday at {time}'**
+  String azkar_reminder_every_friday_at(String time);
+
+  /// Azkar reminders (#3276): option in the reminder time sheet. Choosing it opens a time picker.
+  ///
+  /// In en, this message translates to:
+  /// **'At a set time'**
+  String get azkar_reminder_at_set_time;
+
+  /// Azkar reminders (#3276): notification title of the before-sleep reminder.
+  ///
+  /// In en, this message translates to:
+  /// **'Azkar before sleep'**
+  String get azkar_reminder_before_sleep_title;
+
+  /// Azkar reminders (#3276): notification text of the before-sleep reminder, under the title "Azkar before sleep".
+  ///
+  /// In en, this message translates to:
+  /// **'Take a few minutes of remembrance before you rest.'**
+  String get azkar_reminder_before_sleep_body;
+
+  /// Azkar reminders (#3276): notification title of the Friday reminder. Keep the ﷺ sign.
+  ///
+  /// In en, this message translates to:
+  /// **'Salawat on the Prophet ﷺ'**
+  String get azkar_reminder_salawat_title;
+
+  /// Azkar reminders (#3276): notification text of the Friday reminder. Keep the ﷺ sign.
+  ///
+  /// In en, this message translates to:
+  /// **'It\'s Friday. Send blessings upon the Prophet ﷺ.'**
+  String get azkar_reminder_salawat_body;
+
+  /// Azkar reminders (#3276): Android notification settings, the description under the "Azkar reminders" category.
+  ///
+  /// In en, this message translates to:
+  /// **'Daily and Friday reminders to read your azkar'**
+  String get azkar_reminders_channel_description;
+
+  /// iPhone only (#3276): notification title, sent when the app hasn't been opened for days and its scheduled prayer notifications are about to run out.
+  ///
+  /// In en, this message translates to:
+  /// **'Prayer notifications end tomorrow'**
+  String get prayer_notifications_run_out_title;
+
+  /// iPhone only (#3276): text under "Prayer notifications end tomorrow". Opening the app schedules the next prayer notifications.
+  ///
+  /// In en, this message translates to:
+  /// **'Open MAWAQIT to schedule your next prayers.'**
+  String get prayer_notifications_run_out_body;
 }
 
 class _AppLocalizationsDelegate

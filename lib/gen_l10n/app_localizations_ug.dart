@@ -4529,4 +4529,87 @@ class AppLocalizationsUg extends AppLocalizations {
   @override
   String get azkar_language_hint =>
       'توپلارنىڭ ماۋزۇسى ۋە تەرجىمە ئۈچۈن ئىشلىتىلىدۇ.';
+
+  @override
+  String get azkar_reminder_settings => 'ئەسكەرتىش تەڭشىكى';
+
+  @override
+  String get azkar_reminders => 'زىكىر ئەسكەرتىشى';
+
+  @override
+  String get azkar_reminders_daily => 'كۈندىلىك';
+
+  @override
+  String get azkar_reminders_weekly => 'ھەپتىلىك';
+
+  @override
+  String azkar_reminder_every_day_at(String time) {
+    return 'ھەر كۈنى $time';
+  }
+
+  @override
+  String azkar_reminder_after_prayer(String prayer) {
+    return '$prayer نامىزىدىن كېيىن';
+  }
+
+  @override
+  String get azkar_reminders_may_be_late =>
+      'ئەسكەرتىشلەر بىر نەچچە مىنۇت كېچىكىپ كېلىشى مۇمكىن.';
+
+  @override
+  String get azkar_reminder_morning_title => 'ئەتىگەنلىك زىكىر';
+
+  @override
+  String get azkar_reminder_evening_title => 'ئاخشاملىق زىكىر';
+
+  @override
+  String get azkar_reminder_evening_body =>
+      'كۈنىڭىزنى ئاللاھنى زىكىر قىلىش بىلەن ئاخىرلاشتۇرۇڭ.';
+
+  @override
+  String get azkar_reminder_morning_body =>
+      'كۈنىڭىزنى ئاللاھنى زىكىر قىلىش بىلەن باشلاڭ.';
+
+  @override
+  String get azkar_reminders_subtitle =>
+      'ئوقۇش ۋاقتى كەلگەندە ئۇقتۇرۇش تاپشۇرۇۋېلىڭ';
+
+  @override
+  String azkar_reminder_after_prayer_at(String prayer, String time) {
+    return '$prayer نامىزىدىن كېيىن · $time';
+  }
+
+  @override
+  String azkar_reminder_every_friday_at(String time) {
+    return 'ھەر جۈمە $time';
+  }
+
+  @override
+  String get azkar_reminder_at_set_time => 'بەلگىلەنگەن ۋاقىتتا';
+
+  @override
+  String get azkar_reminder_before_sleep_title => 'ئۇخلاشتىن بۇرۇنقى زىكىر';
+
+  @override
+  String get azkar_reminder_before_sleep_body =>
+      'ئارام ئېلىشتىن بۇرۇن بىر نەچچە مىنۇت ئاللاھنى زىكىر قىلىڭ.';
+
+  @override
+  String get azkar_reminder_salawat_title => 'پەيغەمبەرگە دۇرۇت ﷺ';
+
+  @override
+  String get azkar_reminder_salawat_body =>
+      'بۈگۈن جۈمە. پەيغەمبەرگە ﷺ دۇرۇت ئېيتىڭ.';
+
+  @override
+  String get azkar_reminders_channel_description =>
+      'زىكىرلىرىڭىزنى ئوقۇش ئۈچۈن كۈندىلىك ۋە جۈمەلىك ئەسكەرتىشلەر';
+
+  @override
+  String get prayer_notifications_run_out_title =>
+      'ناماز ئۇقتۇرۇشلىرى ئەتە ئاخىرلىشىدۇ';
+
+  @override
+  String get prayer_notifications_run_out_body =>
+      'كېيىنكى نامازلارنى ئورۇنلاشتۇرۇش ئۈچۈن MAWAQIT نى ئېچىڭ.';
 }

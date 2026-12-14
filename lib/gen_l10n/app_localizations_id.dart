@@ -4526,4 +4526,87 @@ class AppLocalizationsId extends AppLocalizations {
 
   @override
   String get azkar_language_hint => 'Dipakai untuk judul set dan terjemahan.';
+
+  @override
+  String get azkar_reminder_settings => 'Pengaturan pengingat';
+
+  @override
+  String get azkar_reminders => 'Pengingat azkar';
+
+  @override
+  String get azkar_reminders_daily => 'Harian';
+
+  @override
+  String get azkar_reminders_weekly => 'Mingguan';
+
+  @override
+  String azkar_reminder_every_day_at(String time) {
+    return 'Setiap hari pukul $time';
+  }
+
+  @override
+  String azkar_reminder_after_prayer(String prayer) {
+    return 'Setelah $prayer';
+  }
+
+  @override
+  String get azkar_reminders_may_be_late =>
+      'Pengingat mungkin datang terlambat beberapa menit.';
+
+  @override
+  String get azkar_reminder_morning_title => 'Azkar pagi';
+
+  @override
+  String get azkar_reminder_evening_title => 'Azkar petang';
+
+  @override
+  String get azkar_reminder_evening_body =>
+      'Akhiri hari Anda dengan mengingat Allah.';
+
+  @override
+  String get azkar_reminder_morning_body =>
+      'Awali hari Anda dengan mengingat Allah.';
+
+  @override
+  String get azkar_reminders_subtitle =>
+      'Dapatkan notifikasi saat waktunya membaca';
+
+  @override
+  String azkar_reminder_after_prayer_at(String prayer, String time) {
+    return 'Setelah $prayer · $time';
+  }
+
+  @override
+  String azkar_reminder_every_friday_at(String time) {
+    return 'Setiap Jumat pukul $time';
+  }
+
+  @override
+  String get azkar_reminder_at_set_time => 'Pada waktu tertentu';
+
+  @override
+  String get azkar_reminder_before_sleep_title => 'Azkar sebelum tidur';
+
+  @override
+  String get azkar_reminder_before_sleep_body =>
+      'Luangkan beberapa menit untuk berzikir sebelum beristirahat.';
+
+  @override
+  String get azkar_reminder_salawat_title => 'Sholawat Nabi ﷺ';
+
+  @override
+  String get azkar_reminder_salawat_body =>
+      'Hari ini Jumat. Perbanyak sholawat kepada Nabi ﷺ.';
+
+  @override
+  String get azkar_reminders_channel_description =>
+      'Pengingat harian dan hari Jumat untuk membaca azkar Anda';
+
+  @override
+  String get prayer_notifications_run_out_title =>
+      'Notifikasi shalat berakhir besok';
+
+  @override
+  String get prayer_notifications_run_out_body =>
+      'Buka MAWAQIT untuk menjadwalkan shalat berikutnya.';
 }

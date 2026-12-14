@@ -4521,4 +4521,85 @@ class AppLocalizationsSv extends AppLocalizations {
   @override
   String get azkar_language_hint =>
       'Används för samlingarnas titlar och översättningen.';
+
+  @override
+  String get azkar_reminder_settings => 'Påminnelseinställningar';
+
+  @override
+  String get azkar_reminders => 'Påminnelser om åminnelser';
+
+  @override
+  String get azkar_reminders_daily => 'Dagliga';
+
+  @override
+  String get azkar_reminders_weekly => 'Veckovisa';
+
+  @override
+  String azkar_reminder_every_day_at(String time) {
+    return 'Varje dag kl. $time';
+  }
+
+  @override
+  String azkar_reminder_after_prayer(String prayer) {
+    return 'Efter $prayer';
+  }
+
+  @override
+  String get azkar_reminders_may_be_late =>
+      'Påminnelser kan komma några minuter sent.';
+
+  @override
+  String get azkar_reminder_morning_title => 'Morgonens åminnelser';
+
+  @override
+  String get azkar_reminder_evening_title => 'Kvällens åminnelser';
+
+  @override
+  String get azkar_reminder_evening_body =>
+      'Avsluta dagen med att minnas Allah.';
+
+  @override
+  String get azkar_reminder_morning_body => 'Börja dagen med att minnas Allah.';
+
+  @override
+  String get azkar_reminders_subtitle => 'Få en notis när det är dags att läsa';
+
+  @override
+  String azkar_reminder_after_prayer_at(String prayer, String time) {
+    return 'Efter $prayer · $time';
+  }
+
+  @override
+  String azkar_reminder_every_friday_at(String time) {
+    return 'Varje fredag kl. $time';
+  }
+
+  @override
+  String get azkar_reminder_at_set_time => 'Vid en bestämd tid';
+
+  @override
+  String get azkar_reminder_before_sleep_title => 'Åminnelser före sömnen';
+
+  @override
+  String get azkar_reminder_before_sleep_body =>
+      'Ta några minuter att minnas Allah innan du vilar.';
+
+  @override
+  String get azkar_reminder_salawat_title => 'Salawat över Profeten ﷺ';
+
+  @override
+  String get azkar_reminder_salawat_body =>
+      'Det är fredag. Sänd välsignelser över Profeten ﷺ.';
+
+  @override
+  String get azkar_reminders_channel_description =>
+      'Dagliga påminnelser och fredagspåminnelser om dina åminnelser';
+
+  @override
+  String get prayer_notifications_run_out_title =>
+      'Bönenotiserna tar slut i morgon';
+
+  @override
+  String get prayer_notifications_run_out_body =>
+      'Öppna MAWAQIT för att schemalägga dina nästa böner.';
 }

@@ -4526,4 +4526,86 @@ class AppLocalizationsBn extends AppLocalizations {
   @override
   String get azkar_language_hint =>
       'সেটের শিরোনাম ও অনুবাদের জন্য ব্যবহৃত হয়।';
+
+  @override
+  String get azkar_reminder_settings => 'রিমাইন্ডার সেটিংস';
+
+  @override
+  String get azkar_reminders => 'আযকার রিমাইন্ডার';
+
+  @override
+  String get azkar_reminders_daily => 'দৈনিক';
+
+  @override
+  String get azkar_reminders_weekly => 'সাপ্তাহিক';
+
+  @override
+  String azkar_reminder_every_day_at(String time) {
+    return 'প্রতিদিন $time-এ';
+  }
+
+  @override
+  String azkar_reminder_after_prayer(String prayer) {
+    return '$prayer-এর পর';
+  }
+
+  @override
+  String get azkar_reminders_may_be_late =>
+      'রিমাইন্ডার কয়েক মিনিট দেরিতে আসতে পারে।';
+
+  @override
+  String get azkar_reminder_morning_title => 'সকালের আযকার';
+
+  @override
+  String get azkar_reminder_evening_title => 'সন্ধ্যার আযকার';
+
+  @override
+  String get azkar_reminder_evening_body =>
+      'আল্লাহর স্মরণে আপনার দিন শেষ করুন।';
+
+  @override
+  String get azkar_reminder_morning_body =>
+      'আল্লাহর স্মরণে আপনার দিন শুরু করুন।';
+
+  @override
+  String get azkar_reminders_subtitle => 'পড়ার সময় হলে বিজ্ঞপ্তি পান';
+
+  @override
+  String azkar_reminder_after_prayer_at(String prayer, String time) {
+    return '$prayer-এর পর · $time';
+  }
+
+  @override
+  String azkar_reminder_every_friday_at(String time) {
+    return 'প্রতি শুক্রবার $time-এ';
+  }
+
+  @override
+  String get azkar_reminder_at_set_time => 'নির্দিষ্ট সময়ে';
+
+  @override
+  String get azkar_reminder_before_sleep_title => 'ঘুমানোর আগের আযকার';
+
+  @override
+  String get azkar_reminder_before_sleep_body =>
+      'বিশ্রামের আগে কয়েক মিনিট আল্লাহকে স্মরণ করুন।';
+
+  @override
+  String get azkar_reminder_salawat_title => 'নবীজি ﷺ-এর ওপর দরুদ';
+
+  @override
+  String get azkar_reminder_salawat_body =>
+      'আজ শুক্রবার। নবীজি ﷺ-এর ওপর দরুদ পাঠ করুন।';
+
+  @override
+  String get azkar_reminders_channel_description =>
+      'আপনার আযকার পড়ার জন্য দৈনিক ও শুক্রবারের রিমাইন্ডার';
+
+  @override
+  String get prayer_notifications_run_out_title =>
+      'নামাজের বিজ্ঞপ্তি আগামীকাল শেষ হবে';
+
+  @override
+  String get prayer_notifications_run_out_body =>
+      'পরবর্তী নামাজগুলোর সময়সূচি করতে MAWAQIT খুলুন।';
 }

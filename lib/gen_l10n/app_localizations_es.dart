@@ -4563,4 +4563,87 @@ class AppLocalizationsEs extends AppLocalizations {
   @override
   String get azkar_language_hint =>
       'Se usa para los títulos de las series y la traducción.';
+
+  @override
+  String get azkar_reminder_settings => 'Ajustes de recordatorios';
+
+  @override
+  String get azkar_reminders => 'Recordatorios de azkar';
+
+  @override
+  String get azkar_reminders_daily => 'Diarios';
+
+  @override
+  String get azkar_reminders_weekly => 'Semanales';
+
+  @override
+  String azkar_reminder_every_day_at(String time) {
+    return 'Todos los días a las $time';
+  }
+
+  @override
+  String azkar_reminder_after_prayer(String prayer) {
+    return 'Después de $prayer';
+  }
+
+  @override
+  String get azkar_reminders_may_be_late =>
+      'Los recordatorios pueden llegar unos minutos tarde.';
+
+  @override
+  String get azkar_reminder_morning_title => 'Azkar de la mañana';
+
+  @override
+  String get azkar_reminder_evening_title => 'Azkar de la tarde';
+
+  @override
+  String get azkar_reminder_evening_body =>
+      'Termina tu día con el recuerdo de Allah.';
+
+  @override
+  String get azkar_reminder_morning_body =>
+      'Empieza tu día con el recuerdo de Allah.';
+
+  @override
+  String get azkar_reminders_subtitle =>
+      'Recibe una notificación cuando sea hora de leer';
+
+  @override
+  String azkar_reminder_after_prayer_at(String prayer, String time) {
+    return 'Después de $prayer · $time';
+  }
+
+  @override
+  String azkar_reminder_every_friday_at(String time) {
+    return 'Todos los viernes a las $time';
+  }
+
+  @override
+  String get azkar_reminder_at_set_time => 'A una hora fija';
+
+  @override
+  String get azkar_reminder_before_sleep_title => 'Azkar antes de dormir';
+
+  @override
+  String get azkar_reminder_before_sleep_body =>
+      'Dedica unos minutos al recuerdo de Allah antes de descansar.';
+
+  @override
+  String get azkar_reminder_salawat_title => 'Salawat al Profeta ﷺ';
+
+  @override
+  String get azkar_reminder_salawat_body =>
+      'Es viernes. Envía bendiciones al Profeta ﷺ.';
+
+  @override
+  String get azkar_reminders_channel_description =>
+      'Recordatorios diarios y de los viernes para leer tus azkar';
+
+  @override
+  String get prayer_notifications_run_out_title =>
+      'Las notificaciones de oración terminan mañana';
+
+  @override
+  String get prayer_notifications_run_out_body =>
+      'Abre MAWAQIT para programar tus próximas oraciones.';
 }

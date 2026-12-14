@@ -4573,4 +4573,87 @@ class AppLocalizationsDe extends AppLocalizations {
   @override
   String get azkar_language_hint =>
       'Für die Titel der Reihen und die Übersetzung.';
+
+  @override
+  String get azkar_reminder_settings => 'Erinnerungseinstellungen';
+
+  @override
+  String get azkar_reminders => 'Azkar-Erinnerungen';
+
+  @override
+  String get azkar_reminders_daily => 'Täglich';
+
+  @override
+  String get azkar_reminders_weekly => 'Wöchentlich';
+
+  @override
+  String azkar_reminder_every_day_at(String time) {
+    return 'Jeden Tag um $time';
+  }
+
+  @override
+  String azkar_reminder_after_prayer(String prayer) {
+    return 'Nach $prayer';
+  }
+
+  @override
+  String get azkar_reminders_may_be_late =>
+      'Erinnerungen können einige Minuten später ankommen.';
+
+  @override
+  String get azkar_reminder_morning_title => 'Morgen-Azkar';
+
+  @override
+  String get azkar_reminder_evening_title => 'Abend-Azkar';
+
+  @override
+  String get azkar_reminder_evening_body =>
+      'Beende deinen Tag mit dem Gedenken an Allah.';
+
+  @override
+  String get azkar_reminder_morning_body =>
+      'Beginne deinen Tag mit dem Gedenken an Allah.';
+
+  @override
+  String get azkar_reminders_subtitle =>
+      'Erhalte eine Benachrichtigung, wenn es Zeit zum Lesen ist';
+
+  @override
+  String azkar_reminder_after_prayer_at(String prayer, String time) {
+    return 'Nach $prayer · $time';
+  }
+
+  @override
+  String azkar_reminder_every_friday_at(String time) {
+    return 'Jeden Freitag um $time';
+  }
+
+  @override
+  String get azkar_reminder_at_set_time => 'Zu einer festen Uhrzeit';
+
+  @override
+  String get azkar_reminder_before_sleep_title => 'Azkar vor dem Schlafen';
+
+  @override
+  String get azkar_reminder_before_sleep_body =>
+      'Nimm dir vor dem Schlafen ein paar Minuten für das Gedenken an Allah.';
+
+  @override
+  String get azkar_reminder_salawat_title => 'Salawat auf den Propheten ﷺ';
+
+  @override
+  String get azkar_reminder_salawat_body =>
+      'Es ist Freitag. Sprich Segenswünsche über den Propheten ﷺ.';
+
+  @override
+  String get azkar_reminders_channel_description =>
+      'Tägliche Erinnerungen und Freitagserinnerungen für deine Azkar';
+
+  @override
+  String get prayer_notifications_run_out_title =>
+      'Gebetsbenachrichtigungen enden morgen';
+
+  @override
+  String get prayer_notifications_run_out_body =>
+      'Öffne MAWAQIT, um deine nächsten Gebete zu planen.';
 }

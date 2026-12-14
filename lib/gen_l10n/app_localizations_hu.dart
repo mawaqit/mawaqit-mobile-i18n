@@ -4546,4 +4546,87 @@ class AppLocalizationsHu extends AppLocalizations {
 
   @override
   String get azkar_language_hint => 'A gyűjtemények címeihez és a fordításhoz.';
+
+  @override
+  String get azkar_reminder_settings => 'Emlékeztetők beállításai';
+
+  @override
+  String get azkar_reminders => 'Azkár-emlékeztetők';
+
+  @override
+  String get azkar_reminders_daily => 'Napi';
+
+  @override
+  String get azkar_reminders_weekly => 'Heti';
+
+  @override
+  String azkar_reminder_every_day_at(String time) {
+    return 'Minden nap, $time';
+  }
+
+  @override
+  String azkar_reminder_after_prayer(String prayer) {
+    return '$prayer ima után';
+  }
+
+  @override
+  String get azkar_reminders_may_be_late =>
+      'Az emlékeztetők néhány perc késéssel érkezhetnek.';
+
+  @override
+  String get azkar_reminder_morning_title => 'Reggeli azkár';
+
+  @override
+  String get azkar_reminder_evening_title => 'Esti azkár';
+
+  @override
+  String get azkar_reminder_evening_body =>
+      'Zárd a napod Allah megemlékezésével.';
+
+  @override
+  String get azkar_reminder_morning_body =>
+      'Kezdd a napod Allah megemlékezésével.';
+
+  @override
+  String get azkar_reminders_subtitle =>
+      'Kapj értesítést, amikor ideje olvasni';
+
+  @override
+  String azkar_reminder_after_prayer_at(String prayer, String time) {
+    return '$prayer ima után · $time';
+  }
+
+  @override
+  String azkar_reminder_every_friday_at(String time) {
+    return 'Minden pénteken, $time';
+  }
+
+  @override
+  String get azkar_reminder_at_set_time => 'Megadott időpontban';
+
+  @override
+  String get azkar_reminder_before_sleep_title => 'Alvás előtti azkár';
+
+  @override
+  String get azkar_reminder_before_sleep_body =>
+      'Szánj néhány percet Allah megemlékezésére, mielőtt pihensz.';
+
+  @override
+  String get azkar_reminder_salawat_title => 'Szalavát a Prófétára ﷺ';
+
+  @override
+  String get azkar_reminder_salawat_body =>
+      'Péntek van. Mondj áldást a Prófétára ﷺ.';
+
+  @override
+  String get azkar_reminders_channel_description =>
+      'Napi és pénteki emlékeztetők az azkár olvasásához';
+
+  @override
+  String get prayer_notifications_run_out_title =>
+      'Az imaértesítések holnap véget érnek';
+
+  @override
+  String get prayer_notifications_run_out_body =>
+      'Nyisd meg a MAWAQIT-ot a következő imák ütemezéséhez.';
 }

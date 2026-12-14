@@ -4520,4 +4520,85 @@ class AppLocalizationsUr extends AppLocalizations {
   @override
   String get azkar_language_hint =>
       'مجموعوں کے عنوانات اور ترجمے کے لیے استعمال ہوتی ہے۔';
+
+  @override
+  String get azkar_reminder_settings => 'یاد دہانی کی ترتیبات';
+
+  @override
+  String get azkar_reminders => 'اذکار کی یاد دہانیاں';
+
+  @override
+  String get azkar_reminders_daily => 'روزانہ';
+
+  @override
+  String get azkar_reminders_weekly => 'ہفتہ وار';
+
+  @override
+  String azkar_reminder_every_day_at(String time) {
+    return 'روزانہ $time';
+  }
+
+  @override
+  String azkar_reminder_after_prayer(String prayer) {
+    return '$prayer کے بعد';
+  }
+
+  @override
+  String get azkar_reminders_may_be_late =>
+      'یاد دہانیاں چند منٹ کی تاخیر سے آ سکتی ہیں۔';
+
+  @override
+  String get azkar_reminder_morning_title => 'صبح کے اذکار';
+
+  @override
+  String get azkar_reminder_evening_title => 'شام کے اذکار';
+
+  @override
+  String get azkar_reminder_evening_body =>
+      'اپنے دن کا اختتام اللہ کے ذکر پر کریں۔';
+
+  @override
+  String get azkar_reminder_morning_body =>
+      'اپنے دن کا آغاز اللہ کے ذکر سے کریں۔';
+
+  @override
+  String get azkar_reminders_subtitle => 'پڑھنے کا وقت ہونے پر اطلاع پائیں';
+
+  @override
+  String azkar_reminder_after_prayer_at(String prayer, String time) {
+    return '$prayer کے بعد · $time';
+  }
+
+  @override
+  String azkar_reminder_every_friday_at(String time) {
+    return 'ہر جمعہ $time';
+  }
+
+  @override
+  String get azkar_reminder_at_set_time => 'مقررہ وقت پر';
+
+  @override
+  String get azkar_reminder_before_sleep_title => 'سونے سے پہلے کے اذکار';
+
+  @override
+  String get azkar_reminder_before_sleep_body =>
+      'آرام کرنے سے پہلے چند منٹ اللہ کا ذکر کریں۔';
+
+  @override
+  String get azkar_reminder_salawat_title => 'نبی ﷺ پر درود';
+
+  @override
+  String get azkar_reminder_salawat_body => 'آج جمعہ ہے۔ نبی ﷺ پر درود بھیجیں۔';
+
+  @override
+  String get azkar_reminders_channel_description =>
+      'اپنے اذکار پڑھنے کے لیے روزانہ اور جمعہ کی یاد دہانیاں';
+
+  @override
+  String get prayer_notifications_run_out_title =>
+      'نماز کی اطلاعات کل ختم ہو جائیں گی';
+
+  @override
+  String get prayer_notifications_run_out_body =>
+      'اگلی نمازوں کی اطلاعات کے لیے MAWAQIT کھولیں۔';
 }

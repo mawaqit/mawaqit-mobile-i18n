@@ -4586,4 +4586,87 @@ class AppLocalizationsFr extends AppLocalizations {
   @override
   String get azkar_language_hint =>
       'Utilisée pour les titres des séries et la traduction.';
+
+  @override
+  String get azkar_reminder_settings => 'Réglages des rappels';
+
+  @override
+  String get azkar_reminders => 'Rappels d\'azkar';
+
+  @override
+  String get azkar_reminders_daily => 'Quotidiens';
+
+  @override
+  String get azkar_reminders_weekly => 'Hebdomadaires';
+
+  @override
+  String azkar_reminder_every_day_at(String time) {
+    return 'Tous les jours à $time';
+  }
+
+  @override
+  String azkar_reminder_after_prayer(String prayer) {
+    return 'Après $prayer';
+  }
+
+  @override
+  String get azkar_reminders_may_be_late =>
+      'Les rappels peuvent arriver avec quelques minutes de retard.';
+
+  @override
+  String get azkar_reminder_morning_title => 'Azkar du matin';
+
+  @override
+  String get azkar_reminder_evening_title => 'Azkar du soir';
+
+  @override
+  String get azkar_reminder_evening_body =>
+      'Terminez votre journée par le rappel d\'Allah.';
+
+  @override
+  String get azkar_reminder_morning_body =>
+      'Commencez votre journée par le rappel d\'Allah.';
+
+  @override
+  String get azkar_reminders_subtitle =>
+      'Recevez une notification quand il est temps de lire';
+
+  @override
+  String azkar_reminder_after_prayer_at(String prayer, String time) {
+    return 'Après $prayer · $time';
+  }
+
+  @override
+  String azkar_reminder_every_friday_at(String time) {
+    return 'Chaque vendredi à $time';
+  }
+
+  @override
+  String get azkar_reminder_at_set_time => 'À une heure précise';
+
+  @override
+  String get azkar_reminder_before_sleep_title => 'Azkar avant de dormir';
+
+  @override
+  String get azkar_reminder_before_sleep_body =>
+      'Prenez quelques minutes pour le rappel d\'Allah avant de vous reposer.';
+
+  @override
+  String get azkar_reminder_salawat_title => 'Salat sur le Prophète ﷺ';
+
+  @override
+  String get azkar_reminder_salawat_body =>
+      'C\'est vendredi. Priez sur le Prophète ﷺ.';
+
+  @override
+  String get azkar_reminders_channel_description =>
+      'Rappels quotidiens et du vendredi pour lire vos azkar';
+
+  @override
+  String get prayer_notifications_run_out_title =>
+      'Les notifications de prière se terminent demain';
+
+  @override
+  String get prayer_notifications_run_out_body =>
+      'Ouvrez MAWAQIT pour programmer vos prochaines prières.';
 }
