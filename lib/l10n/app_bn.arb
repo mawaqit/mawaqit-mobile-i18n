@@ -3691,7 +3691,7 @@
     "@edit_home": {
         "description": "Home view menu item, under 360 / Grid / List: opens the sheet where the user chooses what the Home screen shows. Keep it short, like a menu item."
     },
-    "azkar_repeat_position": "Repeat {current} of {total}",
+    "azkar_repeat_position": "{total}-এর মধ্যে পুনরাবৃত্তি {current}",
     "@azkar_repeat_position": {
         "description": "Lock screen / notification subtitle while a zikr repeats, e.g. 'Repeat 2 of 3 · Zikr 6 of 13'. {current} = the recitation playing now, {total} = how many times the zikr is said. \"Repeat\" is a noun here (repetition), not the button verb."
     }
