@@ -4602,4 +4602,15 @@ class AppLocalizationsSv extends AppLocalizations {
   @override
   String get prayer_notifications_run_out_body =>
       'Öppna MAWAQIT för att schemalägga dina nästa böner.';
+
+  @override
+  String get layout_360 => '360';
+
+  @override
+  String get edit_home => 'Redigera startsidan';
+
+  @override
+  String azkar_repeat_position(int current, int total) {
+    return 'Upprepning $current av $total';
+  }
 }

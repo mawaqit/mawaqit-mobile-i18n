@@ -8584,6 +8584,24 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Open MAWAQIT to schedule your next prayers.'**
   String get prayer_notifications_run_out_body;
+
+  /// Home view menu: the name of the 360 dial layout, listed with Grid and List (keys grid, list). Keep the number 360; write it in your language's usual digits.
+  ///
+  /// In en, this message translates to:
+  /// **'360'**
+  String get layout_360;
+
+  /// Home view menu item, under 360 / Grid / List: opens the sheet where the user chooses what the Home screen shows. Keep it short, like a menu item.
+  ///
+  /// In en, this message translates to:
+  /// **'Edit Home'**
+  String get edit_home;
+
+  /// Lock screen / notification subtitle while a zikr repeats, e.g. 'Repeat 2 of 3 · Zikr 6 of 13'. {current} = the recitation playing now, {total} = how many times the zikr is said. "Repeat" is a noun here (repetition), not the button verb.
+  ///
+  /// In en, this message translates to:
+  /// **'Repeat {current} of {total}'**
+  String azkar_repeat_position(int current, int total);
 }
 
 class _AppLocalizationsDelegate

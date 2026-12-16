@@ -4592,4 +4592,15 @@ class AppLocalizationsTr extends AppLocalizations {
   @override
   String get prayer_notifications_run_out_body =>
       'Sonraki namazlarını planlamak için MAWAQIT\'i aç.';
+
+  @override
+  String get layout_360 => '360';
+
+  @override
+  String get edit_home => 'Ana ekranı düzenle';
+
+  @override
+  String azkar_repeat_position(int current, int total) {
+    return 'Tekrar $current/$total';
+  }
 }

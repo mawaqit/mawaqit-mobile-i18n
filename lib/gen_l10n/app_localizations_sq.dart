@@ -4652,4 +4652,15 @@ class AppLocalizationsSq extends AppLocalizations {
   @override
   String get prayer_notifications_run_out_body =>
       'Hap MAWAQIT për të planifikuar namazet e ardhshme.';
+
+  @override
+  String get layout_360 => '360';
+
+  @override
+  String get edit_home => 'Ndryshoni faqen kryesore';
+
+  @override
+  String azkar_repeat_position(int current, int total) {
+    return 'Përsëritja $current nga $total';
+  }
 }

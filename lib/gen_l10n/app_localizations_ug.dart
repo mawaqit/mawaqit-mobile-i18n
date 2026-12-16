@@ -4612,4 +4612,15 @@ class AppLocalizationsUg extends AppLocalizations {
   @override
   String get prayer_notifications_run_out_body =>
       'كېيىنكى نامازلارنى ئورۇنلاشتۇرۇش ئۈچۈن MAWAQIT نى ئېچىڭ.';
+
+  @override
+  String get layout_360 => '360';
+
+  @override
+  String get edit_home => 'باش بەتنى تەھرىرلەش';
+
+  @override
+  String azkar_repeat_position(int current, int total) {
+    return 'تەكرار $total دىن $current';
+  }
 }
