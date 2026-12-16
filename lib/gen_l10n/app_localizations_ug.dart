@@ -4623,4 +4623,408 @@ class AppLocalizationsUg extends AppLocalizations {
   String azkar_repeat_position(int current, int total) {
     return 'تەكرار $total دىن $current';
   }
+
+  @override
+  String get listening_downloads => 'چۈشۈرۈلمىلەر';
+
+  @override
+  String get listening_search_reciters => 'قارى ئىزدەش';
+
+  @override
+  String get listening_continue_listening => 'داۋاملىق ئاڭلاش';
+
+  @override
+  String get listening_start_listening => 'ئاڭلاشنى باشلاش';
+
+  @override
+  String get listening_now_playing => 'ھازىر قويۇلۇۋاتىدۇ';
+
+  @override
+  String get listening_resume => 'داۋاملاشتۇرۇش';
+
+  @override
+  String get listening_open_player => 'قويغۇچنى ئېچىش';
+
+  @override
+  String get listening_your_favorites => 'يىغقۇچىڭىز';
+
+  @override
+  String get listening_add_favorite => 'قوشۇش';
+
+  @override
+  String listening_favorite_reciter(String reciter) {
+    return 'يىغقۇچتا: $reciter';
+  }
+
+  @override
+  String get listening_suggested_reciters => 'تەۋسىيە قىلىنغان قارىلار';
+
+  @override
+  String get listening_downloaded_surahs => 'چۈشۈرۈلگەن سۈرەلەر';
+
+  @override
+  String get listening_available_offline => 'تورسىز ئاڭلىغىلى بولىدۇ';
+
+  @override
+  String get listening_home_downloads_empty =>
+      'ھېچقانداق سۈرە چۈشۈرۈلمىگەن. باشلاش ئۈچۈن قارىلارنى كۆرۈڭ.';
+
+  @override
+  String listening_surah_number(int number) {
+    return '$number-سۈرە';
+  }
+
+  @override
+  String get listening_all_reciters => 'بارلىق قارىلار';
+
+  @override
+  String get listening_recent => 'يېقىندا ئېچىلغانلار';
+
+  @override
+  String get listening_clear_all => 'ھەممىنى تازىلاش';
+
+  @override
+  String listening_remove_from_recent(String reciter) {
+    return '$reciter نى يېقىندا ئېچىلغانلاردىن چىقىرىۋېتىش';
+  }
+
+  @override
+  String get listening_recent_cleared => 'يېقىندا ئېچىلغانلار تازىلاندى';
+
+  @override
+  String get listening_reciter_search_label =>
+      'قارىلارنى ئىسمى بويىچە ئىنگلىزچە ياكى ئەرەبچە ئىزدەش';
+
+  @override
+  String get listening_clear => 'تازىلاش';
+
+  @override
+  String listening_reciters_count(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count قارى',
+      one: '$count قارى',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String listening_no_reciter_matches(String query) {
+    return '«$query» غا ماس قارى يوق';
+  }
+
+  @override
+  String get listening_no_reciter_matches_hint =>
+      'باشقا يېزىلىشنى ياكى ئەرەبچە ئىسمىنى سىناپ بېقىڭ.';
+
+  @override
+  String get listening_no_favorite_reciters => 'تېخى ياقتۇرىدىغان قارى يوق';
+
+  @override
+  String get listening_no_favorite_reciters_hint =>
+      'قارىنى بۇ يەرگە قوشۇش ئۈچۈن ئۇنىڭ يېنىدىكى يۈرەكنى چېكىڭ.';
+
+  @override
+  String get listening_browse_all_reciters => 'بارلىق قارىلارنى كۆرۈش';
+
+  @override
+  String listening_added_to_favorites(String reciter) {
+    return '$reciter يىغقۇچقا قوشۇلدى';
+  }
+
+  @override
+  String listening_removed_from_favorites(String reciter) {
+    return '$reciter يىغقۇچتىن چىقىرىۋېتىلدى';
+  }
+
+  @override
+  String get listening_download_all => 'ھەممىنى چۈشۈرۈش';
+
+  @override
+  String listening_download_all_body(int count, String reciter) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$reciter نىڭ $count سۈرىسى تورسىز ئاڭلاش ئۈچۈن ساقلىنىدۇ.',
+      one: '$reciter نىڭ 1 سۈرىسى تورسىز ئاڭلاش ئۈچۈن ساقلىنىدۇ.',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String listening_downloading_percent(int percent) {
+    return 'چۈشۈرۈۋاتىدۇ $percent%';
+  }
+
+  @override
+  String listening_download_started(String surah) {
+    return '$surah چۈشۈرۈلۈۋاتىدۇ…';
+  }
+
+  @override
+  String listening_download_cancelled(String surah) {
+    return '$surah نى چۈشۈرۈش بىكار قىلىندى';
+  }
+
+  @override
+  String listening_download_all_stopped(int done, int total) {
+    return '$done/$total دە توختىدى. چۈشۈرۈلگەن سۈرەلەر ساقلىنىپ قالىدۇ.';
+  }
+
+  @override
+  String get listening_search_surah => 'سۈرە ئىسمى ياكى نومۇرىنى ئىزدەڭ';
+
+  @override
+  String listening_no_surah_matches(String query) {
+    return '«$query» غا ماس سۈرە يوق';
+  }
+
+  @override
+  String get listening_no_surah_matches_hint =>
+      'سۈرە نومۇرىنى ياكى باشقا يېزىلىشنى سىناپ بېقىڭ.';
+
+  @override
+  String get listening_choose_recitation => 'قىرائەت تاللاش';
+
+  @override
+  String listening_change_recitation(String recitation) {
+    return 'قىرائەتنى ئۆزگەرتىش: $recitation';
+  }
+
+  @override
+  String get listening_recitation_explain_both =>
+      'مۇراتتال تەكشى، مۇجاۋۋاد ئاستاراق ۋە ئاھاڭلىق. ھەفس ۋە ۋەرش قاتارلىق رىۋايەتلەر ئىشەنچلىك قىرائەت ئۇسۇللىرىدۇر.';
+
+  @override
+  String get listening_recitation_explain_mujawwad =>
+      'مۇراتتال تەكشى ۋە سالماق؛ مۇجاۋۋاد ئاستاراق ۋە ئاھاڭلىق.';
+
+  @override
+  String get listening_recitation_explain_rewayas =>
+      'رىۋايەتلەر ئوخشاش قۇرئاننى قىرائەت قىلىشنىڭ ئىشەنچلىك ئۇسۇللىرى بولۇپ، ئوخشىمىغان راۋىيلار ئارقىلىق نەقىل قىلىنغان.';
+
+  @override
+  String listening_recitation_all_surahs(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'بارلىق $count سۈرە',
+      one: '1 سۈرە',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String listening_recitation_some_surahs(int available, int total) {
+    String _temp0 = intl.Intl.pluralLogic(
+      total,
+      locale: localeName,
+      other: '$total سۈرىدىن $available',
+      one: '$total سۈرىدىن $available',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get listening_missing_card_title => 'سۈرە تاپالمىدىڭىزمۇ؟';
+
+  @override
+  String listening_missing_card_body(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other:
+          'بۇ قارى $count سۈرىنى ئۈنگە ئالمىغان. ئۇلارنى باشقا قارىدىن ئاڭلاڭ.',
+      one: 'بۇ قارى 1 سۈرىنى ئۈنگە ئالمىغان. ئۇنى باشقا قارىدىن ئاڭلاڭ.',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get listening_missing_card_cta => 'سۈرەلەرنى كۆرۈش';
+
+  @override
+  String listening_missing_many_title(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'ماس كەلگەن $count سۈرىنى بۇ قارى ئۈنگە ئالمىغان',
+      one: 'ماس كەلگەن 1 سۈرىنى بۇ قارى ئۈنگە ئالمىغان',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get listening_missing_many_hint =>
+      'باشقا قارىلار ئۇلارنى ئۈنگە ئالغان. ئاڭلاش ئۈچۈن چېكىڭ.';
+
+  @override
+  String listening_missing_one_title(String surah) {
+    return '$surah نى بۇ قارى ئۈنگە ئالمىغان';
+  }
+
+  @override
+  String listening_missing_one_hint(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'يەنە $count قارى ئۇنى ئۈنگە ئالغان. بىرىنى تاللاش ئۈچۈن چېكىڭ.',
+      one: 'يەنە 1 قارى ئۇنى ئۈنگە ئالغان. ئاڭلاش ئۈچۈن چېكىڭ.',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get listening_missing_one_cta => 'قارىلارنى كۆرۈش';
+
+  @override
+  String get listening_missing_sheet_title => 'باشقا قارىدىن ئاڭلاش';
+
+  @override
+  String listening_missing_sheet_subtitle(int count, String reciter) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$reciter ئۈنگە ئالمىغان $count سۈرە',
+      one: '$reciter ئۈنگە ئالمىغان 1 سۈرە',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String listening_change_reciter(String reciter) {
+    return 'قارىنى ئۆزگەرتىش: $reciter';
+  }
+
+  @override
+  String listening_play_surah(String surah) {
+    return '$surah نى قويۇش';
+  }
+
+  @override
+  String listening_pause_surah(String surah) {
+    return '$surah نى ۋاقىتلىق توختىتىش';
+  }
+
+  @override
+  String get listening_repeat_off => 'تەكرار تاقاق';
+
+  @override
+  String get listening_repeat_one => 'بۇ سۈرىنى تەكرارلاش';
+
+  @override
+  String get listening_repeat_all => 'بارلىق سۈرەلەرنى تەكرارلاش';
+
+  @override
+  String listening_playback_speed(String speed) {
+    return 'قويۇش سۈرئىتى $speed×';
+  }
+
+  @override
+  String get listening_paused => 'ۋاقىتلىق توختىتىلدى';
+
+  @override
+  String get listening_waiting_for_connection => 'تورغا ئۇلىنىشنى كۈتۈۋاتىدۇ';
+
+  @override
+  String get listening_select_surahs => 'سۈرە تاللاش';
+
+  @override
+  String get listening_select_all => 'ھەممىنى تاللاش';
+
+  @override
+  String get listening_deselect_all => 'ھەممىنى تاللىماسلىق';
+
+  @override
+  String listening_selected_count(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count تاللاندى',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get listening_delete => 'ئۆچۈرۈش';
+
+  @override
+  String listening_delete_count(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count نى ئۆچۈرۈش',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get listening_delete_all => 'ھەممىنى ئۆچۈرۈش';
+
+  @override
+  String listening_delete_selected_question(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count سۈرىنى ئۆچۈرەمسىز؟',
+      one: '1 سۈرىنى ئۆچۈرەمسىز؟',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get listening_delete_all_question =>
+      'بارلىق چۈشۈرۈلمىلەرنى ئۆچۈرەمسىز؟';
+
+  @override
+  String listening_delete_body(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other:
+          '$count سۈرە بۇ تېلېفوندىن ئۆچۈرۈلىدۇ. ئۇلارنى خالىغان ۋاقىتتا قايتا چۈشۈرەلەيسىز.',
+      one:
+          '1 سۈرە بۇ تېلېفوندىن ئۆچۈرۈلىدۇ. ئۇنى خالىغان ۋاقىتتا قايتا چۈشۈرەلەيسىز.',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String listening_deleted_count(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count سۈرە ئۆچۈرۈلدى',
+      one: '1 سۈرە ئۆچۈرۈلدى',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get listening_downloads_empty => 'تېخى ھېچنېمە چۈشۈرۈلمىدى';
+
+  @override
+  String get listening_downloads_empty_hint =>
+      'قويغۇچتىكى ياكى قارى بېتىدىكى چۈشۈرۈش كۇنۇپكىسىنى ئىشلىتىڭ. چۈشۈرۈلگەن سۈرەلەر تورسىز قويۇلىدۇ.';
+
+  @override
+  String get listening_browse_reciters => 'قارىلارنى كۆرۈش';
+
+  @override
+  String get listening_offline_title => 'سىز تورسىز ھالەتتە.';
+
+  @override
+  String get listening_offline_hint => 'چۈشۈرۈلگەن سۈرەلەر يەنىلا قويۇلىدۇ.';
+
+  @override
+  String get listening_needs_connection =>
+      'تور ئۇلىنىشى كېرەك. كېيىنكى قېتىم تورغا ئۇلانغاندا ئۇنى چۈشۈرۈڭ.';
+
+  @override
+  String get listening_reciters_error => 'قارىلارنى يۈكلىگىلى بولمىدى';
+
+  @override
+  String get listening_reciters_error_hint =>
+      'تور ئۇلىنىشىڭىزنى تەكشۈرۈپ قايتا سىناڭ.';
 }

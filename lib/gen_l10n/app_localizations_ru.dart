@@ -4654,4 +4654,439 @@ class AppLocalizationsRu extends AppLocalizations {
   String azkar_repeat_position(int current, int total) {
     return 'Повтор $current из $total';
   }
+
+  @override
+  String get listening_downloads => 'Загрузки';
+
+  @override
+  String get listening_search_reciters => 'Поиск чтецов';
+
+  @override
+  String get listening_continue_listening => 'Продолжить прослушивание';
+
+  @override
+  String get listening_start_listening => 'Начать прослушивание';
+
+  @override
+  String get listening_now_playing => 'Сейчас играет';
+
+  @override
+  String get listening_resume => 'Продолжить';
+
+  @override
+  String get listening_open_player => 'Открыть плеер';
+
+  @override
+  String get listening_your_favorites => 'Ваше избранное';
+
+  @override
+  String get listening_add_favorite => 'Добавить';
+
+  @override
+  String listening_favorite_reciter(String reciter) {
+    return 'Избранное: $reciter';
+  }
+
+  @override
+  String get listening_suggested_reciters => 'Рекомендуемые чтецы';
+
+  @override
+  String get listening_downloaded_surahs => 'Скачанные суры';
+
+  @override
+  String get listening_available_offline => 'Доступно офлайн';
+
+  @override
+  String get listening_home_downloads_empty =>
+      'Нет скачанных сур. Выберите чтеца, чтобы начать.';
+
+  @override
+  String listening_surah_number(int number) {
+    return 'Сура $number';
+  }
+
+  @override
+  String get listening_all_reciters => 'Все чтецы';
+
+  @override
+  String get listening_recent => 'Недавние';
+
+  @override
+  String get listening_clear_all => 'Очистить всё';
+
+  @override
+  String listening_remove_from_recent(String reciter) {
+    return 'Удалить $reciter из недавних';
+  }
+
+  @override
+  String get listening_recent_cleared => 'Недавние очищены';
+
+  @override
+  String get listening_reciter_search_label =>
+      'Поиск чтецов по имени на английском или арабском';
+
+  @override
+  String get listening_clear => 'Очистить';
+
+  @override
+  String listening_reciters_count(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count чтеца',
+      many: '$count чтецов',
+      few: '$count чтеца',
+      one: '$count чтец',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String listening_no_reciter_matches(String query) {
+    return 'Нет чтецов по запросу «$query»';
+  }
+
+  @override
+  String get listening_no_reciter_matches_hint =>
+      'Попробуйте другое написание или арабское имя.';
+
+  @override
+  String get listening_no_favorite_reciters => 'Пока нет избранных чтецов';
+
+  @override
+  String get listening_no_favorite_reciters_hint =>
+      'Нажмите на сердечко рядом с чтецом, чтобы добавить его сюда.';
+
+  @override
+  String get listening_browse_all_reciters => 'Смотреть всех чтецов';
+
+  @override
+  String listening_added_to_favorites(String reciter) {
+    return '$reciter добавлен в избранное';
+  }
+
+  @override
+  String listening_removed_from_favorites(String reciter) {
+    return '$reciter удалён из избранного';
+  }
+
+  @override
+  String get listening_download_all => 'Скачать все';
+
+  @override
+  String listening_download_all_body(int count, String reciter) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other:
+          '$count суры в исполнении $reciter будут сохранены для прослушивания офлайн.',
+      many:
+          '$count сур в исполнении $reciter будут сохранены для прослушивания офлайн.',
+      few:
+          '$count суры в исполнении $reciter будут сохранены для прослушивания офлайн.',
+      one:
+          '$count сура в исполнении $reciter будет сохранена для прослушивания офлайн.',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String listening_downloading_percent(int percent) {
+    return 'Скачивание $percent%';
+  }
+
+  @override
+  String listening_download_started(String surah) {
+    return 'Скачивание: $surah…';
+  }
+
+  @override
+  String listening_download_cancelled(String surah) {
+    return 'Скачивание отменено: $surah';
+  }
+
+  @override
+  String listening_download_all_stopped(int done, int total) {
+    return 'Остановлено на $done/$total. Скачанные суры сохранены.';
+  }
+
+  @override
+  String get listening_search_surah => 'Поиск суры по названию или номеру';
+
+  @override
+  String listening_no_surah_matches(String query) {
+    return 'Нет сур по запросу «$query»';
+  }
+
+  @override
+  String get listening_no_surah_matches_hint =>
+      'Попробуйте номер суры или другое написание.';
+
+  @override
+  String get listening_choose_recitation => 'Выберите чтение';
+
+  @override
+  String listening_change_recitation(String recitation) {
+    return 'Изменить чтение: $recitation';
+  }
+
+  @override
+  String get listening_recitation_explain_both =>
+      'Муратталь — размеренное чтение, муджавад — более медленное и мелодичное. Риваяты, такие как Хафс и Варш, — достоверные способы чтения.';
+
+  @override
+  String get listening_recitation_explain_mujawwad =>
+      'Муратталь — ровное и размеренное чтение; муджавад — более медленное и мелодичное.';
+
+  @override
+  String get listening_recitation_explain_rewayas =>
+      'Риваяты — достоверные способы чтения одного и того же Корана, переданные разными передатчиками.';
+
+  @override
+  String listening_recitation_all_surahs(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'Все $count суры',
+      many: 'Все $count сур',
+      few: 'Все $count суры',
+      one: '$count сура',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String listening_recitation_some_surahs(int available, int total) {
+    String _temp0 = intl.Intl.pluralLogic(
+      total,
+      locale: localeName,
+      other: '$available из $total суры',
+      many: '$available из $total сур',
+      few: '$available из $total сур',
+      one: '$available из $total суры',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get listening_missing_card_title => 'Не нашли суру?';
+
+  @override
+  String listening_missing_card_body(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other:
+          '$count суры не записано этим чтецом. Послушайте их в исполнении другого чтеца.',
+      many:
+          '$count сур не записано этим чтецом. Послушайте их в исполнении другого чтеца.',
+      few:
+          '$count суры не записаны этим чтецом. Послушайте их в исполнении другого чтеца.',
+      one:
+          '$count сура не записана этим чтецом. Послушайте её в исполнении другого чтеца.',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get listening_missing_card_cta => 'Показать суры';
+
+  @override
+  String listening_missing_many_title(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count подходящей суры не записано этим чтецом',
+      many: '$count подходящих сур не записано этим чтецом',
+      few: '$count подходящие суры не записаны этим чтецом',
+      one: '$count подходящая сура не записана этим чтецом',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get listening_missing_many_hint =>
+      'Их записали другие чтецы. Нажмите, чтобы послушать.';
+
+  @override
+  String listening_missing_one_title(String surah) {
+    return '$surah: нет записи у этого чтеца';
+  }
+
+  @override
+  String listening_missing_one_hint(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'Её записали $count другого чтеца. Нажмите, чтобы послушать.',
+      many: 'Её записали $count других чтецов. Нажмите, чтобы послушать.',
+      few: 'Её записали $count других чтеца. Нажмите, чтобы послушать.',
+      one: 'Её записал $count другой чтец. Нажмите, чтобы послушать.',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get listening_missing_one_cta => 'Показать чтецов';
+
+  @override
+  String get listening_missing_sheet_title =>
+      'Слушать в исполнении другого чтеца';
+
+  @override
+  String listening_missing_sheet_subtitle(int count, String reciter) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count суры не записано чтецом $reciter',
+      many: '$count сур не записано чтецом $reciter',
+      few: '$count суры не записаны чтецом $reciter',
+      one: '$count сура не записана чтецом $reciter',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String listening_change_reciter(String reciter) {
+    return 'Сменить чтеца: $reciter';
+  }
+
+  @override
+  String listening_play_surah(String surah) {
+    return 'Воспроизвести $surah';
+  }
+
+  @override
+  String listening_pause_surah(String surah) {
+    return 'Пауза: $surah';
+  }
+
+  @override
+  String get listening_repeat_off => 'Повтор выключен';
+
+  @override
+  String get listening_repeat_one => 'Повторять эту суру';
+
+  @override
+  String get listening_repeat_all => 'Повторять все суры';
+
+  @override
+  String listening_playback_speed(String speed) {
+    return 'Скорость воспроизведения $speed×';
+  }
+
+  @override
+  String get listening_paused => 'На паузе';
+
+  @override
+  String get listening_waiting_for_connection => 'Ожидание подключения';
+
+  @override
+  String get listening_select_surahs => 'Выберите суры';
+
+  @override
+  String get listening_select_all => 'Выбрать все';
+
+  @override
+  String get listening_deselect_all => 'Снять выбор';
+
+  @override
+  String listening_selected_count(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'Выбрано: $count',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get listening_delete => 'Удалить';
+
+  @override
+  String listening_delete_count(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'Удалить ($count)',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get listening_delete_all => 'Удалить все';
+
+  @override
+  String listening_delete_selected_question(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'Удалить $count суры?',
+      many: 'Удалить $count сур?',
+      few: 'Удалить $count суры?',
+      one: 'Удалить $count суру?',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get listening_delete_all_question => 'Удалить все загрузки?';
+
+  @override
+  String listening_delete_body(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other:
+          '$count суры будут удалены с этого телефона. Вы сможете скачать их снова в любое время.',
+      many:
+          '$count сур будут удалены с этого телефона. Вы сможете скачать их снова в любое время.',
+      few:
+          '$count суры будут удалены с этого телефона. Вы сможете скачать их снова в любое время.',
+      one:
+          '$count сура будет удалена с этого телефона. Вы сможете скачать её снова в любое время.',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String listening_deleted_count(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'Удалено $count суры',
+      many: 'Удалено $count сур',
+      few: 'Удалены $count суры',
+      one: 'Удалена $count сура',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get listening_downloads_empty => 'Пока ничего не скачано';
+
+  @override
+  String get listening_downloads_empty_hint =>
+      'Используйте кнопку «Скачать» в плеере или на странице чтеца. Скачанные суры воспроизводятся офлайн.';
+
+  @override
+  String get listening_browse_reciters => 'Перейти к чтецам';
+
+  @override
+  String get listening_offline_title => 'Вы не в сети.';
+
+  @override
+  String get listening_offline_hint => 'Скачанные суры по-прежнему доступны.';
+
+  @override
+  String get listening_needs_connection =>
+      'Нужно подключение к интернету. Скачайте эту суру, когда будете в сети.';
+
+  @override
+  String get listening_reciters_error => 'Не удалось загрузить чтецов';
+
+  @override
+  String get listening_reciters_error_hint =>
+      'Проверьте подключение и попробуйте ещё раз.';
 }

@@ -4613,4 +4613,412 @@ class AppLocalizationsSv extends AppLocalizations {
   String azkar_repeat_position(int current, int total) {
     return 'Upprepning $current av $total';
   }
+
+  @override
+  String get listening_downloads => 'Nedladdningar';
+
+  @override
+  String get listening_search_reciters => 'Sök recitatörer';
+
+  @override
+  String get listening_continue_listening => 'Fortsätt lyssna';
+
+  @override
+  String get listening_start_listening => 'Börja lyssna';
+
+  @override
+  String get listening_now_playing => 'Spelas nu';
+
+  @override
+  String get listening_resume => 'Återuppta';
+
+  @override
+  String get listening_open_player => 'Öppna spelaren';
+
+  @override
+  String get listening_your_favorites => 'Dina favoriter';
+
+  @override
+  String get listening_add_favorite => 'Lägg till';
+
+  @override
+  String listening_favorite_reciter(String reciter) {
+    return 'Favorit: $reciter';
+  }
+
+  @override
+  String get listening_suggested_reciters => 'Föreslagna recitatörer';
+
+  @override
+  String get listening_downloaded_surahs => 'Nedladdade suror';
+
+  @override
+  String get listening_available_offline => 'Tillgänglig offline';
+
+  @override
+  String get listening_home_downloads_empty =>
+      'Inga suror nedladdade. Bläddra bland recitatörer för att komma igång.';
+
+  @override
+  String listening_surah_number(int number) {
+    return 'Sura $number';
+  }
+
+  @override
+  String get listening_all_reciters => 'Alla recitatörer';
+
+  @override
+  String get listening_recent => 'Senaste';
+
+  @override
+  String get listening_clear_all => 'Rensa alla';
+
+  @override
+  String listening_remove_from_recent(String reciter) {
+    return 'Ta bort $reciter från senaste';
+  }
+
+  @override
+  String get listening_recent_cleared => 'Senaste har rensats';
+
+  @override
+  String get listening_reciter_search_label =>
+      'Sök recitatörer efter namn, på engelska eller arabiska';
+
+  @override
+  String get listening_clear => 'Rensa';
+
+  @override
+  String listening_reciters_count(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count recitatörer',
+      one: '$count recitatör',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String listening_no_reciter_matches(String query) {
+    return 'Ingen recitatör matchar ”$query”';
+  }
+
+  @override
+  String get listening_no_reciter_matches_hint =>
+      'Prova en annan stavning eller det arabiska namnet.';
+
+  @override
+  String get listening_no_favorite_reciters => 'Inga favoritrecitatörer än';
+
+  @override
+  String get listening_no_favorite_reciters_hint =>
+      'Tryck på hjärtat vid en recitatör för att lägga till den här.';
+
+  @override
+  String get listening_browse_all_reciters => 'Bläddra bland alla recitatörer';
+
+  @override
+  String listening_added_to_favorites(String reciter) {
+    return '$reciter har lagts till i favoriter';
+  }
+
+  @override
+  String listening_removed_from_favorites(String reciter) {
+    return '$reciter har tagits bort från favoriter';
+  }
+
+  @override
+  String get listening_download_all => 'Ladda ner alla';
+
+  @override
+  String listening_download_all_body(int count, String reciter) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count suror av $reciter sparas för offlinelyssning.',
+      one: '1 sura av $reciter sparas för offlinelyssning.',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String listening_downloading_percent(int percent) {
+    return 'Laddar ner $percent %';
+  }
+
+  @override
+  String listening_download_started(String surah) {
+    return 'Laddar ner $surah…';
+  }
+
+  @override
+  String listening_download_cancelled(String surah) {
+    return 'Nedladdningen av $surah avbröts';
+  }
+
+  @override
+  String listening_download_all_stopped(int done, int total) {
+    return 'Stoppad vid $done/$total. Nedladdade suror finns kvar.';
+  }
+
+  @override
+  String get listening_search_surah => 'Sök surans namn eller nummer';
+
+  @override
+  String listening_no_surah_matches(String query) {
+    return 'Ingen sura matchar ”$query”';
+  }
+
+  @override
+  String get listening_no_surah_matches_hint =>
+      'Prova surans nummer eller en annan stavning.';
+
+  @override
+  String get listening_choose_recitation => 'Välj en recitation';
+
+  @override
+  String listening_change_recitation(String recitation) {
+    return 'Byt recitation: $recitation';
+  }
+
+  @override
+  String get listening_recitation_explain_both =>
+      'Murattal är jämn, Mujawwad långsammare och melodisk. Riwayor som Hafs och Warsh är autentiska sätt att recitera.';
+
+  @override
+  String get listening_recitation_explain_mujawwad =>
+      'Murattal är jämn och avmätt; Mujawwad är långsammare och melodisk.';
+
+  @override
+  String get listening_recitation_explain_rewayas =>
+      'Riwayor är autentiska sätt att recitera samma Koran, överförda av olika berättare.';
+
+  @override
+  String listening_recitation_all_surahs(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'Alla $count suror',
+      one: '1 sura',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String listening_recitation_some_surahs(int available, int total) {
+    String _temp0 = intl.Intl.pluralLogic(
+      total,
+      locale: localeName,
+      other: '$available av $total suror',
+      one: '$available av $total sura',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get listening_missing_card_title => 'Hittar du inte en sura?';
+
+  @override
+  String listening_missing_card_body(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other:
+          '$count suror är inte inspelade av den här recitatören. Lyssna på dem med en annan recitatör.',
+      one:
+          '1 sura är inte inspelad av den här recitatören. Lyssna på den med en annan recitatör.',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get listening_missing_card_cta => 'Visa suror';
+
+  @override
+  String listening_missing_many_title(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count matchande suror är inte inspelade av den här recitatören',
+      one: '1 matchande sura är inte inspelad av den här recitatören',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get listening_missing_many_hint =>
+      'Andra recitatörer har spelat in dem. Tryck för att lyssna.';
+
+  @override
+  String listening_missing_one_title(String surah) {
+    return '$surah är inte inspelad av den här recitatören';
+  }
+
+  @override
+  String listening_missing_one_hint(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other:
+          '$count andra recitatörer har spelat in den. Tryck för att välja en.',
+      one: '1 annan recitatör har spelat in den. Tryck för att lyssna.',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get listening_missing_one_cta => 'Visa recitatörer';
+
+  @override
+  String get listening_missing_sheet_title => 'Lyssna med en annan recitatör';
+
+  @override
+  String listening_missing_sheet_subtitle(int count, String reciter) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count suror inte inspelade av $reciter',
+      one: '1 sura inte inspelad av $reciter',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String listening_change_reciter(String reciter) {
+    return 'Byt recitatör: $reciter';
+  }
+
+  @override
+  String listening_play_surah(String surah) {
+    return 'Spela upp $surah';
+  }
+
+  @override
+  String listening_pause_surah(String surah) {
+    return 'Pausa $surah';
+  }
+
+  @override
+  String get listening_repeat_off => 'Upprepning av';
+
+  @override
+  String get listening_repeat_one => 'Upprepa den här suran';
+
+  @override
+  String get listening_repeat_all => 'Upprepa alla suror';
+
+  @override
+  String listening_playback_speed(String speed) {
+    return 'Uppspelningshastighet $speed×';
+  }
+
+  @override
+  String get listening_paused => 'Pausad';
+
+  @override
+  String get listening_waiting_for_connection => 'Väntar på anslutning';
+
+  @override
+  String get listening_select_surahs => 'Välj suror';
+
+  @override
+  String get listening_select_all => 'Välj alla';
+
+  @override
+  String get listening_deselect_all => 'Avmarkera alla';
+
+  @override
+  String listening_selected_count(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count valda',
+      one: '$count vald',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get listening_delete => 'Radera';
+
+  @override
+  String listening_delete_count(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'Radera $count',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get listening_delete_all => 'Radera alla';
+
+  @override
+  String listening_delete_selected_question(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'Radera $count suror?',
+      one: 'Radera 1 sura?',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get listening_delete_all_question => 'Radera alla nedladdningar?';
+
+  @override
+  String listening_delete_body(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other:
+          '$count suror tas bort från telefonen. Du kan ladda ner dem igen när som helst.',
+      one:
+          '1 sura tas bort från telefonen. Du kan ladda ner den igen när som helst.',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String listening_deleted_count(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count suror raderade',
+      one: '1 sura raderad',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get listening_downloads_empty => 'Inget nedladdat än';
+
+  @override
+  String get listening_downloads_empty_hint =>
+      'Använd Ladda ner i spelaren eller på en recitatörs sida. Nedladdade suror kan spelas offline.';
+
+  @override
+  String get listening_browse_reciters => 'Bläddra bland recitatörer';
+
+  @override
+  String get listening_offline_title => 'Du är offline.';
+
+  @override
+  String get listening_offline_hint =>
+      'Nedladdade suror kan fortfarande spelas.';
+
+  @override
+  String get listening_needs_connection =>
+      'Kräver anslutning. Ladda ner den nästa gång du är online.';
+
+  @override
+  String get listening_reciters_error =>
+      'Det gick inte att läsa in recitatörer';
+
+  @override
+  String get listening_reciters_error_hint =>
+      'Kontrollera anslutningen och försök igen.';
 }

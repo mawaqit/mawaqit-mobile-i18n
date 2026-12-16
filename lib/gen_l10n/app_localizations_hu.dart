@@ -4640,4 +4640,409 @@ class AppLocalizationsHu extends AppLocalizations {
   String azkar_repeat_position(int current, int total) {
     return 'Ismétlés: $current/$total';
   }
+
+  @override
+  String get listening_downloads => 'Letöltések';
+
+  @override
+  String get listening_search_reciters => 'Recitálók keresése';
+
+  @override
+  String get listening_continue_listening => 'Hallgatás folytatása';
+
+  @override
+  String get listening_start_listening => 'Kezdj el hallgatni';
+
+  @override
+  String get listening_now_playing => 'Most szól';
+
+  @override
+  String get listening_resume => 'Folytatás';
+
+  @override
+  String get listening_open_player => 'Lejátszó megnyitása';
+
+  @override
+  String get listening_your_favorites => 'Kedvenceid';
+
+  @override
+  String get listening_add_favorite => 'Hozzáadás';
+
+  @override
+  String listening_favorite_reciter(String reciter) {
+    return 'Kedvenc: $reciter';
+  }
+
+  @override
+  String get listening_suggested_reciters => 'Ajánlott recitálók';
+
+  @override
+  String get listening_downloaded_surahs => 'Letöltött szúrák';
+
+  @override
+  String get listening_available_offline => 'Offline is elérhető';
+
+  @override
+  String get listening_home_downloads_empty =>
+      'Nincs letöltött szúra. Böngészd a recitálókat a kezdéshez.';
+
+  @override
+  String listening_surah_number(int number) {
+    return '$number. szúra';
+  }
+
+  @override
+  String get listening_all_reciters => 'Összes recitáló';
+
+  @override
+  String get listening_recent => 'Legutóbbiak';
+
+  @override
+  String get listening_clear_all => 'Összes eltávolítása';
+
+  @override
+  String listening_remove_from_recent(String reciter) {
+    return '$reciter eltávolítása a legutóbbiak közül';
+  }
+
+  @override
+  String get listening_recent_cleared => 'Legutóbbiak törölve';
+
+  @override
+  String get listening_reciter_search_label =>
+      'Recitálók keresése név szerint, angolul vagy arabul';
+
+  @override
+  String get listening_clear => 'Törlés';
+
+  @override
+  String listening_reciters_count(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count recitáló',
+      one: '$count recitáló',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String listening_no_reciter_matches(String query) {
+    return 'Egy recitáló sem felel meg ennek: „$query”';
+  }
+
+  @override
+  String get listening_no_reciter_matches_hint =>
+      'Próbálj más írásmódot vagy az arab nevet.';
+
+  @override
+  String get listening_no_favorite_reciters =>
+      'Még nincsenek kedvenc recitálóid';
+
+  @override
+  String get listening_no_favorite_reciters_hint =>
+      'Koppints a szívre egy recitáló mellett, hogy ide felvedd.';
+
+  @override
+  String get listening_browse_all_reciters => 'Összes recitáló böngészése';
+
+  @override
+  String listening_added_to_favorites(String reciter) {
+    return '$reciter hozzáadva a kedvencekhez';
+  }
+
+  @override
+  String listening_removed_from_favorites(String reciter) {
+    return '$reciter eltávolítva a kedvencek közül';
+  }
+
+  @override
+  String get listening_download_all => 'Összes letöltése';
+
+  @override
+  String listening_download_all_body(int count, String reciter) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$reciter $count szúráját elmentjük offline hallgatáshoz.',
+      one: '$reciter 1 szúráját elmentjük offline hallgatáshoz.',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String listening_downloading_percent(int percent) {
+    return 'Letöltés: $percent%';
+  }
+
+  @override
+  String listening_download_started(String surah) {
+    return '$surah letöltése…';
+  }
+
+  @override
+  String listening_download_cancelled(String surah) {
+    return '$surah letöltése megszakítva';
+  }
+
+  @override
+  String listening_download_all_stopped(int done, int total) {
+    return 'Leállítva itt: $done/$total. A letöltött szúrák megmaradnak.';
+  }
+
+  @override
+  String get listening_search_surah => 'Keresés szúra neve vagy száma alapján';
+
+  @override
+  String listening_no_surah_matches(String query) {
+    return 'Egy szúra sem felel meg ennek: „$query”';
+  }
+
+  @override
+  String get listening_no_surah_matches_hint =>
+      'Próbáld a szúra számát vagy más írásmódot.';
+
+  @override
+  String get listening_choose_recitation => 'Válassz recitációt';
+
+  @override
+  String listening_change_recitation(String recitation) {
+    return 'Recitáció módosítása: $recitation';
+  }
+
+  @override
+  String get listening_recitation_explain_both =>
+      'A Murattal egyenletes, a Mujawwad lassabb és dallamos. Az olyan rewayák, mint a Hafs és a Warsh, a recitálás hiteles módjai.';
+
+  @override
+  String get listening_recitation_explain_mujawwad =>
+      'A Murattal egyenletes és kimért; a Mujawwad lassabb és dallamos.';
+
+  @override
+  String get listening_recitation_explain_rewayas =>
+      'A rewayák ugyanannak a Koránnak a hiteles recitálási módjai, amelyeket különböző áthagyományozók adtak tovább.';
+
+  @override
+  String listening_recitation_all_surahs(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'Mind a $count szúra',
+      one: '1 szúra',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String listening_recitation_some_surahs(int available, int total) {
+    String _temp0 = intl.Intl.pluralLogic(
+      total,
+      locale: localeName,
+      other: '$total szúrából $available',
+      one: '$total szúrából $available',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get listening_missing_card_title => 'Nem találsz egy szúrát?';
+
+  @override
+  String listening_missing_card_body(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other:
+          '$count szúrát ez a recitáló nem vett fel. Hallgasd meg őket egy másik recitálóval.',
+      one:
+          '1 szúrát ez a recitáló nem vett fel. Hallgasd meg egy másik recitálóval.',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get listening_missing_card_cta => 'Szúrák megtekintése';
+
+  @override
+  String listening_missing_many_title(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count megfelelő szúrát ez a recitáló nem vett fel',
+      one: '1 megfelelő szúrát ez a recitáló nem vett fel',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get listening_missing_many_hint =>
+      'Más recitálók felvették őket. Koppints a meghallgatáshoz.';
+
+  @override
+  String listening_missing_one_title(String surah) {
+    return '$surah – ez a recitáló nem vette fel';
+  }
+
+  @override
+  String listening_missing_one_hint(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count másik recitáló felvette. Koppints, és válassz egyet.',
+      one: '1 másik recitáló felvette. Koppints a meghallgatáshoz.',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get listening_missing_one_cta => 'Recitálók megtekintése';
+
+  @override
+  String get listening_missing_sheet_title => 'Hallgasd másik recitálóval';
+
+  @override
+  String listening_missing_sheet_subtitle(int count, String reciter) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count szúra, amelyet $reciter nem vett fel',
+      one: '1 szúra, amelyet $reciter nem vett fel',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String listening_change_reciter(String reciter) {
+    return 'Recitáló módosítása: $reciter';
+  }
+
+  @override
+  String listening_play_surah(String surah) {
+    return 'Lejátszás: $surah';
+  }
+
+  @override
+  String listening_pause_surah(String surah) {
+    return 'Szüneteltetés: $surah';
+  }
+
+  @override
+  String get listening_repeat_off => 'Ismétlés kikapcsolva';
+
+  @override
+  String get listening_repeat_one => 'E szúra ismétlése';
+
+  @override
+  String get listening_repeat_all => 'Összes szúra ismétlése';
+
+  @override
+  String listening_playback_speed(String speed) {
+    return 'Lejátszási sebesség: $speed×';
+  }
+
+  @override
+  String get listening_paused => 'Szüneteltetve';
+
+  @override
+  String get listening_waiting_for_connection => 'Várakozás a kapcsolatra';
+
+  @override
+  String get listening_select_surahs => 'Szúrák kijelölése';
+
+  @override
+  String get listening_select_all => 'Összes kijelölése';
+
+  @override
+  String get listening_deselect_all => 'Kijelölés megszüntetése';
+
+  @override
+  String listening_selected_count(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count kijelölve',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get listening_delete => 'Törlés';
+
+  @override
+  String listening_delete_count(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count törlése',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get listening_delete_all => 'Összes törlése';
+
+  @override
+  String listening_delete_selected_question(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count szúra törlése?',
+      one: '1 szúra törlése?',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get listening_delete_all_question => 'Törlöd az összes letöltést?';
+
+  @override
+  String listening_delete_body(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other:
+          '$count szúra törlődik erről a telefonról. Bármikor újra letöltheted őket.',
+      one: '1 szúra törlődik erről a telefonról. Bármikor újra letöltheted.',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String listening_deleted_count(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count szúra törölve',
+      one: '1 szúra törölve',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get listening_downloads_empty => 'Még nincs letöltés';
+
+  @override
+  String get listening_downloads_empty_hint =>
+      'Használd a Letöltés gombot a lejátszóban vagy egy recitáló oldalán. A letöltött szúrák offline is lejátszhatók.';
+
+  @override
+  String get listening_browse_reciters => 'Recitálók böngészése';
+
+  @override
+  String get listening_offline_title => 'Offline vagy.';
+
+  @override
+  String get listening_offline_hint =>
+      'A letöltött szúrák továbbra is lejátszhatók.';
+
+  @override
+  String get listening_needs_connection =>
+      'Internetkapcsolat szükséges. Töltsd le, amikor legközelebb online leszel.';
+
+  @override
+  String get listening_reciters_error => 'Nem sikerült betölteni a recitálókat';
+
+  @override
+  String get listening_reciters_error_hint =>
+      'Ellenőrizd a kapcsolatot, és próbáld újra.';
 }

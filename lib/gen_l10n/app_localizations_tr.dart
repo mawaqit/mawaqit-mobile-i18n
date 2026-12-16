@@ -4603,4 +4603,412 @@ class AppLocalizationsTr extends AppLocalizations {
   String azkar_repeat_position(int current, int total) {
     return 'Tekrar $current/$total';
   }
+
+  @override
+  String get listening_downloads => 'İndirilenler';
+
+  @override
+  String get listening_search_reciters => 'Okuyucu ara';
+
+  @override
+  String get listening_continue_listening => 'Dinlemeye devam et';
+
+  @override
+  String get listening_start_listening => 'Dinlemeye başla';
+
+  @override
+  String get listening_now_playing => 'Şimdi çalınıyor';
+
+  @override
+  String get listening_resume => 'Devam et';
+
+  @override
+  String get listening_open_player => 'Oynatıcıyı aç';
+
+  @override
+  String get listening_your_favorites => 'Favorilerin';
+
+  @override
+  String get listening_add_favorite => 'Ekle';
+
+  @override
+  String listening_favorite_reciter(String reciter) {
+    return 'Favori: $reciter';
+  }
+
+  @override
+  String get listening_suggested_reciters => 'Önerilen okuyucular';
+
+  @override
+  String get listening_downloaded_surahs => 'İndirilen sureler';
+
+  @override
+  String get listening_available_offline => 'Çevrimdışı kullanılabilir';
+
+  @override
+  String get listening_home_downloads_empty =>
+      'İndirilmiş sure yok. Başlamak için okuyuculara göz at.';
+
+  @override
+  String listening_surah_number(int number) {
+    return 'Sure $number';
+  }
+
+  @override
+  String get listening_all_reciters => 'Tüm okuyucular';
+
+  @override
+  String get listening_recent => 'Son açılanlar';
+
+  @override
+  String get listening_clear_all => 'Tümünü temizle';
+
+  @override
+  String listening_remove_from_recent(String reciter) {
+    return '$reciter okuyucusunu son açılanlardan kaldır';
+  }
+
+  @override
+  String get listening_recent_cleared => 'Son açılanlar temizlendi';
+
+  @override
+  String get listening_reciter_search_label =>
+      'Okuyucuları adıyla ara, İngilizce veya Arapça';
+
+  @override
+  String get listening_clear => 'Temizle';
+
+  @override
+  String listening_reciters_count(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count okuyucu',
+      one: '$count okuyucu',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String listening_no_reciter_matches(String query) {
+    return '“$query” ile eşleşen okuyucu yok';
+  }
+
+  @override
+  String get listening_no_reciter_matches_hint =>
+      'Başka bir yazım ya da Arapça adını dene.';
+
+  @override
+  String get listening_no_favorite_reciters => 'Henüz favori okuyucu yok';
+
+  @override
+  String get listening_no_favorite_reciters_hint =>
+      'Buraya eklemek için bir okuyucunun yanındaki kalbe dokun.';
+
+  @override
+  String get listening_browse_all_reciters => 'Tüm okuyuculara göz at';
+
+  @override
+  String listening_added_to_favorites(String reciter) {
+    return '$reciter favorilere eklendi';
+  }
+
+  @override
+  String listening_removed_from_favorites(String reciter) {
+    return '$reciter favorilerden kaldırıldı';
+  }
+
+  @override
+  String get listening_download_all => 'Tümünü indir';
+
+  @override
+  String listening_download_all_body(int count, String reciter) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other:
+          '$reciter tarafından okunan $count sure çevrimdışı dinlemek için kaydedilecek.',
+      one:
+          '$reciter tarafından okunan $count sure çevrimdışı dinlemek için kaydedilecek.',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String listening_downloading_percent(int percent) {
+    return 'İndiriliyor %$percent';
+  }
+
+  @override
+  String listening_download_started(String surah) {
+    return '$surah indiriliyor…';
+  }
+
+  @override
+  String listening_download_cancelled(String surah) {
+    return '$surah indirmesi iptal edildi';
+  }
+
+  @override
+  String listening_download_all_stopped(int done, int total) {
+    return '$done/$total noktasında durduruldu. İndirilen sureler silinmez.';
+  }
+
+  @override
+  String get listening_search_surah => 'Sure adı veya numarası ara';
+
+  @override
+  String listening_no_surah_matches(String query) {
+    return '“$query” ile eşleşen sure yok';
+  }
+
+  @override
+  String get listening_no_surah_matches_hint =>
+      'Sure numarasını ya da başka bir yazımı dene.';
+
+  @override
+  String get listening_choose_recitation => 'Kıraat seç';
+
+  @override
+  String listening_change_recitation(String recitation) {
+    return 'Kıraati değiştir: $recitation';
+  }
+
+  @override
+  String get listening_recitation_explain_both =>
+      'Murattal düzenli, Mujawwad ise daha yavaş ve ezgilidir. Hafs ve Warsh gibi rivayetler sahih okuma biçimleridir.';
+
+  @override
+  String get listening_recitation_explain_mujawwad =>
+      'Murattal düzenli ve ölçülüdür; Mujawwad daha yavaş ve ezgilidir.';
+
+  @override
+  String get listening_recitation_explain_rewayas =>
+      'Rivayetler, aynı Kur\'an\'ın farklı râviler tarafından aktarılan sahih okuma biçimleridir.';
+
+  @override
+  String listening_recitation_all_surahs(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count surenin tümü',
+      one: '$count sure',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String listening_recitation_some_surahs(int available, int total) {
+    String _temp0 = intl.Intl.pluralLogic(
+      total,
+      locale: localeName,
+      other: '$total sureden $available tanesi',
+      one: '$total sureden $available tanesi',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get listening_missing_card_title => 'Bir sureyi bulamıyor musun?';
+
+  @override
+  String listening_missing_card_body(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other:
+          'Bu okuyucu $count sureyi kaydetmemiş. Onları başka bir okuyucuyla dinle.',
+      one:
+          'Bu okuyucu $count sureyi kaydetmemiş. Onu başka bir okuyucuyla dinle.',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get listening_missing_card_cta => 'Sureleri gör';
+
+  @override
+  String listening_missing_many_title(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'Eşleşen $count sure bu okuyucu tarafından kaydedilmemiş',
+      one: 'Eşleşen $count sure bu okuyucu tarafından kaydedilmemiş',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get listening_missing_many_hint =>
+      'Diğer okuyucular bunları kaydetmiş. Dinlemek için dokun.';
+
+  @override
+  String listening_missing_one_title(String surah) {
+    return '$surah bu okuyucu tarafından kaydedilmemiş';
+  }
+
+  @override
+  String listening_missing_one_hint(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'Başka $count okuyucu bunu kaydetmiş. Birini seçmek için dokun.',
+      one: 'Başka $count okuyucu bunu kaydetmiş. Dinlemek için dokun.',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get listening_missing_one_cta => 'Okuyucuları gör';
+
+  @override
+  String get listening_missing_sheet_title => 'Başka bir okuyucuyla dinle';
+
+  @override
+  String listening_missing_sheet_subtitle(int count, String reciter) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$reciter tarafından kaydedilmemiş $count sure',
+      one: '$reciter tarafından kaydedilmemiş $count sure',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String listening_change_reciter(String reciter) {
+    return 'Okuyucuyu değiştir: $reciter';
+  }
+
+  @override
+  String listening_play_surah(String surah) {
+    return 'Oynat: $surah';
+  }
+
+  @override
+  String listening_pause_surah(String surah) {
+    return 'Duraklat: $surah';
+  }
+
+  @override
+  String get listening_repeat_off => 'Tekrar kapalı';
+
+  @override
+  String get listening_repeat_one => 'Bu sureyi tekrarla';
+
+  @override
+  String get listening_repeat_all => 'Tüm sureleri tekrarla';
+
+  @override
+  String listening_playback_speed(String speed) {
+    return 'Oynatma hızı $speed×';
+  }
+
+  @override
+  String get listening_paused => 'Duraklatıldı';
+
+  @override
+  String get listening_waiting_for_connection => 'Bağlantı bekleniyor';
+
+  @override
+  String get listening_select_surahs => 'Sureleri seç';
+
+  @override
+  String get listening_select_all => 'Tümünü seç';
+
+  @override
+  String get listening_deselect_all => 'Tüm seçimleri kaldır';
+
+  @override
+  String listening_selected_count(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count seçildi',
+      one: '$count seçildi',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get listening_delete => 'Sil';
+
+  @override
+  String listening_delete_count(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'Sil ($count)',
+      one: 'Sil ($count)',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get listening_delete_all => 'Tümünü sil';
+
+  @override
+  String listening_delete_selected_question(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count sure silinsin mi?',
+      one: '$count sure silinsin mi?',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get listening_delete_all_question => 'Tüm indirmeler silinsin mi?';
+
+  @override
+  String listening_delete_body(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other:
+          '$count sure bu telefondan kaldırılacak. Onları istediğin zaman yeniden indirebilirsin.',
+      one:
+          '$count sure bu telefondan kaldırılacak. Onu istediğin zaman yeniden indirebilirsin.',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String listening_deleted_count(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count sure silindi',
+      one: '$count sure silindi',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get listening_downloads_empty => 'Henüz hiçbir şey indirilmedi';
+
+  @override
+  String get listening_downloads_empty_hint =>
+      'Oynatıcıdaki ya da bir okuyucu sayfasındaki İndir düğmesini kullan. İndirilen sureler çevrimdışı çalar.';
+
+  @override
+  String get listening_browse_reciters => 'Okuyuculara göz at';
+
+  @override
+  String get listening_offline_title => 'Çevrimdışısın.';
+
+  @override
+  String get listening_offline_hint => 'İndirilen sureler yine de çalar.';
+
+  @override
+  String get listening_needs_connection =>
+      'Bağlantı gerekiyor. Bir dahaki sefere çevrimiçi olduğunda bu sureyi indir.';
+
+  @override
+  String get listening_reciters_error => 'Okuyucular yüklenemedi';
+
+  @override
+  String get listening_reciters_error_hint =>
+      'Bağlantını kontrol et ve tekrar dene.';
 }

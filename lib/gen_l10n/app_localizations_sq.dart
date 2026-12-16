@@ -4663,4 +4663,412 @@ class AppLocalizationsSq extends AppLocalizations {
   String azkar_repeat_position(int current, int total) {
     return 'Përsëritja $current nga $total';
   }
+
+  @override
+  String get listening_downloads => 'Shkarkimet';
+
+  @override
+  String get listening_search_reciters => 'Kërko recitues';
+
+  @override
+  String get listening_continue_listening => 'Vazhdo dëgjimin';
+
+  @override
+  String get listening_start_listening => 'Fillo të dëgjosh';
+
+  @override
+  String get listening_now_playing => 'Po dëgjon';
+
+  @override
+  String get listening_resume => 'Vazhdo';
+
+  @override
+  String get listening_open_player => 'Hap panelin e audios';
+
+  @override
+  String get listening_your_favorites => 'Të preferuarat e tua';
+
+  @override
+  String get listening_add_favorite => 'Shto';
+
+  @override
+  String listening_favorite_reciter(String reciter) {
+    return 'I preferuar: $reciter';
+  }
+
+  @override
+  String get listening_suggested_reciters => 'Recitues të sugjeruar';
+
+  @override
+  String get listening_downloaded_surahs => 'Suret e shkarkuara';
+
+  @override
+  String get listening_available_offline => 'E disponueshme pa internet';
+
+  @override
+  String get listening_home_downloads_empty =>
+      'Nuk ke shkarkuar asnjë sure. Shfleto recituesit për të filluar.';
+
+  @override
+  String listening_surah_number(int number) {
+    return 'Surja $number';
+  }
+
+  @override
+  String get listening_all_reciters => 'Të gjithë recituesit';
+
+  @override
+  String get listening_recent => 'Së fundmi';
+
+  @override
+  String get listening_clear_all => 'Pastro të gjitha';
+
+  @override
+  String listening_remove_from_recent(String reciter) {
+    return 'Hiq $reciter nga së fundmi';
+  }
+
+  @override
+  String get listening_recent_cleared => 'Lista e së fundmit u pastrua';
+
+  @override
+  String get listening_reciter_search_label =>
+      'Kërko recitues sipas emrit, në anglisht ose arabisht';
+
+  @override
+  String get listening_clear => 'Pastro';
+
+  @override
+  String listening_reciters_count(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count recitues',
+      one: '$count recitues',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String listening_no_reciter_matches(String query) {
+    return 'Asnjë recitues nuk përputhet me „$query“';
+  }
+
+  @override
+  String get listening_no_reciter_matches_hint =>
+      'Provo një shkrim tjetër ose emrin në arabisht.';
+
+  @override
+  String get listening_no_favorite_reciters =>
+      'Ende nuk ke recitues të preferuar';
+
+  @override
+  String get listening_no_favorite_reciters_hint =>
+      'Prek zemrën pranë një recituesi për ta shtuar këtu.';
+
+  @override
+  String get listening_browse_all_reciters => 'Shfleto të gjithë recituesit';
+
+  @override
+  String listening_added_to_favorites(String reciter) {
+    return '$reciter u shtua te të preferuarat';
+  }
+
+  @override
+  String listening_removed_from_favorites(String reciter) {
+    return '$reciter u hoq nga të preferuarat';
+  }
+
+  @override
+  String get listening_download_all => 'Shkarko të gjitha';
+
+  @override
+  String listening_download_all_body(int count, String reciter) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count sure nga $reciter do të ruhen për dëgjim pa internet.',
+      one: '1 sure nga $reciter do të ruhet për dëgjim pa internet.',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String listening_downloading_percent(int percent) {
+    return 'Duke shkarkuar $percent%';
+  }
+
+  @override
+  String listening_download_started(String surah) {
+    return 'Duke shkarkuar $surah…';
+  }
+
+  @override
+  String listening_download_cancelled(String surah) {
+    return 'Shkarkimi i sures $surah u anulua';
+  }
+
+  @override
+  String listening_download_all_stopped(int done, int total) {
+    return 'U ndal në $done/$total. Suret e shkarkuara mbeten.';
+  }
+
+  @override
+  String get listening_search_surah => 'Kërko emrin ose numrin e sures';
+
+  @override
+  String listening_no_surah_matches(String query) {
+    return 'Asnjë sure nuk përputhet me „$query“';
+  }
+
+  @override
+  String get listening_no_surah_matches_hint =>
+      'Provo numrin e sures ose një shkrim tjetër.';
+
+  @override
+  String get listening_choose_recitation => 'Zgjidh një recitim';
+
+  @override
+  String listening_change_recitation(String recitation) {
+    return 'Ndrysho recitimin: $recitation';
+  }
+
+  @override
+  String get listening_recitation_explain_both =>
+      'Murattal është i rregullt, Mujawwad më i ngadaltë dhe melodik. Rivajetet si Hafs dhe Warsh janë mënyra autentike të recitimit.';
+
+  @override
+  String get listening_recitation_explain_mujawwad =>
+      'Murattal është i rregullt dhe i matur; Mujawwad është më i ngadaltë dhe melodik.';
+
+  @override
+  String get listening_recitation_explain_rewayas =>
+      'Rivajetet janë mënyra autentike të recitimit të të njëjtit Kur’an, të përcjella nga transmetues të ndryshëm.';
+
+  @override
+  String listening_recitation_all_surahs(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'Të gjitha $count suret',
+      one: '1 sure',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String listening_recitation_some_surahs(int available, int total) {
+    String _temp0 = intl.Intl.pluralLogic(
+      total,
+      locale: localeName,
+      other: '$available nga $total sure',
+      one: '$available nga $total sure',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get listening_missing_card_title => 'Nuk e gjen një sure?';
+
+  @override
+  String listening_missing_card_body(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other:
+          '$count sure nuk janë regjistruar nga ky recitues. Dëgjoji me një recitues tjetër.',
+      one:
+          '1 sure nuk është regjistruar nga ky recitues. Dëgjoje me një recitues tjetër.',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get listening_missing_card_cta => 'Shiko suret';
+
+  @override
+  String listening_missing_many_title(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count sure të gjetura nuk janë regjistruar nga ky recitues',
+      one: '1 sure e gjetur nuk është regjistruar nga ky recitues',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get listening_missing_many_hint =>
+      'Recitues të tjerë i kanë regjistruar. Prek për t’i dëgjuar.';
+
+  @override
+  String listening_missing_one_title(String surah) {
+    return '$surah nuk është regjistruar nga ky recitues';
+  }
+
+  @override
+  String listening_missing_one_hint(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other:
+          '$count recitues të tjerë e kanë regjistruar. Prek për të zgjedhur një.',
+      one: '1 recitues tjetër e ka regjistruar. Prek për ta dëgjuar.',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get listening_missing_one_cta => 'Shiko recituesit';
+
+  @override
+  String get listening_missing_sheet_title => 'Dëgjo me një recitues tjetër';
+
+  @override
+  String listening_missing_sheet_subtitle(int count, String reciter) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count sure të paregjistruara nga $reciter',
+      one: '1 sure e paregjistruar nga $reciter',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String listening_change_reciter(String reciter) {
+    return 'Ndrysho recituesin: $reciter';
+  }
+
+  @override
+  String listening_play_surah(String surah) {
+    return 'Dëgjo $surah';
+  }
+
+  @override
+  String listening_pause_surah(String surah) {
+    return 'Ndalo $surah';
+  }
+
+  @override
+  String get listening_repeat_off => 'Përsëritja joaktive';
+
+  @override
+  String get listening_repeat_one => 'Përsërit këtë sure';
+
+  @override
+  String get listening_repeat_all => 'Përsërit të gjitha suret';
+
+  @override
+  String listening_playback_speed(String speed) {
+    return 'Shpejtësia e luajtjes $speed×';
+  }
+
+  @override
+  String get listening_paused => 'Në pauzë';
+
+  @override
+  String get listening_waiting_for_connection => 'Në pritje të lidhjes';
+
+  @override
+  String get listening_select_surahs => 'Zgjidh suret';
+
+  @override
+  String get listening_select_all => 'Zgjidh të gjitha';
+
+  @override
+  String get listening_deselect_all => 'Hiq të gjitha zgjedhjet';
+
+  @override
+  String listening_selected_count(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count të zgjedhura',
+      one: '$count e zgjedhur',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get listening_delete => 'Fshi';
+
+  @override
+  String listening_delete_count(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'Fshi $count',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get listening_delete_all => 'Fshi të gjitha';
+
+  @override
+  String listening_delete_selected_question(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'Të fshihen $count sure?',
+      one: 'Të fshihet 1 sure?',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get listening_delete_all_question =>
+      'Të fshihen të gjitha shkarkimet?';
+
+  @override
+  String listening_delete_body(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other:
+          '$count sure do të hiqen nga ky telefon. Mund t’i shkarkosh përsëri kurdo.',
+      one:
+          '1 sure do të hiqet nga ky telefon. Mund ta shkarkosh përsëri kurdo.',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String listening_deleted_count(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count sure u fshinë',
+      one: '1 sure u fshi',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get listening_downloads_empty => 'Ende nuk ke shkarkuar asgjë';
+
+  @override
+  String get listening_downloads_empty_hint =>
+      'Përdor Shkarko te paneli i audios ose në faqen e një recituesi. Suret e shkarkuara luhen edhe pa internet.';
+
+  @override
+  String get listening_browse_reciters => 'Shfleto recituesit';
+
+  @override
+  String get listening_offline_title => 'Je pa internet.';
+
+  @override
+  String get listening_offline_hint => 'Suret e shkarkuara vazhdojnë të luhen.';
+
+  @override
+  String get listening_needs_connection =>
+      'Kërkon lidhje. Shkarkoje herën tjetër që je në internet.';
+
+  @override
+  String get listening_reciters_error => 'Recituesit nuk u ngarkuan';
+
+  @override
+  String get listening_reciters_error_hint =>
+      'Kontrollo lidhjen dhe provo përsëri.';
 }

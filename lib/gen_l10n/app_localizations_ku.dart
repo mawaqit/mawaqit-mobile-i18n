@@ -4631,4 +4631,410 @@ class AppLocalizationsKu extends AppLocalizations {
   String azkar_repeat_position(int current, int total) {
     return 'دووبارەکردنەوەی $current لە $total';
   }
+
+  @override
+  String get listening_downloads => 'داگیراوەکان';
+
+  @override
+  String get listening_search_reciters => 'گەڕان بۆ قورئانخوێن';
+
+  @override
+  String get listening_continue_listening => 'درێژەدان بە گوێگرتن';
+
+  @override
+  String get listening_start_listening => 'دەستپێکردنی گوێگرتن';
+
+  @override
+  String get listening_now_playing => 'ئێستا لێدەدرێت';
+
+  @override
+  String get listening_resume => 'بەردەوامبوون';
+
+  @override
+  String get listening_open_player => 'کردنەوەی پلەیر';
+
+  @override
+  String get listening_your_favorites => 'دڵخوازەکانت';
+
+  @override
+  String get listening_add_favorite => 'زیادکردن';
+
+  @override
+  String listening_favorite_reciter(String reciter) {
+    return 'دڵخواز: $reciter';
+  }
+
+  @override
+  String get listening_suggested_reciters => 'قورئانخوێنە پێشنیارکراوەکان';
+
+  @override
+  String get listening_downloaded_surahs => 'سورەتە داگیراوەکان';
+
+  @override
+  String get listening_available_offline => 'بە ئۆفلاین بەردەستە';
+
+  @override
+  String get listening_home_downloads_empty =>
+      'هیچ سورەتێک دانەگیراوە. بۆ دەستپێکردن سەیری قورئانخوێنەکان بکە.';
+
+  @override
+  String listening_surah_number(int number) {
+    return 'سورەتی $number';
+  }
+
+  @override
+  String get listening_all_reciters => 'هەموو قورئانخوێنەکان';
+
+  @override
+  String get listening_recent => 'دوایینەکان';
+
+  @override
+  String get listening_clear_all => 'سڕینەوەی هەموو';
+
+  @override
+  String listening_remove_from_recent(String reciter) {
+    return 'لابردنی $reciter لە دوایینەکان';
+  }
+
+  @override
+  String get listening_recent_cleared => 'دوایینەکان سڕانەوە';
+
+  @override
+  String get listening_reciter_search_label =>
+      'گەڕان بۆ قورئانخوێن بە ناو، بە ئینگلیزی یان عەرەبی';
+
+  @override
+  String get listening_clear => 'سڕینەوە';
+
+  @override
+  String listening_reciters_count(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count قورئانخوێن',
+      one: '$count قورئانخوێن',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String listening_no_reciter_matches(String query) {
+    return 'هیچ قورئانخوێنێک لەگەڵ «$query» ناگونجێت';
+  }
+
+  @override
+  String get listening_no_reciter_matches_hint =>
+      'شێوازێکی تری نووسین یان ناوە عەرەبییەکە تاقی بکەرەوە.';
+
+  @override
+  String get listening_no_favorite_reciters =>
+      'هێشتا هیچ قورئانخوێنێکی دڵخوازت نییە';
+
+  @override
+  String get listening_no_favorite_reciters_hint =>
+      'کرتە لە دڵەکەی تەنیشت قورئانخوێنێک بکە بۆ ئەوەی لێرە زیادی بکەیت.';
+
+  @override
+  String get listening_browse_all_reciters => 'سەیرکردنی هەموو قورئانخوێنەکان';
+
+  @override
+  String listening_added_to_favorites(String reciter) {
+    return '$reciter زیادکرا بۆ دڵخوازەکان';
+  }
+
+  @override
+  String listening_removed_from_favorites(String reciter) {
+    return '$reciter لە دڵخوازەکان لابرا';
+  }
+
+  @override
+  String get listening_download_all => 'داگرتنی هەموو';
+
+  @override
+  String listening_download_all_body(int count, String reciter) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count سورەتی $reciter بۆ گوێگرتنی ئۆفلاین پاشەکەوت دەکرێن.',
+      one: '1 سورەتی $reciter بۆ گوێگرتنی ئۆفلاین پاشەکەوت دەکرێت.',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String listening_downloading_percent(int percent) {
+    return 'داگرتن $percent%';
+  }
+
+  @override
+  String listening_download_started(String surah) {
+    return '$surah دادەگیرێت…';
+  }
+
+  @override
+  String listening_download_cancelled(String surah) {
+    return 'داگرتنی $surah هەڵوەشێنرایەوە';
+  }
+
+  @override
+  String listening_download_all_stopped(int done, int total) {
+    return 'لە $done/$total وەستا. سورەتە داگیراوەکان دەمێننەوە.';
+  }
+
+  @override
+  String get listening_search_surah => 'گەڕان بە ناو یان ژمارەی سورەت';
+
+  @override
+  String listening_no_surah_matches(String query) {
+    return 'هیچ سورەتێک لەگەڵ «$query» ناگونجێت';
+  }
+
+  @override
+  String get listening_no_surah_matches_hint =>
+      'ژمارەی سورەت یان شێوازێکی تری نووسین تاقی بکەرەوە.';
+
+  @override
+  String get listening_choose_recitation => 'شێوازی خوێندنەوە هەڵبژێرە';
+
+  @override
+  String listening_change_recitation(String recitation) {
+    return 'گۆڕینی خوێندنەوە: $recitation';
+  }
+
+  @override
+  String get listening_recitation_explain_both =>
+      'مورەتتەل ڕێکە، موجەووەد هێواشتر و ئاوازدارە. ریوایەتەکانی وەک حەفس و وەرش شێوازی ڕەسەنی خوێندنەوەن.';
+
+  @override
+  String get listening_recitation_explain_mujawwad =>
+      'مورەتتەل ڕێک و هاوسەنگە؛ موجەووەد هێواشتر و ئاوازدارە.';
+
+  @override
+  String get listening_recitation_explain_rewayas =>
+      'ریوایەتەکان شێوازی ڕەسەنی خوێندنەوەی هەمان قورئانن، کە ڕاوییە جیاوازەکان گواستوویانەتەوە.';
+
+  @override
+  String listening_recitation_all_surahs(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'هەموو $count سورەتەکە',
+      one: '1 سورەت',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String listening_recitation_some_surahs(int available, int total) {
+    String _temp0 = intl.Intl.pluralLogic(
+      total,
+      locale: localeName,
+      other: '$available لە $total سورەت',
+      one: '$available لە $total سورەت',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get listening_missing_card_title => 'سورەتێک نادۆزیتەوە؟';
+
+  @override
+  String listening_missing_card_body(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other:
+          '$count سورەت لەلایەن ئەم قورئانخوێنەوە تۆمار نەکراون. لەگەڵ قورئانخوێنێکی تر گوێیان لێ بگرە.',
+      one:
+          '1 سورەت لەلایەن ئەم قورئانخوێنەوە تۆمار نەکراوە. لەگەڵ قورئانخوێنێکی تر گوێی لێ بگرە.',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get listening_missing_card_cta => 'بینینی سورەتەکان';
+
+  @override
+  String listening_missing_many_title(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count سورەتی هاوتا لەلایەن ئەم قورئانخوێنەوە تۆمار نەکراون',
+      one: '1 سورەتی هاوتا لەلایەن ئەم قورئانخوێنەوە تۆمار نەکراوە',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get listening_missing_many_hint =>
+      'قورئانخوێنانی تر تۆماریان کردوون. بۆ گوێگرتن کرتە بکە.';
+
+  @override
+  String listening_missing_one_title(String surah) {
+    return '$surah لەلایەن ئەم قورئانخوێنەوە تۆمار نەکراوە';
+  }
+
+  @override
+  String listening_missing_one_hint(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other:
+          '$count قورئانخوێنی تر تۆماریان کردووە. بۆ هەڵبژاردنی یەکێکیان کرتە بکە.',
+      one: '1 قورئانخوێنی تر تۆماری کردووە. بۆ گوێگرتن کرتە بکە.',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get listening_missing_one_cta => 'بینینی قورئانخوێنەکان';
+
+  @override
+  String get listening_missing_sheet_title => 'گوێگرتن لەگەڵ قورئانخوێنێکی تر';
+
+  @override
+  String listening_missing_sheet_subtitle(int count, String reciter) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count سورەت کە $reciter تۆماری نەکردوون',
+      one: '1 سورەت کە $reciter تۆماری نەکردووە',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String listening_change_reciter(String reciter) {
+    return 'گۆڕینی قورئانخوێن: $reciter';
+  }
+
+  @override
+  String listening_play_surah(String surah) {
+    return 'لێدانی $surah';
+  }
+
+  @override
+  String listening_pause_surah(String surah) {
+    return 'وەستاندنی $surah';
+  }
+
+  @override
+  String get listening_repeat_off => 'دووبارەکردنەوە کوژاوەتەوە';
+
+  @override
+  String get listening_repeat_one => 'دووبارەکردنەوەی ئەم سورەتە';
+
+  @override
+  String get listening_repeat_all => 'دووبارەکردنەوەی هەموو سورەتەکان';
+
+  @override
+  String listening_playback_speed(String speed) {
+    return 'خێرایی لێدان $speed×';
+  }
+
+  @override
+  String get listening_paused => 'وەستێنراوە';
+
+  @override
+  String get listening_waiting_for_connection => 'چاوەڕوانی پەیوەندی';
+
+  @override
+  String get listening_select_surahs => 'هەڵبژاردنی سورەتەکان';
+
+  @override
+  String get listening_select_all => 'هەڵبژاردنی هەموو';
+
+  @override
+  String get listening_deselect_all => 'لابردنی هەڵبژاردنی هەموو';
+
+  @override
+  String listening_selected_count(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count هەڵبژێردراو',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get listening_delete => 'سڕینەوە';
+
+  @override
+  String listening_delete_count(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'سڕینەوەی $count',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get listening_delete_all => 'سڕینەوەی هەموو';
+
+  @override
+  String listening_delete_selected_question(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count سورەت بسڕیتەوە؟',
+      one: '1 سورەت بسڕیتەوە؟',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get listening_delete_all_question => 'هەموو داگیراوەکان بسڕیتەوە؟';
+
+  @override
+  String listening_delete_body(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other:
+          '$count سورەت لەم مۆبایلە دەسڕدرێنەوە. هەر کاتێک بتەوێت دەتوانیت دووبارە دایانبگریتەوە.',
+      one:
+          '1 سورەت لەم مۆبایلە دەسڕدرێتەوە. هەر کاتێک بتەوێت دەتوانیت دووبارە دایبگریتەوە.',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String listening_deleted_count(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count سورەت سڕانەوە',
+      one: '1 سورەت سڕایەوە',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get listening_downloads_empty => 'هێشتا هیچ شتێک دانەگیراوە';
+
+  @override
+  String get listening_downloads_empty_hint =>
+      'دوگمەی داگرتن لە پلەیر یان لە پەڕەی قورئانخوێن بەکاربهێنە. سورەتە داگیراوەکان بە ئۆفلاین لێدەدرێن.';
+
+  @override
+  String get listening_browse_reciters => 'سەیرکردنی قورئانخوێنەکان';
+
+  @override
+  String get listening_offline_title => 'تۆ ئۆفلاینیت.';
+
+  @override
+  String get listening_offline_hint => 'سورەتە داگیراوەکان هێشتا لێدەدرێن.';
+
+  @override
+  String get listening_needs_connection =>
+      'پێویستی بە ئینتەرنێتە. جاری داهاتوو کە ئۆنلاین بوویت دایبگرە.';
+
+  @override
+  String get listening_reciters_error => 'قورئانخوێنەکان بار نەکران';
+
+  @override
+  String get listening_reciters_error_hint =>
+      'پەیوەندییەکەت بپشکنە و دووبارە هەوڵبدەرەوە.';
 }
