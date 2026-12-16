@@ -3693,6 +3693,514 @@
     },
     "azkar_repeat_position": "Ismétlés: {current}/{total}",
     "@azkar_repeat_position": {
-        "description": "Lock screen / notification subtitle while a zikr repeats, e.g. 'Repeat 2 of 3 · Zikr 6 of 13'. {current} = the recitation playing now, {total} = how many times the zikr is said. \"Repeat\" is a noun here (repetition), not the button verb."
+        "description": "Lock screen / notification subtitle while a zikr repeats, e.g. 'Repeat 2 of 3 · Zikr 6 of 13'. {current} = the recitation playing now, {total} = how many times the zikr is said. \"Repeat\" is a noun here (repetition), not the button verb.",
+        "placeholders": {
+            "current": {
+                "type": "int",
+                "example": "2"
+            },
+            "total": {
+                "type": "int",
+                "example": "3"
+            }
+        }
+    },
+    "listening_downloads": "Letöltések",
+    "@listening_downloads": {
+        "description": "Quran Listening: home top bar button and title of the Downloads screen (surahs saved on the phone)."
+    },
+    "listening_search_reciters": "Recitálók keresése",
+    "@listening_search_reciters": {
+        "description": "Quran Listening home: search button label, read by screen readers."
+    },
+    "listening_continue_listening": "Hallgatás folytatása",
+    "@listening_continue_listening": {
+        "description": "Quran Listening home: section title above the last played surah."
+    },
+    "listening_start_listening": "Kezdj el hallgatni",
+    "@listening_start_listening": {
+        "description": "Quran Listening home: card title shown before anything was played."
+    },
+    "listening_now_playing": "Most szól",
+    "@listening_now_playing": {
+        "description": "Quran Listening home: label on the card of the surah that is playing."
+    },
+    "listening_resume": "Folytatás",
+    "@listening_resume": {
+        "description": "Quran Listening home: button to resume the paused surah."
+    },
+    "listening_open_player": "Lejátszó megnyitása",
+    "@listening_open_player": {
+        "description": "Quran Listening: tapping the mini player opens the full player (screen reader)."
+    },
+    "listening_your_favorites": "Kedvenceid",
+    "@listening_your_favorites": {
+        "description": "Quran Listening home: section title of the favorite reciters."
+    },
+    "listening_add_favorite": "Hozzáadás",
+    "@listening_add_favorite": {
+        "description": "Quran Listening home: short label on the tile at the end of Your favorites; opens the reciters list to add a favorite reciter."
+    },
+    "listening_favorite_reciter": "Kedvenc: {reciter}",
+    "@listening_favorite_reciter": {
+        "description": "Quran Listening home: screen reader label of a favorite reciter tile. {reciter} is the reciter name.",
+        "placeholders": {
+            "reciter": {
+                "type": "String"
+            }
+        }
+    },
+    "listening_suggested_reciters": "Ajánlott recitálók",
+    "@listening_suggested_reciters": {
+        "description": "Quran Listening home: section title."
+    },
+    "listening_downloaded_surahs": "Letöltött szúrák",
+    "@listening_downloaded_surahs": {
+        "description": "Quran Listening home: section title of surahs saved on the phone."
+    },
+    "listening_available_offline": "Offline is elérhető",
+    "@listening_available_offline": {
+        "description": "Quran Listening home: line under a downloaded surah card."
+    },
+    "listening_home_downloads_empty": "Nincs letöltött szúra. Böngészd a recitálókat a kezdéshez.",
+    "@listening_home_downloads_empty": {
+        "description": "Quran Listening home: Downloaded surahs section when nothing is downloaded."
+    },
+    "listening_surah_number": "{number}. szúra",
+    "@listening_surah_number": {
+        "description": "Quran Listening: screen reader label of the surah number tile. {number} is 1 to 114.",
+        "placeholders": {
+            "number": {
+                "type": "int"
+            }
+        }
+    },
+    "listening_all_reciters": "Összes recitáló",
+    "@listening_all_reciters": {
+        "description": "Quran Listening: title of the screen listing every reciter."
+    },
+    "listening_recent": "Legutóbbiak",
+    "@listening_recent": {
+        "description": "Quran Listening, All reciters: title of the row of recently opened reciters."
+    },
+    "listening_clear_all": "Összes eltávolítása",
+    "@listening_clear_all": {
+        "description": "Quran Listening, All reciters: button that empties the Recent row."
+    },
+    "listening_remove_from_recent": "{reciter} eltávolítása a legutóbbiak közül",
+    "@listening_remove_from_recent": {
+        "description": "Quran Listening, All reciters: screen reader label of the remove button on a recent reciter. {reciter} is the reciter name.",
+        "placeholders": {
+            "reciter": {
+                "type": "String"
+            }
+        }
+    },
+    "listening_recent_cleared": "Legutóbbiak törölve",
+    "@listening_recent_cleared": {
+        "description": "Quran Listening, All reciters: message after Clear all."
+    },
+    "listening_reciter_search_label": "Recitálók keresése név szerint, angolul vagy arabul",
+    "@listening_reciter_search_label": {
+        "description": "Quran Listening: screen reader label of the reciter search field. Reciter names can be typed in English or Arabic."
+    },
+    "listening_clear": "Törlés",
+    "@listening_clear": {
+        "description": "Quran Listening: button that clears the search field (screen reader)."
+    },
+    "listening_reciters_count": "{count, plural, one{{count} recitáló} other{{count} recitáló}}",
+    "@listening_reciters_count": {
+        "description": "Quran Listening, All reciters: number of reciters shown under the filters.",
+        "placeholders": {
+            "count": {
+                "type": "int"
+            }
+        }
+    },
+    "listening_no_reciter_matches": "Egy recitáló sem felel meg ennek: „{query}”",
+    "@listening_no_reciter_matches": {
+        "description": "Quran Listening: empty reciter search result. {query} is the text the user typed.",
+        "placeholders": {
+            "query": {
+                "type": "String"
+            }
+        }
+    },
+    "listening_no_reciter_matches_hint": "Próbálj más írásmódot vagy az arab nevet.",
+    "@listening_no_reciter_matches_hint": {
+        "description": "Quran Listening: hint under the empty reciter search result."
+    },
+    "listening_no_favorite_reciters": "Még nincsenek kedvenc recitálóid",
+    "@listening_no_favorite_reciters": {
+        "description": "Quran Listening, All reciters: Favorites filter when there are none."
+    },
+    "listening_no_favorite_reciters_hint": "Koppints a szívre egy recitáló mellett, hogy ide felvedd.",
+    "@listening_no_favorite_reciters_hint": {
+        "description": "Quran Listening: hint under \"No favorite reciters yet\". \"Here\" is the Favorites list."
+    },
+    "listening_browse_all_reciters": "Összes recitáló böngészése",
+    "@listening_browse_all_reciters": {
+        "description": "Quran Listening: button under \"No favorite reciters yet\"."
+    },
+    "listening_added_to_favorites": "{reciter} hozzáadva a kedvencekhez",
+    "@listening_added_to_favorites": {
+        "description": "Quran Listening: message after tapping a reciter's heart. {reciter} is the reciter name.",
+        "placeholders": {
+            "reciter": {
+                "type": "String"
+            }
+        }
+    },
+    "listening_removed_from_favorites": "{reciter} eltávolítva a kedvencek közül",
+    "@listening_removed_from_favorites": {
+        "description": "Quran Listening: message after untapping a reciter's heart. {reciter} is the reciter name.",
+        "placeholders": {
+            "reciter": {
+                "type": "String"
+            }
+        }
+    },
+    "listening_download_all": "Összes letöltése",
+    "@listening_download_all": {
+        "description": "Quran Listening, reciter page: button that downloads every surah of this recitation."
+    },
+    "listening_download_all_body": "{count, plural, one{{reciter} 1 szúráját elmentjük offline hallgatáshoz.} other{{reciter} {count} szúráját elmentjük offline hallgatáshoz.}}",
+    "@listening_download_all_body": {
+        "description": "Quran Listening: text of the Download all sheet. {reciter} is the reciter name.",
+        "placeholders": {
+            "count": {
+                "type": "int"
+            },
+            "reciter": {
+                "type": "String"
+            }
+        }
+    },
+    "listening_downloading_percent": "Letöltés: {percent}%",
+    "@listening_downloading_percent": {
+        "description": "Quran Listening, reciter page: Download all button while downloading. {percent} is 0 to 100.",
+        "placeholders": {
+            "percent": {
+                "type": "int"
+            }
+        }
+    },
+    "listening_download_started": "{surah} letöltése…",
+    "@listening_download_started": {
+        "description": "Quran Listening: message when a surah download starts. {surah} is the surah name.",
+        "placeholders": {
+            "surah": {
+                "type": "String"
+            }
+        }
+    },
+    "listening_download_cancelled": "{surah} letöltése megszakítva",
+    "@listening_download_cancelled": {
+        "description": "Quran Listening: message after cancelling a surah download. {surah} is the surah name.",
+        "placeholders": {
+            "surah": {
+                "type": "String"
+            }
+        }
+    },
+    "listening_download_all_stopped": "Leállítva itt: {done}/{total}. A letöltött szúrák megmaradnak.",
+    "@listening_download_all_stopped": {
+        "description": "Quran Listening: message after stopping Download all. {done} surahs of {total} were downloaded and stay on the phone.",
+        "placeholders": {
+            "done": {
+                "type": "int"
+            },
+            "total": {
+                "type": "int"
+            }
+        }
+    },
+    "listening_search_surah": "Keresés szúra neve vagy száma alapján",
+    "@listening_search_surah": {
+        "description": "Quran Listening, reciter page: hint of the surah search field."
+    },
+    "listening_no_surah_matches": "Egy szúra sem felel meg ennek: „{query}”",
+    "@listening_no_surah_matches": {
+        "description": "Quran Listening: empty surah search result. {query} is the text the user typed.",
+        "placeholders": {
+            "query": {
+                "type": "String"
+            }
+        }
+    },
+    "listening_no_surah_matches_hint": "Próbáld a szúra számát vagy más írásmódot.",
+    "@listening_no_surah_matches_hint": {
+        "description": "Quran Listening: hint under the empty surah search result."
+    },
+    "listening_choose_recitation": "Válassz recitációt",
+    "@listening_choose_recitation": {
+        "description": "Quran Listening, reciter page: title of the sheet to pick a recitation (rewaya and style, e.g. Hafs · Murattal)."
+    },
+    "listening_change_recitation": "Recitáció módosítása: {recitation}",
+    "@listening_change_recitation": {
+        "description": "Quran Listening, reciter page: screen reader label of the recitation button. {recitation} is e.g. \"Hafs · Murattal\".",
+        "placeholders": {
+            "recitation": {
+                "type": "String"
+            }
+        }
+    },
+    "listening_recitation_explain_both": "A Murattal egyenletes, a Mujawwad lassabb és dallamos. Az olyan rewayák, mint a Hafs és a Warsh, a recitálás hiteles módjai.",
+    "@listening_recitation_explain_both": {
+        "description": "Quran Listening: explanation in the recitation sheet when the reciter has both styles and several rewayas. Murattal, Mujawwad, Hafs and Warsh are names."
+    },
+    "listening_recitation_explain_mujawwad": "A Murattal egyenletes és kimért; a Mujawwad lassabb és dallamos.",
+    "@listening_recitation_explain_mujawwad": {
+        "description": "Quran Listening: explanation in the recitation sheet when the reciter has both styles."
+    },
+    "listening_recitation_explain_rewayas": "A rewayák ugyanannak a Koránnak a hiteles recitálási módjai, amelyeket különböző áthagyományozók adtak tovább.",
+    "@listening_recitation_explain_rewayas": {
+        "description": "Quran Listening: explanation in the recitation sheet when the reciter has several rewayas."
+    },
+    "listening_recitation_all_surahs": "{count, plural, one{1 szúra} other{Mind a {count} szúra}}",
+    "@listening_recitation_all_surahs": {
+        "description": "Quran Listening, recitation sheet: a recitation that has every surah (usually all 114).",
+        "placeholders": {
+            "count": {
+                "type": "int"
+            }
+        }
+    },
+    "listening_recitation_some_surahs": "{total, plural, one{{total} szúrából {available}} other{{total} szúrából {available}}}",
+    "@listening_recitation_some_surahs": {
+        "description": "Quran Listening, recitation sheet: a recitation that has only {available} of the {total} surahs.",
+        "placeholders": {
+            "available": {
+                "type": "int"
+            },
+            "total": {
+                "type": "int"
+            }
+        }
+    },
+    "listening_missing_card_title": "Nem találsz egy szúrát?",
+    "@listening_missing_card_title": {
+        "description": "Quran Listening, reciter page: title of the card at the end of the surah list."
+    },
+    "listening_missing_card_body": "{count, plural, one{1 szúrát ez a recitáló nem vett fel. Hallgasd meg egy másik recitálóval.} other{{count} szúrát ez a recitáló nem vett fel. Hallgasd meg őket egy másik recitálóval.}}",
+    "@listening_missing_card_body": {
+        "description": "Quran Listening, reciter page: text of the card at the end of the surah list.",
+        "placeholders": {
+            "count": {
+                "type": "int"
+            }
+        }
+    },
+    "listening_missing_card_cta": "Szúrák megtekintése",
+    "@listening_missing_card_cta": {
+        "description": "Quran Listening, reciter page: button on that card, lists the missing surahs."
+    },
+    "listening_missing_many_title": "{count, plural, one{1 megfelelő szúrát ez a recitáló nem vett fel} other{{count} megfelelő szúrát ez a recitáló nem vett fel}}",
+    "@listening_missing_many_title": {
+        "description": "Quran Listening, reciter page: search result row for surahs this reciter has not recorded.",
+        "placeholders": {
+            "count": {
+                "type": "int"
+            }
+        }
+    },
+    "listening_missing_many_hint": "Más recitálók felvették őket. Koppints a meghallgatáshoz.",
+    "@listening_missing_many_hint": {
+        "description": "Quran Listening, reciter page: line under that row. \"Them\" are the missing surahs."
+    },
+    "listening_missing_one_title": "{surah} – ez a recitáló nem vette fel",
+    "@listening_missing_one_title": {
+        "description": "Quran Listening, reciter page: search result row for one surah this reciter has not recorded. {surah} is the surah name.",
+        "placeholders": {
+            "surah": {
+                "type": "String"
+            }
+        }
+    },
+    "listening_missing_one_hint": "{count, plural, one{1 másik recitáló felvette. Koppints a meghallgatáshoz.} other{{count} másik recitáló felvette. Koppints, és válassz egyet.}}",
+    "@listening_missing_one_hint": {
+        "description": "Quran Listening, reciter page: line under that row. \"It\" is the surah.",
+        "placeholders": {
+            "count": {
+                "type": "int"
+            }
+        }
+    },
+    "listening_missing_one_cta": "Recitálók megtekintése",
+    "@listening_missing_one_cta": {
+        "description": "Quran Listening, reciter page: button on that row."
+    },
+    "listening_missing_sheet_title": "Hallgasd másik recitálóval",
+    "@listening_missing_sheet_title": {
+        "description": "Quran Listening: title of the sheet listing the surahs this reciter has not recorded."
+    },
+    "listening_missing_sheet_subtitle": "{count, plural, one{1 szúra, amelyet {reciter} nem vett fel} other{{count} szúra, amelyet {reciter} nem vett fel}}",
+    "@listening_missing_sheet_subtitle": {
+        "description": "Quran Listening: subtitle of that sheet. {reciter} is the reciter name.",
+        "placeholders": {
+            "count": {
+                "type": "int"
+            },
+            "reciter": {
+                "type": "String"
+            }
+        }
+    },
+    "listening_change_reciter": "Recitáló módosítása: {reciter}",
+    "@listening_change_reciter": {
+        "description": "Quran Listening player: screen reader label of the reciter button. {reciter} is the reciter name.",
+        "placeholders": {
+            "reciter": {
+                "type": "String"
+            }
+        }
+    },
+    "listening_play_surah": "Lejátszás: {surah}",
+    "@listening_play_surah": {
+        "description": "Quran Listening: screen reader label of a play button. {surah} is the surah name.",
+        "placeholders": {
+            "surah": {
+                "type": "String"
+            }
+        }
+    },
+    "listening_pause_surah": "Szüneteltetés: {surah}",
+    "@listening_pause_surah": {
+        "description": "Quran Listening: screen reader label of a pause button. {surah} is the surah name.",
+        "placeholders": {
+            "surah": {
+                "type": "String"
+            }
+        }
+    },
+    "listening_repeat_off": "Ismétlés kikapcsolva",
+    "@listening_repeat_off": {
+        "description": "Quran Listening player: repeat button state (screen reader)."
+    },
+    "listening_repeat_one": "E szúra ismétlése",
+    "@listening_repeat_one": {
+        "description": "Quran Listening player: repeat button state, repeats the current surah."
+    },
+    "listening_repeat_all": "Összes szúra ismétlése",
+    "@listening_repeat_all": {
+        "description": "Quran Listening player: repeat button state, repeats the whole queue."
+    },
+    "listening_playback_speed": "Lejátszási sebesség: {speed}×",
+    "@listening_playback_speed": {
+        "description": "Quran Listening player: screen reader label of the speed button. {speed} is e.g. 1.25.",
+        "placeholders": {
+            "speed": {
+                "type": "String"
+            }
+        }
+    },
+    "listening_paused": "Szüneteltetve",
+    "@listening_paused": {
+        "description": "Quran Listening: mini player status when paused."
+    },
+    "listening_waiting_for_connection": "Várakozás a kapcsolatra",
+    "@listening_waiting_for_connection": {
+        "description": "Quran Listening: player status when streaming waits for the internet."
+    },
+    "listening_select_surahs": "Szúrák kijelölése",
+    "@listening_select_surahs": {
+        "description": "Quran Listening, Downloads: title in select mode."
+    },
+    "listening_select_all": "Összes kijelölése",
+    "@listening_select_all": {
+        "description": "Quran Listening, Downloads: button in select mode."
+    },
+    "listening_deselect_all": "Kijelölés megszüntetése",
+    "@listening_deselect_all": {
+        "description": "Quran Listening, Downloads: same button when everything is selected."
+    },
+    "listening_selected_count": "{count, plural, other{{count} kijelölve}}",
+    "@listening_selected_count": {
+        "description": "Quran Listening, Downloads: number of selected surahs in select mode.",
+        "placeholders": {
+            "count": {
+                "type": "int"
+            }
+        }
+    },
+    "listening_delete": "Törlés",
+    "@listening_delete": {
+        "description": "Quran Listening, Downloads: confirm button of the delete sheet."
+    },
+    "listening_delete_count": "{count, plural, other{{count} törlése}}",
+    "@listening_delete_count": {
+        "description": "Quran Listening, Downloads: button that deletes the {count} selected surahs.",
+        "placeholders": {
+            "count": {
+                "type": "int"
+            }
+        }
+    },
+    "listening_delete_all": "Összes törlése",
+    "@listening_delete_all": {
+        "description": "Quran Listening, Downloads: menu item that deletes every download."
+    },
+    "listening_delete_selected_question": "{count, plural, one{1 szúra törlése?} other{{count} szúra törlése?}}",
+    "@listening_delete_selected_question": {
+        "description": "Quran Listening, Downloads: title of the confirm sheet.",
+        "placeholders": {
+            "count": {
+                "type": "int"
+            }
+        }
+    },
+    "listening_delete_all_question": "Törlöd az összes letöltést?",
+    "@listening_delete_all_question": {
+        "description": "Quran Listening, Downloads: title of the confirm sheet for Delete all."
+    },
+    "listening_delete_body": "{count, plural, one{1 szúra törlődik erről a telefonról. Bármikor újra letöltheted.} other{{count} szúra törlődik erről a telefonról. Bármikor újra letöltheted őket.}}",
+    "@listening_delete_body": {
+        "description": "Quran Listening, Downloads: text of the confirm sheet.",
+        "placeholders": {
+            "count": {
+                "type": "int"
+            }
+        }
+    },
+    "listening_deleted_count": "{count, plural, one{1 szúra törölve} other{{count} szúra törölve}}",
+    "@listening_deleted_count": {
+        "description": "Quran Listening, Downloads: message after deleting.",
+        "placeholders": {
+            "count": {
+                "type": "int"
+            }
+        }
+    },
+    "listening_downloads_empty": "Még nincs letöltés",
+    "@listening_downloads_empty": {
+        "description": "Quran Listening: Downloads screen when empty."
+    },
+    "listening_downloads_empty_hint": "Használd a Letöltés gombot a lejátszóban vagy egy recitáló oldalán. A letöltött szúrák offline is lejátszhatók.",
+    "@listening_downloads_empty_hint": {
+        "description": "Quran Listening: hint on the empty Downloads screen. \"Download\" is the download button."
+    },
+    "listening_browse_reciters": "Recitálók böngészése",
+    "@listening_browse_reciters": {
+        "description": "Quran Listening: button on the empty Downloads screen."
+    },
+    "listening_offline_title": "Offline vagy.",
+    "@listening_offline_title": {
+        "description": "Quran Listening: first line of the offline strip."
+    },
+    "listening_offline_hint": "A letöltött szúrák továbbra is lejátszhatók.",
+    "@listening_offline_hint": {
+        "description": "Quran Listening: second line of the offline strip."
+    },
+    "listening_needs_connection": "Internetkapcsolat szükséges. Töltsd le, amikor legközelebb online leszel.",
+    "@listening_needs_connection": {
+        "description": "Quran Listening: message when tapping a surah that is not downloaded while offline. \"It\" is the surah."
+    },
+    "listening_reciters_error": "Nem sikerült betölteni a recitálókat",
+    "@listening_reciters_error": {
+        "description": "Quran Listening: error when the reciter list fails to load."
+    },
+    "listening_reciters_error_hint": "Ellenőrizd a kapcsolatot, és próbáld újra.",
+    "@listening_reciters_error_hint": {
+        "description": "Quran Listening: hint under that error."
     }
 }

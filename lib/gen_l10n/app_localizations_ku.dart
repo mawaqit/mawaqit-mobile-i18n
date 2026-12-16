@@ -4633,192 +4633,193 @@ class AppLocalizationsKu extends AppLocalizations {
   }
 
   @override
-  String get listening_downloads => 'Downloads';
+  String get listening_downloads => 'داگیراوەکان';
 
   @override
-  String get listening_search_reciters => 'Search reciters';
+  String get listening_search_reciters => 'گەڕان بۆ قورئانخوێن';
 
   @override
-  String get listening_continue_listening => 'Continue listening';
+  String get listening_continue_listening => 'درێژەدان بە گوێگرتن';
 
   @override
-  String get listening_start_listening => 'Start listening';
+  String get listening_start_listening => 'دەستپێکردنی گوێگرتن';
 
   @override
-  String get listening_now_playing => 'Now playing';
+  String get listening_now_playing => 'ئێستا لێدەدرێت';
 
   @override
-  String get listening_resume => 'Resume';
+  String get listening_resume => 'بەردەوامبوون';
 
   @override
-  String get listening_open_player => 'Open player';
+  String get listening_open_player => 'کردنەوەی پلەیر';
 
   @override
-  String get listening_your_favorites => 'Your favorites';
+  String get listening_your_favorites => 'دڵخوازەکانت';
 
   @override
-  String get listening_add_favorite => 'Add';
+  String get listening_add_favorite => 'زیادکردن';
 
   @override
   String listening_favorite_reciter(String reciter) {
-    return 'Favorite: $reciter';
+    return 'دڵخواز: $reciter';
   }
 
   @override
-  String get listening_suggested_reciters => 'Suggested reciters';
+  String get listening_suggested_reciters => 'قورئانخوێنە پێشنیارکراوەکان';
 
   @override
-  String get listening_downloaded_surahs => 'Downloaded surahs';
+  String get listening_downloaded_surahs => 'سورەتە داگیراوەکان';
 
   @override
-  String get listening_available_offline => 'Available offline';
+  String get listening_available_offline => 'بە ئۆفلاین بەردەستە';
 
   @override
   String get listening_home_downloads_empty =>
-      'No surahs downloaded. Browse reciters to get started.';
+      'هیچ سورەتێک دانەگیراوە. بۆ دەستپێکردن سەیری قورئانخوێنەکان بکە.';
 
   @override
   String listening_surah_number(int number) {
-    return 'Surah $number';
+    return 'سورەتی $number';
   }
 
   @override
-  String get listening_all_reciters => 'All reciters';
+  String get listening_all_reciters => 'هەموو قورئانخوێنەکان';
 
   @override
-  String get listening_recent => 'Recent';
+  String get listening_recent => 'دوایینەکان';
 
   @override
-  String get listening_clear_all => 'Clear all';
+  String get listening_clear_all => 'سڕینەوەی هەموو';
 
   @override
   String listening_remove_from_recent(String reciter) {
-    return 'Remove $reciter from recent';
+    return 'لابردنی $reciter لە دوایینەکان';
   }
 
   @override
-  String get listening_recent_cleared => 'Recent cleared';
+  String get listening_recent_cleared => 'دوایینەکان سڕانەوە';
 
   @override
   String get listening_reciter_search_label =>
-      'Search reciters by name, in English or Arabic';
+      'گەڕان بۆ قورئانخوێن بە ناو، بە ئینگلیزی یان عەرەبی';
 
   @override
-  String get listening_clear => 'Clear';
+  String get listening_clear => 'سڕینەوە';
 
   @override
   String listening_reciters_count(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count reciters',
-      one: '$count reciter',
+      other: '$count قورئانخوێن',
+      one: '$count قورئانخوێن',
     );
     return '$_temp0';
   }
 
   @override
   String listening_no_reciter_matches(String query) {
-    return 'No reciter matches “$query”';
+    return 'هیچ قورئانخوێنێک لەگەڵ «$query» ناگونجێت';
   }
 
   @override
   String get listening_no_reciter_matches_hint =>
-      'Try another spelling or the Arabic name.';
+      'شێوازێکی تری نووسین یان ناوە عەرەبییەکە تاقی بکەرەوە.';
 
   @override
-  String get listening_no_favorite_reciters => 'No favorite reciters yet';
+  String get listening_no_favorite_reciters =>
+      'هێشتا هیچ قورئانخوێنێکی دڵخوازت نییە';
 
   @override
   String get listening_no_favorite_reciters_hint =>
-      'Tap the heart next to a reciter to add them here.';
+      'کرتە لە دڵەکەی تەنیشت قورئانخوێنێک بکە بۆ ئەوەی لێرە زیادی بکەیت.';
 
   @override
-  String get listening_browse_all_reciters => 'Browse all reciters';
+  String get listening_browse_all_reciters => 'سەیرکردنی هەموو قورئانخوێنەکان';
 
   @override
   String listening_added_to_favorites(String reciter) {
-    return '$reciter added to favorites';
+    return '$reciter زیادکرا بۆ دڵخوازەکان';
   }
 
   @override
   String listening_removed_from_favorites(String reciter) {
-    return '$reciter removed from favorites';
+    return '$reciter لە دڵخوازەکان لابرا';
   }
 
   @override
-  String get listening_download_all => 'Download all';
+  String get listening_download_all => 'داگرتنی هەموو';
 
   @override
   String listening_download_all_body(int count, String reciter) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count surahs by $reciter will be saved for offline listening.',
-      one: '1 surah by $reciter will be saved for offline listening.',
+      other: '$count سورەتی $reciter بۆ گوێگرتنی ئۆفلاین پاشەکەوت دەکرێن.',
+      one: '1 سورەتی $reciter بۆ گوێگرتنی ئۆفلاین پاشەکەوت دەکرێت.',
     );
     return '$_temp0';
   }
 
   @override
   String listening_downloading_percent(int percent) {
-    return 'Downloading $percent%';
+    return 'داگرتن $percent%';
   }
 
   @override
   String listening_download_started(String surah) {
-    return 'Downloading $surah…';
+    return '$surah دادەگیرێت…';
   }
 
   @override
   String listening_download_cancelled(String surah) {
-    return 'Download of $surah cancelled';
+    return 'داگرتنی $surah هەڵوەشێنرایەوە';
   }
 
   @override
   String listening_download_all_stopped(int done, int total) {
-    return 'Stopped at $done/$total. Downloaded surahs stay.';
+    return 'لە $done/$total وەستا. سورەتە داگیراوەکان دەمێننەوە.';
   }
 
   @override
-  String get listening_search_surah => 'Search surah name or number';
+  String get listening_search_surah => 'گەڕان بە ناو یان ژمارەی سورەت';
 
   @override
   String listening_no_surah_matches(String query) {
-    return 'No surah matches “$query”';
+    return 'هیچ سورەتێک لەگەڵ «$query» ناگونجێت';
   }
 
   @override
   String get listening_no_surah_matches_hint =>
-      'Try the surah number or another spelling.';
+      'ژمارەی سورەت یان شێوازێکی تری نووسین تاقی بکەرەوە.';
 
   @override
-  String get listening_choose_recitation => 'Choose a recitation';
+  String get listening_choose_recitation => 'شێوازی خوێندنەوە هەڵبژێرە';
 
   @override
   String listening_change_recitation(String recitation) {
-    return 'Change recitation: $recitation';
+    return 'گۆڕینی خوێندنەوە: $recitation';
   }
 
   @override
   String get listening_recitation_explain_both =>
-      'Murattal is steady, Mujawwad slower and melodic. Rewayas like Hafs and Warsh are authentic ways of reciting.';
+      'مورەتتەل ڕێکە، موجەووەد هێواشتر و ئاوازدارە. ریوایەتەکانی وەک حەفس و وەرش شێوازی ڕەسەنی خوێندنەوەن.';
 
   @override
   String get listening_recitation_explain_mujawwad =>
-      'Murattal is steady and measured; Mujawwad is slower and melodic.';
+      'مورەتتەل ڕێک و هاوسەنگە؛ موجەووەد هێواشتر و ئاوازدارە.';
 
   @override
   String get listening_recitation_explain_rewayas =>
-      'Rewayas are authentic ways of reciting the same Quran, passed down by different narrators.';
+      'ریوایەتەکان شێوازی ڕەسەنی خوێندنەوەی هەمان قورئانن، کە ڕاوییە جیاوازەکان گواستوویانەتەوە.';
 
   @override
   String listening_recitation_all_surahs(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'All $count surahs',
-      one: '1 surah',
+      other: 'هەموو $count سورەتەکە',
+      one: '1 سورەت',
     );
     return '$_temp0';
   }
@@ -4828,14 +4829,14 @@ class AppLocalizationsKu extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       total,
       locale: localeName,
-      other: '$available of $total surahs',
-      one: '$available of $total surah',
+      other: '$available لە $total سورەت',
+      one: '$available لە $total سورەت',
     );
     return '$_temp0';
   }
 
   @override
-  String get listening_missing_card_title => 'Can’t find a surah?';
+  String get listening_missing_card_title => 'سورەتێک نادۆزیتەوە؟';
 
   @override
   String listening_missing_card_body(int count) {
@@ -4843,34 +4844,34 @@ class AppLocalizationsKu extends AppLocalizations {
       count,
       locale: localeName,
       other:
-          '$count surahs aren’t recorded by this reciter. Listen to those with another reciter.',
+          '$count سورەت لەلایەن ئەم قورئانخوێنەوە تۆمار نەکراون. لەگەڵ قورئانخوێنێکی تر گوێیان لێ بگرە.',
       one:
-          '1 surah isn’t recorded by this reciter. Listen to it with another reciter.',
+          '1 سورەت لەلایەن ئەم قورئانخوێنەوە تۆمار نەکراوە. لەگەڵ قورئانخوێنێکی تر گوێی لێ بگرە.',
     );
     return '$_temp0';
   }
 
   @override
-  String get listening_missing_card_cta => 'See surahs';
+  String get listening_missing_card_cta => 'بینینی سورەتەکان';
 
   @override
   String listening_missing_many_title(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count matching surahs aren’t recorded by this reciter',
-      one: '1 matching surah isn’t recorded by this reciter',
+      other: '$count سورەتی هاوتا لەلایەن ئەم قورئانخوێنەوە تۆمار نەکراون',
+      one: '1 سورەتی هاوتا لەلایەن ئەم قورئانخوێنەوە تۆمار نەکراوە',
     );
     return '$_temp0';
   }
 
   @override
   String get listening_missing_many_hint =>
-      'Other reciters have recorded them. Tap to listen.';
+      'قورئانخوێنانی تر تۆماریان کردوون. بۆ گوێگرتن کرتە بکە.';
 
   @override
   String listening_missing_one_title(String surah) {
-    return '$surah isn’t recorded by this reciter';
+    return '$surah لەلایەن ئەم قورئانخوێنەوە تۆمار نەکراوە';
   }
 
   @override
@@ -4878,112 +4879,113 @@ class AppLocalizationsKu extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count other reciters have recorded it. Tap to choose one.',
-      one: '1 other reciter has recorded it. Tap to listen.',
+      other:
+          '$count قورئانخوێنی تر تۆماریان کردووە. بۆ هەڵبژاردنی یەکێکیان کرتە بکە.',
+      one: '1 قورئانخوێنی تر تۆماری کردووە. بۆ گوێگرتن کرتە بکە.',
     );
     return '$_temp0';
   }
 
   @override
-  String get listening_missing_one_cta => 'See reciters';
+  String get listening_missing_one_cta => 'بینینی قورئانخوێنەکان';
 
   @override
-  String get listening_missing_sheet_title => 'Listen with another reciter';
+  String get listening_missing_sheet_title => 'گوێگرتن لەگەڵ قورئانخوێنێکی تر';
 
   @override
   String listening_missing_sheet_subtitle(int count, String reciter) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count surahs not recorded by $reciter',
-      one: '1 surah not recorded by $reciter',
+      other: '$count سورەت کە $reciter تۆماری نەکردوون',
+      one: '1 سورەت کە $reciter تۆماری نەکردووە',
     );
     return '$_temp0';
   }
 
   @override
   String listening_change_reciter(String reciter) {
-    return 'Change reciter: $reciter';
+    return 'گۆڕینی قورئانخوێن: $reciter';
   }
 
   @override
   String listening_play_surah(String surah) {
-    return 'Play $surah';
+    return 'لێدانی $surah';
   }
 
   @override
   String listening_pause_surah(String surah) {
-    return 'Pause $surah';
+    return 'وەستاندنی $surah';
   }
 
   @override
-  String get listening_repeat_off => 'Repeat off';
+  String get listening_repeat_off => 'دووبارەکردنەوە کوژاوەتەوە';
 
   @override
-  String get listening_repeat_one => 'Repeat this surah';
+  String get listening_repeat_one => 'دووبارەکردنەوەی ئەم سورەتە';
 
   @override
-  String get listening_repeat_all => 'Repeat all surahs';
+  String get listening_repeat_all => 'دووبارەکردنەوەی هەموو سورەتەکان';
 
   @override
   String listening_playback_speed(String speed) {
-    return 'Playback speed $speed×';
+    return 'خێرایی لێدان $speed×';
   }
 
   @override
-  String get listening_paused => 'Paused';
+  String get listening_paused => 'وەستێنراوە';
 
   @override
-  String get listening_waiting_for_connection => 'Waiting for connection';
+  String get listening_waiting_for_connection => 'چاوەڕوانی پەیوەندی';
 
   @override
-  String get listening_select_surahs => 'Select surahs';
+  String get listening_select_surahs => 'هەڵبژاردنی سورەتەکان';
 
   @override
-  String get listening_select_all => 'Select all';
+  String get listening_select_all => 'هەڵبژاردنی هەموو';
 
   @override
-  String get listening_deselect_all => 'Deselect all';
+  String get listening_deselect_all => 'لابردنی هەڵبژاردنی هەموو';
 
   @override
   String listening_selected_count(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count selected',
+      other: '$count هەڵبژێردراو',
     );
     return '$_temp0';
   }
 
   @override
-  String get listening_delete => 'Delete';
+  String get listening_delete => 'سڕینەوە';
 
   @override
   String listening_delete_count(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'Delete $count',
+      other: 'سڕینەوەی $count',
     );
     return '$_temp0';
   }
 
   @override
-  String get listening_delete_all => 'Delete all';
+  String get listening_delete_all => 'سڕینەوەی هەموو';
 
   @override
   String listening_delete_selected_question(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'Delete $count surahs?',
-      one: 'Delete 1 surah?',
+      other: '$count سورەت بسڕیتەوە؟',
+      one: '1 سورەت بسڕیتەوە؟',
     );
     return '$_temp0';
   }
 
   @override
-  String get listening_delete_all_question => 'Delete all downloads?';
+  String get listening_delete_all_question => 'هەموو داگیراوەکان بسڕیتەوە؟';
 
   @override
   String listening_delete_body(int count) {
@@ -4991,9 +4993,9 @@ class AppLocalizationsKu extends AppLocalizations {
       count,
       locale: localeName,
       other:
-          '$count surahs will be removed from this phone. You can download them again anytime.',
+          '$count سورەت لەم مۆبایلە دەسڕدرێنەوە. هەر کاتێک بتەوێت دەتوانیت دووبارە دایانبگریتەوە.',
       one:
-          '1 surah will be removed from this phone. You can download it again anytime.',
+          '1 سورەت لەم مۆبایلە دەسڕدرێتەوە. هەر کاتێک بتەوێت دەتوانیت دووبارە دایبگریتەوە.',
     );
     return '$_temp0';
   }
@@ -5003,36 +5005,36 @@ class AppLocalizationsKu extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count surahs deleted',
-      one: '1 surah deleted',
+      other: '$count سورەت سڕانەوە',
+      one: '1 سورەت سڕایەوە',
     );
     return '$_temp0';
   }
 
   @override
-  String get listening_downloads_empty => 'Nothing downloaded yet';
+  String get listening_downloads_empty => 'هێشتا هیچ شتێک دانەگیراوە';
 
   @override
   String get listening_downloads_empty_hint =>
-      'Use Download in the player or on a reciter page. Downloaded surahs play offline.';
+      'دوگمەی داگرتن لە پلەیر یان لە پەڕەی قورئانخوێن بەکاربهێنە. سورەتە داگیراوەکان بە ئۆفلاین لێدەدرێن.';
 
   @override
-  String get listening_browse_reciters => 'Browse reciters';
+  String get listening_browse_reciters => 'سەیرکردنی قورئانخوێنەکان';
 
   @override
-  String get listening_offline_title => 'You’re offline.';
+  String get listening_offline_title => 'تۆ ئۆفلاینیت.';
 
   @override
-  String get listening_offline_hint => 'Downloaded surahs still play.';
+  String get listening_offline_hint => 'سورەتە داگیراوەکان هێشتا لێدەدرێن.';
 
   @override
   String get listening_needs_connection =>
-      'Needs a connection. Download it next time you’re online.';
+      'پێویستی بە ئینتەرنێتە. جاری داهاتوو کە ئۆنلاین بوویت دایبگرە.';
 
   @override
-  String get listening_reciters_error => 'Couldn’t load reciters';
+  String get listening_reciters_error => 'قورئانخوێنەکان بار نەکران';
 
   @override
   String get listening_reciters_error_hint =>
-      'Check your connection and try again.';
+      'پەیوەندییەکەت بپشکنە و دووبارە هەوڵبدەرەوە.';
 }

@@ -3693,6 +3693,514 @@
     },
     "azkar_repeat_position": "Wiederholung {current} von {total}",
     "@azkar_repeat_position": {
-        "description": "Lock screen / notification subtitle while a zikr repeats, e.g. 'Repeat 2 of 3 · Zikr 6 of 13'. {current} = the recitation playing now, {total} = how many times the zikr is said. \"Repeat\" is a noun here (repetition), not the button verb."
+        "description": "Lock screen / notification subtitle while a zikr repeats, e.g. 'Repeat 2 of 3 · Zikr 6 of 13'. {current} = the recitation playing now, {total} = how many times the zikr is said. \"Repeat\" is a noun here (repetition), not the button verb.",
+        "placeholders": {
+            "current": {
+                "type": "int",
+                "example": "2"
+            },
+            "total": {
+                "type": "int",
+                "example": "3"
+            }
+        }
+    },
+    "listening_downloads": "Meine Downloads",
+    "@listening_downloads": {
+        "description": "Quran Listening: home top bar button and title of the Downloads screen (surahs saved on the phone)."
+    },
+    "listening_search_reciters": "Rezitatoren suchen",
+    "@listening_search_reciters": {
+        "description": "Quran Listening home: search button label, read by screen readers."
+    },
+    "listening_continue_listening": "Weiterhören",
+    "@listening_continue_listening": {
+        "description": "Quran Listening home: section title above the last played surah."
+    },
+    "listening_start_listening": "Mit dem Hören beginnen",
+    "@listening_start_listening": {
+        "description": "Quran Listening home: card title shown before anything was played."
+    },
+    "listening_now_playing": "Läuft gerade",
+    "@listening_now_playing": {
+        "description": "Quran Listening home: label on the card of the surah that is playing."
+    },
+    "listening_resume": "Fortsetzen",
+    "@listening_resume": {
+        "description": "Quran Listening home: button to resume the paused surah."
+    },
+    "listening_open_player": "Player öffnen",
+    "@listening_open_player": {
+        "description": "Quran Listening: tapping the mini player opens the full player (screen reader)."
+    },
+    "listening_your_favorites": "Deine Favoriten",
+    "@listening_your_favorites": {
+        "description": "Quran Listening home: section title of the favorite reciters."
+    },
+    "listening_add_favorite": "Hinzufügen",
+    "@listening_add_favorite": {
+        "description": "Quran Listening home: short label on the tile at the end of Your favorites; opens the reciters list to add a favorite reciter."
+    },
+    "listening_favorite_reciter": "Favorit: {reciter}",
+    "@listening_favorite_reciter": {
+        "description": "Quran Listening home: screen reader label of a favorite reciter tile. {reciter} is the reciter name.",
+        "placeholders": {
+            "reciter": {
+                "type": "String"
+            }
+        }
+    },
+    "listening_suggested_reciters": "Empfohlene Rezitatoren",
+    "@listening_suggested_reciters": {
+        "description": "Quran Listening home: section title."
+    },
+    "listening_downloaded_surahs": "Heruntergeladene Suren",
+    "@listening_downloaded_surahs": {
+        "description": "Quran Listening home: section title of surahs saved on the phone."
+    },
+    "listening_available_offline": "Offline verfügbar",
+    "@listening_available_offline": {
+        "description": "Quran Listening home: line under a downloaded surah card."
+    },
+    "listening_home_downloads_empty": "Keine Suren heruntergeladen. Entdecke Rezitatoren, um loszulegen.",
+    "@listening_home_downloads_empty": {
+        "description": "Quran Listening home: Downloaded surahs section when nothing is downloaded."
+    },
+    "listening_surah_number": "Sure {number}",
+    "@listening_surah_number": {
+        "description": "Quran Listening: screen reader label of the surah number tile. {number} is 1 to 114.",
+        "placeholders": {
+            "number": {
+                "type": "int"
+            }
+        }
+    },
+    "listening_all_reciters": "Alle Rezitatoren",
+    "@listening_all_reciters": {
+        "description": "Quran Listening: title of the screen listing every reciter."
+    },
+    "listening_recent": "Zuletzt geöffnet",
+    "@listening_recent": {
+        "description": "Quran Listening, All reciters: title of the row of recently opened reciters."
+    },
+    "listening_clear_all": "Alle entfernen",
+    "@listening_clear_all": {
+        "description": "Quran Listening, All reciters: button that empties the Recent row."
+    },
+    "listening_remove_from_recent": "{reciter} aus „Zuletzt geöffnet“ entfernen",
+    "@listening_remove_from_recent": {
+        "description": "Quran Listening, All reciters: screen reader label of the remove button on a recent reciter. {reciter} is the reciter name.",
+        "placeholders": {
+            "reciter": {
+                "type": "String"
+            }
+        }
+    },
+    "listening_recent_cleared": "Verlauf geleert",
+    "@listening_recent_cleared": {
+        "description": "Quran Listening, All reciters: message after Clear all."
+    },
+    "listening_reciter_search_label": "Rezitatoren nach Namen suchen, auf Englisch oder Arabisch",
+    "@listening_reciter_search_label": {
+        "description": "Quran Listening: screen reader label of the reciter search field. Reciter names can be typed in English or Arabic."
+    },
+    "listening_clear": "Eingabe löschen",
+    "@listening_clear": {
+        "description": "Quran Listening: button that clears the search field (screen reader)."
+    },
+    "listening_reciters_count": "{count, plural, one{{count} Rezitator} other{{count} Rezitatoren}}",
+    "@listening_reciters_count": {
+        "description": "Quran Listening, All reciters: number of reciters shown under the filters.",
+        "placeholders": {
+            "count": {
+                "type": "int"
+            }
+        }
+    },
+    "listening_no_reciter_matches": "Kein Rezitator passt zu „{query}“",
+    "@listening_no_reciter_matches": {
+        "description": "Quran Listening: empty reciter search result. {query} is the text the user typed.",
+        "placeholders": {
+            "query": {
+                "type": "String"
+            }
+        }
+    },
+    "listening_no_reciter_matches_hint": "Versuch eine andere Schreibweise oder den arabischen Namen.",
+    "@listening_no_reciter_matches_hint": {
+        "description": "Quran Listening: hint under the empty reciter search result."
+    },
+    "listening_no_favorite_reciters": "Noch keine Lieblingsrezitatoren",
+    "@listening_no_favorite_reciters": {
+        "description": "Quran Listening, All reciters: Favorites filter when there are none."
+    },
+    "listening_no_favorite_reciters_hint": "Tippe auf das Herz neben einem Rezitator, um ihn hier hinzuzufügen.",
+    "@listening_no_favorite_reciters_hint": {
+        "description": "Quran Listening: hint under \"No favorite reciters yet\". \"Here\" is the Favorites list."
+    },
+    "listening_browse_all_reciters": "Alle Rezitatoren ansehen",
+    "@listening_browse_all_reciters": {
+        "description": "Quran Listening: button under \"No favorite reciters yet\"."
+    },
+    "listening_added_to_favorites": "{reciter} zu Favoriten hinzugefügt",
+    "@listening_added_to_favorites": {
+        "description": "Quran Listening: message after tapping a reciter's heart. {reciter} is the reciter name.",
+        "placeholders": {
+            "reciter": {
+                "type": "String"
+            }
+        }
+    },
+    "listening_removed_from_favorites": "{reciter} aus Favoriten entfernt",
+    "@listening_removed_from_favorites": {
+        "description": "Quran Listening: message after untapping a reciter's heart. {reciter} is the reciter name.",
+        "placeholders": {
+            "reciter": {
+                "type": "String"
+            }
+        }
+    },
+    "listening_download_all": "Alle herunterladen",
+    "@listening_download_all": {
+        "description": "Quran Listening, reciter page: button that downloads every surah of this recitation."
+    },
+    "listening_download_all_body": "{count, plural, one{1 Sure von {reciter} wird zum Offline-Hören gespeichert.} other{{count} Suren von {reciter} werden zum Offline-Hören gespeichert.}}",
+    "@listening_download_all_body": {
+        "description": "Quran Listening: text of the Download all sheet. {reciter} is the reciter name.",
+        "placeholders": {
+            "count": {
+                "type": "int"
+            },
+            "reciter": {
+                "type": "String"
+            }
+        }
+    },
+    "listening_downloading_percent": "Wird heruntergeladen: {percent} %",
+    "@listening_downloading_percent": {
+        "description": "Quran Listening, reciter page: Download all button while downloading. {percent} is 0 to 100.",
+        "placeholders": {
+            "percent": {
+                "type": "int"
+            }
+        }
+    },
+    "listening_download_started": "{surah} wird heruntergeladen…",
+    "@listening_download_started": {
+        "description": "Quran Listening: message when a surah download starts. {surah} is the surah name.",
+        "placeholders": {
+            "surah": {
+                "type": "String"
+            }
+        }
+    },
+    "listening_download_cancelled": "Download von {surah} abgebrochen",
+    "@listening_download_cancelled": {
+        "description": "Quran Listening: message after cancelling a surah download. {surah} is the surah name.",
+        "placeholders": {
+            "surah": {
+                "type": "String"
+            }
+        }
+    },
+    "listening_download_all_stopped": "Bei {done}/{total} gestoppt. Heruntergeladene Suren bleiben erhalten.",
+    "@listening_download_all_stopped": {
+        "description": "Quran Listening: message after stopping Download all. {done} surahs of {total} were downloaded and stay on the phone.",
+        "placeholders": {
+            "done": {
+                "type": "int"
+            },
+            "total": {
+                "type": "int"
+            }
+        }
+    },
+    "listening_search_surah": "Sure nach Name oder Nummer suchen",
+    "@listening_search_surah": {
+        "description": "Quran Listening, reciter page: hint of the surah search field."
+    },
+    "listening_no_surah_matches": "Keine Sure passt zu „{query}“",
+    "@listening_no_surah_matches": {
+        "description": "Quran Listening: empty surah search result. {query} is the text the user typed.",
+        "placeholders": {
+            "query": {
+                "type": "String"
+            }
+        }
+    },
+    "listening_no_surah_matches_hint": "Versuch die Nummer der Sure oder eine andere Schreibweise.",
+    "@listening_no_surah_matches_hint": {
+        "description": "Quran Listening: hint under the empty surah search result."
+    },
+    "listening_choose_recitation": "Rezitation wählen",
+    "@listening_choose_recitation": {
+        "description": "Quran Listening, reciter page: title of the sheet to pick a recitation (rewaya and style, e.g. Hafs · Murattal)."
+    },
+    "listening_change_recitation": "Rezitation ändern: {recitation}",
+    "@listening_change_recitation": {
+        "description": "Quran Listening, reciter page: screen reader label of the recitation button. {recitation} is e.g. \"Hafs · Murattal\".",
+        "placeholders": {
+            "recitation": {
+                "type": "String"
+            }
+        }
+    },
+    "listening_recitation_explain_both": "Murattal ist gleichmäßig, Mujawwad langsamer und melodisch. Rewayas wie Hafs und Warsh sind authentische Arten der Rezitation.",
+    "@listening_recitation_explain_both": {
+        "description": "Quran Listening: explanation in the recitation sheet when the reciter has both styles and several rewayas. Murattal, Mujawwad, Hafs and Warsh are names."
+    },
+    "listening_recitation_explain_mujawwad": "Murattal ist gleichmäßig und gemessen; Mujawwad ist langsamer und melodisch.",
+    "@listening_recitation_explain_mujawwad": {
+        "description": "Quran Listening: explanation in the recitation sheet when the reciter has both styles."
+    },
+    "listening_recitation_explain_rewayas": "Rewayas sind authentische Arten, denselben Koran zu rezitieren, von verschiedenen Überlieferern weitergegeben.",
+    "@listening_recitation_explain_rewayas": {
+        "description": "Quran Listening: explanation in the recitation sheet when the reciter has several rewayas."
+    },
+    "listening_recitation_all_surahs": "{count, plural, one{1 Sure} other{Alle {count} Suren}}",
+    "@listening_recitation_all_surahs": {
+        "description": "Quran Listening, recitation sheet: a recitation that has every surah (usually all 114).",
+        "placeholders": {
+            "count": {
+                "type": "int"
+            }
+        }
+    },
+    "listening_recitation_some_surahs": "{total, plural, one{{available} von {total} Sure} other{{available} von {total} Suren}}",
+    "@listening_recitation_some_surahs": {
+        "description": "Quran Listening, recitation sheet: a recitation that has only {available} of the {total} surahs.",
+        "placeholders": {
+            "available": {
+                "type": "int"
+            },
+            "total": {
+                "type": "int"
+            }
+        }
+    },
+    "listening_missing_card_title": "Sure nicht gefunden?",
+    "@listening_missing_card_title": {
+        "description": "Quran Listening, reciter page: title of the card at the end of the surah list."
+    },
+    "listening_missing_card_body": "{count, plural, one{1 Sure wurde von diesem Rezitator nicht aufgenommen. Hör sie mit einem anderen Rezitator.} other{{count} Suren wurden von diesem Rezitator nicht aufgenommen. Hör sie mit einem anderen Rezitator.}}",
+    "@listening_missing_card_body": {
+        "description": "Quran Listening, reciter page: text of the card at the end of the surah list.",
+        "placeholders": {
+            "count": {
+                "type": "int"
+            }
+        }
+    },
+    "listening_missing_card_cta": "Suren ansehen",
+    "@listening_missing_card_cta": {
+        "description": "Quran Listening, reciter page: button on that card, lists the missing surahs."
+    },
+    "listening_missing_many_title": "{count, plural, one{1 passende Sure wurde von diesem Rezitator nicht aufgenommen} other{{count} passende Suren wurden von diesem Rezitator nicht aufgenommen}}",
+    "@listening_missing_many_title": {
+        "description": "Quran Listening, reciter page: search result row for surahs this reciter has not recorded.",
+        "placeholders": {
+            "count": {
+                "type": "int"
+            }
+        }
+    },
+    "listening_missing_many_hint": "Andere Rezitatoren haben sie aufgenommen. Zum Anhören tippen.",
+    "@listening_missing_many_hint": {
+        "description": "Quran Listening, reciter page: line under that row. \"Them\" are the missing surahs."
+    },
+    "listening_missing_one_title": "{surah} wurde von diesem Rezitator nicht aufgenommen",
+    "@listening_missing_one_title": {
+        "description": "Quran Listening, reciter page: search result row for one surah this reciter has not recorded. {surah} is the surah name.",
+        "placeholders": {
+            "surah": {
+                "type": "String"
+            }
+        }
+    },
+    "listening_missing_one_hint": "{count, plural, one{1 anderer Rezitator hat sie aufgenommen. Zum Anhören tippen.} other{{count} andere Rezitatoren haben sie aufgenommen. Tippe, um einen auszuwählen.}}",
+    "@listening_missing_one_hint": {
+        "description": "Quran Listening, reciter page: line under that row. \"It\" is the surah.",
+        "placeholders": {
+            "count": {
+                "type": "int"
+            }
+        }
+    },
+    "listening_missing_one_cta": "Rezitatoren ansehen",
+    "@listening_missing_one_cta": {
+        "description": "Quran Listening, reciter page: button on that row."
+    },
+    "listening_missing_sheet_title": "Mit einem anderen Rezitator hören",
+    "@listening_missing_sheet_title": {
+        "description": "Quran Listening: title of the sheet listing the surahs this reciter has not recorded."
+    },
+    "listening_missing_sheet_subtitle": "{count, plural, one{1 Sure nicht von {reciter} aufgenommen} other{{count} Suren nicht von {reciter} aufgenommen}}",
+    "@listening_missing_sheet_subtitle": {
+        "description": "Quran Listening: subtitle of that sheet. {reciter} is the reciter name.",
+        "placeholders": {
+            "count": {
+                "type": "int"
+            },
+            "reciter": {
+                "type": "String"
+            }
+        }
+    },
+    "listening_change_reciter": "Rezitator wechseln: {reciter}",
+    "@listening_change_reciter": {
+        "description": "Quran Listening player: screen reader label of the reciter button. {reciter} is the reciter name.",
+        "placeholders": {
+            "reciter": {
+                "type": "String"
+            }
+        }
+    },
+    "listening_play_surah": "{surah} abspielen",
+    "@listening_play_surah": {
+        "description": "Quran Listening: screen reader label of a play button. {surah} is the surah name.",
+        "placeholders": {
+            "surah": {
+                "type": "String"
+            }
+        }
+    },
+    "listening_pause_surah": "{surah} pausieren",
+    "@listening_pause_surah": {
+        "description": "Quran Listening: screen reader label of a pause button. {surah} is the surah name.",
+        "placeholders": {
+            "surah": {
+                "type": "String"
+            }
+        }
+    },
+    "listening_repeat_off": "Wiederholen aus",
+    "@listening_repeat_off": {
+        "description": "Quran Listening player: repeat button state (screen reader)."
+    },
+    "listening_repeat_one": "Diese Sure wiederholen",
+    "@listening_repeat_one": {
+        "description": "Quran Listening player: repeat button state, repeats the current surah."
+    },
+    "listening_repeat_all": "Alle Suren wiederholen",
+    "@listening_repeat_all": {
+        "description": "Quran Listening player: repeat button state, repeats the whole queue."
+    },
+    "listening_playback_speed": "Wiedergabegeschwindigkeit {speed}×",
+    "@listening_playback_speed": {
+        "description": "Quran Listening player: screen reader label of the speed button. {speed} is e.g. 1.25.",
+        "placeholders": {
+            "speed": {
+                "type": "String"
+            }
+        }
+    },
+    "listening_paused": "Pausiert",
+    "@listening_paused": {
+        "description": "Quran Listening: mini player status when paused."
+    },
+    "listening_waiting_for_connection": "Warte auf Verbindung",
+    "@listening_waiting_for_connection": {
+        "description": "Quran Listening: player status when streaming waits for the internet."
+    },
+    "listening_select_surahs": "Suren auswählen",
+    "@listening_select_surahs": {
+        "description": "Quran Listening, Downloads: title in select mode."
+    },
+    "listening_select_all": "Alle auswählen",
+    "@listening_select_all": {
+        "description": "Quran Listening, Downloads: button in select mode."
+    },
+    "listening_deselect_all": "Auswahl aufheben",
+    "@listening_deselect_all": {
+        "description": "Quran Listening, Downloads: same button when everything is selected."
+    },
+    "listening_selected_count": "{count, plural, other{{count} ausgewählt}}",
+    "@listening_selected_count": {
+        "description": "Quran Listening, Downloads: number of selected surahs in select mode.",
+        "placeholders": {
+            "count": {
+                "type": "int"
+            }
+        }
+    },
+    "listening_delete": "Löschen",
+    "@listening_delete": {
+        "description": "Quran Listening, Downloads: confirm button of the delete sheet."
+    },
+    "listening_delete_count": "{count, plural, other{{count} löschen}}",
+    "@listening_delete_count": {
+        "description": "Quran Listening, Downloads: button that deletes the {count} selected surahs.",
+        "placeholders": {
+            "count": {
+                "type": "int"
+            }
+        }
+    },
+    "listening_delete_all": "Alle löschen",
+    "@listening_delete_all": {
+        "description": "Quran Listening, Downloads: menu item that deletes every download."
+    },
+    "listening_delete_selected_question": "{count, plural, one{1 Sure löschen?} other{{count} Suren löschen?}}",
+    "@listening_delete_selected_question": {
+        "description": "Quran Listening, Downloads: title of the confirm sheet.",
+        "placeholders": {
+            "count": {
+                "type": "int"
+            }
+        }
+    },
+    "listening_delete_all_question": "Alle Downloads löschen?",
+    "@listening_delete_all_question": {
+        "description": "Quran Listening, Downloads: title of the confirm sheet for Delete all."
+    },
+    "listening_delete_body": "{count, plural, one{1 Sure wird von diesem Telefon entfernt. Du kannst sie jederzeit erneut herunterladen.} other{{count} Suren werden von diesem Telefon entfernt. Du kannst sie jederzeit erneut herunterladen.}}",
+    "@listening_delete_body": {
+        "description": "Quran Listening, Downloads: text of the confirm sheet.",
+        "placeholders": {
+            "count": {
+                "type": "int"
+            }
+        }
+    },
+    "listening_deleted_count": "{count, plural, one{1 Sure gelöscht} other{{count} Suren gelöscht}}",
+    "@listening_deleted_count": {
+        "description": "Quran Listening, Downloads: message after deleting.",
+        "placeholders": {
+            "count": {
+                "type": "int"
+            }
+        }
+    },
+    "listening_downloads_empty": "Noch nichts heruntergeladen",
+    "@listening_downloads_empty": {
+        "description": "Quran Listening: Downloads screen when empty."
+    },
+    "listening_downloads_empty_hint": "Nutze „Herunterladen“ im Player oder auf der Seite eines Rezitators. Heruntergeladene Suren laufen auch offline.",
+    "@listening_downloads_empty_hint": {
+        "description": "Quran Listening: hint on the empty Downloads screen. \"Download\" is the download button."
+    },
+    "listening_browse_reciters": "Rezitatoren entdecken",
+    "@listening_browse_reciters": {
+        "description": "Quran Listening: button on the empty Downloads screen."
+    },
+    "listening_offline_title": "Du bist offline.",
+    "@listening_offline_title": {
+        "description": "Quran Listening: first line of the offline strip."
+    },
+    "listening_offline_hint": "Heruntergeladene Suren laufen weiterhin.",
+    "@listening_offline_hint": {
+        "description": "Quran Listening: second line of the offline strip."
+    },
+    "listening_needs_connection": "Benötigt eine Verbindung. Lade sie herunter, wenn du wieder online bist.",
+    "@listening_needs_connection": {
+        "description": "Quran Listening: message when tapping a surah that is not downloaded while offline. \"It\" is the surah."
+    },
+    "listening_reciters_error": "Rezitatoren konnten nicht geladen werden",
+    "@listening_reciters_error": {
+        "description": "Quran Listening: error when the reciter list fails to load."
+    },
+    "listening_reciters_error_hint": "Prüfe deine Verbindung und versuch es erneut.",
+    "@listening_reciters_error_hint": {
+        "description": "Quran Listening: hint under that error."
     }
 }

@@ -4643,192 +4643,204 @@ class AppLocalizationsPl extends AppLocalizations {
   }
 
   @override
-  String get listening_downloads => 'Downloads';
+  String get listening_downloads => 'Pobrane';
 
   @override
-  String get listening_search_reciters => 'Search reciters';
+  String get listening_search_reciters => 'Szukaj recytatorów';
 
   @override
-  String get listening_continue_listening => 'Continue listening';
+  String get listening_continue_listening => 'Słuchaj dalej';
 
   @override
-  String get listening_start_listening => 'Start listening';
+  String get listening_start_listening => 'Zacznij słuchać';
 
   @override
-  String get listening_now_playing => 'Now playing';
+  String get listening_now_playing => 'Teraz odtwarzane';
 
   @override
-  String get listening_resume => 'Resume';
+  String get listening_resume => 'Wznów';
 
   @override
-  String get listening_open_player => 'Open player';
+  String get listening_open_player => 'Otwórz odtwarzacz';
 
   @override
-  String get listening_your_favorites => 'Your favorites';
+  String get listening_your_favorites => 'Twoje ulubione';
 
   @override
-  String get listening_add_favorite => 'Add';
+  String get listening_add_favorite => 'Dodaj';
 
   @override
   String listening_favorite_reciter(String reciter) {
-    return 'Favorite: $reciter';
+    return 'Ulubiony: $reciter';
   }
 
   @override
-  String get listening_suggested_reciters => 'Suggested reciters';
+  String get listening_suggested_reciters => 'Polecani recytatorzy';
 
   @override
-  String get listening_downloaded_surahs => 'Downloaded surahs';
+  String get listening_downloaded_surahs => 'Pobrane sury';
 
   @override
-  String get listening_available_offline => 'Available offline';
+  String get listening_available_offline => 'Dostępne offline';
 
   @override
   String get listening_home_downloads_empty =>
-      'No surahs downloaded. Browse reciters to get started.';
+      'Brak pobranych sur. Przeglądaj recytatorów, aby zacząć.';
 
   @override
   String listening_surah_number(int number) {
-    return 'Surah $number';
+    return 'Sura $number';
   }
 
   @override
-  String get listening_all_reciters => 'All reciters';
+  String get listening_all_reciters => 'Wszyscy recytatorzy';
 
   @override
-  String get listening_recent => 'Recent';
+  String get listening_recent => 'Ostatnie';
 
   @override
-  String get listening_clear_all => 'Clear all';
+  String get listening_clear_all => 'Wyczyść wszystko';
 
   @override
   String listening_remove_from_recent(String reciter) {
-    return 'Remove $reciter from recent';
+    return 'Usuń $reciter z ostatnich';
   }
 
   @override
-  String get listening_recent_cleared => 'Recent cleared';
+  String get listening_recent_cleared => 'Wyczyszczono ostatnie';
 
   @override
   String get listening_reciter_search_label =>
-      'Search reciters by name, in English or Arabic';
+      'Szukaj recytatorów po imieniu, po angielsku lub arabsku';
 
   @override
-  String get listening_clear => 'Clear';
+  String get listening_clear => 'Wyczyść';
 
   @override
   String listening_reciters_count(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count reciters',
-      one: '$count reciter',
+      other: '$count recytatora',
+      many: '$count recytatorów',
+      few: '$count recytatorzy',
+      one: '$count recytator',
     );
     return '$_temp0';
   }
 
   @override
   String listening_no_reciter_matches(String query) {
-    return 'No reciter matches “$query”';
+    return 'Brak recytatorów pasujących do „$query”';
   }
 
   @override
   String get listening_no_reciter_matches_hint =>
-      'Try another spelling or the Arabic name.';
+      'Spróbuj innej pisowni lub arabskiego imienia.';
 
   @override
-  String get listening_no_favorite_reciters => 'No favorite reciters yet';
+  String get listening_no_favorite_reciters =>
+      'Nie masz jeszcze ulubionych recytatorów';
 
   @override
   String get listening_no_favorite_reciters_hint =>
-      'Tap the heart next to a reciter to add them here.';
+      'Dotknij serca obok recytatora, aby dodać go tutaj.';
 
   @override
-  String get listening_browse_all_reciters => 'Browse all reciters';
+  String get listening_browse_all_reciters =>
+      'Przeglądaj wszystkich recytatorów';
 
   @override
   String listening_added_to_favorites(String reciter) {
-    return '$reciter added to favorites';
+    return 'Dodano $reciter do ulubionych';
   }
 
   @override
   String listening_removed_from_favorites(String reciter) {
-    return '$reciter removed from favorites';
+    return 'Usunięto $reciter z ulubionych';
   }
 
   @override
-  String get listening_download_all => 'Download all';
+  String get listening_download_all => 'Pobierz wszystkie';
 
   @override
   String listening_download_all_body(int count, String reciter) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count surahs by $reciter will be saved for offline listening.',
-      one: '1 surah by $reciter will be saved for offline listening.',
+      other:
+          '$count sury w wykonaniu $reciter zostanie zapisane do słuchania offline.',
+      many:
+          '$count sur w wykonaniu $reciter zostanie zapisanych do słuchania offline.',
+      few:
+          '$count sury w wykonaniu $reciter zostaną zapisane do słuchania offline.',
+      one:
+          '$count sura w wykonaniu $reciter zostanie zapisana do słuchania offline.',
     );
     return '$_temp0';
   }
 
   @override
   String listening_downloading_percent(int percent) {
-    return 'Downloading $percent%';
+    return 'Pobieranie $percent%';
   }
 
   @override
   String listening_download_started(String surah) {
-    return 'Downloading $surah…';
+    return 'Pobieranie: $surah…';
   }
 
   @override
   String listening_download_cancelled(String surah) {
-    return 'Download of $surah cancelled';
+    return 'Anulowano pobieranie: $surah';
   }
 
   @override
   String listening_download_all_stopped(int done, int total) {
-    return 'Stopped at $done/$total. Downloaded surahs stay.';
+    return 'Zatrzymano na $done/$total. Pobrane sury zostają.';
   }
 
   @override
-  String get listening_search_surah => 'Search surah name or number';
+  String get listening_search_surah => 'Szukaj po nazwie lub numerze sury';
 
   @override
   String listening_no_surah_matches(String query) {
-    return 'No surah matches “$query”';
+    return 'Brak sur pasujących do „$query”';
   }
 
   @override
   String get listening_no_surah_matches_hint =>
-      'Try the surah number or another spelling.';
+      'Spróbuj numeru sury lub innej pisowni.';
 
   @override
-  String get listening_choose_recitation => 'Choose a recitation';
+  String get listening_choose_recitation => 'Wybierz recytację';
 
   @override
   String listening_change_recitation(String recitation) {
-    return 'Change recitation: $recitation';
+    return 'Zmień recytację: $recitation';
   }
 
   @override
   String get listening_recitation_explain_both =>
-      'Murattal is steady, Mujawwad slower and melodic. Rewayas like Hafs and Warsh are authentic ways of reciting.';
+      'Murattal jest równy, Mujawwad wolniejszy i melodyjny. Riwaje, takie jak Hafs i Warsh, to autentyczne sposoby recytacji.';
 
   @override
   String get listening_recitation_explain_mujawwad =>
-      'Murattal is steady and measured; Mujawwad is slower and melodic.';
+      'Murattal jest równy i miarowy; Mujawwad jest wolniejszy i melodyjny.';
 
   @override
   String get listening_recitation_explain_rewayas =>
-      'Rewayas are authentic ways of reciting the same Quran, passed down by different narrators.';
+      'Riwaje to autentyczne sposoby recytowania tego samego Koranu, przekazane przez różnych przekazicieli.';
 
   @override
   String listening_recitation_all_surahs(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'All $count surahs',
-      one: '1 surah',
+      other: 'Wszystkie $count sury',
+      many: 'Wszystkie $count sur',
+      few: 'Wszystkie $count sury',
+      one: '$count sura',
     );
     return '$_temp0';
   }
@@ -4838,14 +4850,16 @@ class AppLocalizationsPl extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       total,
       locale: localeName,
-      other: '$available of $total surahs',
-      one: '$available of $total surah',
+      other: '$available z $total sury',
+      many: '$available z $total sur',
+      few: '$available z $total sur',
+      one: '$available z $total sury',
     );
     return '$_temp0';
   }
 
   @override
-  String get listening_missing_card_title => 'Can’t find a surah?';
+  String get listening_missing_card_title => 'Nie możesz znaleźć sury?';
 
   @override
   String listening_missing_card_body(int count) {
@@ -4853,34 +4867,40 @@ class AppLocalizationsPl extends AppLocalizations {
       count,
       locale: localeName,
       other:
-          '$count surahs aren’t recorded by this reciter. Listen to those with another reciter.',
+          '$count sury nie zostało nagrane przez tego recytatora. Posłuchaj ich w wykonaniu innego recytatora.',
+      many:
+          '$count sur nie zostało nagranych przez tego recytatora. Posłuchaj ich w wykonaniu innego recytatora.',
+      few:
+          '$count sury nie zostały nagrane przez tego recytatora. Posłuchaj ich w wykonaniu innego recytatora.',
       one:
-          '1 surah isn’t recorded by this reciter. Listen to it with another reciter.',
+          '$count sura nie została nagrana przez tego recytatora. Posłuchaj jej w wykonaniu innego recytatora.',
     );
     return '$_temp0';
   }
 
   @override
-  String get listening_missing_card_cta => 'See surahs';
+  String get listening_missing_card_cta => 'Zobacz sury';
 
   @override
   String listening_missing_many_title(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count matching surahs aren’t recorded by this reciter',
-      one: '1 matching surah isn’t recorded by this reciter',
+      other: '$count pasującej sury nie nagrał ten recytator',
+      many: '$count pasujących sur nie zostało nagranych przez tego recytatora',
+      few: '$count pasujące sury nie zostały nagrane przez tego recytatora',
+      one: '$count pasująca sura nie została nagrana przez tego recytatora',
     );
     return '$_temp0';
   }
 
   @override
   String get listening_missing_many_hint =>
-      'Other reciters have recorded them. Tap to listen.';
+      'Nagrali je inni recytatorzy. Dotknij, aby posłuchać.';
 
   @override
   String listening_missing_one_title(String surah) {
-    return '$surah isn’t recorded by this reciter';
+    return '$surah: brak nagrania tego recytatora';
   }
 
   @override
@@ -4888,112 +4908,119 @@ class AppLocalizationsPl extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count other reciters have recorded it. Tap to choose one.',
-      one: '1 other reciter has recorded it. Tap to listen.',
+      other: 'Nagrało ją $count innego recytatora. Dotknij, aby posłuchać.',
+      many: 'Nagrało ją $count innych recytatorów. Dotknij, aby posłuchać.',
+      few: 'Nagrali ją $count inni recytatorzy. Dotknij, aby posłuchać.',
+      one: 'Nagrał ją $count inny recytator. Dotknij, aby posłuchać.',
     );
     return '$_temp0';
   }
 
   @override
-  String get listening_missing_one_cta => 'See reciters';
+  String get listening_missing_one_cta => 'Zobacz recytatorów';
 
   @override
-  String get listening_missing_sheet_title => 'Listen with another reciter';
+  String get listening_missing_sheet_title =>
+      'Posłuchaj w wykonaniu innego recytatora';
 
   @override
   String listening_missing_sheet_subtitle(int count, String reciter) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count surahs not recorded by $reciter',
-      one: '1 surah not recorded by $reciter',
+      other: '$count sury bez nagrania: $reciter',
+      many: '$count sur bez nagrania: $reciter',
+      few: '$count sury bez nagrania: $reciter',
+      one: '$count sura bez nagrania: $reciter',
     );
     return '$_temp0';
   }
 
   @override
   String listening_change_reciter(String reciter) {
-    return 'Change reciter: $reciter';
+    return 'Zmień recytatora: $reciter';
   }
 
   @override
   String listening_play_surah(String surah) {
-    return 'Play $surah';
+    return 'Odtwórz $surah';
   }
 
   @override
   String listening_pause_surah(String surah) {
-    return 'Pause $surah';
+    return 'Wstrzymaj $surah';
   }
 
   @override
-  String get listening_repeat_off => 'Repeat off';
+  String get listening_repeat_off => 'Powtarzanie wyłączone';
 
   @override
-  String get listening_repeat_one => 'Repeat this surah';
+  String get listening_repeat_one => 'Powtarzaj tę surę';
 
   @override
-  String get listening_repeat_all => 'Repeat all surahs';
+  String get listening_repeat_all => 'Powtarzaj wszystkie sury';
 
   @override
   String listening_playback_speed(String speed) {
-    return 'Playback speed $speed×';
+    return 'Prędkość odtwarzania $speed×';
   }
 
   @override
-  String get listening_paused => 'Paused';
+  String get listening_paused => 'Wstrzymano';
 
   @override
-  String get listening_waiting_for_connection => 'Waiting for connection';
+  String get listening_waiting_for_connection => 'Oczekiwanie na połączenie';
 
   @override
-  String get listening_select_surahs => 'Select surahs';
+  String get listening_select_surahs => 'Wybierz sury';
 
   @override
-  String get listening_select_all => 'Select all';
+  String get listening_select_all => 'Zaznacz wszystkie';
 
   @override
-  String get listening_deselect_all => 'Deselect all';
+  String get listening_deselect_all => 'Odznacz wszystkie';
 
   @override
   String listening_selected_count(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count selected',
+      other: 'Wybrano: $count',
     );
     return '$_temp0';
   }
 
   @override
-  String get listening_delete => 'Delete';
+  String get listening_delete => 'Usuń';
 
   @override
   String listening_delete_count(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'Delete $count',
+      other: 'Usuń ($count)',
     );
     return '$_temp0';
   }
 
   @override
-  String get listening_delete_all => 'Delete all';
+  String get listening_delete_all => 'Usuń wszystkie';
 
   @override
   String listening_delete_selected_question(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'Delete $count surahs?',
-      one: 'Delete 1 surah?',
+      other: 'Usunąć $count sury?',
+      many: 'Usunąć $count sur?',
+      few: 'Usunąć $count sury?',
+      one: 'Usunąć $count surę?',
     );
     return '$_temp0';
   }
 
   @override
-  String get listening_delete_all_question => 'Delete all downloads?';
+  String get listening_delete_all_question => 'Usunąć wszystkie pobrane?';
 
   @override
   String listening_delete_body(int count) {
@@ -5001,9 +5028,13 @@ class AppLocalizationsPl extends AppLocalizations {
       count,
       locale: localeName,
       other:
-          '$count surahs will be removed from this phone. You can download them again anytime.',
+          '$count sury zostanie usunięte z tego telefonu. Możesz je pobrać ponownie w każdej chwili.',
+      many:
+          '$count sur zostanie usuniętych z tego telefonu. Możesz je pobrać ponownie w każdej chwili.',
+      few:
+          '$count sury zostaną usunięte z tego telefonu. Możesz je pobrać ponownie w każdej chwili.',
       one:
-          '1 surah will be removed from this phone. You can download it again anytime.',
+          '$count sura zostanie usunięta z tego telefonu. Możesz ją pobrać ponownie w każdej chwili.',
     );
     return '$_temp0';
   }
@@ -5013,36 +5044,38 @@ class AppLocalizationsPl extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count surahs deleted',
-      one: '1 surah deleted',
+      other: 'Usunięto $count sury',
+      many: 'Usunięto $count sur',
+      few: 'Usunięto $count sury',
+      one: 'Usunięto $count surę',
     );
     return '$_temp0';
   }
 
   @override
-  String get listening_downloads_empty => 'Nothing downloaded yet';
+  String get listening_downloads_empty => 'Nic jeszcze nie pobrano';
 
   @override
   String get listening_downloads_empty_hint =>
-      'Use Download in the player or on a reciter page. Downloaded surahs play offline.';
+      'Użyj przycisku Pobierz w odtwarzaczu lub na stronie recytatora. Pobrane sury można odtwarzać offline.';
 
   @override
-  String get listening_browse_reciters => 'Browse reciters';
+  String get listening_browse_reciters => 'Przeglądaj recytatorów';
 
   @override
-  String get listening_offline_title => 'You’re offline.';
+  String get listening_offline_title => 'Jesteś offline.';
 
   @override
-  String get listening_offline_hint => 'Downloaded surahs still play.';
+  String get listening_offline_hint => 'Pobrane sury nadal można odtwarzać.';
 
   @override
   String get listening_needs_connection =>
-      'Needs a connection. Download it next time you’re online.';
+      'Wymaga połączenia. Pobierz tę surę, gdy następnym razem będziesz online.';
 
   @override
-  String get listening_reciters_error => 'Couldn’t load reciters';
+  String get listening_reciters_error => 'Nie udało się wczytać recytatorów';
 
   @override
   String get listening_reciters_error_hint =>
-      'Check your connection and try again.';
+      'Sprawdź połączenie i spróbuj ponownie.';
 }

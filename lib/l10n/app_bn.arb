@@ -3693,6 +3693,514 @@
     },
     "azkar_repeat_position": "{total}-এর মধ্যে পুনরাবৃত্তি {current}",
     "@azkar_repeat_position": {
-        "description": "Lock screen / notification subtitle while a zikr repeats, e.g. 'Repeat 2 of 3 · Zikr 6 of 13'. {current} = the recitation playing now, {total} = how many times the zikr is said. \"Repeat\" is a noun here (repetition), not the button verb."
+        "description": "Lock screen / notification subtitle while a zikr repeats, e.g. 'Repeat 2 of 3 · Zikr 6 of 13'. {current} = the recitation playing now, {total} = how many times the zikr is said. \"Repeat\" is a noun here (repetition), not the button verb.",
+        "placeholders": {
+            "current": {
+                "type": "int",
+                "example": "2"
+            },
+            "total": {
+                "type": "int",
+                "example": "3"
+            }
+        }
+    },
+    "listening_downloads": "ডাউনলোডসমূহ",
+    "@listening_downloads": {
+        "description": "Quran Listening: home top bar button and title of the Downloads screen (surahs saved on the phone)."
+    },
+    "listening_search_reciters": "ক্বারী খুঁজুন",
+    "@listening_search_reciters": {
+        "description": "Quran Listening home: search button label, read by screen readers."
+    },
+    "listening_continue_listening": "শোনা চালিয়ে যান",
+    "@listening_continue_listening": {
+        "description": "Quran Listening home: section title above the last played surah."
+    },
+    "listening_start_listening": "শোনা শুরু করুন",
+    "@listening_start_listening": {
+        "description": "Quran Listening home: card title shown before anything was played."
+    },
+    "listening_now_playing": "এখন চলছে",
+    "@listening_now_playing": {
+        "description": "Quran Listening home: label on the card of the surah that is playing."
+    },
+    "listening_resume": "আবার চালান",
+    "@listening_resume": {
+        "description": "Quran Listening home: button to resume the paused surah."
+    },
+    "listening_open_player": "প্লেয়ার খুলুন",
+    "@listening_open_player": {
+        "description": "Quran Listening: tapping the mini player opens the full player (screen reader)."
+    },
+    "listening_your_favorites": "আপনার প্রিয়",
+    "@listening_your_favorites": {
+        "description": "Quran Listening home: section title of the favorite reciters."
+    },
+    "listening_add_favorite": "যোগ করুন",
+    "@listening_add_favorite": {
+        "description": "Quran Listening home: short label on the tile at the end of Your favorites; opens the reciters list to add a favorite reciter."
+    },
+    "listening_favorite_reciter": "প্রিয়: {reciter}",
+    "@listening_favorite_reciter": {
+        "description": "Quran Listening home: screen reader label of a favorite reciter tile. {reciter} is the reciter name.",
+        "placeholders": {
+            "reciter": {
+                "type": "String"
+            }
+        }
+    },
+    "listening_suggested_reciters": "প্রস্তাবিত ক্বারীগণ",
+    "@listening_suggested_reciters": {
+        "description": "Quran Listening home: section title."
+    },
+    "listening_downloaded_surahs": "ডাউনলোড করা সূরা",
+    "@listening_downloaded_surahs": {
+        "description": "Quran Listening home: section title of surahs saved on the phone."
+    },
+    "listening_available_offline": "অফলাইনে উপলব্ধ",
+    "@listening_available_offline": {
+        "description": "Quran Listening home: line under a downloaded surah card."
+    },
+    "listening_home_downloads_empty": "কোনো সূরা ডাউনলোড করা হয়নি। শুরু করতে ক্বারীদের তালিকা দেখুন।",
+    "@listening_home_downloads_empty": {
+        "description": "Quran Listening home: Downloaded surahs section when nothing is downloaded."
+    },
+    "listening_surah_number": "সূরা {number}",
+    "@listening_surah_number": {
+        "description": "Quran Listening: screen reader label of the surah number tile. {number} is 1 to 114.",
+        "placeholders": {
+            "number": {
+                "type": "int"
+            }
+        }
+    },
+    "listening_all_reciters": "সকল ক্বারী",
+    "@listening_all_reciters": {
+        "description": "Quran Listening: title of the screen listing every reciter."
+    },
+    "listening_recent": "সাম্প্রতিক",
+    "@listening_recent": {
+        "description": "Quran Listening, All reciters: title of the row of recently opened reciters."
+    },
+    "listening_clear_all": "সব সরান",
+    "@listening_clear_all": {
+        "description": "Quran Listening, All reciters: button that empties the Recent row."
+    },
+    "listening_remove_from_recent": "সাম্প্রতিক থেকে {reciter} সরান",
+    "@listening_remove_from_recent": {
+        "description": "Quran Listening, All reciters: screen reader label of the remove button on a recent reciter. {reciter} is the reciter name.",
+        "placeholders": {
+            "reciter": {
+                "type": "String"
+            }
+        }
+    },
+    "listening_recent_cleared": "সাম্প্রতিক তালিকা খালি করা হয়েছে",
+    "@listening_recent_cleared": {
+        "description": "Quran Listening, All reciters: message after Clear all."
+    },
+    "listening_reciter_search_label": "নাম দিয়ে ক্বারী খুঁজুন, ইংরেজি বা আরবিতে",
+    "@listening_reciter_search_label": {
+        "description": "Quran Listening: screen reader label of the reciter search field. Reciter names can be typed in English or Arabic."
+    },
+    "listening_clear": "খালি করুন",
+    "@listening_clear": {
+        "description": "Quran Listening: button that clears the search field (screen reader)."
+    },
+    "listening_reciters_count": "{count, plural, one{{count} জন ক্বারী} other{{count} জন ক্বারী}}",
+    "@listening_reciters_count": {
+        "description": "Quran Listening, All reciters: number of reciters shown under the filters.",
+        "placeholders": {
+            "count": {
+                "type": "int"
+            }
+        }
+    },
+    "listening_no_reciter_matches": "“{query}”-এর সাথে কোনো ক্বারী মেলেনি",
+    "@listening_no_reciter_matches": {
+        "description": "Quran Listening: empty reciter search result. {query} is the text the user typed.",
+        "placeholders": {
+            "query": {
+                "type": "String"
+            }
+        }
+    },
+    "listening_no_reciter_matches_hint": "অন্য বানান বা আরবি নাম দিয়ে চেষ্টা করুন।",
+    "@listening_no_reciter_matches_hint": {
+        "description": "Quran Listening: hint under the empty reciter search result."
+    },
+    "listening_no_favorite_reciters": "এখনো কোনো প্রিয় ক্বারী নেই",
+    "@listening_no_favorite_reciters": {
+        "description": "Quran Listening, All reciters: Favorites filter when there are none."
+    },
+    "listening_no_favorite_reciters_hint": "এখানে যোগ করতে ক্বারীর পাশের হার্টে ট্যাপ করুন।",
+    "@listening_no_favorite_reciters_hint": {
+        "description": "Quran Listening: hint under \"No favorite reciters yet\". \"Here\" is the Favorites list."
+    },
+    "listening_browse_all_reciters": "সকল ক্বারী দেখুন",
+    "@listening_browse_all_reciters": {
+        "description": "Quran Listening: button under \"No favorite reciters yet\"."
+    },
+    "listening_added_to_favorites": "{reciter} প্রিয় তালিকায় যোগ করা হয়েছে",
+    "@listening_added_to_favorites": {
+        "description": "Quran Listening: message after tapping a reciter's heart. {reciter} is the reciter name.",
+        "placeholders": {
+            "reciter": {
+                "type": "String"
+            }
+        }
+    },
+    "listening_removed_from_favorites": "{reciter} প্রিয় তালিকা থেকে সরানো হয়েছে",
+    "@listening_removed_from_favorites": {
+        "description": "Quran Listening: message after untapping a reciter's heart. {reciter} is the reciter name.",
+        "placeholders": {
+            "reciter": {
+                "type": "String"
+            }
+        }
+    },
+    "listening_download_all": "সব ডাউনলোড করুন",
+    "@listening_download_all": {
+        "description": "Quran Listening, reciter page: button that downloads every surah of this recitation."
+    },
+    "listening_download_all_body": "{count, plural, one{{reciter}-এর {count}টি সূরা অফলাইনে শোনার জন্য সংরক্ষণ করা হবে।} other{{reciter}-এর {count}টি সূরা অফলাইনে শোনার জন্য সংরক্ষণ করা হবে।}}",
+    "@listening_download_all_body": {
+        "description": "Quran Listening: text of the Download all sheet. {reciter} is the reciter name.",
+        "placeholders": {
+            "count": {
+                "type": "int"
+            },
+            "reciter": {
+                "type": "String"
+            }
+        }
+    },
+    "listening_downloading_percent": "ডাউনলোড হচ্ছে {percent}%",
+    "@listening_downloading_percent": {
+        "description": "Quran Listening, reciter page: Download all button while downloading. {percent} is 0 to 100.",
+        "placeholders": {
+            "percent": {
+                "type": "int"
+            }
+        }
+    },
+    "listening_download_started": "{surah} ডাউনলোড হচ্ছে…",
+    "@listening_download_started": {
+        "description": "Quran Listening: message when a surah download starts. {surah} is the surah name.",
+        "placeholders": {
+            "surah": {
+                "type": "String"
+            }
+        }
+    },
+    "listening_download_cancelled": "{surah} ডাউনলোড বাতিল করা হয়েছে",
+    "@listening_download_cancelled": {
+        "description": "Quran Listening: message after cancelling a surah download. {surah} is the surah name.",
+        "placeholders": {
+            "surah": {
+                "type": "String"
+            }
+        }
+    },
+    "listening_download_all_stopped": "{done}/{total}-এ থামানো হয়েছে। ডাউনলোড করা সূরাগুলো থেকে যাবে।",
+    "@listening_download_all_stopped": {
+        "description": "Quran Listening: message after stopping Download all. {done} surahs of {total} were downloaded and stay on the phone.",
+        "placeholders": {
+            "done": {
+                "type": "int"
+            },
+            "total": {
+                "type": "int"
+            }
+        }
+    },
+    "listening_search_surah": "সূরার নাম বা নম্বর দিয়ে খুঁজুন",
+    "@listening_search_surah": {
+        "description": "Quran Listening, reciter page: hint of the surah search field."
+    },
+    "listening_no_surah_matches": "“{query}”-এর সাথে কোনো সূরা মেলেনি",
+    "@listening_no_surah_matches": {
+        "description": "Quran Listening: empty surah search result. {query} is the text the user typed.",
+        "placeholders": {
+            "query": {
+                "type": "String"
+            }
+        }
+    },
+    "listening_no_surah_matches_hint": "সূরার নম্বর বা অন্য বানান দিয়ে চেষ্টা করুন।",
+    "@listening_no_surah_matches_hint": {
+        "description": "Quran Listening: hint under the empty surah search result."
+    },
+    "listening_choose_recitation": "একটি তেলাওয়াত বেছে নিন",
+    "@listening_choose_recitation": {
+        "description": "Quran Listening, reciter page: title of the sheet to pick a recitation (rewaya and style, e.g. Hafs · Murattal)."
+    },
+    "listening_change_recitation": "তেলাওয়াত পরিবর্তন করুন: {recitation}",
+    "@listening_change_recitation": {
+        "description": "Quran Listening, reciter page: screen reader label of the recitation button. {recitation} is e.g. \"Hafs · Murattal\".",
+        "placeholders": {
+            "recitation": {
+                "type": "String"
+            }
+        }
+    },
+    "listening_recitation_explain_both": "মুরাত্তাল স্থির গতির, মুজাওয়াদ ধীর ও সুরেলা। হাফস ও ওয়ারশের মতো রেওয়ায়াগুলো তেলাওয়াতের প্রামাণিক পদ্ধতি।",
+    "@listening_recitation_explain_both": {
+        "description": "Quran Listening: explanation in the recitation sheet when the reciter has both styles and several rewayas. Murattal, Mujawwad, Hafs and Warsh are names."
+    },
+    "listening_recitation_explain_mujawwad": "মুরাত্তাল স্থির ও পরিমিত; মুজাওয়াদ ধীর ও সুরেলা।",
+    "@listening_recitation_explain_mujawwad": {
+        "description": "Quran Listening: explanation in the recitation sheet when the reciter has both styles."
+    },
+    "listening_recitation_explain_rewayas": "রেওয়ায়া হলো একই কুরআন তেলাওয়াতের প্রামাণিক পদ্ধতি, যা বিভিন্ন বর্ণনাকারীর মাধ্যমে আমাদের কাছে এসেছে।",
+    "@listening_recitation_explain_rewayas": {
+        "description": "Quran Listening: explanation in the recitation sheet when the reciter has several rewayas."
+    },
+    "listening_recitation_all_surahs": "{count, plural, one{{count}টি সূরা} other{সব {count}টি সূরা}}",
+    "@listening_recitation_all_surahs": {
+        "description": "Quran Listening, recitation sheet: a recitation that has every surah (usually all 114).",
+        "placeholders": {
+            "count": {
+                "type": "int"
+            }
+        }
+    },
+    "listening_recitation_some_surahs": "{total, plural, one{{total}টির মধ্যে {available}টি সূরা} other{{total}টির মধ্যে {available}টি সূরা}}",
+    "@listening_recitation_some_surahs": {
+        "description": "Quran Listening, recitation sheet: a recitation that has only {available} of the {total} surahs.",
+        "placeholders": {
+            "available": {
+                "type": "int"
+            },
+            "total": {
+                "type": "int"
+            }
+        }
+    },
+    "listening_missing_card_title": "কোনো সূরা খুঁজে পাচ্ছেন না?",
+    "@listening_missing_card_title": {
+        "description": "Quran Listening, reciter page: title of the card at the end of the surah list."
+    },
+    "listening_missing_card_body": "{count, plural, one{এই ক্বারী {count}টি সূরা রেকর্ড করেননি। অন্য ক্বারীর কণ্ঠে এটি শুনুন।} other{এই ক্বারী {count}টি সূরা রেকর্ড করেননি। অন্য ক্বারীর কণ্ঠে সেগুলো শুনুন।}}",
+    "@listening_missing_card_body": {
+        "description": "Quran Listening, reciter page: text of the card at the end of the surah list.",
+        "placeholders": {
+            "count": {
+                "type": "int"
+            }
+        }
+    },
+    "listening_missing_card_cta": "সূরাগুলো দেখুন",
+    "@listening_missing_card_cta": {
+        "description": "Quran Listening, reciter page: button on that card, lists the missing surahs."
+    },
+    "listening_missing_many_title": "{count, plural, one{মিলে যাওয়া {count}টি সূরা এই ক্বারী রেকর্ড করেননি} other{মিলে যাওয়া {count}টি সূরা এই ক্বারী রেকর্ড করেননি}}",
+    "@listening_missing_many_title": {
+        "description": "Quran Listening, reciter page: search result row for surahs this reciter has not recorded.",
+        "placeholders": {
+            "count": {
+                "type": "int"
+            }
+        }
+    },
+    "listening_missing_many_hint": "অন্য ক্বারীরা এগুলো রেকর্ড করেছেন। শুনতে ট্যাপ করুন।",
+    "@listening_missing_many_hint": {
+        "description": "Quran Listening, reciter page: line under that row. \"Them\" are the missing surahs."
+    },
+    "listening_missing_one_title": "এই ক্বারী {surah} রেকর্ড করেননি",
+    "@listening_missing_one_title": {
+        "description": "Quran Listening, reciter page: search result row for one surah this reciter has not recorded. {surah} is the surah name.",
+        "placeholders": {
+            "surah": {
+                "type": "String"
+            }
+        }
+    },
+    "listening_missing_one_hint": "{count, plural, one{আরও {count} জন ক্বারী এটি রেকর্ড করেছেন। শুনতে ট্যাপ করুন।} other{আরও {count} জন ক্বারী এটি রেকর্ড করেছেন। একজনকে বেছে নিতে ট্যাপ করুন।}}",
+    "@listening_missing_one_hint": {
+        "description": "Quran Listening, reciter page: line under that row. \"It\" is the surah.",
+        "placeholders": {
+            "count": {
+                "type": "int"
+            }
+        }
+    },
+    "listening_missing_one_cta": "ক্বারীদের দেখুন",
+    "@listening_missing_one_cta": {
+        "description": "Quran Listening, reciter page: button on that row."
+    },
+    "listening_missing_sheet_title": "অন্য ক্বারীর কণ্ঠে শুনুন",
+    "@listening_missing_sheet_title": {
+        "description": "Quran Listening: title of the sheet listing the surahs this reciter has not recorded."
+    },
+    "listening_missing_sheet_subtitle": "{count, plural, one{{reciter} {count}টি সূরা রেকর্ড করেননি} other{{reciter} {count}টি সূরা রেকর্ড করেননি}}",
+    "@listening_missing_sheet_subtitle": {
+        "description": "Quran Listening: subtitle of that sheet. {reciter} is the reciter name.",
+        "placeholders": {
+            "count": {
+                "type": "int"
+            },
+            "reciter": {
+                "type": "String"
+            }
+        }
+    },
+    "listening_change_reciter": "ক্বারী পরিবর্তন করুন: {reciter}",
+    "@listening_change_reciter": {
+        "description": "Quran Listening player: screen reader label of the reciter button. {reciter} is the reciter name.",
+        "placeholders": {
+            "reciter": {
+                "type": "String"
+            }
+        }
+    },
+    "listening_play_surah": "{surah} চালান",
+    "@listening_play_surah": {
+        "description": "Quran Listening: screen reader label of a play button. {surah} is the surah name.",
+        "placeholders": {
+            "surah": {
+                "type": "String"
+            }
+        }
+    },
+    "listening_pause_surah": "{surah} বিরতি দিন",
+    "@listening_pause_surah": {
+        "description": "Quran Listening: screen reader label of a pause button. {surah} is the surah name.",
+        "placeholders": {
+            "surah": {
+                "type": "String"
+            }
+        }
+    },
+    "listening_repeat_off": "পুনরাবৃত্তি বন্ধ",
+    "@listening_repeat_off": {
+        "description": "Quran Listening player: repeat button state (screen reader)."
+    },
+    "listening_repeat_one": "এই সূরা পুনরাবৃত্তি করুন",
+    "@listening_repeat_one": {
+        "description": "Quran Listening player: repeat button state, repeats the current surah."
+    },
+    "listening_repeat_all": "সব সূরা পুনরাবৃত্তি করুন",
+    "@listening_repeat_all": {
+        "description": "Quran Listening player: repeat button state, repeats the whole queue."
+    },
+    "listening_playback_speed": "প্লেব্যাক গতি {speed}×",
+    "@listening_playback_speed": {
+        "description": "Quran Listening player: screen reader label of the speed button. {speed} is e.g. 1.25.",
+        "placeholders": {
+            "speed": {
+                "type": "String"
+            }
+        }
+    },
+    "listening_paused": "বিরতিতে আছে",
+    "@listening_paused": {
+        "description": "Quran Listening: mini player status when paused."
+    },
+    "listening_waiting_for_connection": "সংযোগের অপেক্ষায়",
+    "@listening_waiting_for_connection": {
+        "description": "Quran Listening: player status when streaming waits for the internet."
+    },
+    "listening_select_surahs": "সূরা নির্বাচন করুন",
+    "@listening_select_surahs": {
+        "description": "Quran Listening, Downloads: title in select mode."
+    },
+    "listening_select_all": "সব নির্বাচন করুন",
+    "@listening_select_all": {
+        "description": "Quran Listening, Downloads: button in select mode."
+    },
+    "listening_deselect_all": "নির্বাচন বাতিল করুন",
+    "@listening_deselect_all": {
+        "description": "Quran Listening, Downloads: same button when everything is selected."
+    },
+    "listening_selected_count": "{count, plural, other{{count}টি নির্বাচিত}}",
+    "@listening_selected_count": {
+        "description": "Quran Listening, Downloads: number of selected surahs in select mode.",
+        "placeholders": {
+            "count": {
+                "type": "int"
+            }
+        }
+    },
+    "listening_delete": "মুছে ফেলুন",
+    "@listening_delete": {
+        "description": "Quran Listening, Downloads: confirm button of the delete sheet."
+    },
+    "listening_delete_count": "{count, plural, other{{count}টি মুছে ফেলুন}}",
+    "@listening_delete_count": {
+        "description": "Quran Listening, Downloads: button that deletes the {count} selected surahs.",
+        "placeholders": {
+            "count": {
+                "type": "int"
+            }
+        }
+    },
+    "listening_delete_all": "সব মুছে ফেলুন",
+    "@listening_delete_all": {
+        "description": "Quran Listening, Downloads: menu item that deletes every download."
+    },
+    "listening_delete_selected_question": "{count, plural, one{{count}টি সূরা মুছে ফেলবেন?} other{{count}টি সূরা মুছে ফেলবেন?}}",
+    "@listening_delete_selected_question": {
+        "description": "Quran Listening, Downloads: title of the confirm sheet.",
+        "placeholders": {
+            "count": {
+                "type": "int"
+            }
+        }
+    },
+    "listening_delete_all_question": "সব ডাউনলোড মুছে ফেলবেন?",
+    "@listening_delete_all_question": {
+        "description": "Quran Listening, Downloads: title of the confirm sheet for Delete all."
+    },
+    "listening_delete_body": "{count, plural, one{এই ফোন থেকে {count}টি সূরা সরিয়ে ফেলা হবে। আপনি যেকোনো সময় এটি আবার ডাউনলোড করতে পারবেন।} other{এই ফোন থেকে {count}টি সূরা সরিয়ে ফেলা হবে। আপনি যেকোনো সময় সেগুলো আবার ডাউনলোড করতে পারবেন।}}",
+    "@listening_delete_body": {
+        "description": "Quran Listening, Downloads: text of the confirm sheet.",
+        "placeholders": {
+            "count": {
+                "type": "int"
+            }
+        }
+    },
+    "listening_deleted_count": "{count, plural, one{{count}টি সূরা মুছে ফেলা হয়েছে} other{{count}টি সূরা মুছে ফেলা হয়েছে}}",
+    "@listening_deleted_count": {
+        "description": "Quran Listening, Downloads: message after deleting.",
+        "placeholders": {
+            "count": {
+                "type": "int"
+            }
+        }
+    },
+    "listening_downloads_empty": "এখনো কিছু ডাউনলোড করা হয়নি",
+    "@listening_downloads_empty": {
+        "description": "Quran Listening: Downloads screen when empty."
+    },
+    "listening_downloads_empty_hint": "প্লেয়ারে বা ক্বারীর পেজে ডাউনলোড বোতাম ব্যবহার করুন। ডাউনলোড করা সূরা অফলাইনে চলে।",
+    "@listening_downloads_empty_hint": {
+        "description": "Quran Listening: hint on the empty Downloads screen. \"Download\" is the download button."
+    },
+    "listening_browse_reciters": "ক্বারীদের তালিকা দেখুন",
+    "@listening_browse_reciters": {
+        "description": "Quran Listening: button on the empty Downloads screen."
+    },
+    "listening_offline_title": "আপনি অফলাইনে আছেন।",
+    "@listening_offline_title": {
+        "description": "Quran Listening: first line of the offline strip."
+    },
+    "listening_offline_hint": "ডাউনলোড করা সূরা এখনও চলবে।",
+    "@listening_offline_hint": {
+        "description": "Quran Listening: second line of the offline strip."
+    },
+    "listening_needs_connection": "ইন্টারনেট সংযোগ প্রয়োজন। পরের বার অনলাইনে থাকলে সূরাটি ডাউনলোড করুন।",
+    "@listening_needs_connection": {
+        "description": "Quran Listening: message when tapping a surah that is not downloaded while offline. \"It\" is the surah."
+    },
+    "listening_reciters_error": "ক্বারীদের তালিকা লোড করা যায়নি",
+    "@listening_reciters_error": {
+        "description": "Quran Listening: error when the reciter list fails to load."
+    },
+    "listening_reciters_error_hint": "আপনার সংযোগ পরীক্ষা করে আবার চেষ্টা করুন।",
+    "@listening_reciters_error_hint": {
+        "description": "Quran Listening: hint under that error."
     }
 }
