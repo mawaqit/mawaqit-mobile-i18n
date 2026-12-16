@@ -4629,4 +4629,15 @@ class AppLocalizationsHu extends AppLocalizations {
   @override
   String get prayer_notifications_run_out_body =>
       'Nyisd meg a MAWAQIT-ot a következő imák ütemezéséhez.';
+
+  @override
+  String get layout_360 => '360';
+
+  @override
+  String get edit_home => 'Főoldal szerkesztése';
+
+  @override
+  String azkar_repeat_position(int current, int total) {
+    return 'Ismétlés: $current/$total';
+  }
 }

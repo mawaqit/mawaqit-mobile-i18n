@@ -4609,4 +4609,15 @@ class AppLocalizationsId extends AppLocalizations {
   @override
   String get prayer_notifications_run_out_body =>
       'Buka MAWAQIT untuk menjadwalkan shalat berikutnya.';
+
+  @override
+  String get layout_360 => '360';
+
+  @override
+  String get edit_home => 'Edit beranda';
+
+  @override
+  String azkar_repeat_position(int current, int total) {
+    return 'Pengulangan $current dari $total';
+  }
 }

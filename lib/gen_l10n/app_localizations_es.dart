@@ -4646,4 +4646,15 @@ class AppLocalizationsEs extends AppLocalizations {
   @override
   String get prayer_notifications_run_out_body =>
       'Abre MAWAQIT para programar tus próximas oraciones.';
+
+  @override
+  String get layout_360 => '360';
+
+  @override
+  String get edit_home => 'Editar inicio';
+
+  @override
+  String azkar_repeat_position(int current, int total) {
+    return 'Repetición $current de $total';
+  }
 }

@@ -4620,4 +4620,15 @@ class AppLocalizationsKu extends AppLocalizations {
   @override
   String get prayer_notifications_run_out_body =>
       'MAWAQIT بکەرەوە بۆ ڕێکخستنی نوێژەکانی داهاتوو.';
+
+  @override
+  String get layout_360 => '٣٦٠';
+
+  @override
+  String get edit_home => 'دەستکاریکردنی سەرەکی';
+
+  @override
+  String azkar_repeat_position(int current, int total) {
+    return 'دووبارەکردنەوەی $current لە $total';
+  }
 }

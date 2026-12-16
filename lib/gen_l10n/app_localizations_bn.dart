@@ -4608,4 +4608,15 @@ class AppLocalizationsBn extends AppLocalizations {
   @override
   String get prayer_notifications_run_out_body =>
       'পরবর্তী নামাজগুলোর সময়সূচি করতে MAWAQIT খুলুন।';
+
+  @override
+  String get layout_360 => '৩৬০';
+
+  @override
+  String get edit_home => 'হোম সম্পাদনা করুন';
+
+  @override
+  String azkar_repeat_position(int current, int total) {
+    return '$total-এর মধ্যে পুনরাবৃত্তি $current';
+  }
 }

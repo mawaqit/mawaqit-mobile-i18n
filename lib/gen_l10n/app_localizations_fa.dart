@@ -4591,6 +4591,17 @@ class AppLocalizationsFa extends AppLocalizations {
   @override
   String get prayer_notifications_run_out_body =>
       'برای زمان‌بندی نمازهای بعدی، MAWAQIT را باز کنید.';
+
+  @override
+  String get layout_360 => '۳۶۰';
+
+  @override
+  String get edit_home => 'ویرایش صفحه اصلی';
+
+  @override
+  String azkar_repeat_position(int current, int total) {
+    return 'تکرار $current از $total';
+  }
 }
 
 /// The translations for Persian, as used in Afghanistan (`fa_AF`).
@@ -9193,4 +9204,15 @@ class AppLocalizationsFaAf extends AppLocalizationsFa {
   @override
   String get prayer_notifications_run_out_body =>
       'Open MAWAQIT to schedule your next prayers.';
+
+  @override
+  String get layout_360 => '360';
+
+  @override
+  String get edit_home => 'Edit Home';
+
+  @override
+  String azkar_repeat_position(int current, int total) {
+    return 'Repeat $current of $total';
+  }
 }

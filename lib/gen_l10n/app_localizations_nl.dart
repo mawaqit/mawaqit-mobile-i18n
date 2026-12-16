@@ -1973,7 +1973,7 @@ class AppLocalizationsNl extends AppLocalizations {
   String get layout => 'Indeling';
 
   @override
-  String get list => 'Klantenlijst';
+  String get list => 'Lijst';
 
   @override
   String get grid => 'Rooster';
@@ -4631,4 +4631,15 @@ class AppLocalizationsNl extends AppLocalizations {
   @override
   String get prayer_notifications_run_out_body =>
       'Open MAWAQIT om je volgende gebeden in te plannen.';
+
+  @override
+  String get layout_360 => '360';
+
+  @override
+  String get edit_home => 'Startpagina bewerken';
+
+  @override
+  String azkar_repeat_position(int current, int total) {
+    return 'Herhaling $current van $total';
+  }
 }
