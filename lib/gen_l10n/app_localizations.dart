@@ -8602,6 +8602,510 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Repeat {current} of {total}'**
   String azkar_repeat_position(int current, int total);
+
+  /// Quran Listening: home top bar button and title of the Downloads screen (surahs saved on the phone).
+  ///
+  /// In en, this message translates to:
+  /// **'Downloads'**
+  String get listening_downloads;
+
+  /// Quran Listening home: search button label, read by screen readers.
+  ///
+  /// In en, this message translates to:
+  /// **'Search reciters'**
+  String get listening_search_reciters;
+
+  /// Quran Listening home: section title above the last played surah.
+  ///
+  /// In en, this message translates to:
+  /// **'Continue listening'**
+  String get listening_continue_listening;
+
+  /// Quran Listening home: card title shown before anything was played.
+  ///
+  /// In en, this message translates to:
+  /// **'Start listening'**
+  String get listening_start_listening;
+
+  /// Quran Listening home: label on the card of the surah that is playing.
+  ///
+  /// In en, this message translates to:
+  /// **'Now playing'**
+  String get listening_now_playing;
+
+  /// Quran Listening home: button to resume the paused surah.
+  ///
+  /// In en, this message translates to:
+  /// **'Resume'**
+  String get listening_resume;
+
+  /// Quran Listening: tapping the mini player opens the full player (screen reader).
+  ///
+  /// In en, this message translates to:
+  /// **'Open player'**
+  String get listening_open_player;
+
+  /// Quran Listening home: section title of the favorite reciters.
+  ///
+  /// In en, this message translates to:
+  /// **'Your favorites'**
+  String get listening_your_favorites;
+
+  /// Quran Listening home: short label on the tile at the end of Your favorites; opens the reciters list to add a favorite reciter.
+  ///
+  /// In en, this message translates to:
+  /// **'Add'**
+  String get listening_add_favorite;
+
+  /// Quran Listening home: screen reader label of a favorite reciter tile. {reciter} is the reciter name.
+  ///
+  /// In en, this message translates to:
+  /// **'Favorite: {reciter}'**
+  String listening_favorite_reciter(String reciter);
+
+  /// Quran Listening home: section title.
+  ///
+  /// In en, this message translates to:
+  /// **'Suggested reciters'**
+  String get listening_suggested_reciters;
+
+  /// Quran Listening home: section title of surahs saved on the phone.
+  ///
+  /// In en, this message translates to:
+  /// **'Downloaded surahs'**
+  String get listening_downloaded_surahs;
+
+  /// Quran Listening home: line under a downloaded surah card.
+  ///
+  /// In en, this message translates to:
+  /// **'Available offline'**
+  String get listening_available_offline;
+
+  /// Quran Listening home: Downloaded surahs section when nothing is downloaded.
+  ///
+  /// In en, this message translates to:
+  /// **'No surahs downloaded. Browse reciters to get started.'**
+  String get listening_home_downloads_empty;
+
+  /// Quran Listening: screen reader label of the surah number tile. {number} is 1 to 114.
+  ///
+  /// In en, this message translates to:
+  /// **'Surah {number}'**
+  String listening_surah_number(int number);
+
+  /// Quran Listening: title of the screen listing every reciter.
+  ///
+  /// In en, this message translates to:
+  /// **'All reciters'**
+  String get listening_all_reciters;
+
+  /// Quran Listening, All reciters: title of the row of recently opened reciters.
+  ///
+  /// In en, this message translates to:
+  /// **'Recent'**
+  String get listening_recent;
+
+  /// Quran Listening, All reciters: button that empties the Recent row.
+  ///
+  /// In en, this message translates to:
+  /// **'Clear all'**
+  String get listening_clear_all;
+
+  /// Quran Listening, All reciters: screen reader label of the remove button on a recent reciter. {reciter} is the reciter name.
+  ///
+  /// In en, this message translates to:
+  /// **'Remove {reciter} from recent'**
+  String listening_remove_from_recent(String reciter);
+
+  /// Quran Listening, All reciters: message after Clear all.
+  ///
+  /// In en, this message translates to:
+  /// **'Recent cleared'**
+  String get listening_recent_cleared;
+
+  /// Quran Listening: screen reader label of the reciter search field. Reciter names can be typed in English or Arabic.
+  ///
+  /// In en, this message translates to:
+  /// **'Search reciters by name, in English or Arabic'**
+  String get listening_reciter_search_label;
+
+  /// Quran Listening: button that clears the search field (screen reader).
+  ///
+  /// In en, this message translates to:
+  /// **'Clear'**
+  String get listening_clear;
+
+  /// Quran Listening, All reciters: number of reciters shown under the filters.
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, one{{count} reciter} other{{count} reciters}}'**
+  String listening_reciters_count(int count);
+
+  /// Quran Listening: empty reciter search result. {query} is the text the user typed.
+  ///
+  /// In en, this message translates to:
+  /// **'No reciter matches “{query}”'**
+  String listening_no_reciter_matches(String query);
+
+  /// Quran Listening: hint under the empty reciter search result.
+  ///
+  /// In en, this message translates to:
+  /// **'Try another spelling or the Arabic name.'**
+  String get listening_no_reciter_matches_hint;
+
+  /// Quran Listening, All reciters: Favorites filter when there are none.
+  ///
+  /// In en, this message translates to:
+  /// **'No favorite reciters yet'**
+  String get listening_no_favorite_reciters;
+
+  /// Quran Listening: hint under "No favorite reciters yet". "Here" is the Favorites list.
+  ///
+  /// In en, this message translates to:
+  /// **'Tap the heart next to a reciter to add them here.'**
+  String get listening_no_favorite_reciters_hint;
+
+  /// Quran Listening: button under "No favorite reciters yet".
+  ///
+  /// In en, this message translates to:
+  /// **'Browse all reciters'**
+  String get listening_browse_all_reciters;
+
+  /// Quran Listening: message after tapping a reciter's heart. {reciter} is the reciter name.
+  ///
+  /// In en, this message translates to:
+  /// **'{reciter} added to favorites'**
+  String listening_added_to_favorites(String reciter);
+
+  /// Quran Listening: message after untapping a reciter's heart. {reciter} is the reciter name.
+  ///
+  /// In en, this message translates to:
+  /// **'{reciter} removed from favorites'**
+  String listening_removed_from_favorites(String reciter);
+
+  /// Quran Listening, reciter page: button that downloads every surah of this recitation.
+  ///
+  /// In en, this message translates to:
+  /// **'Download all'**
+  String get listening_download_all;
+
+  /// Quran Listening: text of the Download all sheet. {reciter} is the reciter name.
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, one{1 surah by {reciter} will be saved for offline listening.} other{{count} surahs by {reciter} will be saved for offline listening.}}'**
+  String listening_download_all_body(int count, String reciter);
+
+  /// Quran Listening, reciter page: Download all button while downloading. {percent} is 0 to 100.
+  ///
+  /// In en, this message translates to:
+  /// **'Downloading {percent}%'**
+  String listening_downloading_percent(int percent);
+
+  /// Quran Listening: message when a surah download starts. {surah} is the surah name.
+  ///
+  /// In en, this message translates to:
+  /// **'Downloading {surah}…'**
+  String listening_download_started(String surah);
+
+  /// Quran Listening: message after cancelling a surah download. {surah} is the surah name.
+  ///
+  /// In en, this message translates to:
+  /// **'Download of {surah} cancelled'**
+  String listening_download_cancelled(String surah);
+
+  /// Quran Listening: message after stopping Download all. {done} surahs of {total} were downloaded and stay on the phone.
+  ///
+  /// In en, this message translates to:
+  /// **'Stopped at {done}/{total}. Downloaded surahs stay.'**
+  String listening_download_all_stopped(int done, int total);
+
+  /// Quran Listening, reciter page: hint of the surah search field.
+  ///
+  /// In en, this message translates to:
+  /// **'Search surah name or number'**
+  String get listening_search_surah;
+
+  /// Quran Listening: empty surah search result. {query} is the text the user typed.
+  ///
+  /// In en, this message translates to:
+  /// **'No surah matches “{query}”'**
+  String listening_no_surah_matches(String query);
+
+  /// Quran Listening: hint under the empty surah search result.
+  ///
+  /// In en, this message translates to:
+  /// **'Try the surah number or another spelling.'**
+  String get listening_no_surah_matches_hint;
+
+  /// Quran Listening, reciter page: title of the sheet to pick a recitation (rewaya and style, e.g. Hafs · Murattal).
+  ///
+  /// In en, this message translates to:
+  /// **'Choose a recitation'**
+  String get listening_choose_recitation;
+
+  /// Quran Listening, reciter page: screen reader label of the recitation button. {recitation} is e.g. "Hafs · Murattal".
+  ///
+  /// In en, this message translates to:
+  /// **'Change recitation: {recitation}'**
+  String listening_change_recitation(String recitation);
+
+  /// Quran Listening: explanation in the recitation sheet when the reciter has both styles and several rewayas. Murattal, Mujawwad, Hafs and Warsh are names.
+  ///
+  /// In en, this message translates to:
+  /// **'Murattal is steady, Mujawwad slower and melodic. Rewayas like Hafs and Warsh are authentic ways of reciting.'**
+  String get listening_recitation_explain_both;
+
+  /// Quran Listening: explanation in the recitation sheet when the reciter has both styles.
+  ///
+  /// In en, this message translates to:
+  /// **'Murattal is steady and measured; Mujawwad is slower and melodic.'**
+  String get listening_recitation_explain_mujawwad;
+
+  /// Quran Listening: explanation in the recitation sheet when the reciter has several rewayas.
+  ///
+  /// In en, this message translates to:
+  /// **'Rewayas are authentic ways of reciting the same Quran, passed down by different narrators.'**
+  String get listening_recitation_explain_rewayas;
+
+  /// Quran Listening, recitation sheet: a recitation that has every surah (usually all 114).
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, one{1 surah} other{All {count} surahs}}'**
+  String listening_recitation_all_surahs(int count);
+
+  /// Quran Listening, recitation sheet: a recitation that has only {available} of the {total} surahs.
+  ///
+  /// In en, this message translates to:
+  /// **'{total, plural, one{{available} of {total} surah} other{{available} of {total} surahs}}'**
+  String listening_recitation_some_surahs(int available, int total);
+
+  /// Quran Listening, reciter page: title of the card at the end of the surah list.
+  ///
+  /// In en, this message translates to:
+  /// **'Can’t find a surah?'**
+  String get listening_missing_card_title;
+
+  /// Quran Listening, reciter page: text of the card at the end of the surah list.
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, one{1 surah isn’t recorded by this reciter. Listen to it with another reciter.} other{{count} surahs aren’t recorded by this reciter. Listen to those with another reciter.}}'**
+  String listening_missing_card_body(int count);
+
+  /// Quran Listening, reciter page: button on that card, lists the missing surahs.
+  ///
+  /// In en, this message translates to:
+  /// **'See surahs'**
+  String get listening_missing_card_cta;
+
+  /// Quran Listening, reciter page: search result row for surahs this reciter has not recorded.
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, one{1 matching surah isn’t recorded by this reciter} other{{count} matching surahs aren’t recorded by this reciter}}'**
+  String listening_missing_many_title(int count);
+
+  /// Quran Listening, reciter page: line under that row. "Them" are the missing surahs.
+  ///
+  /// In en, this message translates to:
+  /// **'Other reciters have recorded them. Tap to listen.'**
+  String get listening_missing_many_hint;
+
+  /// Quran Listening, reciter page: search result row for one surah this reciter has not recorded. {surah} is the surah name.
+  ///
+  /// In en, this message translates to:
+  /// **'{surah} isn’t recorded by this reciter'**
+  String listening_missing_one_title(String surah);
+
+  /// Quran Listening, reciter page: line under that row. "It" is the surah.
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, one{1 other reciter has recorded it. Tap to listen.} other{{count} other reciters have recorded it. Tap to choose one.}}'**
+  String listening_missing_one_hint(int count);
+
+  /// Quran Listening, reciter page: button on that row.
+  ///
+  /// In en, this message translates to:
+  /// **'See reciters'**
+  String get listening_missing_one_cta;
+
+  /// Quran Listening: title of the sheet listing the surahs this reciter has not recorded.
+  ///
+  /// In en, this message translates to:
+  /// **'Listen with another reciter'**
+  String get listening_missing_sheet_title;
+
+  /// Quran Listening: subtitle of that sheet. {reciter} is the reciter name.
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, one{1 surah not recorded by {reciter}} other{{count} surahs not recorded by {reciter}}}'**
+  String listening_missing_sheet_subtitle(int count, String reciter);
+
+  /// Quran Listening player: screen reader label of the reciter button. {reciter} is the reciter name.
+  ///
+  /// In en, this message translates to:
+  /// **'Change reciter: {reciter}'**
+  String listening_change_reciter(String reciter);
+
+  /// Quran Listening: screen reader label of a play button. {surah} is the surah name.
+  ///
+  /// In en, this message translates to:
+  /// **'Play {surah}'**
+  String listening_play_surah(String surah);
+
+  /// Quran Listening: screen reader label of a pause button. {surah} is the surah name.
+  ///
+  /// In en, this message translates to:
+  /// **'Pause {surah}'**
+  String listening_pause_surah(String surah);
+
+  /// Quran Listening player: repeat button state (screen reader).
+  ///
+  /// In en, this message translates to:
+  /// **'Repeat off'**
+  String get listening_repeat_off;
+
+  /// Quran Listening player: repeat button state, repeats the current surah.
+  ///
+  /// In en, this message translates to:
+  /// **'Repeat this surah'**
+  String get listening_repeat_one;
+
+  /// Quran Listening player: repeat button state, repeats the whole queue.
+  ///
+  /// In en, this message translates to:
+  /// **'Repeat all surahs'**
+  String get listening_repeat_all;
+
+  /// Quran Listening player: screen reader label of the speed button. {speed} is e.g. 1.25.
+  ///
+  /// In en, this message translates to:
+  /// **'Playback speed {speed}×'**
+  String listening_playback_speed(String speed);
+
+  /// Quran Listening: mini player status when paused.
+  ///
+  /// In en, this message translates to:
+  /// **'Paused'**
+  String get listening_paused;
+
+  /// Quran Listening: player status when streaming waits for the internet.
+  ///
+  /// In en, this message translates to:
+  /// **'Waiting for connection'**
+  String get listening_waiting_for_connection;
+
+  /// Quran Listening, Downloads: title in select mode.
+  ///
+  /// In en, this message translates to:
+  /// **'Select surahs'**
+  String get listening_select_surahs;
+
+  /// Quran Listening, Downloads: button in select mode.
+  ///
+  /// In en, this message translates to:
+  /// **'Select all'**
+  String get listening_select_all;
+
+  /// Quran Listening, Downloads: same button when everything is selected.
+  ///
+  /// In en, this message translates to:
+  /// **'Deselect all'**
+  String get listening_deselect_all;
+
+  /// Quran Listening, Downloads: number of selected surahs in select mode.
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, other{{count} selected}}'**
+  String listening_selected_count(int count);
+
+  /// Quran Listening, Downloads: confirm button of the delete sheet.
+  ///
+  /// In en, this message translates to:
+  /// **'Delete'**
+  String get listening_delete;
+
+  /// Quran Listening, Downloads: button that deletes the {count} selected surahs.
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, other{Delete {count}}}'**
+  String listening_delete_count(int count);
+
+  /// Quran Listening, Downloads: menu item that deletes every download.
+  ///
+  /// In en, this message translates to:
+  /// **'Delete all'**
+  String get listening_delete_all;
+
+  /// Quran Listening, Downloads: title of the confirm sheet.
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, one{Delete 1 surah?} other{Delete {count} surahs?}}'**
+  String listening_delete_selected_question(int count);
+
+  /// Quran Listening, Downloads: title of the confirm sheet for Delete all.
+  ///
+  /// In en, this message translates to:
+  /// **'Delete all downloads?'**
+  String get listening_delete_all_question;
+
+  /// Quran Listening, Downloads: text of the confirm sheet.
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, one{1 surah will be removed from this phone. You can download it again anytime.} other{{count} surahs will be removed from this phone. You can download them again anytime.}}'**
+  String listening_delete_body(int count);
+
+  /// Quran Listening, Downloads: message after deleting.
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, one{1 surah deleted} other{{count} surahs deleted}}'**
+  String listening_deleted_count(int count);
+
+  /// Quran Listening: Downloads screen when empty.
+  ///
+  /// In en, this message translates to:
+  /// **'Nothing downloaded yet'**
+  String get listening_downloads_empty;
+
+  /// Quran Listening: hint on the empty Downloads screen. "Download" is the download button.
+  ///
+  /// In en, this message translates to:
+  /// **'Use Download in the player or on a reciter page. Downloaded surahs play offline.'**
+  String get listening_downloads_empty_hint;
+
+  /// Quran Listening: button on the empty Downloads screen.
+  ///
+  /// In en, this message translates to:
+  /// **'Browse reciters'**
+  String get listening_browse_reciters;
+
+  /// Quran Listening: first line of the offline strip.
+  ///
+  /// In en, this message translates to:
+  /// **'You’re offline.'**
+  String get listening_offline_title;
+
+  /// Quran Listening: second line of the offline strip.
+  ///
+  /// In en, this message translates to:
+  /// **'Downloaded surahs still play.'**
+  String get listening_offline_hint;
+
+  /// Quran Listening: message when tapping a surah that is not downloaded while offline. "It" is the surah.
+  ///
+  /// In en, this message translates to:
+  /// **'Needs a connection. Download it next time you’re online.'**
+  String get listening_needs_connection;
+
+  /// Quran Listening: error when the reciter list fails to load.
+  ///
+  /// In en, this message translates to:
+  /// **'Couldn’t load reciters'**
+  String get listening_reciters_error;
+
+  /// Quran Listening: hint under that error.
+  ///
+  /// In en, this message translates to:
+  /// **'Check your connection and try again.'**
+  String get listening_reciters_error_hint;
 }
 
 class _AppLocalizationsDelegate
