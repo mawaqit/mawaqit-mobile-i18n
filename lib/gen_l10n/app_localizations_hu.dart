@@ -5045,4 +5045,7 @@ class AppLocalizationsHu extends AppLocalizations {
   @override
   String get listening_reciters_error_hint =>
       'Ellenőrizd a kapcsolatot, és próbáld újra.';
+
+  @override
+  String get more_recent => 'Legutóbbi';
 }

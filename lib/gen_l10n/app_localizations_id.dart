@@ -5012,4 +5012,7 @@ class AppLocalizationsId extends AppLocalizations {
   @override
   String get listening_reciters_error_hint =>
       'Periksa koneksimu dan coba lagi.';
+
+  @override
+  String get more_recent => 'Terbaru';
 }

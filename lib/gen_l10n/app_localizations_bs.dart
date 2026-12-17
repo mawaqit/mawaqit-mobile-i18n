@@ -5072,4 +5072,7 @@ class AppLocalizationsBs extends AppLocalizations {
   @override
   String get listening_reciters_error_hint =>
       'Provjeri konekciju i pokušaj ponovo.';
+
+  @override
+  String get more_recent => 'Nedavno';
 }

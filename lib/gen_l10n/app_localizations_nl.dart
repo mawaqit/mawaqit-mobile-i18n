@@ -5052,4 +5052,7 @@ class AppLocalizationsNl extends AppLocalizations {
   @override
   String get listening_reciters_error_hint =>
       'Controleer je verbinding en probeer het opnieuw.';
+
+  @override
+  String get more_recent => 'Recent';
 }

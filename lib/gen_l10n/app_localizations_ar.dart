@@ -5046,4 +5046,7 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get listening_reciters_error_hint => 'تحقق من اتصالك وحاول مرة أخرى.';
+
+  @override
+  String get more_recent => 'الأخيرة';
 }

@@ -5098,4 +5098,7 @@ class AppLocalizationsFr extends AppLocalizations {
   @override
   String get listening_reciters_error_hint =>
       'Vérifiez votre connexion et réessayez.';
+
+  @override
+  String get more_recent => 'Récents';
 }

@@ -5005,6 +5005,9 @@ class AppLocalizationsFa extends AppLocalizations {
   @override
   String get listening_reciters_error_hint =>
       'اتصال خود را بررسی کنید و دوباره تلاش کنید.';
+
+  @override
+  String get more_recent => 'اخیر';
 }
 
 /// The translations for Persian, as used in Afghanistan (`fa_AF`).
@@ -10022,4 +10025,7 @@ class AppLocalizationsFaAf extends AppLocalizationsFa {
   @override
   String get listening_reciters_error_hint =>
       'Check your connection and try again.';
+
+  @override
+  String get more_recent => 'Recent';
 }

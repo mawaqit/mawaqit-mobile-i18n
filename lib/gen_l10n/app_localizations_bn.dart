@@ -5024,4 +5024,7 @@ class AppLocalizationsBn extends AppLocalizations {
   @override
   String get listening_reciters_error_hint =>
       'আপনার সংযোগ পরীক্ষা করে আবার চেষ্টা করুন।';
+
+  @override
+  String get more_recent => 'সাম্প্রতিক';
 }

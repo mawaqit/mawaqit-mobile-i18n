@@ -5016,4 +5016,7 @@ class AppLocalizationsUr extends AppLocalizations {
   @override
   String get listening_reciters_error_hint =>
       'اپنا کنکشن چیک کریں اور دوبارہ کوشش کریں۔';
+
+  @override
+  String get more_recent => 'حالیہ';
 }

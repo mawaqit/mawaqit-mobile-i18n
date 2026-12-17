@@ -5067,4 +5067,7 @@ class AppLocalizationsEs extends AppLocalizations {
   @override
   String get listening_reciters_error_hint =>
       'Revisa tu conexión e inténtalo de nuevo.';
+
+  @override
+  String get more_recent => 'Recientes';
 }
