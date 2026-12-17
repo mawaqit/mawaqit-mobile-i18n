@@ -1,5 +1,5 @@
 {
-    "@@locale": "pt",
+    "@@locale": "pt-PT",
     "bottomNavbar_mawaqit": "MAWAQIT",
     "@bottomNavbar_mawaqit": {
         "description": "_",
@@ -4202,5 +4202,9 @@
     "listening_reciters_error_hint": "Verifique a sua ligação e tente novamente.",
     "@listening_reciters_error_hint": {
         "description": "Quran Listening: hint under that error."
+    },
+    "more_recent": "Recentes",
+    "@more_recent": {
+        "description": "More menu (floating card from the bottom bar): small heading over shortcuts to continue what the user did last (Quran page last read, unfinished azkar, Quran recitation, dua). Short, like \"Recently opened\"."
     }
 }
