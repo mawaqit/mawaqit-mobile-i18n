@@ -5037,4 +5037,7 @@ class AppLocalizationsKu extends AppLocalizations {
   @override
   String get listening_reciters_error_hint =>
       'پەیوەندییەکەت بپشکنە و دووبارە هەوڵبدەرەوە.';
+
+  @override
+  String get more_recent => 'دوایین';
 }

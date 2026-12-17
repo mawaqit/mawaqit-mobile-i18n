@@ -5089,4 +5089,7 @@ class AppLocalizationsRu extends AppLocalizations {
   @override
   String get listening_reciters_error_hint =>
       'Проверьте подключение и попробуйте ещё раз.';
+
+  @override
+  String get more_recent => 'Недавние';
 }

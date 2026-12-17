@@ -5021,4 +5021,7 @@ class AppLocalizationsSv extends AppLocalizations {
   @override
   String get listening_reciters_error_hint =>
       'Kontrollera anslutningen och försök igen.';
+
+  @override
+  String get more_recent => 'Senaste';
 }

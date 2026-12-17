@@ -5077,4 +5077,7 @@ class AppLocalizationsDe extends AppLocalizations {
   @override
   String get listening_reciters_error_hint =>
       'Prüfe deine Verbindung und versuch es erneut.';
+
+  @override
+  String get more_recent => 'Zuletzt';
 }

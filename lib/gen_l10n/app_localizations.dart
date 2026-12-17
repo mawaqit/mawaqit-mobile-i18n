@@ -9106,6 +9106,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Check your connection and try again.'**
   String get listening_reciters_error_hint;
+
+  /// More menu (floating card from the bottom bar): small heading over shortcuts to continue what the user did last (Quran page last read, unfinished azkar, Quran recitation, dua). Short, like "Recently opened".
+  ///
+  /// In en, this message translates to:
+  /// **'Recent'**
+  String get more_recent;
 }
 
 class _AppLocalizationsDelegate

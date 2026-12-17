@@ -5065,4 +5065,7 @@ class AppLocalizationsPt extends AppLocalizations {
   @override
   String get listening_reciters_error_hint =>
       'Verifique a sua ligação e tente novamente.';
+
+  @override
+  String get more_recent => 'Recentes';
 }

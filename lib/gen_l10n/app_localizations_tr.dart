@@ -5011,4 +5011,7 @@ class AppLocalizationsTr extends AppLocalizations {
   @override
   String get listening_reciters_error_hint =>
       'Bağlantını kontrol et ve tekrar dene.';
+
+  @override
+  String get more_recent => 'Son kullanılanlar';
 }

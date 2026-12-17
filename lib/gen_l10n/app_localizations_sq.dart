@@ -5071,4 +5071,7 @@ class AppLocalizationsSq extends AppLocalizations {
   @override
   String get listening_reciters_error_hint =>
       'Kontrollo lidhjen dhe provo përsëri.';
+
+  @override
+  String get more_recent => 'Të fundit';
 }

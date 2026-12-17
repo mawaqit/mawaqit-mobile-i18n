@@ -5027,4 +5027,7 @@ class AppLocalizationsUg extends AppLocalizations {
   @override
   String get listening_reciters_error_hint =>
       'تور ئۇلىنىشىڭىزنى تەكشۈرۈپ قايتا سىناڭ.';
+
+  @override
+  String get more_recent => 'يېقىنقى';
 }

@@ -4202,5 +4202,9 @@
     "listening_reciters_error_hint": "پەیوەندییەکەت بپشکنە و دووبارە هەوڵبدەرەوە.",
     "@listening_reciters_error_hint": {
         "description": "Quran Listening: hint under that error."
+    },
+    "more_recent": "دوایین",
+    "@more_recent": {
+        "description": "More menu (floating card from the bottom bar): small heading over shortcuts to continue what the user did last (Quran page last read, unfinished azkar, Quran recitation, dua). Short, like \"Recently opened\"."
     }
 }
