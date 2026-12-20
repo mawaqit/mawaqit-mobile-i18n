@@ -1,5 +1,5 @@
 {
-    "@@locale": "pt",
+    "@@locale": "pt-PT",
     "bottomNavbar_mawaqit": "MAWAQIT",
     "@bottomNavbar_mawaqit": {
         "description": "_",
@@ -4206,5 +4206,109 @@
     "more_recent": "Recentes",
     "@more_recent": {
         "description": "More menu (floating card from the bottom bar): small heading over shortcuts to continue what the user did last (Quran page last read, unfinished azkar, Quran recitation, dua). Short, like \"Recently opened\"."
+    },
+    "qibla_ar_open": "Encontrar a Qibla com a câmara",
+    "@qibla_ar_open": {
+        "description": "Qibla screen: screen-reader label of the card that opens the camera view, where the Kaaba is shown over the live camera image in the Qibla direction."
+    },
+    "qibla_ar_camera_title": "Veja a Qibla através da câmara",
+    "@qibla_ar_camera_title": {
+        "description": "Qibla camera view: title of the screen that asks for camera permission before the camera view opens."
+    },
+    "qibla_ar_camera_body": "O MAWAQIT mostra a Kaaba sobre a imagem da câmara em direto, na direção da Qibla. A imagem da câmara fica no seu telemóvel e nunca é gravada nem enviada.",
+    "@qibla_ar_camera_body": {
+        "description": "Qibla camera view: text under the title of the camera permission screen. Explains the feature and reassures about privacy."
+    },
+    "qibla_ar_camera_denied_forever": "O acesso à câmara está desativado para o MAWAQIT. Ative-o nas Definições para usar a vista da câmara.",
+    "@qibla_ar_camera_denied_forever": {
+        "description": "Qibla camera view: shown when the user has permanently refused camera permission. A button to open the phone settings follows."
+    },
+    "qibla_ar_camera_restricted": "O acesso à câmara está restrito neste dispositivo, por isso a vista da câmara não está disponível. A bússola continua a mostrar a Qibla.",
+    "@qibla_ar_camera_restricted": {
+        "description": "Qibla camera view: shown when the camera is blocked by device restrictions (e.g. parental controls or a work profile)."
+    },
+    "qibla_ar_camera_unavailable": "Não foi possível iniciar a câmara. Pode continuar a usar a bússola.",
+    "@qibla_ar_camera_unavailable": {
+        "description": "Qibla camera view: shown when the camera fails to start."
+    },
+    "qibla_ar_hold_upright": "Segure o telemóvel na vertical",
+    "@qibla_ar_hold_upright": {
+        "description": "Qibla camera view: shown when the phone is lying flat, so the camera points at the floor or ceiling. Short instruction."
+    },
+    "qibla_ar_hold_upright_hint": "Levante a câmara em direção ao horizonte para ver a Kaaba.",
+    "@qibla_ar_hold_upright_hint": {
+        "description": "Qibla camera view: second line under \"Hold your phone upright\"."
+    },
+    "qibla_ar_raise_phone": "Levante o telemóvel até ao horizonte",
+    "@qibla_ar_raise_phone": {
+        "description": "Qibla camera view: the camera points too low; the user should tilt the phone up until it points at the horizon."
+    },
+    "qibla_ar_lower_phone": "Baixe o telemóvel até ao horizonte",
+    "@qibla_ar_lower_phone": {
+        "description": "Qibla camera view: the camera points too high; the user should tilt the phone down until it points at the horizon."
+    },
+    "qibla_ar_accuracy_good": "Bússola precisa",
+    "@qibla_ar_accuracy_good": {
+        "description": "Qibla camera view: small status saying the phone's compass reading is accurate."
+    },
+    "qibla_ar_use_compass": "Usar a bússola",
+    "@qibla_ar_use_compass": {
+        "description": "Qibla camera view: button that closes the camera view and goes back to the compass."
+    },
+    "semantic_qibla_ar_view": "Vista da câmara da direção da Qibla",
+    "@semantic_qibla_ar_view": {
+        "description": "Screen reader: label of the live camera image in the Qibla camera view."
+    },
+    "qibla_ar_ahead": "Qibla em frente",
+    "@qibla_ar_ahead": {
+        "description": "Qibla camera view: the camera points toward the Qibla, but facing is not confirmed yet (a caution line explains why). Short label."
+    },
+    "qibla_ar_caution_locating": "A procurar a sua localização exata. A orientação é confirmada quando for encontrada.",
+    "@qibla_ar_caution_locating": {
+        "description": "Qibla camera view: the direction uses a saved location while a fresh one is found, so facing the Qibla is not confirmed yet."
+    },
+    "qibla_ar_caution_near_kaaba": "Está muito perto da Kaaba. Use esta direção apenas como orientação.",
+    "@qibla_ar_caution_near_kaaba": {
+        "description": "Qibla camera view: the user is in or next to Masjid al-Haram, where the compass direction is not precise enough."
+    },
+    "qibla_ar_caution_magnetic_north": "Bússola não corrigida para o norte verdadeiro. A direção pode ter um desvio de alguns graus.",
+    "@qibla_ar_caution_magnetic_north": {
+        "description": "Qibla camera view: the phone reports magnetic north only (no correction to true/geographic north)."
+    },
+    "qibla_ar_interference_title": "Interferência magnética",
+    "@qibla_ar_interference_title": {
+        "description": "Qibla camera view: title of the warning shown when nearby metal or magnets disturb the compass."
+    },
+    "qibla_ar_interference_body": "Afaste-se de metais, ímanes e aparelhos eletrónicos e, depois, mova o telemóvel desenhando um 8.",
+    "@qibla_ar_interference_body": {
+        "description": "Qibla camera view: text under \"Magnetic interference\". \"Figure 8\" = moving the phone in the shape of the number 8 to calibrate the compass."
+    },
+    "qibla_ar_compass_paused": "À espera da bússola",
+    "@qibla_ar_compass_paused": {
+        "description": "Qibla camera view: the compass has not sent a reading yet, so the direction is paused."
+    },
+    "qibla_ar_raised_to_open": "Aberto porque levantou o telemóvel",
+    "@qibla_ar_raised_to_open": {
+        "description": "Qibla camera view: short message shown when the camera view opened by itself because the user raised the phone. A \"Turn off\" action follows."
+    },
+    "qibla_ar_turn_off": "Desativar",
+    "@qibla_ar_turn_off": {
+        "description": "Qibla camera view: action next to \"Opened because you raised your phone\"; turns off opening the camera view by raising the phone."
+    },
+    "qibla_ar_raise_to_open_on_toast": "Levantar o telemóvel para abrir a vista da câmara: ativado",
+    "@qibla_ar_raise_to_open_on_toast": {
+        "description": "Qibla screen: short message after a long press on the camera card turned the setting on. Keep the \": on\" form, like a setting name and its state."
+    },
+    "qibla_ar_raise_to_open_off_toast": "Levantar o telemóvel para abrir a vista da câmara: desativado",
+    "@qibla_ar_raise_to_open_off_toast": {
+        "description": "Qibla screen: short message after a long press on the camera card turned the setting off. Keep the \": off\" form, like a setting name and its state."
+    },
+    "qibla_ar_camera": "Câmara",
+    "@qibla_ar_camera": {
+        "description": "Qibla screen: label on the small card that opens the camera view. One short word; the card is narrow."
+    },
+    "semantic_qibla_ar_button_hint": "Toque sem soltar para ativar ou desativar a abertura da câmara ao levantar o telemóvel",
+    "@semantic_qibla_ar_button_hint": {
+        "description": "Screen reader: hint on the camera card in the Qibla screen. A long press turns on or off opening the camera view by raising the phone."
     }
 }
