@@ -1,5 +1,5 @@
 {
-    "@@locale": "sv",
+    "@@locale": "sv-SE",
     "bottomNavbar_mawaqit": "MAWAQIT",
     "@bottomNavbar_mawaqit": {
         "description": "_",
@@ -2901,7 +2901,7 @@
     "@azkar_short_sujud_tilawah": {
         "description": "Short name of the azkar set 'Supplications for prostrating due to recitation of the Qur'an' on the Azkar home"
     },
-    "azkar_short_tashahhud": "Tashahhud",
+    "azkar_short_tashahhud": "Al tashahud ",
     "@azkar_short_tashahhud": {
         "description": "Short name of the azkar set 'Invocation for At-Tashahhud (sitting in prayer)' on the Azkar home"
     },
