@@ -5075,4 +5075,94 @@ class AppLocalizationsBs extends AppLocalizations {
 
   @override
   String get more_recent => 'Nedavno';
+
+  @override
+  String get qibla_ar_open => 'Pronađite kiblu pomoću kamere';
+
+  @override
+  String get qibla_ar_camera_title => 'Pogledajte kiblu kroz kameru';
+
+  @override
+  String get qibla_ar_camera_body =>
+      'MAWAQIT prikazuje Kabu preko slike kamere uživo, u pravcu kible. Slika kamere ostaje na vašem telefonu i nikada se ne snima niti šalje.';
+
+  @override
+  String get qibla_ar_camera_denied_forever =>
+      'Pristup kameri je isključen za MAWAQIT. Uključite ga u Postavkama da biste koristili prikaz kamere.';
+
+  @override
+  String get qibla_ar_camera_restricted =>
+      'Pristup kameri je ograničen na ovom uređaju, pa prikaz kamere nije dostupan. Kompas i dalje pokazuje kiblu.';
+
+  @override
+  String get qibla_ar_camera_unavailable =>
+      'Kamera se nije mogla pokrenuti. I dalje možete koristiti kompas.';
+
+  @override
+  String get qibla_ar_hold_upright => 'Držite telefon uspravno';
+
+  @override
+  String get qibla_ar_hold_upright_hint =>
+      'Podignite kameru prema horizontu da biste vidjeli Kabu.';
+
+  @override
+  String get qibla_ar_raise_phone => 'Podignite telefon prema horizontu';
+
+  @override
+  String get qibla_ar_lower_phone => 'Spustite telefon prema horizontu';
+
+  @override
+  String get qibla_ar_accuracy_good => 'Kompas je precizan';
+
+  @override
+  String get qibla_ar_use_compass => 'Koristite kompas';
+
+  @override
+  String get semantic_qibla_ar_view => 'Prikaz kamere u pravcu kible';
+
+  @override
+  String get qibla_ar_ahead => 'Kibla ispred';
+
+  @override
+  String get qibla_ar_caution_locating =>
+      'Traži se vaša tačna lokacija. Okrenutost prema kibli potvrđuje se kada se pronađe.';
+
+  @override
+  String get qibla_ar_caution_near_kaaba =>
+      'Veoma ste blizu Kabe. Koristite ovaj pravac samo kao smjernicu.';
+
+  @override
+  String get qibla_ar_caution_magnetic_north =>
+      'Kompas nije ispravljen prema stvarnom sjeveru. Pravac može odstupati za nekoliko stepeni.';
+
+  @override
+  String get qibla_ar_interference_title => 'Magnetne smetnje';
+
+  @override
+  String get qibla_ar_interference_body =>
+      'Udaljite se od metala, magneta i elektronike, a zatim pomjerajte telefon u obliku osmice.';
+
+  @override
+  String get qibla_ar_compass_paused => 'Čeka se kompas';
+
+  @override
+  String get qibla_ar_raised_to_open => 'Otvoreno jer ste podigli telefon';
+
+  @override
+  String get qibla_ar_turn_off => 'Isključi';
+
+  @override
+  String get qibla_ar_raise_to_open_on_toast =>
+      'Podizanje telefona za otvaranje prikaza kamere: uključeno';
+
+  @override
+  String get qibla_ar_raise_to_open_off_toast =>
+      'Podizanje telefona za otvaranje prikaza kamere: isključeno';
+
+  @override
+  String get qibla_ar_camera => 'Kamera';
+
+  @override
+  String get semantic_qibla_ar_button_hint =>
+      'Dugo pritisnite da uključite ili isključite otvaranje kamere podizanjem telefona';
 }

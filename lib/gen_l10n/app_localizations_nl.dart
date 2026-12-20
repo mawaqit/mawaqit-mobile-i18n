@@ -5055,4 +5055,94 @@ class AppLocalizationsNl extends AppLocalizations {
 
   @override
   String get more_recent => 'Recent';
+
+  @override
+  String get qibla_ar_open => 'Vind de Qibla met de camera';
+
+  @override
+  String get qibla_ar_camera_title => 'Zie de Qibla via uw camera';
+
+  @override
+  String get qibla_ar_camera_body =>
+      'MAWAQIT toont de Kaaba over het live camerabeeld, in de richting van de Qibla. Het camerabeeld blijft op uw telefoon en wordt nooit opgenomen of verzonden.';
+
+  @override
+  String get qibla_ar_camera_denied_forever =>
+      'Cameratoegang is uitgeschakeld voor MAWAQIT. Schakel deze in via Instellingen om de cameraweergave te gebruiken.';
+
+  @override
+  String get qibla_ar_camera_restricted =>
+      'Cameratoegang is beperkt op dit apparaat, dus de cameraweergave is niet beschikbaar. Het kompas toont de Qibla nog steeds.';
+
+  @override
+  String get qibla_ar_camera_unavailable =>
+      'De camera kon niet worden gestart. U kunt het kompas nog steeds gebruiken.';
+
+  @override
+  String get qibla_ar_hold_upright => 'Houd uw telefoon rechtop';
+
+  @override
+  String get qibla_ar_hold_upright_hint =>
+      'Richt de camera op de horizon om de Kaaba te zien.';
+
+  @override
+  String get qibla_ar_raise_phone => 'Til uw telefoon op naar de horizon';
+
+  @override
+  String get qibla_ar_lower_phone => 'Laat uw telefoon zakken naar de horizon';
+
+  @override
+  String get qibla_ar_accuracy_good => 'Kompas nauwkeurig';
+
+  @override
+  String get qibla_ar_use_compass => 'Gebruik het kompas';
+
+  @override
+  String get semantic_qibla_ar_view => 'Cameraweergave van de Qibla-richting';
+
+  @override
+  String get qibla_ar_ahead => 'Qibla vooruit';
+
+  @override
+  String get qibla_ar_caution_locating =>
+      'Uw exacte locatie wordt gezocht. De richting wordt bevestigd zodra deze is gevonden.';
+
+  @override
+  String get qibla_ar_caution_near_kaaba =>
+      'U bent heel dicht bij de Kaaba. Gebruik deze richting alleen als leidraad.';
+
+  @override
+  String get qibla_ar_caution_magnetic_north =>
+      'Kompas niet gecorrigeerd naar het ware noorden. De richting kan enkele graden afwijken.';
+
+  @override
+  String get qibla_ar_interference_title => 'Magnetische storing';
+
+  @override
+  String get qibla_ar_interference_body =>
+      'Ga weg van metaal, magneten en elektronica en beweeg uw telefoon daarna in de vorm van een 8.';
+
+  @override
+  String get qibla_ar_compass_paused => 'Wachten op het kompas';
+
+  @override
+  String get qibla_ar_raised_to_open => 'Geopend omdat u uw telefoon optilde';
+
+  @override
+  String get qibla_ar_turn_off => 'Uitschakelen';
+
+  @override
+  String get qibla_ar_raise_to_open_on_toast =>
+      'Telefoon optillen om de cameraweergave te openen: aan';
+
+  @override
+  String get qibla_ar_raise_to_open_off_toast =>
+      'Telefoon optillen om de cameraweergave te openen: uit';
+
+  @override
+  String get qibla_ar_camera => 'Camera';
+
+  @override
+  String get semantic_qibla_ar_button_hint =>
+      'Lang drukken om het openen van de camera door de telefoon op te tillen in of uit te schakelen';
 }

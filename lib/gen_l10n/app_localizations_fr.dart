@@ -5101,4 +5101,95 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get more_recent => 'Récents';
+
+  @override
+  String get qibla_ar_open => 'Trouver la Qibla avec la caméra';
+
+  @override
+  String get qibla_ar_camera_title => 'Voir la Qibla avec votre caméra';
+
+  @override
+  String get qibla_ar_camera_body =>
+      'MAWAQIT affiche la Kaaba sur l\'image de la caméra en direct, dans la direction de la Qibla. L\'image de la caméra reste sur votre téléphone et n\'est jamais enregistrée ni envoyée.';
+
+  @override
+  String get qibla_ar_camera_denied_forever =>
+      'L\'accès à la caméra est désactivé pour MAWAQIT. Activez-le dans les Réglages pour utiliser la vue caméra.';
+
+  @override
+  String get qibla_ar_camera_restricted =>
+      'L\'accès à la caméra est restreint sur cet appareil, la vue caméra n\'est donc pas disponible. La boussole indique toujours la Qibla.';
+
+  @override
+  String get qibla_ar_camera_unavailable =>
+      'Impossible de démarrer la caméra. Vous pouvez toujours utiliser la boussole.';
+
+  @override
+  String get qibla_ar_hold_upright => 'Tenez votre téléphone droit';
+
+  @override
+  String get qibla_ar_hold_upright_hint =>
+      'Levez la caméra vers l\'horizon pour voir la Kaaba.';
+
+  @override
+  String get qibla_ar_raise_phone => 'Levez votre téléphone vers l\'horizon';
+
+  @override
+  String get qibla_ar_lower_phone => 'Baissez votre téléphone vers l\'horizon';
+
+  @override
+  String get qibla_ar_accuracy_good => 'Boussole précise';
+
+  @override
+  String get qibla_ar_use_compass => 'Utiliser la boussole';
+
+  @override
+  String get semantic_qibla_ar_view => 'Vue caméra de la direction de la Qibla';
+
+  @override
+  String get qibla_ar_ahead => 'Qibla devant vous';
+
+  @override
+  String get qibla_ar_caution_locating =>
+      'Recherche de votre position exacte. L\'orientation sera confirmée une fois celle-ci trouvée.';
+
+  @override
+  String get qibla_ar_caution_near_kaaba =>
+      'Vous êtes très proche de la Kaaba. Utilisez cette direction à titre indicatif uniquement.';
+
+  @override
+  String get qibla_ar_caution_magnetic_north =>
+      'Boussole non corrigée vers le nord géographique. La direction peut être décalée de quelques degrés.';
+
+  @override
+  String get qibla_ar_interference_title => 'Interférence magnétique';
+
+  @override
+  String get qibla_ar_interference_body =>
+      'Éloignez-vous du métal, des aimants et des appareils électroniques, puis déplacez votre téléphone en dessinant un 8.';
+
+  @override
+  String get qibla_ar_compass_paused => 'En attente de la boussole';
+
+  @override
+  String get qibla_ar_raised_to_open =>
+      'Ouvert car vous avez levé votre téléphone';
+
+  @override
+  String get qibla_ar_turn_off => 'Désactiver';
+
+  @override
+  String get qibla_ar_raise_to_open_on_toast =>
+      'Lever le téléphone pour ouvrir la vue caméra : activé';
+
+  @override
+  String get qibla_ar_raise_to_open_off_toast =>
+      'Lever le téléphone pour ouvrir la vue caméra : désactivé';
+
+  @override
+  String get qibla_ar_camera => 'Caméra';
+
+  @override
+  String get semantic_qibla_ar_button_hint =>
+      'Appui long pour activer ou désactiver l\'ouverture de la caméra en levant le téléphone';
 }

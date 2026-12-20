@@ -5092,4 +5092,95 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get more_recent => 'Недавние';
+
+  @override
+  String get qibla_ar_open => 'Найти Киблу с помощью камеры';
+
+  @override
+  String get qibla_ar_camera_title => 'Смотрите на Киблу через камеру';
+
+  @override
+  String get qibla_ar_camera_body =>
+      'MAWAQIT показывает Каабу поверх изображения с камеры в направлении Киблы. Изображение с камеры остаётся на вашем телефоне и никогда не записывается и не отправляется.';
+
+  @override
+  String get qibla_ar_camera_denied_forever =>
+      'Доступ к камере для MAWAQIT отключён. Включите его в Настройках, чтобы использовать режим камеры.';
+
+  @override
+  String get qibla_ar_camera_restricted =>
+      'Доступ к камере на этом устройстве ограничен, поэтому режим камеры недоступен. Компас по-прежнему показывает Киблу.';
+
+  @override
+  String get qibla_ar_camera_unavailable =>
+      'Не удалось запустить камеру. Вы по-прежнему можете пользоваться компасом.';
+
+  @override
+  String get qibla_ar_hold_upright => 'Держите телефон вертикально';
+
+  @override
+  String get qibla_ar_hold_upright_hint =>
+      'Поднимите камеру к горизонту, чтобы увидеть Каабу.';
+
+  @override
+  String get qibla_ar_raise_phone => 'Поднимите телефон к горизонту';
+
+  @override
+  String get qibla_ar_lower_phone => 'Опустите телефон к горизонту';
+
+  @override
+  String get qibla_ar_accuracy_good => 'Компас точен';
+
+  @override
+  String get qibla_ar_use_compass => 'Использовать компас';
+
+  @override
+  String get semantic_qibla_ar_view => 'Вид с камеры в направлении Киблы';
+
+  @override
+  String get qibla_ar_ahead => 'Кибла впереди';
+
+  @override
+  String get qibla_ar_caution_locating =>
+      'Определяем ваше точное местоположение. Направление будет подтверждено, когда оно будет найдено.';
+
+  @override
+  String get qibla_ar_caution_near_kaaba =>
+      'Вы очень близко к Каабе. Используйте это направление только как ориентир.';
+
+  @override
+  String get qibla_ar_caution_magnetic_north =>
+      'Компас не скорректирован по истинному северу. Направление может отклоняться на несколько градусов.';
+
+  @override
+  String get qibla_ar_interference_title => 'Магнитные помехи';
+
+  @override
+  String get qibla_ar_interference_body =>
+      'Отойдите от металла, магнитов и электроники, затем подвигайте телефон восьмёркой.';
+
+  @override
+  String get qibla_ar_compass_paused => 'Ожидание компаса';
+
+  @override
+  String get qibla_ar_raised_to_open =>
+      'Открыто, потому что вы подняли телефон';
+
+  @override
+  String get qibla_ar_turn_off => 'Выключить';
+
+  @override
+  String get qibla_ar_raise_to_open_on_toast =>
+      'Поднять телефон, чтобы открыть режим камеры: вкл.';
+
+  @override
+  String get qibla_ar_raise_to_open_off_toast =>
+      'Поднять телефон, чтобы открыть режим камеры: выкл.';
+
+  @override
+  String get qibla_ar_camera => 'Камера';
+
+  @override
+  String get semantic_qibla_ar_button_hint =>
+      'Долгое нажатие включает или выключает открытие камеры при поднятии телефона';
 }

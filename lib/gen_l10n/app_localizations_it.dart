@@ -5075,4 +5075,95 @@ class AppLocalizationsIt extends AppLocalizations {
 
   @override
   String get more_recent => 'Recenti';
+
+  @override
+  String get qibla_ar_open => 'Trova la Qibla con la fotocamera';
+
+  @override
+  String get qibla_ar_camera_title => 'Vedi la Qibla con la fotocamera';
+
+  @override
+  String get qibla_ar_camera_body =>
+      'MAWAQIT mostra la Kaaba sull\'immagine dal vivo della fotocamera, nella direzione della Qibla. L\'immagine della fotocamera resta sul tuo telefono e non viene mai registrata né inviata.';
+
+  @override
+  String get qibla_ar_camera_denied_forever =>
+      'L\'accesso alla fotocamera è disattivato per MAWAQIT. Attivalo nelle Impostazioni per usare la vista fotocamera.';
+
+  @override
+  String get qibla_ar_camera_restricted =>
+      'L\'accesso alla fotocamera è limitato su questo dispositivo, quindi la vista fotocamera non è disponibile. La bussola mostra comunque la Qibla.';
+
+  @override
+  String get qibla_ar_camera_unavailable =>
+      'Impossibile avviare la fotocamera. Puoi comunque usare la bussola.';
+
+  @override
+  String get qibla_ar_hold_upright => 'Tieni il telefono in verticale';
+
+  @override
+  String get qibla_ar_hold_upright_hint =>
+      'Alza la fotocamera verso l\'orizzonte per vedere la Kaaba.';
+
+  @override
+  String get qibla_ar_raise_phone => 'Alza il telefono verso l\'orizzonte';
+
+  @override
+  String get qibla_ar_lower_phone => 'Abbassa il telefono verso l\'orizzonte';
+
+  @override
+  String get qibla_ar_accuracy_good => 'Bussola precisa';
+
+  @override
+  String get qibla_ar_use_compass => 'Usa la bussola';
+
+  @override
+  String get semantic_qibla_ar_view =>
+      'Vista fotocamera della direzione della Qibla';
+
+  @override
+  String get qibla_ar_ahead => 'Qibla davanti a te';
+
+  @override
+  String get qibla_ar_caution_locating =>
+      'Ricerca della tua posizione esatta. L\'orientamento sarà confermato appena trovata.';
+
+  @override
+  String get qibla_ar_caution_near_kaaba =>
+      'Sei molto vicino alla Kaaba. Usa questa direzione solo come indicazione.';
+
+  @override
+  String get qibla_ar_caution_magnetic_north =>
+      'Bussola non corretta sul nord geografico. La direzione potrebbe scostarsi di qualche grado.';
+
+  @override
+  String get qibla_ar_interference_title => 'Interferenza magnetica';
+
+  @override
+  String get qibla_ar_interference_body =>
+      'Allontanati da metalli, calamite e dispositivi elettronici, poi muovi il telefono disegnando un 8.';
+
+  @override
+  String get qibla_ar_compass_paused => 'In attesa della bussola';
+
+  @override
+  String get qibla_ar_raised_to_open => 'Aperta perché hai alzato il telefono';
+
+  @override
+  String get qibla_ar_turn_off => 'Disattiva';
+
+  @override
+  String get qibla_ar_raise_to_open_on_toast =>
+      'Alza il telefono per aprire la vista fotocamera: attivo';
+
+  @override
+  String get qibla_ar_raise_to_open_off_toast =>
+      'Alza il telefono per aprire la vista fotocamera: disattivo';
+
+  @override
+  String get qibla_ar_camera => 'Fotocamera';
+
+  @override
+  String get semantic_qibla_ar_button_hint =>
+      'Tieni premuto per attivare o disattivare l\'apertura della fotocamera alzando il telefono';
 }

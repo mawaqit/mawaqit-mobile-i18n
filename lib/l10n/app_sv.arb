@@ -2901,7 +2901,7 @@
     "@azkar_short_sujud_tilawah": {
         "description": "Short name of the azkar set 'Supplications for prostrating due to recitation of the Qur'an' on the Azkar home"
     },
-    "azkar_short_tashahhud": "Tashahhud",
+    "azkar_short_tashahhud": "Al tashahud ",
     "@azkar_short_tashahhud": {
         "description": "Short name of the azkar set 'Invocation for At-Tashahhud (sitting in prayer)' on the Azkar home"
     },
@@ -4206,5 +4206,109 @@
     "more_recent": "Senaste",
     "@more_recent": {
         "description": "More menu (floating card from the bottom bar): small heading over shortcuts to continue what the user did last (Quran page last read, unfinished azkar, Quran recitation, dua). Short, like \"Recently opened\"."
+    },
+    "qibla_ar_open": "Hitta qibla med kameran",
+    "@qibla_ar_open": {
+        "description": "Qibla screen: screen-reader label of the card that opens the camera view, where the Kaaba is shown over the live camera image in the Qibla direction."
+    },
+    "qibla_ar_camera_title": "Se qibla genom kameran",
+    "@qibla_ar_camera_title": {
+        "description": "Qibla camera view: title of the screen that asks for camera permission before the camera view opens."
+    },
+    "qibla_ar_camera_body": "MAWAQIT visar Kaba ovanpå kamerans livebild, i riktning mot qibla. Kamerabilden stannar på din telefon och spelas aldrig in eller skickas.",
+    "@qibla_ar_camera_body": {
+        "description": "Qibla camera view: text under the title of the camera permission screen. Explains the feature and reassures about privacy."
+    },
+    "qibla_ar_camera_denied_forever": "Kameraåtkomst är avstängd för MAWAQIT. Slå på den i Inställningar för att använda kameravyn.",
+    "@qibla_ar_camera_denied_forever": {
+        "description": "Qibla camera view: shown when the user has permanently refused camera permission. A button to open the phone settings follows."
+    },
+    "qibla_ar_camera_restricted": "Kameraåtkomst är begränsad på den här enheten, så kameravyn är inte tillgänglig. Kompassen visar fortfarande qibla.",
+    "@qibla_ar_camera_restricted": {
+        "description": "Qibla camera view: shown when the camera is blocked by device restrictions (e.g. parental controls or a work profile)."
+    },
+    "qibla_ar_camera_unavailable": "Kameran kunde inte startas. Du kan fortfarande använda kompassen.",
+    "@qibla_ar_camera_unavailable": {
+        "description": "Qibla camera view: shown when the camera fails to start."
+    },
+    "qibla_ar_hold_upright": "Håll telefonen upprätt",
+    "@qibla_ar_hold_upright": {
+        "description": "Qibla camera view: shown when the phone is lying flat, so the camera points at the floor or ceiling. Short instruction."
+    },
+    "qibla_ar_hold_upright_hint": "Höj kameran mot horisonten för att se Kaba.",
+    "@qibla_ar_hold_upright_hint": {
+        "description": "Qibla camera view: second line under \"Hold your phone upright\"."
+    },
+    "qibla_ar_raise_phone": "Höj telefonen mot horisonten",
+    "@qibla_ar_raise_phone": {
+        "description": "Qibla camera view: the camera points too low; the user should tilt the phone up until it points at the horizon."
+    },
+    "qibla_ar_lower_phone": "Sänk telefonen mot horisonten",
+    "@qibla_ar_lower_phone": {
+        "description": "Qibla camera view: the camera points too high; the user should tilt the phone down until it points at the horizon."
+    },
+    "qibla_ar_accuracy_good": "Kompassen är exakt",
+    "@qibla_ar_accuracy_good": {
+        "description": "Qibla camera view: small status saying the phone's compass reading is accurate."
+    },
+    "qibla_ar_use_compass": "Använd kompassen",
+    "@qibla_ar_use_compass": {
+        "description": "Qibla camera view: button that closes the camera view and goes back to the compass."
+    },
+    "semantic_qibla_ar_view": "Kameravy mot qibla",
+    "@semantic_qibla_ar_view": {
+        "description": "Screen reader: label of the live camera image in the Qibla camera view."
+    },
+    "qibla_ar_ahead": "Qibla rakt fram",
+    "@qibla_ar_ahead": {
+        "description": "Qibla camera view: the camera points toward the Qibla, but facing is not confirmed yet (a caution line explains why). Short label."
+    },
+    "qibla_ar_caution_locating": "Hittar din exakta position. Riktningen bekräftas när den har hittats.",
+    "@qibla_ar_caution_locating": {
+        "description": "Qibla camera view: the direction uses a saved location while a fresh one is found, so facing the Qibla is not confirmed yet."
+    },
+    "qibla_ar_caution_near_kaaba": "Du är mycket nära Kaba. Använd den här riktningen endast som vägledning.",
+    "@qibla_ar_caution_near_kaaba": {
+        "description": "Qibla camera view: the user is in or next to Masjid al-Haram, where the compass direction is not precise enough."
+    },
+    "qibla_ar_caution_magnetic_north": "Kompassen är inte korrigerad mot geografiska norr. Riktningen kan avvika några grader.",
+    "@qibla_ar_caution_magnetic_north": {
+        "description": "Qibla camera view: the phone reports magnetic north only (no correction to true/geographic north)."
+    },
+    "qibla_ar_interference_title": "Magnetisk störning",
+    "@qibla_ar_interference_title": {
+        "description": "Qibla camera view: title of the warning shown when nearby metal or magnets disturb the compass."
+    },
+    "qibla_ar_interference_body": "Gå bort från metall, magneter och elektronik och rör sedan telefonen i en åtta.",
+    "@qibla_ar_interference_body": {
+        "description": "Qibla camera view: text under \"Magnetic interference\". \"Figure 8\" = moving the phone in the shape of the number 8 to calibrate the compass."
+    },
+    "qibla_ar_compass_paused": "Väntar på kompassen",
+    "@qibla_ar_compass_paused": {
+        "description": "Qibla camera view: the compass has not sent a reading yet, so the direction is paused."
+    },
+    "qibla_ar_raised_to_open": "Öppnades eftersom du lyfte telefonen",
+    "@qibla_ar_raised_to_open": {
+        "description": "Qibla camera view: short message shown when the camera view opened by itself because the user raised the phone. A \"Turn off\" action follows."
+    },
+    "qibla_ar_turn_off": "Stäng av",
+    "@qibla_ar_turn_off": {
+        "description": "Qibla camera view: action next to \"Opened because you raised your phone\"; turns off opening the camera view by raising the phone."
+    },
+    "qibla_ar_raise_to_open_on_toast": "Lyft telefonen för att öppna kameravyn: på",
+    "@qibla_ar_raise_to_open_on_toast": {
+        "description": "Qibla screen: short message after a long press on the camera card turned the setting on. Keep the \": on\" form, like a setting name and its state."
+    },
+    "qibla_ar_raise_to_open_off_toast": "Lyft telefonen för att öppna kameravyn: av",
+    "@qibla_ar_raise_to_open_off_toast": {
+        "description": "Qibla screen: short message after a long press on the camera card turned the setting off. Keep the \": off\" form, like a setting name and its state."
+    },
+    "qibla_ar_camera": "Kamera",
+    "@qibla_ar_camera": {
+        "description": "Qibla screen: label on the small card that opens the camera view. One short word; the card is narrow."
+    },
+    "semantic_qibla_ar_button_hint": "Tryck länge för att slå på eller av att kameran öppnas när du lyfter telefonen",
+    "@semantic_qibla_ar_button_hint": {
+        "description": "Screen reader: hint on the camera card in the Qibla screen. A long press turns on or off opening the camera view by raising the phone."
     }
 }

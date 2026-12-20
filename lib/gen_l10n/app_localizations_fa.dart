@@ -5008,6 +5008,96 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get more_recent => 'اخیر';
+
+  @override
+  String get qibla_ar_open => 'پیدا کردن قبله با دوربین';
+
+  @override
+  String get qibla_ar_camera_title => 'قبله را با دوربین خود ببینید';
+
+  @override
+  String get qibla_ar_camera_body =>
+      'مواقیت کعبه را روی تصویر زنده دوربین، در جهت قبله نشان می‌دهد. تصویر دوربین روی گوشی شما می‌ماند و هرگز ضبط یا ارسال نمی‌شود.';
+
+  @override
+  String get qibla_ar_camera_denied_forever =>
+      'دسترسی به دوربین برای مواقیت خاموش است. برای استفاده از نمای دوربین، آن را در تنظیمات روشن کنید.';
+
+  @override
+  String get qibla_ar_camera_restricted =>
+      'دسترسی به دوربین در این دستگاه محدود شده است، بنابراین نمای دوربین در دسترس نیست. قطب‌نما همچنان قبله را نشان می‌دهد.';
+
+  @override
+  String get qibla_ar_camera_unavailable =>
+      'دوربین راه‌اندازی نشد. همچنان می‌توانید از قطب‌نما استفاده کنید.';
+
+  @override
+  String get qibla_ar_hold_upright => 'گوشی را عمودی نگه دارید';
+
+  @override
+  String get qibla_ar_hold_upright_hint =>
+      'برای دیدن کعبه، دوربین را به سمت افق بالا بیاورید.';
+
+  @override
+  String get qibla_ar_raise_phone => 'گوشی را به سمت افق بالا بیاورید';
+
+  @override
+  String get qibla_ar_lower_phone => 'گوشی را به سمت افق پایین بیاورید';
+
+  @override
+  String get qibla_ar_accuracy_good => 'قطب‌نما دقیق است';
+
+  @override
+  String get qibla_ar_use_compass => 'استفاده از قطب‌نما';
+
+  @override
+  String get semantic_qibla_ar_view => 'نمای دوربین جهت قبله';
+
+  @override
+  String get qibla_ar_ahead => 'قبله روبه‌روست';
+
+  @override
+  String get qibla_ar_caution_locating =>
+      'در حال یافتن موقعیت دقیق شما. پس از یافتن، رو به قبله بودن تأیید می‌شود.';
+
+  @override
+  String get qibla_ar_caution_near_kaaba =>
+      'شما بسیار نزدیک کعبه هستید. از این جهت فقط برای راهنمایی استفاده کنید.';
+
+  @override
+  String get qibla_ar_caution_magnetic_north =>
+      'قطب‌نما بر اساس شمال حقیقی تصحیح نشده است. جهت ممکن است چند درجه خطا داشته باشد.';
+
+  @override
+  String get qibla_ar_interference_title => 'تداخل مغناطیسی';
+
+  @override
+  String get qibla_ar_interference_body =>
+      'از فلزات، آهن‌ربا و وسایل الکترونیکی دور شوید، سپس گوشی را به شکل عدد ۸ حرکت دهید.';
+
+  @override
+  String get qibla_ar_compass_paused => 'در انتظار قطب‌نما';
+
+  @override
+  String get qibla_ar_raised_to_open => 'چون گوشی را بالا آوردید باز شد';
+
+  @override
+  String get qibla_ar_turn_off => 'خاموش کردن';
+
+  @override
+  String get qibla_ar_raise_to_open_on_toast =>
+      'بالا آوردن گوشی برای باز کردن نمای دوربین: روشن';
+
+  @override
+  String get qibla_ar_raise_to_open_off_toast =>
+      'بالا آوردن گوشی برای باز کردن نمای دوربین: خاموش';
+
+  @override
+  String get qibla_ar_camera => 'دوربین';
+
+  @override
+  String get semantic_qibla_ar_button_hint =>
+      'برای روشن یا خاموش کردن باز شدن دوربین با بالا آوردن گوشی، لمس طولانی کنید';
 }
 
 /// The translations for Persian, as used in Afghanistan (`fa_AF`).
@@ -10028,4 +10118,94 @@ class AppLocalizationsFaAf extends AppLocalizationsFa {
 
   @override
   String get more_recent => 'Recent';
+
+  @override
+  String get qibla_ar_open => 'Find the Qibla with the camera';
+
+  @override
+  String get qibla_ar_camera_title => 'See the Qibla through your camera';
+
+  @override
+  String get qibla_ar_camera_body =>
+      'MAWAQIT shows the Kaaba over the live camera view, in the direction of the Qibla. The camera image stays on your phone and is never recorded or sent.';
+
+  @override
+  String get qibla_ar_camera_denied_forever =>
+      'Camera access is turned off for MAWAQIT. Turn it on in Settings to use the camera view.';
+
+  @override
+  String get qibla_ar_camera_restricted =>
+      'Camera access is restricted on this device, so the camera view is not available. The compass still shows the Qibla.';
+
+  @override
+  String get qibla_ar_camera_unavailable =>
+      'The camera could not be started. You can still use the compass.';
+
+  @override
+  String get qibla_ar_hold_upright => 'Hold your phone upright';
+
+  @override
+  String get qibla_ar_hold_upright_hint =>
+      'Raise the camera toward the horizon to see the Kaaba.';
+
+  @override
+  String get qibla_ar_raise_phone => 'Raise your phone to the horizon';
+
+  @override
+  String get qibla_ar_lower_phone => 'Lower your phone to the horizon';
+
+  @override
+  String get qibla_ar_accuracy_good => 'Compass accurate';
+
+  @override
+  String get qibla_ar_use_compass => 'Use the compass';
+
+  @override
+  String get semantic_qibla_ar_view => 'Camera view of the Qibla direction';
+
+  @override
+  String get qibla_ar_ahead => 'Qibla ahead';
+
+  @override
+  String get qibla_ar_caution_locating =>
+      'Finding your exact location. Facing is confirmed once it is found.';
+
+  @override
+  String get qibla_ar_caution_near_kaaba =>
+      'You are very close to the Kaaba. Use this direction as a guide only.';
+
+  @override
+  String get qibla_ar_caution_magnetic_north =>
+      'Compass not corrected to true north. The direction may be off by a few degrees.';
+
+  @override
+  String get qibla_ar_interference_title => 'Magnetic interference';
+
+  @override
+  String get qibla_ar_interference_body =>
+      'Move away from metal, magnets and electronics, then move your phone in a figure 8.';
+
+  @override
+  String get qibla_ar_compass_paused => 'Waiting for the compass';
+
+  @override
+  String get qibla_ar_raised_to_open => 'Opened because you raised your phone';
+
+  @override
+  String get qibla_ar_turn_off => 'Turn off';
+
+  @override
+  String get qibla_ar_raise_to_open_on_toast =>
+      'Raise your phone to open the camera view: on';
+
+  @override
+  String get qibla_ar_raise_to_open_off_toast =>
+      'Raise your phone to open the camera view: off';
+
+  @override
+  String get qibla_ar_camera => 'Camera';
+
+  @override
+  String get semantic_qibla_ar_button_hint =>
+      'Long press to turn raising the phone to open the camera on or off';
 }

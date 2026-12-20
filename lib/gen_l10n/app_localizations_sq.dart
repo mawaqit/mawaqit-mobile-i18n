@@ -5074,4 +5074,94 @@ class AppLocalizationsSq extends AppLocalizations {
 
   @override
   String get more_recent => 'Të fundit';
+
+  @override
+  String get qibla_ar_open => 'Gjeni kiblen me kamerë';
+
+  @override
+  String get qibla_ar_camera_title => 'Shikoni kiblen përmes kamerës';
+
+  @override
+  String get qibla_ar_camera_body =>
+      'MAWAQIT shfaq Qabenë mbi pamjen e drejtpërdrejtë të kamerës, në drejtim të kibles. Imazhi i kamerës mbetet në telefonin tuaj dhe nuk regjistrohet e nuk dërgohet kurrë.';
+
+  @override
+  String get qibla_ar_camera_denied_forever =>
+      'Qasja në kamerë është çaktivizuar për MAWAQIT. Aktivizojeni te Cilësimet për të përdorur pamjen e kamerës.';
+
+  @override
+  String get qibla_ar_camera_restricted =>
+      'Qasja në kamerë është e kufizuar në këtë pajisje, prandaj pamja e kamerës nuk është e disponueshme. Busulla vazhdon të tregojë kiblen.';
+
+  @override
+  String get qibla_ar_camera_unavailable =>
+      'Kamera nuk mund të nisej. Mund ta përdorni ende busullën.';
+
+  @override
+  String get qibla_ar_hold_upright => 'Mbajeni telefonin drejt';
+
+  @override
+  String get qibla_ar_hold_upright_hint =>
+      'Ngrijeni kamerën drejt horizontit për të parë Qabenë.';
+
+  @override
+  String get qibla_ar_raise_phone => 'Ngrijeni telefonin drejt horizontit';
+
+  @override
+  String get qibla_ar_lower_phone => 'Uleni telefonin drejt horizontit';
+
+  @override
+  String get qibla_ar_accuracy_good => 'Busulla është e saktë';
+
+  @override
+  String get qibla_ar_use_compass => 'Përdorni busullën';
+
+  @override
+  String get semantic_qibla_ar_view => 'Pamja e kamerës e drejtimit të kibles';
+
+  @override
+  String get qibla_ar_ahead => 'Kibla përpara';
+
+  @override
+  String get qibla_ar_caution_locating =>
+      'Po gjendet vendndodhja juaj e saktë. Drejtimi konfirmohet sapo të gjendet.';
+
+  @override
+  String get qibla_ar_caution_near_kaaba =>
+      'Jeni shumë afër Qabes. Përdoreni këtë drejtim vetëm si orientim.';
+
+  @override
+  String get qibla_ar_caution_magnetic_north =>
+      'Busulla nuk është korrigjuar sipas veriut të vërtetë. Drejtimi mund të ndryshojë me disa gradë.';
+
+  @override
+  String get qibla_ar_interference_title => 'Ndërhyrje magnetike';
+
+  @override
+  String get qibla_ar_interference_body =>
+      'Largohuni nga metalet, magnetet dhe pajisjet elektronike, pastaj lëvizeni telefonin në formën e numrit 8.';
+
+  @override
+  String get qibla_ar_compass_paused => 'Në pritje të busullës';
+
+  @override
+  String get qibla_ar_raised_to_open => 'U hap sepse e ngritët telefonin';
+
+  @override
+  String get qibla_ar_turn_off => 'Çaktivizo';
+
+  @override
+  String get qibla_ar_raise_to_open_on_toast =>
+      'Ngritja e telefonit për të hapur pamjen e kamerës: aktive';
+
+  @override
+  String get qibla_ar_raise_to_open_off_toast =>
+      'Ngritja e telefonit për të hapur pamjen e kamerës: joaktive';
+
+  @override
+  String get qibla_ar_camera => 'Kamera';
+
+  @override
+  String get semantic_qibla_ar_button_hint =>
+      'Shtypni gjatë për të aktivizuar ose çaktivizuar hapjen e kamerës kur ngrini telefonin';
 }

@@ -5070,4 +5070,96 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get more_recent => 'Recientes';
+
+  @override
+  String get qibla_ar_open => 'Encontrar la Qibla con la cámara';
+
+  @override
+  String get qibla_ar_camera_title => 'Vea la Qibla a través de su cámara';
+
+  @override
+  String get qibla_ar_camera_body =>
+      'MAWAQIT muestra la Kaaba sobre la imagen en directo de la cámara, en la dirección de la Qibla. La imagen de la cámara permanece en su teléfono y nunca se graba ni se envía.';
+
+  @override
+  String get qibla_ar_camera_denied_forever =>
+      'El acceso a la cámara está desactivado para MAWAQIT. Actívelo en Ajustes para usar la vista de cámara.';
+
+  @override
+  String get qibla_ar_camera_restricted =>
+      'El acceso a la cámara está restringido en este dispositivo, por lo que la vista de cámara no está disponible. La brújula sigue mostrando la Qibla.';
+
+  @override
+  String get qibla_ar_camera_unavailable =>
+      'No se pudo iniciar la cámara. Puede seguir usando la brújula.';
+
+  @override
+  String get qibla_ar_hold_upright =>
+      'Sostenga el teléfono en posición vertical';
+
+  @override
+  String get qibla_ar_hold_upright_hint =>
+      'Levante la cámara hacia el horizonte para ver la Kaaba.';
+
+  @override
+  String get qibla_ar_raise_phone => 'Levante el teléfono hacia el horizonte';
+
+  @override
+  String get qibla_ar_lower_phone => 'Baje el teléfono hacia el horizonte';
+
+  @override
+  String get qibla_ar_accuracy_good => 'Brújula precisa';
+
+  @override
+  String get qibla_ar_use_compass => 'Usar la brújula';
+
+  @override
+  String get semantic_qibla_ar_view =>
+      'Vista de cámara de la dirección de la Qibla';
+
+  @override
+  String get qibla_ar_ahead => 'Qibla al frente';
+
+  @override
+  String get qibla_ar_caution_locating =>
+      'Buscando su ubicación exacta. La orientación se confirmará cuando se encuentre.';
+
+  @override
+  String get qibla_ar_caution_near_kaaba =>
+      'Está muy cerca de la Kaaba. Use esta dirección solo como orientación.';
+
+  @override
+  String get qibla_ar_caution_magnetic_north =>
+      'Brújula no corregida al norte geográfico. La dirección puede desviarse unos grados.';
+
+  @override
+  String get qibla_ar_interference_title => 'Interferencia magnética';
+
+  @override
+  String get qibla_ar_interference_body =>
+      'Aléjese de metales, imanes y aparatos electrónicos y luego mueva el teléfono dibujando un 8.';
+
+  @override
+  String get qibla_ar_compass_paused => 'Esperando a la brújula';
+
+  @override
+  String get qibla_ar_raised_to_open => 'Abierto porque levantó el teléfono';
+
+  @override
+  String get qibla_ar_turn_off => 'Desactivar';
+
+  @override
+  String get qibla_ar_raise_to_open_on_toast =>
+      'Levantar el teléfono para abrir la vista de cámara: activado';
+
+  @override
+  String get qibla_ar_raise_to_open_off_toast =>
+      'Levantar el teléfono para abrir la vista de cámara: desactivado';
+
+  @override
+  String get qibla_ar_camera => 'Cámara';
+
+  @override
+  String get semantic_qibla_ar_button_hint =>
+      'Mantenga pulsado para activar o desactivar la apertura de la cámara al levantar el teléfono';
 }

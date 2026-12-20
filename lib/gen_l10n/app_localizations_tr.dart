@@ -5014,4 +5014,95 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get more_recent => 'Son kullanılanlar';
+
+  @override
+  String get qibla_ar_open => 'Kıbleyi kamerayla bulun';
+
+  @override
+  String get qibla_ar_camera_title => 'Kıbleyi kameranızla görün';
+
+  @override
+  String get qibla_ar_camera_body =>
+      'MAWAQIT, Kâbe\'yi canlı kamera görüntüsünün üzerinde Kıble yönünde gösterir. Kamera görüntüsü telefonunuzda kalır, asla kaydedilmez veya gönderilmez.';
+
+  @override
+  String get qibla_ar_camera_denied_forever =>
+      'MAWAQIT için kamera erişimi kapalı. Kamera görünümünü kullanmak için Ayarlar\'dan açın.';
+
+  @override
+  String get qibla_ar_camera_restricted =>
+      'Bu cihazda kamera erişimi kısıtlı, bu nedenle kamera görünümü kullanılamıyor. Pusula Kıbleyi göstermeye devam ediyor.';
+
+  @override
+  String get qibla_ar_camera_unavailable =>
+      'Kamera başlatılamadı. Pusulayı kullanmaya devam edebilirsiniz.';
+
+  @override
+  String get qibla_ar_hold_upright => 'Telefonunuzu dik tutun';
+
+  @override
+  String get qibla_ar_hold_upright_hint =>
+      'Kâbe\'yi görmek için kamerayı ufka doğru kaldırın.';
+
+  @override
+  String get qibla_ar_raise_phone => 'Telefonunuzu ufka doğru kaldırın';
+
+  @override
+  String get qibla_ar_lower_phone => 'Telefonunuzu ufka doğru indirin';
+
+  @override
+  String get qibla_ar_accuracy_good => 'Pusula hassas';
+
+  @override
+  String get qibla_ar_use_compass => 'Pusulayı kullan';
+
+  @override
+  String get semantic_qibla_ar_view => 'Kıble yönünün kamera görünümü';
+
+  @override
+  String get qibla_ar_ahead => 'Kıble ileride';
+
+  @override
+  String get qibla_ar_caution_locating =>
+      'Tam konumunuz bulunuyor. Bulunduğunda Kıbleye dönüklük onaylanır.';
+
+  @override
+  String get qibla_ar_caution_near_kaaba =>
+      'Kâbe\'ye çok yakınsınız. Bu yönü yalnızca rehber olarak kullanın.';
+
+  @override
+  String get qibla_ar_caution_magnetic_north =>
+      'Pusula gerçek kuzeye göre düzeltilmedi. Yön birkaç derece sapabilir.';
+
+  @override
+  String get qibla_ar_interference_title => 'Manyetik parazit';
+
+  @override
+  String get qibla_ar_interference_body =>
+      'Metal, mıknatıs ve elektronik cihazlardan uzaklaşın, ardından telefonunuzu 8 çizecek şekilde hareket ettirin.';
+
+  @override
+  String get qibla_ar_compass_paused => 'Pusula bekleniyor';
+
+  @override
+  String get qibla_ar_raised_to_open =>
+      'Telefonunuzu kaldırdığınız için açıldı';
+
+  @override
+  String get qibla_ar_turn_off => 'Kapat';
+
+  @override
+  String get qibla_ar_raise_to_open_on_toast =>
+      'Kamera görünümünü açmak için telefonu kaldırma: açık';
+
+  @override
+  String get qibla_ar_raise_to_open_off_toast =>
+      'Kamera görünümünü açmak için telefonu kaldırma: kapalı';
+
+  @override
+  String get qibla_ar_camera => 'Kamera';
+
+  @override
+  String get semantic_qibla_ar_button_hint =>
+      'Telefon kaldırıldığında kameranın açılmasını açmak veya kapatmak için uzun basın';
 }

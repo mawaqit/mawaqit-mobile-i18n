@@ -5068,4 +5068,94 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get more_recent => 'Recentes';
+
+  @override
+  String get qibla_ar_open => 'Encontrar a Qibla com a câmara';
+
+  @override
+  String get qibla_ar_camera_title => 'Veja a Qibla através da câmara';
+
+  @override
+  String get qibla_ar_camera_body =>
+      'O MAWAQIT mostra a Kaaba sobre a imagem da câmara em direto, na direção da Qibla. A imagem da câmara fica no seu telemóvel e nunca é gravada nem enviada.';
+
+  @override
+  String get qibla_ar_camera_denied_forever =>
+      'O acesso à câmara está desativado para o MAWAQIT. Ative-o nas Definições para usar a vista da câmara.';
+
+  @override
+  String get qibla_ar_camera_restricted =>
+      'O acesso à câmara está restrito neste dispositivo, por isso a vista da câmara não está disponível. A bússola continua a mostrar a Qibla.';
+
+  @override
+  String get qibla_ar_camera_unavailable =>
+      'Não foi possível iniciar a câmara. Pode continuar a usar a bússola.';
+
+  @override
+  String get qibla_ar_hold_upright => 'Segure o telemóvel na vertical';
+
+  @override
+  String get qibla_ar_hold_upright_hint =>
+      'Levante a câmara em direção ao horizonte para ver a Kaaba.';
+
+  @override
+  String get qibla_ar_raise_phone => 'Levante o telemóvel até ao horizonte';
+
+  @override
+  String get qibla_ar_lower_phone => 'Baixe o telemóvel até ao horizonte';
+
+  @override
+  String get qibla_ar_accuracy_good => 'Bússola precisa';
+
+  @override
+  String get qibla_ar_use_compass => 'Usar a bússola';
+
+  @override
+  String get semantic_qibla_ar_view => 'Vista da câmara da direção da Qibla';
+
+  @override
+  String get qibla_ar_ahead => 'Qibla em frente';
+
+  @override
+  String get qibla_ar_caution_locating =>
+      'A procurar a sua localização exata. A orientação é confirmada quando for encontrada.';
+
+  @override
+  String get qibla_ar_caution_near_kaaba =>
+      'Está muito perto da Kaaba. Use esta direção apenas como orientação.';
+
+  @override
+  String get qibla_ar_caution_magnetic_north =>
+      'Bússola não corrigida para o norte verdadeiro. A direção pode ter um desvio de alguns graus.';
+
+  @override
+  String get qibla_ar_interference_title => 'Interferência magnética';
+
+  @override
+  String get qibla_ar_interference_body =>
+      'Afaste-se de metais, ímanes e aparelhos eletrónicos e, depois, mova o telemóvel desenhando um 8.';
+
+  @override
+  String get qibla_ar_compass_paused => 'À espera da bússola';
+
+  @override
+  String get qibla_ar_raised_to_open => 'Aberto porque levantou o telemóvel';
+
+  @override
+  String get qibla_ar_turn_off => 'Desativar';
+
+  @override
+  String get qibla_ar_raise_to_open_on_toast =>
+      'Levantar o telemóvel para abrir a vista da câmara: ativado';
+
+  @override
+  String get qibla_ar_raise_to_open_off_toast =>
+      'Levantar o telemóvel para abrir a vista da câmara: desativado';
+
+  @override
+  String get qibla_ar_camera => 'Câmara';
+
+  @override
+  String get semantic_qibla_ar_button_hint =>
+      'Toque sem soltar para ativar ou desativar a abertura da câmara ao levantar o telemóvel';
 }

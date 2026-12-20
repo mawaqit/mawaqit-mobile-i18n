@@ -9112,6 +9112,162 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Recent'**
   String get more_recent;
+
+  /// Qibla screen: screen-reader label of the card that opens the camera view, where the Kaaba is shown over the live camera image in the Qibla direction.
+  ///
+  /// In en, this message translates to:
+  /// **'Find the Qibla with the camera'**
+  String get qibla_ar_open;
+
+  /// Qibla camera view: title of the screen that asks for camera permission before the camera view opens.
+  ///
+  /// In en, this message translates to:
+  /// **'See the Qibla through your camera'**
+  String get qibla_ar_camera_title;
+
+  /// Qibla camera view: text under the title of the camera permission screen. Explains the feature and reassures about privacy.
+  ///
+  /// In en, this message translates to:
+  /// **'MAWAQIT shows the Kaaba over the live camera view, in the direction of the Qibla. The camera image stays on your phone and is never recorded or sent.'**
+  String get qibla_ar_camera_body;
+
+  /// Qibla camera view: shown when the user has permanently refused camera permission. A button to open the phone settings follows.
+  ///
+  /// In en, this message translates to:
+  /// **'Camera access is turned off for MAWAQIT. Turn it on in Settings to use the camera view.'**
+  String get qibla_ar_camera_denied_forever;
+
+  /// Qibla camera view: shown when the camera is blocked by device restrictions (e.g. parental controls or a work profile).
+  ///
+  /// In en, this message translates to:
+  /// **'Camera access is restricted on this device, so the camera view is not available. The compass still shows the Qibla.'**
+  String get qibla_ar_camera_restricted;
+
+  /// Qibla camera view: shown when the camera fails to start.
+  ///
+  /// In en, this message translates to:
+  /// **'The camera could not be started. You can still use the compass.'**
+  String get qibla_ar_camera_unavailable;
+
+  /// Qibla camera view: shown when the phone is lying flat, so the camera points at the floor or ceiling. Short instruction.
+  ///
+  /// In en, this message translates to:
+  /// **'Hold your phone upright'**
+  String get qibla_ar_hold_upright;
+
+  /// Qibla camera view: second line under "Hold your phone upright".
+  ///
+  /// In en, this message translates to:
+  /// **'Raise the camera toward the horizon to see the Kaaba.'**
+  String get qibla_ar_hold_upright_hint;
+
+  /// Qibla camera view: the camera points too low; the user should tilt the phone up until it points at the horizon.
+  ///
+  /// In en, this message translates to:
+  /// **'Raise your phone to the horizon'**
+  String get qibla_ar_raise_phone;
+
+  /// Qibla camera view: the camera points too high; the user should tilt the phone down until it points at the horizon.
+  ///
+  /// In en, this message translates to:
+  /// **'Lower your phone to the horizon'**
+  String get qibla_ar_lower_phone;
+
+  /// Qibla camera view: small status saying the phone's compass reading is accurate.
+  ///
+  /// In en, this message translates to:
+  /// **'Compass accurate'**
+  String get qibla_ar_accuracy_good;
+
+  /// Qibla camera view: button that closes the camera view and goes back to the compass.
+  ///
+  /// In en, this message translates to:
+  /// **'Use the compass'**
+  String get qibla_ar_use_compass;
+
+  /// Screen reader: label of the live camera image in the Qibla camera view.
+  ///
+  /// In en, this message translates to:
+  /// **'Camera view of the Qibla direction'**
+  String get semantic_qibla_ar_view;
+
+  /// Qibla camera view: the camera points toward the Qibla, but facing is not confirmed yet (a caution line explains why). Short label.
+  ///
+  /// In en, this message translates to:
+  /// **'Qibla ahead'**
+  String get qibla_ar_ahead;
+
+  /// Qibla camera view: the direction uses a saved location while a fresh one is found, so facing the Qibla is not confirmed yet.
+  ///
+  /// In en, this message translates to:
+  /// **'Finding your exact location. Facing is confirmed once it is found.'**
+  String get qibla_ar_caution_locating;
+
+  /// Qibla camera view: the user is in or next to Masjid al-Haram, where the compass direction is not precise enough.
+  ///
+  /// In en, this message translates to:
+  /// **'You are very close to the Kaaba. Use this direction as a guide only.'**
+  String get qibla_ar_caution_near_kaaba;
+
+  /// Qibla camera view: the phone reports magnetic north only (no correction to true/geographic north).
+  ///
+  /// In en, this message translates to:
+  /// **'Compass not corrected to true north. The direction may be off by a few degrees.'**
+  String get qibla_ar_caution_magnetic_north;
+
+  /// Qibla camera view: title of the warning shown when nearby metal or magnets disturb the compass.
+  ///
+  /// In en, this message translates to:
+  /// **'Magnetic interference'**
+  String get qibla_ar_interference_title;
+
+  /// Qibla camera view: text under "Magnetic interference". "Figure 8" = moving the phone in the shape of the number 8 to calibrate the compass.
+  ///
+  /// In en, this message translates to:
+  /// **'Move away from metal, magnets and electronics, then move your phone in a figure 8.'**
+  String get qibla_ar_interference_body;
+
+  /// Qibla camera view: the compass has not sent a reading yet, so the direction is paused.
+  ///
+  /// In en, this message translates to:
+  /// **'Waiting for the compass'**
+  String get qibla_ar_compass_paused;
+
+  /// Qibla camera view: short message shown when the camera view opened by itself because the user raised the phone. A "Turn off" action follows.
+  ///
+  /// In en, this message translates to:
+  /// **'Opened because you raised your phone'**
+  String get qibla_ar_raised_to_open;
+
+  /// Qibla camera view: action next to "Opened because you raised your phone"; turns off opening the camera view by raising the phone.
+  ///
+  /// In en, this message translates to:
+  /// **'Turn off'**
+  String get qibla_ar_turn_off;
+
+  /// Qibla screen: short message after a long press on the camera card turned the setting on. Keep the ": on" form, like a setting name and its state.
+  ///
+  /// In en, this message translates to:
+  /// **'Raise your phone to open the camera view: on'**
+  String get qibla_ar_raise_to_open_on_toast;
+
+  /// Qibla screen: short message after a long press on the camera card turned the setting off. Keep the ": off" form, like a setting name and its state.
+  ///
+  /// In en, this message translates to:
+  /// **'Raise your phone to open the camera view: off'**
+  String get qibla_ar_raise_to_open_off_toast;
+
+  /// Qibla screen: label on the small card that opens the camera view. One short word; the card is narrow.
+  ///
+  /// In en, this message translates to:
+  /// **'Camera'**
+  String get qibla_ar_camera;
+
+  /// Screen reader: hint on the camera card in the Qibla screen. A long press turns on or off opening the camera view by raising the phone.
+  ///
+  /// In en, this message translates to:
+  /// **'Long press to turn raising the phone to open the camera on or off'**
+  String get semantic_qibla_ar_button_hint;
 }
 
 class _AppLocalizationsDelegate

@@ -5040,4 +5040,94 @@ class AppLocalizationsKu extends AppLocalizations {
 
   @override
   String get more_recent => 'دوایین';
+
+  @override
+  String get qibla_ar_open => 'قیبلە بە کامێرا بدۆزەرەوە';
+
+  @override
+  String get qibla_ar_camera_title => 'قیبلە بە کامێراکەت ببینە';
+
+  @override
+  String get qibla_ar_camera_body =>
+      'مەواقیت کەعبە لەسەر وێنەی ڕاستەوخۆی کامێرا، بە ئاراستەی قیبلە پیشان دەدات. وێنەی کامێرا لەسەر مۆبایلەکەت دەمێنێتەوە و هەرگیز تۆمار ناکرێت یان نانێردرێت.';
+
+  @override
+  String get qibla_ar_camera_denied_forever =>
+      'دەستگەیشتن بە کامێرا بۆ مەواقیت کوژاوەتەوە. بۆ بەکارهێنانی دیمەنی کامێرا لە ڕێکخستنەکاندا هەڵیبکە.';
+
+  @override
+  String get qibla_ar_camera_restricted =>
+      'دەستگەیشتن بە کامێرا لەم ئامێرەدا سنووردارە، بۆیە دیمەنی کامێرا بەردەست نییە. قیبلەنما هێشتا قیبلە پیشان دەدات.';
+
+  @override
+  String get qibla_ar_camera_unavailable =>
+      'کامێرا دەست پێ نەکرد. هێشتا دەتوانیت قیبلەنما بەکاربهێنیت.';
+
+  @override
+  String get qibla_ar_hold_upright => 'مۆبایلەکەت ڕاست ڕابگرە';
+
+  @override
+  String get qibla_ar_hold_upright_hint =>
+      'بۆ بینینی کەعبە کامێراکە بەرەو ئاسۆ بەرز بکەرەوە.';
+
+  @override
+  String get qibla_ar_raise_phone => 'مۆبایلەکەت بەرەو ئاسۆ بەرز بکەرەوە';
+
+  @override
+  String get qibla_ar_lower_phone => 'مۆبایلەکەت بەرەو ئاسۆ نزم بکەرەوە';
+
+  @override
+  String get qibla_ar_accuracy_good => 'قیبلەنما ورددە';
+
+  @override
+  String get qibla_ar_use_compass => 'قیبلەنما بەکاربهێنە';
+
+  @override
+  String get semantic_qibla_ar_view => 'دیمەنی کامێرای ئاراستەی قیبلە';
+
+  @override
+  String get qibla_ar_ahead => 'قیبلە لە پێشەوەیە';
+
+  @override
+  String get qibla_ar_caution_locating =>
+      'شوێنی وردی تۆ دەدۆزرێتەوە. دوای دۆزینەوەی، ڕووکردنە قیبلە پشتڕاست دەکرێتەوە.';
+
+  @override
+  String get qibla_ar_caution_near_kaaba =>
+      'تۆ زۆر نزیکی کەعبەیت. ئەم ئاراستەیە تەنها وەک ڕێنمایی بەکاربهێنە.';
+
+  @override
+  String get qibla_ar_caution_magnetic_north =>
+      'قیبلەنما بۆ باکووری ڕاستەقینە ڕاست نەکراوەتەوە. ئاراستەکە لەوانەیە چەند پلەیەک جیاواز بێت.';
+
+  @override
+  String get qibla_ar_interference_title => 'دەستتێوەردانی موگناتیسی';
+
+  @override
+  String get qibla_ar_interference_body =>
+      'لە کانزا، موگناتیس و ئامێری ئەلیکترۆنی دوور بکەوەرەوە، پاشان مۆبایلەکەت بە شێوەی ژمارە ٨ بجوڵێنە.';
+
+  @override
+  String get qibla_ar_compass_paused => 'چاوەڕوانی قیبلەنما';
+
+  @override
+  String get qibla_ar_raised_to_open => 'کرایەوە چونکە مۆبایلەکەت بەرز کردەوە';
+
+  @override
+  String get qibla_ar_turn_off => 'بیکوژێنەوە';
+
+  @override
+  String get qibla_ar_raise_to_open_on_toast =>
+      'بەرزکردنەوەی مۆبایل بۆ کردنەوەی دیمەنی کامێرا: هەڵکراوە';
+
+  @override
+  String get qibla_ar_raise_to_open_off_toast =>
+      'بەرزکردنەوەی مۆبایل بۆ کردنەوەی دیمەنی کامێرا: کوژاوە';
+
+  @override
+  String get qibla_ar_camera => 'کامێرا';
+
+  @override
+  String get semantic_qibla_ar_button_hint =>
+      'بۆ هەڵکردن یان کوژاندنەوەی کردنەوەی کامێرا بە بەرزکردنەوەی مۆبایل، درێژ دایبگرە';
 }

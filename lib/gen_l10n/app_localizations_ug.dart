@@ -5030,4 +5030,95 @@ class AppLocalizationsUg extends AppLocalizations {
 
   @override
   String get more_recent => 'يېقىنقى';
+
+  @override
+  String get qibla_ar_open => 'كامېرا بىلەن قىبلىنى تېپىش';
+
+  @override
+  String get qibla_ar_camera_title => 'قىبلىنى كامېرانىڭىز بىلەن كۆرۈڭ';
+
+  @override
+  String get qibla_ar_camera_body =>
+      'مەۋاقىت كەئبىنى جانلىق كامېرا كۆرۈنۈشى ئۈستىدە قىبلە يۆنىلىشىدە كۆرسىتىدۇ. كامېرا سۈرىتى تېلېفونىڭىزدا قالىدۇ، ھەرگىز خاتىرىلەنمەيدۇ ياكى يوللانمايدۇ.';
+
+  @override
+  String get qibla_ar_camera_denied_forever =>
+      'مەۋاقىت نىڭ كامېرا زىيارەت ھوقۇقى تاقالغان. كامېرا كۆرۈنۈشىنى ئىشلىتىش ئۈچۈن تەڭشەكتە ئېچىڭ.';
+
+  @override
+  String get qibla_ar_camera_restricted =>
+      'بۇ ئۈسكۈنىدە كامېرا زىيارەت ھوقۇقى چەكلەنگەن، شۇڭا كامېرا كۆرۈنۈشى ئىشلىمەيدۇ. قىبلە كۆرسەتكۈچ يەنىلا قىبلىنى كۆرسىتىۋاتىدۇ.';
+
+  @override
+  String get qibla_ar_camera_unavailable =>
+      'كامېرا قوزغالمىدى. يەنىلا قىبلە كۆرسەتكۈچنى ئىشلىتەلەيسىز.';
+
+  @override
+  String get qibla_ar_hold_upright => 'تېلېفوننى تىك تۇتۇڭ';
+
+  @override
+  String get qibla_ar_hold_upright_hint =>
+      'كەئبىنى كۆرۈش ئۈچۈن كامېرانى ئۇفۇققا قارىتىپ كۆتۈرۈڭ.';
+
+  @override
+  String get qibla_ar_raise_phone => 'تېلېفوننى ئۇفۇققا قارىتىپ كۆتۈرۈڭ';
+
+  @override
+  String get qibla_ar_lower_phone => 'تېلېفوننى ئۇفۇققا قارىتىپ پەسەيتىڭ';
+
+  @override
+  String get qibla_ar_accuracy_good => 'قىبلە كۆرسەتكۈچ ئېنىق';
+
+  @override
+  String get qibla_ar_use_compass => 'قىبلە كۆرسەتكۈچنى ئىشلىتىش';
+
+  @override
+  String get semantic_qibla_ar_view => 'قىبلە يۆنىلىشىنىڭ كامېرا كۆرۈنۈشى';
+
+  @override
+  String get qibla_ar_ahead => 'قىبلە ئالدىڭىزدا';
+
+  @override
+  String get qibla_ar_caution_locating =>
+      'ئېنىق ئورنىڭىز تېپىلىۋاتىدۇ. تېپىلغاندىن كېيىن قىبلىگە يۈزلەنگەنلىك جەزملەشتۈرۈلىدۇ.';
+
+  @override
+  String get qibla_ar_caution_near_kaaba =>
+      'سىز كەئبىگە بەك يېقىن. بۇ يۆنىلىشنى پەقەت يېتەكچى سۈپىتىدە ئىشلىتىڭ.';
+
+  @override
+  String get qibla_ar_caution_magnetic_north =>
+      'قىبلە كۆرسەتكۈچ ھەقىقىي شىمالغا تۈزەتىلمىگەن. يۆنىلىش بىرنەچچە گرادۇس پەرىقلىنىشى مۇمكىن.';
+
+  @override
+  String get qibla_ar_interference_title => 'ماڭنىت قالايمىقانلىقى';
+
+  @override
+  String get qibla_ar_interference_body =>
+      'مېتالل، ماگنىت ۋە ئېلېكترونلۇق ئۈسكۈنىلەردىن يىراقلىشىڭ، ئاندىن تېلېفوننى 8 شەكلىدە ھەرىكەتلەندۈرۈڭ.';
+
+  @override
+  String get qibla_ar_compass_paused => 'قىبلە كۆرسەتكۈچ كۈتۈلمەكتە';
+
+  @override
+  String get qibla_ar_raised_to_open =>
+      'تېلېفوننى كۆتۈرگەنلىكىڭىز ئۈچۈن ئېچىلدى';
+
+  @override
+  String get qibla_ar_turn_off => 'تاقاش';
+
+  @override
+  String get qibla_ar_raise_to_open_on_toast =>
+      'تېلېفوننى كۆتۈرۈپ كامېرا كۆرۈنۈشىنى ئېچىش: ئوچۇق';
+
+  @override
+  String get qibla_ar_raise_to_open_off_toast =>
+      'تېلېفوننى كۆتۈرۈپ كامېرا كۆرۈنۈشىنى ئېچىش: تاقاق';
+
+  @override
+  String get qibla_ar_camera => 'كامېرا';
+
+  @override
+  String get semantic_qibla_ar_button_hint =>
+      'تېلېفوننى كۆتۈرگەندە كامېرانىڭ ئېچىلىشىنى ئاچماق ياكى تاقاش ئۈچۈن ئۇزۇن بېسىڭ';
 }

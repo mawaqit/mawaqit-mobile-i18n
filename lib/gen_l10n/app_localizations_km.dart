@@ -5026,4 +5026,94 @@ class AppLocalizationsKm extends AppLocalizations {
 
   @override
   String get more_recent => 'Recent';
+
+  @override
+  String get qibla_ar_open => 'Find the Qibla with the camera';
+
+  @override
+  String get qibla_ar_camera_title => 'See the Qibla through your camera';
+
+  @override
+  String get qibla_ar_camera_body =>
+      'MAWAQIT shows the Kaaba over the live camera view, in the direction of the Qibla. The camera image stays on your phone and is never recorded or sent.';
+
+  @override
+  String get qibla_ar_camera_denied_forever =>
+      'Camera access is turned off for MAWAQIT. Turn it on in Settings to use the camera view.';
+
+  @override
+  String get qibla_ar_camera_restricted =>
+      'Camera access is restricted on this device, so the camera view is not available. The compass still shows the Qibla.';
+
+  @override
+  String get qibla_ar_camera_unavailable =>
+      'The camera could not be started. You can still use the compass.';
+
+  @override
+  String get qibla_ar_hold_upright => 'Hold your phone upright';
+
+  @override
+  String get qibla_ar_hold_upright_hint =>
+      'Raise the camera toward the horizon to see the Kaaba.';
+
+  @override
+  String get qibla_ar_raise_phone => 'Raise your phone to the horizon';
+
+  @override
+  String get qibla_ar_lower_phone => 'Lower your phone to the horizon';
+
+  @override
+  String get qibla_ar_accuracy_good => 'Compass accurate';
+
+  @override
+  String get qibla_ar_use_compass => 'Use the compass';
+
+  @override
+  String get semantic_qibla_ar_view => 'Camera view of the Qibla direction';
+
+  @override
+  String get qibla_ar_ahead => 'Qibla ahead';
+
+  @override
+  String get qibla_ar_caution_locating =>
+      'Finding your exact location. Facing is confirmed once it is found.';
+
+  @override
+  String get qibla_ar_caution_near_kaaba =>
+      'You are very close to the Kaaba. Use this direction as a guide only.';
+
+  @override
+  String get qibla_ar_caution_magnetic_north =>
+      'Compass not corrected to true north. The direction may be off by a few degrees.';
+
+  @override
+  String get qibla_ar_interference_title => 'Magnetic interference';
+
+  @override
+  String get qibla_ar_interference_body =>
+      'Move away from metal, magnets and electronics, then move your phone in a figure 8.';
+
+  @override
+  String get qibla_ar_compass_paused => 'Waiting for the compass';
+
+  @override
+  String get qibla_ar_raised_to_open => 'Opened because you raised your phone';
+
+  @override
+  String get qibla_ar_turn_off => 'Turn off';
+
+  @override
+  String get qibla_ar_raise_to_open_on_toast =>
+      'Raise your phone to open the camera view: on';
+
+  @override
+  String get qibla_ar_raise_to_open_off_toast =>
+      'Raise your phone to open the camera view: off';
+
+  @override
+  String get qibla_ar_camera => 'Camera';
+
+  @override
+  String get semantic_qibla_ar_button_hint =>
+      'Long press to turn raising the phone to open the camera on or off';
 }

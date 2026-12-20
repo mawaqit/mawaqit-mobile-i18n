@@ -5027,4 +5027,94 @@ class AppLocalizationsBn extends AppLocalizations {
 
   @override
   String get more_recent => 'সাম্প্রতিক';
+
+  @override
+  String get qibla_ar_open => 'ক্যামেরা দিয়ে কিবলা খুঁজুন';
+
+  @override
+  String get qibla_ar_camera_title => 'আপনার ক্যামেরা দিয়ে কিবলা দেখুন';
+
+  @override
+  String get qibla_ar_camera_body =>
+      'MAWAQIT লাইভ ক্যামেরার ছবির উপর কিবলার দিকে কাবা দেখায়। ক্যামেরার ছবি আপনার ফোনেই থাকে এবং কখনো রেকর্ড বা পাঠানো হয় না।';
+
+  @override
+  String get qibla_ar_camera_denied_forever =>
+      'MAWAQIT-এর জন্য ক্যামেরা অ্যাক্সেস বন্ধ আছে। ক্যামেরা ভিউ ব্যবহার করতে সেটিংসে এটি চালু করুন।';
+
+  @override
+  String get qibla_ar_camera_restricted =>
+      'এই ডিভাইসে ক্যামেরা অ্যাক্সেস সীমিত, তাই ক্যামেরা ভিউ পাওয়া যাচ্ছে না। কম্পাস এখনও কিবলা দেখাচ্ছে।';
+
+  @override
+  String get qibla_ar_camera_unavailable =>
+      'ক্যামেরা চালু করা যায়নি। আপনি এখনও কম্পাস ব্যবহার করতে পারেন।';
+
+  @override
+  String get qibla_ar_hold_upright => 'ফোনটি সোজা করে ধরুন';
+
+  @override
+  String get qibla_ar_hold_upright_hint =>
+      'কাবা দেখতে ক্যামেরাটি দিগন্তের দিকে তুলুন।';
+
+  @override
+  String get qibla_ar_raise_phone => 'ফোনটি দিগন্তের দিকে তুলুন';
+
+  @override
+  String get qibla_ar_lower_phone => 'ফোনটি দিগন্তের দিকে নামান';
+
+  @override
+  String get qibla_ar_accuracy_good => 'কম্পাস সঠিক';
+
+  @override
+  String get qibla_ar_use_compass => 'কম্পাস ব্যবহার করুন';
+
+  @override
+  String get semantic_qibla_ar_view => 'কিবলার দিকের ক্যামেরা ভিউ';
+
+  @override
+  String get qibla_ar_ahead => 'সামনে কিবলা';
+
+  @override
+  String get qibla_ar_caution_locating =>
+      'আপনার সঠিক অবস্থান খোঁজা হচ্ছে। পাওয়া গেলে কিবলামুখী হওয়া নিশ্চিত করা হবে।';
+
+  @override
+  String get qibla_ar_caution_near_kaaba =>
+      'আপনি কাবার খুব কাছে আছেন। এই দিকটি শুধু নির্দেশনা হিসেবে ব্যবহার করুন।';
+
+  @override
+  String get qibla_ar_caution_magnetic_north =>
+      'কম্পাস প্রকৃত উত্তরে সংশোধিত নয়। দিকটি কয়েক ডিগ্রি ভুল হতে পারে।';
+
+  @override
+  String get qibla_ar_interference_title => 'চৌম্বকীয় হস্তক্ষেপ';
+
+  @override
+  String get qibla_ar_interference_body =>
+      'ধাতু, চুম্বক ও ইলেকট্রনিক যন্ত্র থেকে দূরে সরে যান, তারপর ফোনটি ৮-এর আকারে নাড়ান।';
+
+  @override
+  String get qibla_ar_compass_paused => 'কম্পাসের জন্য অপেক্ষা করা হচ্ছে';
+
+  @override
+  String get qibla_ar_raised_to_open => 'আপনি ফোন তোলায় খোলা হয়েছে';
+
+  @override
+  String get qibla_ar_turn_off => 'বন্ধ করুন';
+
+  @override
+  String get qibla_ar_raise_to_open_on_toast =>
+      'ক্যামেরা ভিউ খুলতে ফোন তুলুন: চালু';
+
+  @override
+  String get qibla_ar_raise_to_open_off_toast =>
+      'ক্যামেরা ভিউ খুলতে ফোন তুলুন: বন্ধ';
+
+  @override
+  String get qibla_ar_camera => 'ক্যামেরা';
+
+  @override
+  String get semantic_qibla_ar_button_hint =>
+      'ফোন তুললে ক্যামেরা খোলা চালু বা বন্ধ করতে দীর্ঘক্ষণ চাপুন';
 }

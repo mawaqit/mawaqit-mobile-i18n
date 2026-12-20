@@ -4040,7 +4040,7 @@ class AppLocalizationsSv extends AppLocalizations {
   String get azkar_short_sujud_tilawah => 'Sujud at-tilawa';
 
   @override
-  String get azkar_short_tashahhud => 'Tashahhud';
+  String get azkar_short_tashahhud => 'Al tashahud ';
 
   @override
   String get azkar_short_salawat_in_prayer => 'Salawat i bönen';
@@ -5024,4 +5024,94 @@ class AppLocalizationsSv extends AppLocalizations {
 
   @override
   String get more_recent => 'Senaste';
+
+  @override
+  String get qibla_ar_open => 'Hitta qibla med kameran';
+
+  @override
+  String get qibla_ar_camera_title => 'Se qibla genom kameran';
+
+  @override
+  String get qibla_ar_camera_body =>
+      'MAWAQIT visar Kaba ovanpå kamerans livebild, i riktning mot qibla. Kamerabilden stannar på din telefon och spelas aldrig in eller skickas.';
+
+  @override
+  String get qibla_ar_camera_denied_forever =>
+      'Kameraåtkomst är avstängd för MAWAQIT. Slå på den i Inställningar för att använda kameravyn.';
+
+  @override
+  String get qibla_ar_camera_restricted =>
+      'Kameraåtkomst är begränsad på den här enheten, så kameravyn är inte tillgänglig. Kompassen visar fortfarande qibla.';
+
+  @override
+  String get qibla_ar_camera_unavailable =>
+      'Kameran kunde inte startas. Du kan fortfarande använda kompassen.';
+
+  @override
+  String get qibla_ar_hold_upright => 'Håll telefonen upprätt';
+
+  @override
+  String get qibla_ar_hold_upright_hint =>
+      'Höj kameran mot horisonten för att se Kaba.';
+
+  @override
+  String get qibla_ar_raise_phone => 'Höj telefonen mot horisonten';
+
+  @override
+  String get qibla_ar_lower_phone => 'Sänk telefonen mot horisonten';
+
+  @override
+  String get qibla_ar_accuracy_good => 'Kompassen är exakt';
+
+  @override
+  String get qibla_ar_use_compass => 'Använd kompassen';
+
+  @override
+  String get semantic_qibla_ar_view => 'Kameravy mot qibla';
+
+  @override
+  String get qibla_ar_ahead => 'Qibla rakt fram';
+
+  @override
+  String get qibla_ar_caution_locating =>
+      'Hittar din exakta position. Riktningen bekräftas när den har hittats.';
+
+  @override
+  String get qibla_ar_caution_near_kaaba =>
+      'Du är mycket nära Kaba. Använd den här riktningen endast som vägledning.';
+
+  @override
+  String get qibla_ar_caution_magnetic_north =>
+      'Kompassen är inte korrigerad mot geografiska norr. Riktningen kan avvika några grader.';
+
+  @override
+  String get qibla_ar_interference_title => 'Magnetisk störning';
+
+  @override
+  String get qibla_ar_interference_body =>
+      'Gå bort från metall, magneter och elektronik och rör sedan telefonen i en åtta.';
+
+  @override
+  String get qibla_ar_compass_paused => 'Väntar på kompassen';
+
+  @override
+  String get qibla_ar_raised_to_open => 'Öppnades eftersom du lyfte telefonen';
+
+  @override
+  String get qibla_ar_turn_off => 'Stäng av';
+
+  @override
+  String get qibla_ar_raise_to_open_on_toast =>
+      'Lyft telefonen för att öppna kameravyn: på';
+
+  @override
+  String get qibla_ar_raise_to_open_off_toast =>
+      'Lyft telefonen för att öppna kameravyn: av';
+
+  @override
+  String get qibla_ar_camera => 'Kamera';
+
+  @override
+  String get semantic_qibla_ar_button_hint =>
+      'Tryck länge för att slå på eller av att kameran öppnas när du lyfter telefonen';
 }
