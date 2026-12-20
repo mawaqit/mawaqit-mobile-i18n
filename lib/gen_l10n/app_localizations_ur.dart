@@ -5019,4 +5019,94 @@ class AppLocalizationsUr extends AppLocalizations {
 
   @override
   String get more_recent => 'حالیہ';
+
+  @override
+  String get qibla_ar_open => 'کیمرے سے قبلہ تلاش کریں';
+
+  @override
+  String get qibla_ar_camera_title => 'اپنے کیمرے سے قبلہ دیکھیں';
+
+  @override
+  String get qibla_ar_camera_body =>
+      'مواقيت براہِ راست کیمرے کے منظر پر قبلہ کی سمت میں کعبہ دکھاتا ہے۔ کیمرے کی تصویر آپ کے فون پر ہی رہتی ہے اور کبھی ریکارڈ یا بھیجی نہیں جاتی۔';
+
+  @override
+  String get qibla_ar_camera_denied_forever =>
+      'مواقيت کے لیے کیمرے تک رسائی بند ہے۔ کیمرا ویو استعمال کرنے کے لیے اسے سیٹنگز میں آن کریں۔';
+
+  @override
+  String get qibla_ar_camera_restricted =>
+      'اس ڈیوائس پر کیمرے تک رسائی محدود ہے، اس لیے کیمرا ویو دستیاب نہیں۔ کمپاس اب بھی قبلہ دکھا رہا ہے۔';
+
+  @override
+  String get qibla_ar_camera_unavailable =>
+      'کیمرا شروع نہیں ہو سکا۔ آپ اب بھی کمپاس استعمال کر سکتے ہیں۔';
+
+  @override
+  String get qibla_ar_hold_upright => 'اپنا فون سیدھا کھڑا پکڑیں';
+
+  @override
+  String get qibla_ar_hold_upright_hint =>
+      'کعبہ دیکھنے کے لیے کیمرا افق کی طرف اٹھائیں۔';
+
+  @override
+  String get qibla_ar_raise_phone => 'اپنا فون افق کی طرف اٹھائیں';
+
+  @override
+  String get qibla_ar_lower_phone => 'اپنا فون افق کی طرف نیچے کریں';
+
+  @override
+  String get qibla_ar_accuracy_good => 'کمپاس درست ہے';
+
+  @override
+  String get qibla_ar_use_compass => 'کمپاس استعمال کریں';
+
+  @override
+  String get semantic_qibla_ar_view => 'قبلہ کی سمت کا کیمرا ویو';
+
+  @override
+  String get qibla_ar_ahead => 'قبلہ سامنے ہے';
+
+  @override
+  String get qibla_ar_caution_locating =>
+      'آپ کا درست مقام تلاش کیا جا رہا ہے۔ ملنے پر قبلہ رخ ہونے کی تصدیق ہو گی۔';
+
+  @override
+  String get qibla_ar_caution_near_kaaba =>
+      'آپ کعبہ کے بہت قریب ہیں۔ اس سمت کو صرف رہنمائی کے لیے استعمال کریں۔';
+
+  @override
+  String get qibla_ar_caution_magnetic_north =>
+      'کمپاس حقیقی شمال کے مطابق درست نہیں کیا گیا۔ سمت چند ڈگری مختلف ہو سکتی ہے۔';
+
+  @override
+  String get qibla_ar_interference_title => 'مقناطیسی مداخلت';
+
+  @override
+  String get qibla_ar_interference_body =>
+      'دھات، مقناطیس اور الیکٹرانک آلات سے دور ہو جائیں، پھر اپنے فون کو 8 کی شکل میں حرکت دیں۔';
+
+  @override
+  String get qibla_ar_compass_paused => 'کمپاس کا انتظار ہے';
+
+  @override
+  String get qibla_ar_raised_to_open => 'آپ کے فون اٹھانے پر کھل گیا';
+
+  @override
+  String get qibla_ar_turn_off => 'بند کریں';
+
+  @override
+  String get qibla_ar_raise_to_open_on_toast =>
+      'کیمرا ویو کھولنے کے لیے فون اٹھائیں: آن';
+
+  @override
+  String get qibla_ar_raise_to_open_off_toast =>
+      'کیمرا ویو کھولنے کے لیے فون اٹھائیں: آف';
+
+  @override
+  String get qibla_ar_camera => 'کیمرا';
+
+  @override
+  String get semantic_qibla_ar_button_hint =>
+      'فون اٹھانے پر کیمرا کھلنے کو آن یا آف کرنے کے لیے دیر تک دبائیں';
 }

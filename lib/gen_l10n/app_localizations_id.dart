@@ -5015,4 +5015,94 @@ class AppLocalizationsId extends AppLocalizations {
 
   @override
   String get more_recent => 'Terbaru';
+
+  @override
+  String get qibla_ar_open => 'Temukan kiblat dengan kamera';
+
+  @override
+  String get qibla_ar_camera_title => 'Lihat kiblat melalui kamera Anda';
+
+  @override
+  String get qibla_ar_camera_body =>
+      'MAWAQIT menampilkan Ka\'bah di atas tampilan kamera langsung, ke arah kiblat. Gambar kamera tetap di ponsel Anda dan tidak pernah direkam atau dikirim.';
+
+  @override
+  String get qibla_ar_camera_denied_forever =>
+      'Akses kamera dinonaktifkan untuk MAWAQIT. Aktifkan di Pengaturan untuk menggunakan tampilan kamera.';
+
+  @override
+  String get qibla_ar_camera_restricted =>
+      'Akses kamera dibatasi di perangkat ini, sehingga tampilan kamera tidak tersedia. Kompas tetap menunjukkan kiblat.';
+
+  @override
+  String get qibla_ar_camera_unavailable =>
+      'Kamera tidak dapat dijalankan. Anda tetap dapat menggunakan kompas.';
+
+  @override
+  String get qibla_ar_hold_upright => 'Pegang ponsel Anda tegak';
+
+  @override
+  String get qibla_ar_hold_upright_hint =>
+      'Angkat kamera ke arah cakrawala untuk melihat Ka\'bah.';
+
+  @override
+  String get qibla_ar_raise_phone => 'Angkat ponsel Anda ke arah cakrawala';
+
+  @override
+  String get qibla_ar_lower_phone => 'Turunkan ponsel Anda ke arah cakrawala';
+
+  @override
+  String get qibla_ar_accuracy_good => 'Kompas akurat';
+
+  @override
+  String get qibla_ar_use_compass => 'Gunakan kompas';
+
+  @override
+  String get semantic_qibla_ar_view => 'Tampilan kamera arah kiblat';
+
+  @override
+  String get qibla_ar_ahead => 'Kiblat di depan';
+
+  @override
+  String get qibla_ar_caution_locating =>
+      'Mencari lokasi tepat Anda. Arah kiblat dikonfirmasi setelah lokasi ditemukan.';
+
+  @override
+  String get qibla_ar_caution_near_kaaba =>
+      'Anda sangat dekat dengan Ka\'bah. Gunakan arah ini hanya sebagai panduan.';
+
+  @override
+  String get qibla_ar_caution_magnetic_north =>
+      'Kompas belum dikoreksi ke utara sejati. Arahnya bisa meleset beberapa derajat.';
+
+  @override
+  String get qibla_ar_interference_title => 'Gangguan magnetik';
+
+  @override
+  String get qibla_ar_interference_body =>
+      'Jauhi logam, magnet, dan perangkat elektronik, lalu gerakkan ponsel Anda membentuk angka 8.';
+
+  @override
+  String get qibla_ar_compass_paused => 'Menunggu kompas';
+
+  @override
+  String get qibla_ar_raised_to_open => 'Dibuka karena Anda mengangkat ponsel';
+
+  @override
+  String get qibla_ar_turn_off => 'Nonaktifkan';
+
+  @override
+  String get qibla_ar_raise_to_open_on_toast =>
+      'Angkat ponsel untuk membuka tampilan kamera: aktif';
+
+  @override
+  String get qibla_ar_raise_to_open_off_toast =>
+      'Angkat ponsel untuk membuka tampilan kamera: nonaktif';
+
+  @override
+  String get qibla_ar_camera => 'Kamera';
+
+  @override
+  String get semantic_qibla_ar_button_hint =>
+      'Tekan lama untuk mengaktifkan atau menonaktifkan pembukaan kamera saat ponsel diangkat';
 }

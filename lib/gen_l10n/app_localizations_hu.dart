@@ -5048,4 +5048,95 @@ class AppLocalizationsHu extends AppLocalizations {
 
   @override
   String get more_recent => 'Legutóbbi';
+
+  @override
+  String get qibla_ar_open => 'Qibla keresése kamerával';
+
+  @override
+  String get qibla_ar_camera_title =>
+      'Tekintse meg a Qiblát a kamerán keresztül';
+
+  @override
+  String get qibla_ar_camera_body =>
+      'A MAWAQIT a Kábát az élő kameraképen, a Qibla irányában jeleníti meg. A kamerakép a telefonján marad, és soha nem kerül rögzítésre vagy elküldésre.';
+
+  @override
+  String get qibla_ar_camera_denied_forever =>
+      'A MAWAQIT kamera-hozzáférése ki van kapcsolva. Kapcsolja be a Beállításokban a kameranézet használatához.';
+
+  @override
+  String get qibla_ar_camera_restricted =>
+      'A kamera-hozzáférés korlátozva van ezen az eszközön, ezért a kameranézet nem érhető el. Az iránytű továbbra is mutatja a Qiblát.';
+
+  @override
+  String get qibla_ar_camera_unavailable =>
+      'A kamera nem indult el. Az iránytűt továbbra is használhatja.';
+
+  @override
+  String get qibla_ar_hold_upright => 'Tartsa függőlegesen a telefont';
+
+  @override
+  String get qibla_ar_hold_upright_hint =>
+      'Emelje a kamerát a horizont felé, hogy lássa a Kábát.';
+
+  @override
+  String get qibla_ar_raise_phone => 'Emelje a telefont a horizont felé';
+
+  @override
+  String get qibla_ar_lower_phone => 'Engedje le a telefont a horizont felé';
+
+  @override
+  String get qibla_ar_accuracy_good => 'Az iránytű pontos';
+
+  @override
+  String get qibla_ar_use_compass => 'Iránytű használata';
+
+  @override
+  String get semantic_qibla_ar_view => 'Kameranézet a Qibla irányába';
+
+  @override
+  String get qibla_ar_ahead => 'Qibla előttünk';
+
+  @override
+  String get qibla_ar_caution_locating =>
+      'Pontos helyzetének meghatározása folyamatban. Az irány megerősítése ezután történik.';
+
+  @override
+  String get qibla_ar_caution_near_kaaba =>
+      'Nagyon közel van a Kábához. Ezt az irányt csak tájékoztatásként használja.';
+
+  @override
+  String get qibla_ar_caution_magnetic_north =>
+      'Az iránytű nincs a valódi északhoz igazítva. Az irány néhány fokkal eltérhet.';
+
+  @override
+  String get qibla_ar_interference_title => 'Mágneses interferencia';
+
+  @override
+  String get qibla_ar_interference_body =>
+      'Távolodjon el fémektől, mágnesektől és elektronikai eszközöktől, majd mozgassa a telefont 8-as alakban.';
+
+  @override
+  String get qibla_ar_compass_paused => 'Várakozás az iránytűre';
+
+  @override
+  String get qibla_ar_raised_to_open => 'Megnyílt, mert felemelte a telefont';
+
+  @override
+  String get qibla_ar_turn_off => 'Kikapcsolás';
+
+  @override
+  String get qibla_ar_raise_to_open_on_toast =>
+      'Kameranézet megnyitása a telefon felemelésével: be';
+
+  @override
+  String get qibla_ar_raise_to_open_off_toast =>
+      'Kameranézet megnyitása a telefon felemelésével: ki';
+
+  @override
+  String get qibla_ar_camera => 'Kamera';
+
+  @override
+  String get semantic_qibla_ar_button_hint =>
+      'Hosszan nyomva be- vagy kikapcsolhatja, hogy a kamera megnyíljon a telefon felemelésekor';
 }

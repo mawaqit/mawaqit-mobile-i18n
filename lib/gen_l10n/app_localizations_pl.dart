@@ -5081,4 +5081,94 @@ class AppLocalizationsPl extends AppLocalizations {
 
   @override
   String get more_recent => 'Ostatnie';
+
+  @override
+  String get qibla_ar_open => 'Znajdź Kiblę za pomocą aparatu';
+
+  @override
+  String get qibla_ar_camera_title => 'Zobacz Kiblę przez aparat';
+
+  @override
+  String get qibla_ar_camera_body =>
+      'MAWAQIT pokazuje Kaabę na obrazie z aparatu na żywo, w kierunku Kibli. Obraz z aparatu pozostaje na twoim telefonie i nigdy nie jest nagrywany ani wysyłany.';
+
+  @override
+  String get qibla_ar_camera_denied_forever =>
+      'Dostęp do aparatu jest wyłączony dla MAWAQIT. Włącz go w Ustawieniach, aby korzystać z widoku z aparatu.';
+
+  @override
+  String get qibla_ar_camera_restricted =>
+      'Dostęp do aparatu jest ograniczony na tym urządzeniu, więc widok z aparatu jest niedostępny. Kompas nadal pokazuje Kiblę.';
+
+  @override
+  String get qibla_ar_camera_unavailable =>
+      'Nie udało się uruchomić aparatu. Nadal możesz korzystać z kompasu.';
+
+  @override
+  String get qibla_ar_hold_upright => 'Trzymaj telefon pionowo';
+
+  @override
+  String get qibla_ar_hold_upright_hint =>
+      'Unieś aparat w stronę horyzontu, aby zobaczyć Kaabę.';
+
+  @override
+  String get qibla_ar_raise_phone => 'Unieś telefon do horyzontu';
+
+  @override
+  String get qibla_ar_lower_phone => 'Opuść telefon do horyzontu';
+
+  @override
+  String get qibla_ar_accuracy_good => 'Kompas dokładny';
+
+  @override
+  String get qibla_ar_use_compass => 'Użyj kompasu';
+
+  @override
+  String get semantic_qibla_ar_view => 'Widok z aparatu w kierunku Kibli';
+
+  @override
+  String get qibla_ar_ahead => 'Kibla przed tobą';
+
+  @override
+  String get qibla_ar_caution_locating =>
+      'Ustalanie dokładnej lokalizacji. Kierunek zostanie potwierdzony po jej ustaleniu.';
+
+  @override
+  String get qibla_ar_caution_near_kaaba =>
+      'Jesteś bardzo blisko Kaaby. Traktuj ten kierunek tylko orientacyjnie.';
+
+  @override
+  String get qibla_ar_caution_magnetic_north =>
+      'Kompas nie jest skorygowany do północy geograficznej. Kierunek może różnić się o kilka stopni.';
+
+  @override
+  String get qibla_ar_interference_title => 'Zakłócenia magnetyczne';
+
+  @override
+  String get qibla_ar_interference_body =>
+      'Odsuń się od metalu, magnesów i elektroniki, a następnie poruszaj telefonem, kreśląc ósemkę.';
+
+  @override
+  String get qibla_ar_compass_paused => 'Oczekiwanie na kompas';
+
+  @override
+  String get qibla_ar_raised_to_open => 'Otwarto, ponieważ podniesiono telefon';
+
+  @override
+  String get qibla_ar_turn_off => 'Wyłącz';
+
+  @override
+  String get qibla_ar_raise_to_open_on_toast =>
+      'Unieś telefon, aby otworzyć widok z aparatu: wł.';
+
+  @override
+  String get qibla_ar_raise_to_open_off_toast =>
+      'Unieś telefon, aby otworzyć widok z aparatu: wył.';
+
+  @override
+  String get qibla_ar_camera => 'Aparat';
+
+  @override
+  String get semantic_qibla_ar_button_hint =>
+      'Przytrzymaj, aby włączyć lub wyłączyć otwieranie aparatu po podniesieniu telefonu';
 }

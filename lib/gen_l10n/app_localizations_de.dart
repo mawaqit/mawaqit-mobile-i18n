@@ -5080,4 +5080,95 @@ class AppLocalizationsDe extends AppLocalizations {
 
   @override
   String get more_recent => 'Zuletzt';
+
+  @override
+  String get qibla_ar_open => 'Qibla mit der Kamera finden';
+
+  @override
+  String get qibla_ar_camera_title => 'Sehen Sie die Qibla durch Ihre Kamera';
+
+  @override
+  String get qibla_ar_camera_body =>
+      'MAWAQIT zeigt die Kaaba über dem Live-Kamerabild in Richtung der Qibla. Das Kamerabild bleibt auf Ihrem Telefon und wird nie aufgezeichnet oder gesendet.';
+
+  @override
+  String get qibla_ar_camera_denied_forever =>
+      'Der Kamerazugriff ist für MAWAQIT deaktiviert. Aktivieren Sie ihn in den Einstellungen, um die Kameraansicht zu nutzen.';
+
+  @override
+  String get qibla_ar_camera_restricted =>
+      'Der Kamerazugriff ist auf diesem Gerät eingeschränkt, daher ist die Kameraansicht nicht verfügbar. Der Kompass zeigt die Qibla weiterhin an.';
+
+  @override
+  String get qibla_ar_camera_unavailable =>
+      'Die Kamera konnte nicht gestartet werden. Sie können weiterhin den Kompass verwenden.';
+
+  @override
+  String get qibla_ar_hold_upright => 'Halten Sie Ihr Telefon aufrecht';
+
+  @override
+  String get qibla_ar_hold_upright_hint =>
+      'Richten Sie die Kamera auf den Horizont, um die Kaaba zu sehen.';
+
+  @override
+  String get qibla_ar_raise_phone => 'Heben Sie Ihr Telefon zum Horizont';
+
+  @override
+  String get qibla_ar_lower_phone => 'Senken Sie Ihr Telefon zum Horizont';
+
+  @override
+  String get qibla_ar_accuracy_good => 'Kompass genau';
+
+  @override
+  String get qibla_ar_use_compass => 'Kompass verwenden';
+
+  @override
+  String get semantic_qibla_ar_view => 'Kameraansicht der Qibla-Richtung';
+
+  @override
+  String get qibla_ar_ahead => 'Qibla voraus';
+
+  @override
+  String get qibla_ar_caution_locating =>
+      'Ihr genauer Standort wird ermittelt. Die Ausrichtung wird bestätigt, sobald er gefunden ist.';
+
+  @override
+  String get qibla_ar_caution_near_kaaba =>
+      'Sie sind sehr nah an der Kaaba. Verwenden Sie diese Richtung nur als Orientierung.';
+
+  @override
+  String get qibla_ar_caution_magnetic_north =>
+      'Kompass nicht auf geografisch Nord korrigiert. Die Richtung kann um einige Grad abweichen.';
+
+  @override
+  String get qibla_ar_interference_title => 'Magnetische Störung';
+
+  @override
+  String get qibla_ar_interference_body =>
+      'Entfernen Sie sich von Metall, Magneten und Elektronik und bewegen Sie Ihr Telefon dann in Form einer Acht.';
+
+  @override
+  String get qibla_ar_compass_paused => 'Warten auf den Kompass';
+
+  @override
+  String get qibla_ar_raised_to_open =>
+      'Geöffnet, weil Sie Ihr Telefon angehoben haben';
+
+  @override
+  String get qibla_ar_turn_off => 'Ausschalten';
+
+  @override
+  String get qibla_ar_raise_to_open_on_toast =>
+      'Telefon anheben, um die Kameraansicht zu öffnen: ein';
+
+  @override
+  String get qibla_ar_raise_to_open_off_toast =>
+      'Telefon anheben, um die Kameraansicht zu öffnen: aus';
+
+  @override
+  String get qibla_ar_camera => 'Kamera';
+
+  @override
+  String get semantic_qibla_ar_button_hint =>
+      'Lange drücken, um das Öffnen der Kamera durch Anheben des Telefons ein- oder auszuschalten';
 }

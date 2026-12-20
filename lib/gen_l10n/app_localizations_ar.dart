@@ -5049,4 +5049,94 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get more_recent => 'الأخيرة';
+
+  @override
+  String get qibla_ar_open => 'ابحث عن القبلة بالكاميرا';
+
+  @override
+  String get qibla_ar_camera_title => 'شاهد القبلة عبر الكاميرا';
+
+  @override
+  String get qibla_ar_camera_body =>
+      'يعرض تطبيق مواقيت الكعبة فوق صورة الكاميرا المباشرة، في اتجاه القبلة. تبقى صورة الكاميرا على هاتفك ولا تُسجَّل ولا تُرسَل أبدًا.';
+
+  @override
+  String get qibla_ar_camera_denied_forever =>
+      'الوصول إلى الكاميرا معطّل لتطبيق مواقيت. فعّله من الإعدادات لاستخدام عرض الكاميرا.';
+
+  @override
+  String get qibla_ar_camera_restricted =>
+      'الوصول إلى الكاميرا مقيّد على هذا الجهاز، لذا عرض الكاميرا غير متاح. لا تزال البوصلة تعرض القبلة.';
+
+  @override
+  String get qibla_ar_camera_unavailable =>
+      'تعذّر تشغيل الكاميرا. لا يزال بإمكانك استخدام البوصلة.';
+
+  @override
+  String get qibla_ar_hold_upright => 'أمسك هاتفك بشكل عمودي';
+
+  @override
+  String get qibla_ar_hold_upright_hint =>
+      'ارفع الكاميرا نحو الأفق لترى الكعبة.';
+
+  @override
+  String get qibla_ar_raise_phone => 'ارفع هاتفك نحو الأفق';
+
+  @override
+  String get qibla_ar_lower_phone => 'اخفض هاتفك نحو الأفق';
+
+  @override
+  String get qibla_ar_accuracy_good => 'البوصلة دقيقة';
+
+  @override
+  String get qibla_ar_use_compass => 'استخدم البوصلة';
+
+  @override
+  String get semantic_qibla_ar_view => 'عرض الكاميرا لاتجاه القبلة';
+
+  @override
+  String get qibla_ar_ahead => 'القبلة أمامك';
+
+  @override
+  String get qibla_ar_caution_locating =>
+      'جارٍ تحديد موقعك بدقة. يُؤكَّد التوجّه إلى القبلة بعد تحديده.';
+
+  @override
+  String get qibla_ar_caution_near_kaaba =>
+      'أنت قريب جدًا من الكعبة. استخدم هذا الاتجاه للإرشاد فقط.';
+
+  @override
+  String get qibla_ar_caution_magnetic_north =>
+      'البوصلة غير مصحّحة إلى الشمال الحقيقي. قد ينحرف الاتجاه ببضع درجات.';
+
+  @override
+  String get qibla_ar_interference_title => 'تداخل مغناطيسي';
+
+  @override
+  String get qibla_ar_interference_body =>
+      'ابتعد عن المعادن والمغانط والأجهزة الإلكترونية، ثم حرّك هاتفك على شكل الرقم 8.';
+
+  @override
+  String get qibla_ar_compass_paused => 'في انتظار البوصلة';
+
+  @override
+  String get qibla_ar_raised_to_open => 'فُتح لأنك رفعت هاتفك';
+
+  @override
+  String get qibla_ar_turn_off => 'إيقاف';
+
+  @override
+  String get qibla_ar_raise_to_open_on_toast =>
+      'ارفع هاتفك لفتح عرض الكاميرا: مفعّل';
+
+  @override
+  String get qibla_ar_raise_to_open_off_toast =>
+      'ارفع هاتفك لفتح عرض الكاميرا: معطّل';
+
+  @override
+  String get qibla_ar_camera => 'الكاميرا';
+
+  @override
+  String get semantic_qibla_ar_button_hint =>
+      'اضغط مطولًا لتفعيل أو إيقاف فتح الكاميرا عند رفع الهاتف';
 }
