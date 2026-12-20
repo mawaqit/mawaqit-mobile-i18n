@@ -4206,5 +4206,109 @@
     "more_recent": "সাম্প্রতিক",
     "@more_recent": {
         "description": "More menu (floating card from the bottom bar): small heading over shortcuts to continue what the user did last (Quran page last read, unfinished azkar, Quran recitation, dua). Short, like \"Recently opened\"."
+    },
+    "qibla_ar_open": "ক্যামেরা দিয়ে কিবলা খুঁজুন",
+    "@qibla_ar_open": {
+        "description": "Qibla screen: screen-reader label of the card that opens the camera view, where the Kaaba is shown over the live camera image in the Qibla direction."
+    },
+    "qibla_ar_camera_title": "আপনার ক্যামেরা দিয়ে কিবলা দেখুন",
+    "@qibla_ar_camera_title": {
+        "description": "Qibla camera view: title of the screen that asks for camera permission before the camera view opens."
+    },
+    "qibla_ar_camera_body": "MAWAQIT লাইভ ক্যামেরার ছবির উপর কিবলার দিকে কাবা দেখায়। ক্যামেরার ছবি আপনার ফোনেই থাকে এবং কখনো রেকর্ড বা পাঠানো হয় না।",
+    "@qibla_ar_camera_body": {
+        "description": "Qibla camera view: text under the title of the camera permission screen. Explains the feature and reassures about privacy."
+    },
+    "qibla_ar_camera_denied_forever": "MAWAQIT-এর জন্য ক্যামেরা অ্যাক্সেস বন্ধ আছে। ক্যামেরা ভিউ ব্যবহার করতে সেটিংসে এটি চালু করুন।",
+    "@qibla_ar_camera_denied_forever": {
+        "description": "Qibla camera view: shown when the user has permanently refused camera permission. A button to open the phone settings follows."
+    },
+    "qibla_ar_camera_restricted": "এই ডিভাইসে ক্যামেরা অ্যাক্সেস সীমিত, তাই ক্যামেরা ভিউ পাওয়া যাচ্ছে না। কম্পাস এখনও কিবলা দেখাচ্ছে।",
+    "@qibla_ar_camera_restricted": {
+        "description": "Qibla camera view: shown when the camera is blocked by device restrictions (e.g. parental controls or a work profile)."
+    },
+    "qibla_ar_camera_unavailable": "ক্যামেরা চালু করা যায়নি। আপনি এখনও কম্পাস ব্যবহার করতে পারেন।",
+    "@qibla_ar_camera_unavailable": {
+        "description": "Qibla camera view: shown when the camera fails to start."
+    },
+    "qibla_ar_hold_upright": "ফোনটি সোজা করে ধরুন",
+    "@qibla_ar_hold_upright": {
+        "description": "Qibla camera view: shown when the phone is lying flat, so the camera points at the floor or ceiling. Short instruction."
+    },
+    "qibla_ar_hold_upright_hint": "কাবা দেখতে ক্যামেরাটি দিগন্তের দিকে তুলুন।",
+    "@qibla_ar_hold_upright_hint": {
+        "description": "Qibla camera view: second line under \"Hold your phone upright\"."
+    },
+    "qibla_ar_raise_phone": "ফোনটি দিগন্তের দিকে তুলুন",
+    "@qibla_ar_raise_phone": {
+        "description": "Qibla camera view: the camera points too low; the user should tilt the phone up until it points at the horizon."
+    },
+    "qibla_ar_lower_phone": "ফোনটি দিগন্তের দিকে নামান",
+    "@qibla_ar_lower_phone": {
+        "description": "Qibla camera view: the camera points too high; the user should tilt the phone down until it points at the horizon."
+    },
+    "qibla_ar_accuracy_good": "কম্পাস সঠিক",
+    "@qibla_ar_accuracy_good": {
+        "description": "Qibla camera view: small status saying the phone's compass reading is accurate."
+    },
+    "qibla_ar_use_compass": "কম্পাস ব্যবহার করুন",
+    "@qibla_ar_use_compass": {
+        "description": "Qibla camera view: button that closes the camera view and goes back to the compass."
+    },
+    "semantic_qibla_ar_view": "কিবলার দিকের ক্যামেরা ভিউ",
+    "@semantic_qibla_ar_view": {
+        "description": "Screen reader: label of the live camera image in the Qibla camera view."
+    },
+    "qibla_ar_ahead": "সামনে কিবলা",
+    "@qibla_ar_ahead": {
+        "description": "Qibla camera view: the camera points toward the Qibla, but facing is not confirmed yet (a caution line explains why). Short label."
+    },
+    "qibla_ar_caution_locating": "আপনার সঠিক অবস্থান খোঁজা হচ্ছে। পাওয়া গেলে কিবলামুখী হওয়া নিশ্চিত করা হবে।",
+    "@qibla_ar_caution_locating": {
+        "description": "Qibla camera view: the direction uses a saved location while a fresh one is found, so facing the Qibla is not confirmed yet."
+    },
+    "qibla_ar_caution_near_kaaba": "আপনি কাবার খুব কাছে আছেন। এই দিকটি শুধু নির্দেশনা হিসেবে ব্যবহার করুন।",
+    "@qibla_ar_caution_near_kaaba": {
+        "description": "Qibla camera view: the user is in or next to Masjid al-Haram, where the compass direction is not precise enough."
+    },
+    "qibla_ar_caution_magnetic_north": "কম্পাস প্রকৃত উত্তরে সংশোধিত নয়। দিকটি কয়েক ডিগ্রি ভুল হতে পারে।",
+    "@qibla_ar_caution_magnetic_north": {
+        "description": "Qibla camera view: the phone reports magnetic north only (no correction to true/geographic north)."
+    },
+    "qibla_ar_interference_title": "চৌম্বকীয় হস্তক্ষেপ",
+    "@qibla_ar_interference_title": {
+        "description": "Qibla camera view: title of the warning shown when nearby metal or magnets disturb the compass."
+    },
+    "qibla_ar_interference_body": "ধাতু, চুম্বক ও ইলেকট্রনিক যন্ত্র থেকে দূরে সরে যান, তারপর ফোনটি ৮-এর আকারে নাড়ান।",
+    "@qibla_ar_interference_body": {
+        "description": "Qibla camera view: text under \"Magnetic interference\". \"Figure 8\" = moving the phone in the shape of the number 8 to calibrate the compass."
+    },
+    "qibla_ar_compass_paused": "কম্পাসের জন্য অপেক্ষা করা হচ্ছে",
+    "@qibla_ar_compass_paused": {
+        "description": "Qibla camera view: the compass has not sent a reading yet, so the direction is paused."
+    },
+    "qibla_ar_raised_to_open": "আপনি ফোন তোলায় খোলা হয়েছে",
+    "@qibla_ar_raised_to_open": {
+        "description": "Qibla camera view: short message shown when the camera view opened by itself because the user raised the phone. A \"Turn off\" action follows."
+    },
+    "qibla_ar_turn_off": "বন্ধ করুন",
+    "@qibla_ar_turn_off": {
+        "description": "Qibla camera view: action next to \"Opened because you raised your phone\"; turns off opening the camera view by raising the phone."
+    },
+    "qibla_ar_raise_to_open_on_toast": "ক্যামেরা ভিউ খুলতে ফোন তুলুন: চালু",
+    "@qibla_ar_raise_to_open_on_toast": {
+        "description": "Qibla screen: short message after a long press on the camera card turned the setting on. Keep the \": on\" form, like a setting name and its state."
+    },
+    "qibla_ar_raise_to_open_off_toast": "ক্যামেরা ভিউ খুলতে ফোন তুলুন: বন্ধ",
+    "@qibla_ar_raise_to_open_off_toast": {
+        "description": "Qibla screen: short message after a long press on the camera card turned the setting off. Keep the \": off\" form, like a setting name and its state."
+    },
+    "qibla_ar_camera": "ক্যামেরা",
+    "@qibla_ar_camera": {
+        "description": "Qibla screen: label on the small card that opens the camera view. One short word; the card is narrow."
+    },
+    "semantic_qibla_ar_button_hint": "ফোন তুললে ক্যামেরা খোলা চালু বা বন্ধ করতে দীর্ঘক্ষণ চাপুন",
+    "@semantic_qibla_ar_button_hint": {
+        "description": "Screen reader: hint on the camera card in the Qibla screen. A long press turns on or off opening the camera view by raising the phone."
     }
 }
