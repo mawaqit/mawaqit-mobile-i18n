@@ -4310,5 +4310,12 @@
     "semantic_qibla_ar_button_hint": "تېلېفوننى كۆتۈرگەندە كامېرانىڭ ئېچىلىشىنى ئاچماق ياكى تاقاش ئۈچۈن ئۇزۇن بېسىڭ",
     "@semantic_qibla_ar_button_hint": {
         "description": "Screen reader: hint on the camera card in the Qibla screen. A long press turns on or off opening the camera view by raising the phone."
-    }
+    },
+    "azkar_reminders_notifications_off": "زىكىر ئەسكەرتىشىنى تاپشۇرۇۋېلىش ئۈچۈن MAWAQIT نىڭ ئۇقتۇرۇشىنى ئېچىڭ.",
+    "@azkar_reminders_notifications_off": {
+        "description": "Shown when notifications are off for the app, on the warning tile of the Azkar reminder settings page and on the permission sheet above \"Enable Notifications\". Keep MAWAQIT in capitals and untranslated. Use the same word for Azkar as in azkar_reminders. (#3276)"
+    },
+    "azkar_reminders_permission_text": "ئۇقتۇرۇشقا رۇخسەت قىلىڭ، ئوقۇش ۋاقتى كەلگەندە MAWAQIT سىزگە ئەسكەرتىدۇ.",
+    "azkar_reminders_permission_title": "زىكىر ئەسكەرتىشىنى تاپشۇرۇۋېلىڭ",
+    "notifications_are_off": "ئۇقتۇرۇش تاقالغان"
 }
