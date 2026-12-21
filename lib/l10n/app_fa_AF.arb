@@ -1,5 +1,5 @@
 {
-    "@@locale": "fa_AF",
+    "@@locale": "fa-AF",
     "bottomNavbar_mawaqit": "مواقیت",
     "@bottomNavbar_mawaqit": {
         "description": "_",
@@ -4310,5 +4310,12 @@
     "semantic_qibla_ar_button_hint": "Long press to turn raising the phone to open the camera on or off",
     "@semantic_qibla_ar_button_hint": {
         "description": "Screen reader: hint on the camera card in the Qibla screen. A long press turns on or off opening the camera view by raising the phone."
-    }
+    },
+    "azkar_reminders_notifications_off": "Turn on notifications for MAWAQIT to get your Azkar reminders.",
+    "@azkar_reminders_notifications_off": {
+        "description": "Shown when notifications are off for the app, on the warning tile of the Azkar reminder settings page and on the permission sheet above \"Enable Notifications\". Keep MAWAQIT in capitals and untranslated. Use the same word for Azkar as in azkar_reminders. (#3276)"
+    },
+    "azkar_reminders_permission_text": "Allow notifications and MAWAQIT will remind you when it's time to read.",
+    "azkar_reminders_permission_title": "Get your Azkar reminders",
+    "notifications_are_off": "Notifications are off"
 }
