@@ -4317,5 +4317,89 @@
     },
     "azkar_reminders_permission_text": "Lejoni njoftimet dhe MAWAQIT do t'ju kujtojë kur të jetë koha për të lexuar.",
     "azkar_reminders_permission_title": "Merrni kujtesat e dhikrit",
-    "notifications_are_off": "Njoftimet janë të çaktivizuara"
+    "notifications_are_off": "Njoftimet janë të çaktivizuara",
+    "undo": "Zhbëj",
+    "@undo": {
+        "description": "My mosques: button in the message after a mosque is removed; puts it back. Short."
+    },
+    "make_main": "Bëje kryesore",
+    "@make_main": {
+        "description": "My mosques: button that makes the selected mosque the main mosque (the one whose prayer alerts, widget and Live Activity the app uses). Short button label."
+    },
+    "make_main_confirm_title": "Ta bësh xhaminë tënde kryesore?",
+    "@make_main_confirm_title": {
+        "description": "My mosques: title of the confirmation before changing the main mosque."
+    },
+    "make_main_alerts_move": "Njoftimet e namazit kalojnë këtu nga {mosque}",
+    "@make_main_alerts_move": {
+        "description": "My mosques: line in the confirmation before changing the main mosque. {mosque} is the name of the current main mosque, e.g. \"Mosquée de la Paix\"."
+    },
+    "make_main_widget_moves": "Widget-i i ekranit kryesor dhe Aktiviteti i drejtpërdrejtë shfaqin oraret e saj",
+    "@make_main_widget_moves": {
+        "description": "My mosques: line in the confirmation before changing the main mosque. \"Live Activity\" is the iOS lock-screen feature; keep the name as Apple translates it."
+    },
+    "make_main_first": "Hapet e para dhe renditet e para në listën tënde",
+    "@make_main_first": {
+        "description": "My mosques: line in the confirmation before changing the main mosque: the app opens on it and it is first in the mosque list."
+    },
+    "now_main_mosque": "{mosque} tani është xhamia jote kryesore",
+    "@now_main_mosque": {
+        "description": "My mosques: message after the main mosque changed. {mosque} is the mosque name, e.g. \"Mosquée de la Paix\"."
+    },
+    "remove_main_confirm_title": "Të hiqet xhamia jote kryesore?",
+    "@remove_main_confirm_title": {
+        "description": "My mosques: title of the confirmation before removing the main mosque."
+    },
+    "remove_main_confirm_body": "{mosque} bëhet xhamia jote kryesore. Njoftimet, widget-i dhe Aktiviteti i drejtpërdrejtë kalojnë tek ajo.",
+    "@remove_main_confirm_body": {
+        "description": "My mosques: confirmation before removing the main mosque. {mosque} is the name of the next mosque, which becomes the main one, e.g. \"Muradiye Camii\"."
+    },
+    "mosque_removed_name": "{mosque} u hoq",
+    "@mosque_removed_name": {
+        "description": "My mosques: short message after a mosque is removed from the favourites, shown next to an Undo button. {mosque} is the mosque name."
+    },
+    "mosque_remove_failed": "{mosque} nuk mund të hiqej. Kontrollo lidhjen dhe provo përsëri.",
+    "@mosque_remove_failed": {
+        "description": "My mosques: error when removing a mosque from the favourites fails. {mosque} is the mosque name."
+    },
+    "only_mosque_cant_remove": "Kjo është e vetmja xhami jote, prandaj nuk mund të hiqet. Shto një tjetër më parë.",
+    "@only_mosque_cant_remove": {
+        "description": "My mosques: shown when the user has a single favourite mosque, so the remove button is disabled."
+    },
+    "nearest": "Më e afërta",
+    "@nearest": {
+        "description": "My mosques: small tag on the favourite mosque closest to the user. One word if possible."
+    },
+    "distance_away": "{distance} larg",
+    "@distance_away": {
+        "description": "My mosques: how far a mosque is from the user. {distance} already includes the unit, e.g. \"1.2 km\"."
+    },
+    "n_mosques": "{count, plural, one{{count} xhami} other{{count} xhami}}",
+    "@n_mosques": {
+        "description": "My mosques: number of favourite mosques, under the title (ICU plural). Sample value for count: 10"
+    },
+    "n_more_mosques": "{count, plural, one{Edhe {count} xhami} other{Edhe {count} xhami}}",
+    "@n_more_mosques": {
+        "description": "My mosques: small button above the stack of mosque cards that scrolls to the ones hidden above (ICU plural). Sample value for count: 3"
+    },
+    "reorder_mosques": "Rirendit",
+    "@reorder_mosques": {
+        "description": "My mosques: title of the page that changes the order of the favourite mosques, and screen-reader label of its button. Short."
+    },
+    "reorder_hint": "Tërhiq një xhami nga doreza për të ndryshuar rendin. 1 është xhamia jote kryesore, poshtë, dhe faqja kryesore rrëshqet sipas këtij rendi.",
+    "@reorder_hint": {
+        "description": "My mosques: hint at the top of the Reorder page. The list is numbered from 1 at the bottom; the home screen shows the mosques in this order when the user swipes."
+    },
+    "always_first": "Gjithmonë e 1-ra",
+    "@always_first": {
+        "description": "My mosques Reorder: note under the main mosque, which always stays number 1. Short."
+    },
+    "move_up": "Lëviz lart",
+    "@move_up": {
+        "description": "My mosques Reorder: button and screen-reader action that moves a mosque one place up the list."
+    },
+    "move_down": "Lëviz poshtë",
+    "@move_down": {
+        "description": "My mosques Reorder: button and screen-reader action that moves a mosque one place down the list."
+    }
 }
