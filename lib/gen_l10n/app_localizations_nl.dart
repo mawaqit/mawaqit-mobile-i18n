@@ -5160,4 +5160,99 @@ class AppLocalizationsNl extends AppLocalizations {
 
   @override
   String get notifications_are_off => 'Meldingen staan uit';
+
+  @override
+  String get undo => 'Ongedaan maken';
+
+  @override
+  String get make_main => 'Hoofdmoskee maken';
+
+  @override
+  String get make_main_confirm_title => 'Uw hoofdmoskee maken?';
+
+  @override
+  String make_main_alerts_move(Object mosque) {
+    return 'Uw gebedsmeldingen gaan van $mosque naar hier';
+  }
+
+  @override
+  String get make_main_widget_moves =>
+      'De widget op het beginscherm en de Live Activity tonen de tijden van deze moskee';
+
+  @override
+  String get make_main_first =>
+      'Ze opent als eerste en staat bovenaan uw lijst';
+
+  @override
+  String now_main_mosque(Object mosque) {
+    return '$mosque is nu uw hoofdmoskee';
+  }
+
+  @override
+  String get remove_main_confirm_title => 'Uw hoofdmoskee verwijderen?';
+
+  @override
+  String remove_main_confirm_body(Object mosque) {
+    return '$mosque wordt uw hoofdmoskee. Uw meldingen, widget en Live Activity gaan daarheen.';
+  }
+
+  @override
+  String mosque_removed_name(Object mosque) {
+    return '$mosque verwijderd';
+  }
+
+  @override
+  String mosque_remove_failed(Object mosque) {
+    return '$mosque kon niet worden verwijderd. Controleer uw verbinding en probeer het opnieuw.';
+  }
+
+  @override
+  String get only_mosque_cant_remove =>
+      'Dit is uw enige moskee, dus die kan niet worden verwijderd. Voeg eerst een andere toe.';
+
+  @override
+  String get nearest => 'Dichtstbij';
+
+  @override
+  String distance_away(Object distance) {
+    return 'op $distance';
+  }
+
+  @override
+  String n_mosques(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count moskeeën',
+      one: '$count moskee',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String n_more_mosques(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'Nog $count moskeeën',
+      one: 'Nog $count moskee',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get reorder_mosques => 'Volgorde wijzigen';
+
+  @override
+  String get reorder_hint =>
+      'Sleep een moskee aan de greep om de volgorde te wijzigen. 1 is uw hoofdmoskee, onderaan, en het beginscherm volgt deze volgorde bij het vegen.';
+
+  @override
+  String get always_first => 'Altijd 1e';
+
+  @override
+  String get move_up => 'Omhoog';
+
+  @override
+  String get move_down => 'Omlaag';
 }

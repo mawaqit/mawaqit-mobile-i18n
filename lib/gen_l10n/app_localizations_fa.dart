@@ -5112,6 +5112,100 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get notifications_are_off => 'اعلان‌ها خاموش است';
+
+  @override
+  String get undo => 'واگرد';
+
+  @override
+  String get make_main => 'اصلی کن';
+
+  @override
+  String get make_main_confirm_title => 'مسجد اصلی شما شود؟';
+
+  @override
+  String make_main_alerts_move(Object mosque) {
+    return 'اعلان‌های نماز شما از $mosque به اینجا منتقل می‌شود';
+  }
+
+  @override
+  String get make_main_widget_moves =>
+      'ابزارک صفحه اصلی و فعالیت زنده اوقات آن را نشان می‌دهند';
+
+  @override
+  String get make_main_first => 'اول باز می‌شود و در فهرست شما اول است';
+
+  @override
+  String now_main_mosque(Object mosque) {
+    return '$mosque اکنون مسجد اصلی شماست';
+  }
+
+  @override
+  String get remove_main_confirm_title => 'مسجد اصلی خود را حذف می‌کنید؟';
+
+  @override
+  String remove_main_confirm_body(Object mosque) {
+    return '$mosque مسجد اصلی شما می‌شود. اعلان‌ها، ابزارک و فعالیت زنده به آن منتقل می‌شوند.';
+  }
+
+  @override
+  String mosque_removed_name(Object mosque) {
+    return '$mosque حذف شد';
+  }
+
+  @override
+  String mosque_remove_failed(Object mosque) {
+    return 'حذف $mosque ممکن نشد. اتصال خود را بررسی کنید و دوباره تلاش کنید.';
+  }
+
+  @override
+  String get only_mosque_cant_remove =>
+      'این تنها مسجد شماست، پس نمی‌توان آن را حذف کرد. ابتدا مسجد دیگری اضافه کنید.';
+
+  @override
+  String get nearest => 'نزدیک‌ترین';
+
+  @override
+  String distance_away(Object distance) {
+    return 'در فاصلهٔ $distance';
+  }
+
+  @override
+  String n_mosques(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count مسجد',
+      one: '$count مسجد',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String n_more_mosques(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count مسجد دیگر',
+      one: '$count مسجد دیگر',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get reorder_mosques => 'تغییر ترتیب';
+
+  @override
+  String get reorder_hint =>
+      'برای تغییر ترتیب، مسجد را از دستگیره‌اش بکشید. شماره ۱ مسجد اصلی شماست، در پایین، و صفحه اصلی به همین ترتیب ورق می‌خورد.';
+
+  @override
+  String get always_first => 'همیشه اول';
+
+  @override
+  String get move_up => 'انتقال به بالا';
+
+  @override
+  String get move_down => 'انتقال به پایین';
 }
 
 /// The translations for Persian, as used in Afghanistan (`fa_AF`).
@@ -10236,4 +10330,98 @@ class AppLocalizationsFaAf extends AppLocalizationsFa {
 
   @override
   String get notifications_are_off => 'Notifications are off';
+
+  @override
+  String get undo => 'Undo';
+
+  @override
+  String get make_main => 'Make main';
+
+  @override
+  String get make_main_confirm_title => 'Make it your main mosque?';
+
+  @override
+  String make_main_alerts_move(Object mosque) {
+    return 'Your prayer alerts move here from $mosque';
+  }
+
+  @override
+  String get make_main_widget_moves =>
+      'The home-screen widget and Live Activity show its times';
+
+  @override
+  String get make_main_first => 'It opens first and comes first in your list';
+
+  @override
+  String now_main_mosque(Object mosque) {
+    return '$mosque is now your main mosque';
+  }
+
+  @override
+  String get remove_main_confirm_title => 'Remove your main mosque?';
+
+  @override
+  String remove_main_confirm_body(Object mosque) {
+    return '$mosque becomes your main mosque. Your alerts, widget and Live Activity move to it.';
+  }
+
+  @override
+  String mosque_removed_name(Object mosque) {
+    return '$mosque removed';
+  }
+
+  @override
+  String mosque_remove_failed(Object mosque) {
+    return '$mosque couldn\'t be removed. Check your connection and try again.';
+  }
+
+  @override
+  String get only_mosque_cant_remove =>
+      'This is your only mosque, so it can\'t be removed. Add another first.';
+
+  @override
+  String get nearest => 'Nearest';
+
+  @override
+  String distance_away(Object distance) {
+    return '$distance away';
+  }
+
+  @override
+  String n_mosques(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count mosques',
+      one: '$count mosque',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String n_more_mosques(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count more mosques',
+      one: '$count more mosque',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get reorder_mosques => 'Reorder';
+
+  @override
+  String get reorder_hint =>
+      'Drag a mosque by its handle to change the order. 1 is your main mosque, at the bottom, and home swipes in this order.';
+
+  @override
+  String get always_first => 'Always 1st';
+
+  @override
+  String get move_up => 'Move up';
+
+  @override
+  String get move_down => 'Move down';
 }

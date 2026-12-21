@@ -5177,4 +5177,99 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get notifications_are_off => 'Las notificaciones están desactivadas';
+
+  @override
+  String get undo => 'Deshacer';
+
+  @override
+  String get make_main => 'Hacer principal';
+
+  @override
+  String get make_main_confirm_title =>
+      '¿Convertirla en su mezquita principal?';
+
+  @override
+  String make_main_alerts_move(Object mosque) {
+    return 'Sus alertas de oración pasan aquí desde $mosque';
+  }
+
+  @override
+  String get make_main_widget_moves =>
+      'El widget de la pantalla de inicio y la Actividad en vivo muestran sus horarios';
+
+  @override
+  String get make_main_first => 'Se abre primero y aparece primera en su lista';
+
+  @override
+  String now_main_mosque(Object mosque) {
+    return '$mosque es ahora su mezquita principal';
+  }
+
+  @override
+  String get remove_main_confirm_title => '¿Eliminar su mezquita principal?';
+
+  @override
+  String remove_main_confirm_body(Object mosque) {
+    return '$mosque pasa a ser su mezquita principal. Sus alertas, el widget y la Actividad en vivo pasan a ella.';
+  }
+
+  @override
+  String mosque_removed_name(Object mosque) {
+    return '$mosque eliminada';
+  }
+
+  @override
+  String mosque_remove_failed(Object mosque) {
+    return 'No se pudo eliminar $mosque. Compruebe su conexión e inténtelo de nuevo.';
+  }
+
+  @override
+  String get only_mosque_cant_remove =>
+      'Es su única mezquita, así que no se puede eliminar. Añada otra primero.';
+
+  @override
+  String get nearest => 'Más cercana';
+
+  @override
+  String distance_away(Object distance) {
+    return 'a $distance';
+  }
+
+  @override
+  String n_mosques(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count mezquitas',
+      one: '$count mezquita',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String n_more_mosques(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count mezquitas más',
+      one: '$count mezquita más',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get reorder_mosques => 'Reordenar';
+
+  @override
+  String get reorder_hint =>
+      'Arrastre una mezquita por su asa para cambiar el orden. El 1 es su mezquita principal, abajo, y el inicio se desliza en este orden.';
+
+  @override
+  String get always_first => 'Siempre 1.ª';
+
+  @override
+  String get move_up => 'Subir';
+
+  @override
+  String get move_down => 'Bajar';
 }

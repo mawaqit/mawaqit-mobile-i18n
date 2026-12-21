@@ -5181,4 +5181,100 @@ class AppLocalizationsIt extends AppLocalizations {
 
   @override
   String get notifications_are_off => 'Le notifiche sono disattivate';
+
+  @override
+  String get undo => 'Annulla';
+
+  @override
+  String get make_main => 'Rendi principale';
+
+  @override
+  String get make_main_confirm_title => 'Renderla la tua moschea principale?';
+
+  @override
+  String make_main_alerts_move(Object mosque) {
+    return 'I tuoi avvisi di preghiera si spostano qui da $mosque';
+  }
+
+  @override
+  String get make_main_widget_moves =>
+      'Il widget della schermata Home e l\'Attività Live mostrano i suoi orari';
+
+  @override
+  String get make_main_first =>
+      'Si apre per prima ed è la prima del tuo elenco';
+
+  @override
+  String now_main_mosque(Object mosque) {
+    return '$mosque è ora la tua moschea principale';
+  }
+
+  @override
+  String get remove_main_confirm_title =>
+      'Rimuovere la tua moschea principale?';
+
+  @override
+  String remove_main_confirm_body(Object mosque) {
+    return '$mosque diventa la tua moschea principale. Avvisi, widget e Attività Live passano a lei.';
+  }
+
+  @override
+  String mosque_removed_name(Object mosque) {
+    return '$mosque rimossa';
+  }
+
+  @override
+  String mosque_remove_failed(Object mosque) {
+    return 'Impossibile rimuovere $mosque. Controlla la connessione e riprova.';
+  }
+
+  @override
+  String get only_mosque_cant_remove =>
+      'Questa è la tua unica moschea, quindi non può essere rimossa. Aggiungine prima un\'altra.';
+
+  @override
+  String get nearest => 'Più vicina';
+
+  @override
+  String distance_away(Object distance) {
+    return 'a $distance';
+  }
+
+  @override
+  String n_mosques(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count moschee',
+      one: '$count moschea',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String n_more_mosques(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'Altre $count moschee',
+      one: 'Ancora $count moschea',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get reorder_mosques => 'Riordina';
+
+  @override
+  String get reorder_hint =>
+      'Trascina una moschea dalla maniglia per cambiare l\'ordine. L\'1 è la tua moschea principale, in basso, e la Home scorre in quest\'ordine.';
+
+  @override
+  String get always_first => 'Sempre 1ª';
+
+  @override
+  String get move_up => 'Sposta su';
+
+  @override
+  String get move_down => 'Sposta giù';
 }

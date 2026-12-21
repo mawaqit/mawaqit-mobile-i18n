@@ -5178,4 +5178,99 @@ class AppLocalizationsSq extends AppLocalizations {
 
   @override
   String get notifications_are_off => 'Njoftimet janë të çaktivizuara';
+
+  @override
+  String get undo => 'Zhbëj';
+
+  @override
+  String get make_main => 'Bëje kryesore';
+
+  @override
+  String get make_main_confirm_title => 'Ta bësh xhaminë tënde kryesore?';
+
+  @override
+  String make_main_alerts_move(Object mosque) {
+    return 'Njoftimet e namazit kalojnë këtu nga $mosque';
+  }
+
+  @override
+  String get make_main_widget_moves =>
+      'Widget-i i ekranit kryesor dhe Aktiviteti i drejtpërdrejtë shfaqin oraret e saj';
+
+  @override
+  String get make_main_first =>
+      'Hapet e para dhe renditet e para në listën tënde';
+
+  @override
+  String now_main_mosque(Object mosque) {
+    return '$mosque tani është xhamia jote kryesore';
+  }
+
+  @override
+  String get remove_main_confirm_title => 'Të hiqet xhamia jote kryesore?';
+
+  @override
+  String remove_main_confirm_body(Object mosque) {
+    return '$mosque bëhet xhamia jote kryesore. Njoftimet, widget-i dhe Aktiviteti i drejtpërdrejtë kalojnë tek ajo.';
+  }
+
+  @override
+  String mosque_removed_name(Object mosque) {
+    return '$mosque u hoq';
+  }
+
+  @override
+  String mosque_remove_failed(Object mosque) {
+    return '$mosque nuk mund të hiqej. Kontrollo lidhjen dhe provo përsëri.';
+  }
+
+  @override
+  String get only_mosque_cant_remove =>
+      'Kjo është e vetmja xhami jote, prandaj nuk mund të hiqet. Shto një tjetër më parë.';
+
+  @override
+  String get nearest => 'Më e afërta';
+
+  @override
+  String distance_away(Object distance) {
+    return '$distance larg';
+  }
+
+  @override
+  String n_mosques(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count xhami',
+      one: '$count xhami',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String n_more_mosques(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'Edhe $count xhami',
+      one: 'Edhe $count xhami',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get reorder_mosques => 'Rirendit';
+
+  @override
+  String get reorder_hint =>
+      'Tërhiq një xhami nga doreza për të ndryshuar rendin. 1 është xhamia jote kryesore, poshtë, dhe faqja kryesore rrëshqet sipas këtij rendi.';
+
+  @override
+  String get always_first => 'Gjithmonë e 1-ra';
+
+  @override
+  String get move_up => 'Lëviz lart';
+
+  @override
+  String get move_down => 'Lëviz poshtë';
 }

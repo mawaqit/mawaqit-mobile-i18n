@@ -9292,6 +9292,132 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Notifications are off'**
   String get notifications_are_off;
+
+  /// My mosques: button in the message after a mosque is removed; puts it back. Short.
+  ///
+  /// In en, this message translates to:
+  /// **'Undo'**
+  String get undo;
+
+  /// My mosques: button that makes the selected mosque the main mosque (the one whose prayer alerts, widget and Live Activity the app uses). Short button label.
+  ///
+  /// In en, this message translates to:
+  /// **'Make main'**
+  String get make_main;
+
+  /// My mosques: title of the confirmation before changing the main mosque.
+  ///
+  /// In en, this message translates to:
+  /// **'Make it your main mosque?'**
+  String get make_main_confirm_title;
+
+  /// My mosques: line in the confirmation before changing the main mosque. {mosque} is the name of the current main mosque, e.g. "Mosquée de la Paix".
+  ///
+  /// In en, this message translates to:
+  /// **'Your prayer alerts move here from {mosque}'**
+  String make_main_alerts_move(Object mosque);
+
+  /// My mosques: line in the confirmation before changing the main mosque. "Live Activity" is the iOS lock-screen feature; keep the name as Apple translates it.
+  ///
+  /// In en, this message translates to:
+  /// **'The home-screen widget and Live Activity show its times'**
+  String get make_main_widget_moves;
+
+  /// My mosques: line in the confirmation before changing the main mosque: the app opens on it and it is first in the mosque list.
+  ///
+  /// In en, this message translates to:
+  /// **'It opens first and comes first in your list'**
+  String get make_main_first;
+
+  /// My mosques: message after the main mosque changed. {mosque} is the mosque name, e.g. "Mosquée de la Paix".
+  ///
+  /// In en, this message translates to:
+  /// **'{mosque} is now your main mosque'**
+  String now_main_mosque(Object mosque);
+
+  /// My mosques: title of the confirmation before removing the main mosque.
+  ///
+  /// In en, this message translates to:
+  /// **'Remove your main mosque?'**
+  String get remove_main_confirm_title;
+
+  /// My mosques: confirmation before removing the main mosque. {mosque} is the name of the next mosque, which becomes the main one, e.g. "Muradiye Camii".
+  ///
+  /// In en, this message translates to:
+  /// **'{mosque} becomes your main mosque. Your alerts, widget and Live Activity move to it.'**
+  String remove_main_confirm_body(Object mosque);
+
+  /// My mosques: short message after a mosque is removed from the favourites, shown next to an Undo button. {mosque} is the mosque name.
+  ///
+  /// In en, this message translates to:
+  /// **'{mosque} removed'**
+  String mosque_removed_name(Object mosque);
+
+  /// My mosques: error when removing a mosque from the favourites fails. {mosque} is the mosque name.
+  ///
+  /// In en, this message translates to:
+  /// **'{mosque} couldn\'t be removed. Check your connection and try again.'**
+  String mosque_remove_failed(Object mosque);
+
+  /// My mosques: shown when the user has a single favourite mosque, so the remove button is disabled.
+  ///
+  /// In en, this message translates to:
+  /// **'This is your only mosque, so it can\'t be removed. Add another first.'**
+  String get only_mosque_cant_remove;
+
+  /// My mosques: small tag on the favourite mosque closest to the user. One word if possible.
+  ///
+  /// In en, this message translates to:
+  /// **'Nearest'**
+  String get nearest;
+
+  /// My mosques: how far a mosque is from the user. {distance} already includes the unit, e.g. "1.2 km".
+  ///
+  /// In en, this message translates to:
+  /// **'{distance} away'**
+  String distance_away(Object distance);
+
+  /// My mosques: number of favourite mosques, under the title (ICU plural). Sample value for count: 10
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, one{{count} mosque} other{{count} mosques}}'**
+  String n_mosques(num count);
+
+  /// My mosques: small button above the stack of mosque cards that scrolls to the ones hidden above (ICU plural). Sample value for count: 3
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, one{{count} more mosque} other{{count} more mosques}}'**
+  String n_more_mosques(num count);
+
+  /// My mosques: title of the page that changes the order of the favourite mosques, and screen-reader label of its button. Short.
+  ///
+  /// In en, this message translates to:
+  /// **'Reorder'**
+  String get reorder_mosques;
+
+  /// My mosques: hint at the top of the Reorder page. The list is numbered from 1 at the bottom; the home screen shows the mosques in this order when the user swipes.
+  ///
+  /// In en, this message translates to:
+  /// **'Drag a mosque by its handle to change the order. 1 is your main mosque, at the bottom, and home swipes in this order.'**
+  String get reorder_hint;
+
+  /// My mosques Reorder: note under the main mosque, which always stays number 1. Short.
+  ///
+  /// In en, this message translates to:
+  /// **'Always 1st'**
+  String get always_first;
+
+  /// My mosques Reorder: button and screen-reader action that moves a mosque one place up the list.
+  ///
+  /// In en, this message translates to:
+  /// **'Move up'**
+  String get move_up;
+
+  /// My mosques Reorder: button and screen-reader action that moves a mosque one place down the list.
+  ///
+  /// In en, this message translates to:
+  /// **'Move down'**
+  String get move_down;
 }
 
 class _AppLocalizationsDelegate

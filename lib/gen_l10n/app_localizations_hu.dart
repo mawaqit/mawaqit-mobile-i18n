@@ -5154,4 +5154,98 @@ class AppLocalizationsHu extends AppLocalizations {
 
   @override
   String get notifications_are_off => 'Az értesítések ki vannak kapcsolva';
+
+  @override
+  String get undo => 'Visszavonás';
+
+  @override
+  String get make_main => 'Legyen a főmecset';
+
+  @override
+  String get make_main_confirm_title => 'Legyen ez a főmecset?';
+
+  @override
+  String make_main_alerts_move(Object mosque) {
+    return 'Az imaértesítések $mosque helyett ide kerülnek';
+  }
+
+  @override
+  String get make_main_widget_moves =>
+      'A kezdőképernyő-widget és az Élő tevékenység ennek az időpontjait mutatja';
+
+  @override
+  String get make_main_first => 'Elsőként nyílik meg, és az első a listában';
+
+  @override
+  String now_main_mosque(Object mosque) {
+    return '$mosque lett a főmecset';
+  }
+
+  @override
+  String get remove_main_confirm_title => 'Eltávolítja a főmecsetet?';
+
+  @override
+  String remove_main_confirm_body(Object mosque) {
+    return '$mosque lesz a főmecset. Az értesítések, a widget és az Élő tevékenység átkerül rá.';
+  }
+
+  @override
+  String mosque_removed_name(Object mosque) {
+    return '$mosque eltávolítva';
+  }
+
+  @override
+  String mosque_remove_failed(Object mosque) {
+    return '$mosque eltávolítása nem sikerült. Ellenőrizze a kapcsolatot, és próbálja újra.';
+  }
+
+  @override
+  String get only_mosque_cant_remove =>
+      'Ez az egyetlen mecsete, ezért nem távolítható el. Előbb adjon hozzá egy másikat.';
+
+  @override
+  String get nearest => 'Legközelebbi';
+
+  @override
+  String distance_away(Object distance) {
+    return '$distance távolságra';
+  }
+
+  @override
+  String n_mosques(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count mecset',
+      one: '$count mecset',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String n_more_mosques(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'Még $count mecset',
+      one: 'Még $count mecset',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get reorder_mosques => 'Átrendezés';
+
+  @override
+  String get reorder_hint =>
+      'A sorrend módosításához húzzon egy mecsetet a fogantyújánál. Az 1-es a főmecset, legalul, és a kezdőlap ebben a sorrendben lapoz.';
+
+  @override
+  String get always_first => 'Mindig 1.';
+
+  @override
+  String get move_up => 'Feljebb';
+
+  @override
+  String get move_down => 'Lejjebb';
 }

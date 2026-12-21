@@ -5129,4 +5129,98 @@ class AppLocalizationsSv extends AppLocalizations {
 
   @override
   String get notifications_are_off => 'Aviseringar är avstängda';
+
+  @override
+  String get undo => 'Ångra';
+
+  @override
+  String get make_main => 'Gör till huvudmoské';
+
+  @override
+  String get make_main_confirm_title => 'Göra den till din huvudmoské?';
+
+  @override
+  String make_main_alerts_move(Object mosque) {
+    return 'Dina bönepåminnelser flyttas hit från $mosque';
+  }
+
+  @override
+  String get make_main_widget_moves =>
+      'Hemskärmswidgeten och Live-aktiviteten visar dess tider';
+
+  @override
+  String get make_main_first => 'Den öppnas först och ligger först i din lista';
+
+  @override
+  String now_main_mosque(Object mosque) {
+    return '$mosque är nu din huvudmoské';
+  }
+
+  @override
+  String get remove_main_confirm_title => 'Ta bort din huvudmoské?';
+
+  @override
+  String remove_main_confirm_body(Object mosque) {
+    return '$mosque blir din huvudmoské. Dina påminnelser, widgeten och Live-aktiviteten flyttas dit.';
+  }
+
+  @override
+  String mosque_removed_name(Object mosque) {
+    return '$mosque borttagen';
+  }
+
+  @override
+  String mosque_remove_failed(Object mosque) {
+    return '$mosque kunde inte tas bort. Kontrollera anslutningen och försök igen.';
+  }
+
+  @override
+  String get only_mosque_cant_remove =>
+      'Det här är din enda moské, så den kan inte tas bort. Lägg till en annan först.';
+
+  @override
+  String get nearest => 'Närmast';
+
+  @override
+  String distance_away(Object distance) {
+    return '$distance bort';
+  }
+
+  @override
+  String n_mosques(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count moskéer',
+      one: '$count moské',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String n_more_mosques(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count moskéer till',
+      one: '$count moské till',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get reorder_mosques => 'Ändra ordning';
+
+  @override
+  String get reorder_hint =>
+      'Dra en moské i handtaget för att ändra ordningen. 1 är din huvudmoské, längst ner, och startsidan bläddrar i den här ordningen.';
+
+  @override
+  String get always_first => 'Alltid 1:a';
+
+  @override
+  String get move_up => 'Flytta upp';
+
+  @override
+  String get move_down => 'Flytta ned';
 }

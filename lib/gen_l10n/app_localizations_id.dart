@@ -5120,4 +5120,97 @@ class AppLocalizationsId extends AppLocalizations {
 
   @override
   String get notifications_are_off => 'Notifikasi nonaktif';
+
+  @override
+  String get undo => 'Urungkan';
+
+  @override
+  String get make_main => 'Jadikan utama';
+
+  @override
+  String get make_main_confirm_title => 'Jadikan masjid utama Anda?';
+
+  @override
+  String make_main_alerts_move(Object mosque) {
+    return 'Pengingat salat Anda pindah ke sini dari $mosque';
+  }
+
+  @override
+  String get make_main_widget_moves =>
+      'Widget layar utama dan Aktivitas Langsung menampilkan jadwalnya';
+
+  @override
+  String get make_main_first =>
+      'Masjid ini dibuka pertama dan berada di urutan pertama daftar Anda';
+
+  @override
+  String now_main_mosque(Object mosque) {
+    return '$mosque kini menjadi masjid utama Anda';
+  }
+
+  @override
+  String get remove_main_confirm_title => 'Hapus masjid utama Anda?';
+
+  @override
+  String remove_main_confirm_body(Object mosque) {
+    return '$mosque menjadi masjid utama Anda. Pengingat, widget, dan Aktivitas Langsung Anda pindah ke sana.';
+  }
+
+  @override
+  String mosque_removed_name(Object mosque) {
+    return '$mosque dihapus';
+  }
+
+  @override
+  String mosque_remove_failed(Object mosque) {
+    return '$mosque tidak dapat dihapus. Periksa koneksi Anda dan coba lagi.';
+  }
+
+  @override
+  String get only_mosque_cant_remove =>
+      'Ini satu-satunya masjid Anda, jadi tidak dapat dihapus. Tambahkan masjid lain terlebih dahulu.';
+
+  @override
+  String get nearest => 'Terdekat';
+
+  @override
+  String distance_away(Object distance) {
+    return '$distance dari sini';
+  }
+
+  @override
+  String n_mosques(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count masjid',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String n_more_mosques(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count masjid lagi',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get reorder_mosques => 'Urutkan';
+
+  @override
+  String get reorder_hint =>
+      'Seret masjid melalui pegangannya untuk mengubah urutan. Nomor 1 adalah masjid utama Anda, di bagian bawah, dan beranda bergeser sesuai urutan ini.';
+
+  @override
+  String get always_first => 'Selalu ke-1';
+
+  @override
+  String get move_up => 'Naikkan';
+
+  @override
+  String get move_down => 'Turunkan';
 }

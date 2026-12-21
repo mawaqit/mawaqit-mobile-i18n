@@ -5179,4 +5179,100 @@ class AppLocalizationsBs extends AppLocalizations {
 
   @override
   String get notifications_are_off => 'Obavijesti su isključene';
+
+  @override
+  String get undo => 'Poništi';
+
+  @override
+  String get make_main => 'Postavi kao glavnu';
+
+  @override
+  String get make_main_confirm_title => 'Postaviti kao vašu glavnu džamiju?';
+
+  @override
+  String make_main_alerts_move(Object mosque) {
+    return 'Obavještenja o namazu prelaze ovdje sa $mosque';
+  }
+
+  @override
+  String get make_main_widget_moves =>
+      'Widget na početnom ekranu i Aktivnost uživo prikazuju njena vremena';
+
+  @override
+  String get make_main_first => 'Otvara se prva i prva je na vašoj listi';
+
+  @override
+  String now_main_mosque(Object mosque) {
+    return '$mosque je sada vaša glavna džamija';
+  }
+
+  @override
+  String get remove_main_confirm_title => 'Ukloniti vašu glavnu džamiju?';
+
+  @override
+  String remove_main_confirm_body(Object mosque) {
+    return '$mosque postaje vaša glavna džamija. Obavještenja, widget i Aktivnost uživo prelaze na nju.';
+  }
+
+  @override
+  String mosque_removed_name(Object mosque) {
+    return '$mosque uklonjena';
+  }
+
+  @override
+  String mosque_remove_failed(Object mosque) {
+    return '$mosque nije moguće ukloniti. Provjerite vezu i pokušajte ponovo.';
+  }
+
+  @override
+  String get only_mosque_cant_remove =>
+      'Ovo je vaša jedina džamija, pa se ne može ukloniti. Prvo dodajte drugu.';
+
+  @override
+  String get nearest => 'Najbliža';
+
+  @override
+  String distance_away(Object distance) {
+    return 'udaljeno $distance';
+  }
+
+  @override
+  String n_mosques(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count džamija',
+      few: '$count džamije',
+      one: '$count džamija',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String n_more_mosques(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'Još $count džamija',
+      few: 'Još $count džamije',
+      one: 'Još $count džamija',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get reorder_mosques => 'Promijeni redoslijed';
+
+  @override
+  String get reorder_hint =>
+      'Povucite džamiju za ručku da promijenite redoslijed. 1 je vaša glavna džamija, na dnu, a početna stranica se lista ovim redoslijedom.';
+
+  @override
+  String get always_first => 'Uvijek 1.';
+
+  @override
+  String get move_up => 'Pomjeri gore';
+
+  @override
+  String get move_down => 'Pomjeri dolje';
 }
