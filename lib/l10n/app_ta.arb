@@ -4401,5 +4401,9 @@
     "move_down": "Move down",
     "@move_down": {
         "description": "My mosques Reorder: button and screen-reader action that moves a mosque one place down the list."
+    },
+    "reorder_hold_hint": "Hold a mosque and drag it to change the order. Number 1 is your main mosque.",
+    "@reorder_hold_hint": {
+        "description": "My mosques Reorder: hint pinned under the header. People change the order by holding a mosque (long press) and dragging it; the mosque numbered 1 is their main mosque."
     }
 }
