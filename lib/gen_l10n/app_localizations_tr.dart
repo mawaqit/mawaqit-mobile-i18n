@@ -5207,11 +5207,15 @@ class AppLocalizationsTr extends AppLocalizations {
       'Sırayı değiştirmek için bir camiyi tutamağından sürükleyin. 1 ana caminizdir, en altta yer alır ve ana sayfa bu sırayla kaydırılır.';
 
   @override
-  String get always_first => 'Hep 1.';
+  String get always_first => 'Always 1st';
 
   @override
   String get move_up => 'Yukarı taşı';
 
   @override
   String get move_down => 'Aşağı taşı';
+
+  @override
+  String get reorder_hold_hint =>
+      'Sırayı değiştirmek için bir camiye basılı tutup sürükleyin. 1 numara ana caminizdir.';
 }

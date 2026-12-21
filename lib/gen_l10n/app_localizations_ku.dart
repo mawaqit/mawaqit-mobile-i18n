@@ -5232,11 +5232,15 @@ class AppLocalizationsKu extends AppLocalizations {
       'بۆ گۆڕینی ڕیزبەندی، مزگەوتێک لە دەسکەکەیەوە ڕابکێشە. ١ مزگەوتی سەرەکیتە، لە خوارەوە، و پەڕەی سەرەکی بەم ڕیزبەندییە دەجووڵێت.';
 
   @override
-  String get always_first => 'هەمیشە یەکەم';
+  String get always_first => 'Always 1st';
 
   @override
   String get move_up => 'بۆ سەرەوە';
 
   @override
   String get move_down => 'بۆ خوارەوە';
+
+  @override
+  String get reorder_hold_hint =>
+      'بۆ گۆڕینی ڕیزبەندی، مزگەوتێک ڕابگرە و ڕایبکێشە. ژمارە 1 مزگەوتی سەرەکیی تۆیە.';
 }

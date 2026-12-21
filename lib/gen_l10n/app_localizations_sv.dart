@@ -5216,11 +5216,15 @@ class AppLocalizationsSv extends AppLocalizations {
       'Dra en moské i handtaget för att ändra ordningen. 1 är din huvudmoské, längst ner, och startsidan bläddrar i den här ordningen.';
 
   @override
-  String get always_first => 'Alltid 1:a';
+  String get always_first => 'Always 1st';
 
   @override
   String get move_up => 'Flytta upp';
 
   @override
   String get move_down => 'Flytta ned';
+
+  @override
+  String get reorder_hold_hint =>
+      'Håll in en moské och dra den för att ändra ordningen. Nummer 1 är din huvudmoské.';
 }

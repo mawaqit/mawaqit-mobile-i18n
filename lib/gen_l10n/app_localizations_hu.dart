@@ -5241,11 +5241,15 @@ class AppLocalizationsHu extends AppLocalizations {
       'A sorrend módosításához húzzon egy mecsetet a fogantyújánál. Az 1-es a főmecset, legalul, és a kezdőlap ebben a sorrendben lapoz.';
 
   @override
-  String get always_first => 'Mindig 1.';
+  String get always_first => 'Always 1st';
 
   @override
   String get move_up => 'Feljebb';
 
   @override
   String get move_down => 'Lejjebb';
+
+  @override
+  String get reorder_hold_hint =>
+      'Tartsa lenyomva a mecsetet, és húzza el a sorrend módosításához. Az 1-es számú a fő mecsetje.';
 }

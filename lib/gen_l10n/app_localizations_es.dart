@@ -5265,11 +5265,15 @@ class AppLocalizationsEs extends AppLocalizations {
       'Arrastre una mezquita por su asa para cambiar el orden. El 1 es su mezquita principal, abajo, y el inicio se desliza en este orden.';
 
   @override
-  String get always_first => 'Siempre 1.ª';
+  String get always_first => 'Always 1st';
 
   @override
   String get move_up => 'Subir';
 
   @override
   String get move_down => 'Bajar';
+
+  @override
+  String get reorder_hold_hint =>
+      'Mantenga pulsada una mezquita y arrástrela para cambiar el orden. La número 1 es su mezquita principal.';
 }

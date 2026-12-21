@@ -5294,11 +5294,15 @@ class AppLocalizationsFr extends AppLocalizations {
       'Faites glisser une mosquée par sa poignée pour changer l\'ordre. Le 1 est votre mosquée principale, en bas, et l\'accueil défile dans cet ordre.';
 
   @override
-  String get always_first => 'Toujours 1re';
+  String get always_first => 'Always 1st';
 
   @override
   String get move_up => 'Monter';
 
   @override
   String get move_down => 'Descendre';
+
+  @override
+  String get reorder_hold_hint =>
+      'Maintenez une mosquée appuyée et faites-la glisser pour changer l\'ordre. La mosquée n° 1 est votre mosquée principale.';
 }

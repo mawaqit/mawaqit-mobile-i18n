@@ -5206,11 +5206,15 @@ class AppLocalizationsId extends AppLocalizations {
       'Seret masjid melalui pegangannya untuk mengubah urutan. Nomor 1 adalah masjid utama Anda, di bagian bawah, dan beranda bergeser sesuai urutan ini.';
 
   @override
-  String get always_first => 'Selalu ke-1';
+  String get always_first => 'Always 1st';
 
   @override
   String get move_up => 'Naikkan';
 
   @override
   String get move_down => 'Turunkan';
+
+  @override
+  String get reorder_hold_hint =>
+      'Tahan dan seret masjid untuk mengubah urutan. Nomor 1 adalah masjid utama Anda.';
 }

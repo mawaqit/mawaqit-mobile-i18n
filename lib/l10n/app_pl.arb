@@ -4390,7 +4390,7 @@
     "@reorder_hint": {
         "description": "My mosques: hint at the top of the Reorder page. The list is numbered from 1 at the bottom; the home screen shows the mosques in this order when the user swipes."
     },
-    "always_first": "Zawsze 1.",
+    "always_first": "Always 1st",
     "@always_first": {
         "description": "My mosques Reorder: note under the main mosque, which always stays number 1. Short."
     },
@@ -4401,5 +4401,9 @@
     "move_down": "Przesuń w dół",
     "@move_down": {
         "description": "My mosques Reorder: button and screen-reader action that moves a mosque one place down the list."
+    },
+    "reorder_hold_hint": "Przytrzymaj meczet i przeciągnij go, aby zmienić kolejność. Numer 1 to twój główny meczet.",
+    "@reorder_hold_hint": {
+        "description": "My mosques Reorder: hint pinned under the header. People change the order by holding a mosque (long press) and dragging it; the mosque numbered 1 is their main mosque."
     }
 }

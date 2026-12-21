@@ -5266,11 +5266,15 @@ class AppLocalizationsSq extends AppLocalizations {
       'Tërhiq një xhami nga doreza për të ndryshuar rendin. 1 është xhamia jote kryesore, poshtë, dhe faqja kryesore rrëshqet sipas këtij rendi.';
 
   @override
-  String get always_first => 'Gjithmonë e 1-ra';
+  String get always_first => 'Always 1st';
 
   @override
   String get move_up => 'Lëviz lart';
 
   @override
   String get move_down => 'Lëviz poshtë';
+
+  @override
+  String get reorder_hold_hint =>
+      'Mbani shtypur një xhami dhe tërhiqeni për të ndryshuar renditjen. Numri 1 është xhamia juaj kryesore.';
 }

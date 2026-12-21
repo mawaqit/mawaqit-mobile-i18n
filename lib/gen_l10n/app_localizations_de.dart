@@ -5274,11 +5274,15 @@ class AppLocalizationsDe extends AppLocalizations {
       'Ziehen Sie eine Moschee an ihrem Griff, um die Reihenfolge zu ändern. 1 ist Ihre Hauptmoschee, ganz unten, und die Startseite wechselt in dieser Reihenfolge.';
 
   @override
-  String get always_first => 'Immer 1.';
+  String get always_first => 'Always 1st';
 
   @override
   String get move_up => 'Nach oben';
 
   @override
   String get move_down => 'Nach unten';
+
+  @override
+  String get reorder_hold_hint =>
+      'Halten Sie eine Moschee gedrückt und ziehen Sie sie, um die Reihenfolge zu ändern. Nummer 1 ist Ihre Hauptmoschee.';
 }

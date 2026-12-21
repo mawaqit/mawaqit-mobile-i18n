@@ -5199,13 +5199,17 @@ class AppLocalizationsFa extends AppLocalizations {
       'برای تغییر ترتیب، مسجد را از دستگیره‌اش بکشید. شماره ۱ مسجد اصلی شماست، در پایین، و صفحه اصلی به همین ترتیب ورق می‌خورد.';
 
   @override
-  String get always_first => 'همیشه اول';
+  String get always_first => 'Always 1st';
 
   @override
   String get move_up => 'انتقال به بالا';
 
   @override
   String get move_down => 'انتقال به پایین';
+
+  @override
+  String get reorder_hold_hint =>
+      'برای تغییر ترتیب، یک مسجد را نگه دارید و بکشید. شماره ۱ مسجد اصلی شماست.';
 }
 
 /// The translations for Persian, as used in Afghanistan (`fa_AF`).
@@ -10424,4 +10428,8 @@ class AppLocalizationsFaAf extends AppLocalizationsFa {
 
   @override
   String get move_down => 'Move down';
+
+  @override
+  String get reorder_hold_hint =>
+      'Hold a mosque and drag it to change the order. Number 1 is your main mosque.';
 }

@@ -5260,11 +5260,15 @@ class AppLocalizationsPt extends AppLocalizations {
       'Arraste uma mesquita pela pega para mudar a ordem. A 1 é a sua mesquita principal, em baixo, e o início desliza por esta ordem.';
 
   @override
-  String get always_first => 'Sempre 1.ª';
+  String get always_first => 'Always 1st';
 
   @override
   String get move_up => 'Mover para cima';
 
   @override
   String get move_down => 'Mover para baixo';
+
+  @override
+  String get reorder_hold_hint =>
+      'Mantenha premida uma mesquita e arraste-a para mudar a ordem. A número 1 é a sua mesquita principal.';
 }

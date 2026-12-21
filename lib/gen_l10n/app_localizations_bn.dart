@@ -5219,11 +5219,15 @@ class AppLocalizationsBn extends AppLocalizations {
       'ক্রম বদলাতে হ্যান্ডেল ধরে মসজিদ টেনে আনুন। ১ আপনার প্রধান মসজিদ, সবার নিচে, এবং হোম এই ক্রমে সোয়াইপ হয়।';
 
   @override
-  String get always_first => 'সবসময় ১ম';
+  String get always_first => 'Always 1st';
 
   @override
   String get move_up => 'উপরে সরান';
 
   @override
   String get move_down => 'নিচে সরান';
+
+  @override
+  String get reorder_hold_hint =>
+      'ক্রম বদলাতে একটি মসজিদ চেপে ধরে টেনে আনুন। ১ নম্বর আপনার প্রধান মসজিদ।';
 }

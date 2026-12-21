@@ -5248,11 +5248,15 @@ class AppLocalizationsNl extends AppLocalizations {
       'Sleep een moskee aan de greep om de volgorde te wijzigen. 1 is uw hoofdmoskee, onderaan, en het beginscherm volgt deze volgorde bij het vegen.';
 
   @override
-  String get always_first => 'Altijd 1e';
+  String get always_first => 'Always 1st';
 
   @override
   String get move_up => 'Omhoog';
 
   @override
   String get move_down => 'Omlaag';
+
+  @override
+  String get reorder_hold_hint =>
+      'Houd een moskee ingedrukt en sleep deze om de volgorde te wijzigen. Nummer 1 is uw hoofdmoskee.';
 }

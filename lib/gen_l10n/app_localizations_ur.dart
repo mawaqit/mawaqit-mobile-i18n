@@ -5212,11 +5212,15 @@ class AppLocalizationsUr extends AppLocalizations {
       'ترتیب بدلنے کے لیے مسجد کو اس کے ہینڈل سے گھسیٹیں۔ 1 آپ کی مرکزی مسجد ہے، سب سے نیچے، اور ہوم اسی ترتیب سے سوائپ ہوتا ہے۔';
 
   @override
-  String get always_first => 'ہمیشہ پہلی';
+  String get always_first => 'Always 1st';
 
   @override
   String get move_up => 'اوپر لے جائیں';
 
   @override
   String get move_down => 'نیچے لے جائیں';
+
+  @override
+  String get reorder_hold_hint =>
+      'ترتیب بدلنے کے لیے کسی مسجد کو دبا کر رکھیں اور گھسیٹیں۔ نمبر 1 آپ کی مرکزی مسجد ہے۔';
 }
