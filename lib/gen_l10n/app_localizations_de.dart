@@ -5186,4 +5186,99 @@ class AppLocalizationsDe extends AppLocalizations {
 
   @override
   String get notifications_are_off => 'Benachrichtigungen sind aus';
+
+  @override
+  String get undo => 'Rückgängig';
+
+  @override
+  String get make_main => 'Zur Hauptmoschee';
+
+  @override
+  String get make_main_confirm_title => 'Zu Ihrer Hauptmoschee machen?';
+
+  @override
+  String make_main_alerts_move(Object mosque) {
+    return 'Ihre Gebetserinnerungen wechseln von $mosque hierher';
+  }
+
+  @override
+  String get make_main_widget_moves =>
+      'Das Widget auf dem Startbildschirm und die Live-Aktivität zeigen ihre Zeiten';
+
+  @override
+  String get make_main_first =>
+      'Sie wird zuerst geöffnet und steht oben in Ihrer Liste';
+
+  @override
+  String now_main_mosque(Object mosque) {
+    return '$mosque ist jetzt Ihre Hauptmoschee';
+  }
+
+  @override
+  String get remove_main_confirm_title => 'Ihre Hauptmoschee entfernen?';
+
+  @override
+  String remove_main_confirm_body(Object mosque) {
+    return '$mosque wird Ihre Hauptmoschee. Ihre Erinnerungen, das Widget und die Live-Aktivität wechseln dorthin.';
+  }
+
+  @override
+  String mosque_removed_name(Object mosque) {
+    return '$mosque entfernt';
+  }
+
+  @override
+  String mosque_remove_failed(Object mosque) {
+    return '$mosque konnte nicht entfernt werden. Prüfen Sie Ihre Verbindung und versuchen Sie es erneut.';
+  }
+
+  @override
+  String get only_mosque_cant_remove =>
+      'Dies ist Ihre einzige Moschee, daher kann sie nicht entfernt werden. Fügen Sie zuerst eine weitere hinzu.';
+
+  @override
+  String get nearest => 'Am nächsten';
+
+  @override
+  String distance_away(Object distance) {
+    return '$distance entfernt';
+  }
+
+  @override
+  String n_mosques(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count Moscheen',
+      one: '$count Moschee',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String n_more_mosques(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count weitere Moscheen',
+      one: '$count weitere Moschee',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get reorder_mosques => 'Sortieren';
+
+  @override
+  String get reorder_hint =>
+      'Ziehen Sie eine Moschee an ihrem Griff, um die Reihenfolge zu ändern. 1 ist Ihre Hauptmoschee, ganz unten, und die Startseite wechselt in dieser Reihenfolge.';
+
+  @override
+  String get always_first => 'Immer 1.';
+
+  @override
+  String get move_up => 'Nach oben';
+
+  @override
+  String get move_down => 'Nach unten';
 }

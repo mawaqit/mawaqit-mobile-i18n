@@ -4317,5 +4317,89 @@
     },
     "azkar_reminders_permission_text": "Разрешите уведомления, и MAWAQIT напомнит вам, когда придёт время читать.",
     "azkar_reminders_permission_title": "Получайте напоминания об азкарах",
-    "notifications_are_off": "Уведомления выключены"
+    "notifications_are_off": "Уведомления выключены",
+    "undo": "Отменить",
+    "@undo": {
+        "description": "My mosques: button in the message after a mosque is removed; puts it back. Short."
+    },
+    "make_main": "Сделать главной",
+    "@make_main": {
+        "description": "My mosques: button that makes the selected mosque the main mosque (the one whose prayer alerts, widget and Live Activity the app uses). Short button label."
+    },
+    "make_main_confirm_title": "Сделать вашей главной мечетью?",
+    "@make_main_confirm_title": {
+        "description": "My mosques: title of the confirmation before changing the main mosque."
+    },
+    "make_main_alerts_move": "Уведомления о молитвах перейдут сюда с {mosque}",
+    "@make_main_alerts_move": {
+        "description": "My mosques: line in the confirmation before changing the main mosque. {mosque} is the name of the current main mosque, e.g. \"Mosquée de la Paix\"."
+    },
+    "make_main_widget_moves": "Виджет на главном экране и Live Activity покажут её время",
+    "@make_main_widget_moves": {
+        "description": "My mosques: line in the confirmation before changing the main mosque. \"Live Activity\" is the iOS lock-screen feature; keep the name as Apple translates it."
+    },
+    "make_main_first": "Она открывается первой и стоит первой в вашем списке",
+    "@make_main_first": {
+        "description": "My mosques: line in the confirmation before changing the main mosque: the app opens on it and it is first in the mosque list."
+    },
+    "now_main_mosque": "{mosque} — теперь ваша главная мечеть",
+    "@now_main_mosque": {
+        "description": "My mosques: message after the main mosque changed. {mosque} is the mosque name, e.g. \"Mosquée de la Paix\"."
+    },
+    "remove_main_confirm_title": "Удалить вашу главную мечеть?",
+    "@remove_main_confirm_title": {
+        "description": "My mosques: title of the confirmation before removing the main mosque."
+    },
+    "remove_main_confirm_body": "{mosque} станет вашей главной мечетью. Уведомления, виджет и Live Activity перейдут на неё.",
+    "@remove_main_confirm_body": {
+        "description": "My mosques: confirmation before removing the main mosque. {mosque} is the name of the next mosque, which becomes the main one, e.g. \"Muradiye Camii\"."
+    },
+    "mosque_removed_name": "Удалено: {mosque}",
+    "@mosque_removed_name": {
+        "description": "My mosques: short message after a mosque is removed from the favourites, shown next to an Undo button. {mosque} is the mosque name."
+    },
+    "mosque_remove_failed": "Не удалось удалить {mosque}. Проверьте подключение и повторите попытку.",
+    "@mosque_remove_failed": {
+        "description": "My mosques: error when removing a mosque from the favourites fails. {mosque} is the mosque name."
+    },
+    "only_mosque_cant_remove": "Это ваша единственная мечеть, поэтому её нельзя удалить. Сначала добавьте другую.",
+    "@only_mosque_cant_remove": {
+        "description": "My mosques: shown when the user has a single favourite mosque, so the remove button is disabled."
+    },
+    "nearest": "Ближайшая",
+    "@nearest": {
+        "description": "My mosques: small tag on the favourite mosque closest to the user. One word if possible."
+    },
+    "distance_away": "в {distance}",
+    "@distance_away": {
+        "description": "My mosques: how far a mosque is from the user. {distance} already includes the unit, e.g. \"1.2 km\"."
+    },
+    "n_mosques": "{count, plural, one{{count} мечеть} few{{count} мечети} many{{count} мечетей} other{{count} мечети}}",
+    "@n_mosques": {
+        "description": "My mosques: number of favourite mosques, under the title (ICU plural). Sample value for count: 10"
+    },
+    "n_more_mosques": "{count, plural, one{Ещё {count} мечеть} few{Ещё {count} мечети} many{Ещё {count} мечетей} other{Ещё {count} мечети}}",
+    "@n_more_mosques": {
+        "description": "My mosques: small button above the stack of mosque cards that scrolls to the ones hidden above (ICU plural). Sample value for count: 3"
+    },
+    "reorder_mosques": "Порядок",
+    "@reorder_mosques": {
+        "description": "My mosques: title of the page that changes the order of the favourite mosques, and screen-reader label of its button. Short."
+    },
+    "reorder_hint": "Перетащите мечеть за маркер, чтобы изменить порядок. 1 — ваша главная мечеть, внизу; главный экран листается в этом порядке.",
+    "@reorder_hint": {
+        "description": "My mosques: hint at the top of the Reorder page. The list is numbered from 1 at the bottom; the home screen shows the mosques in this order when the user swipes."
+    },
+    "always_first": "Всегда 1-я",
+    "@always_first": {
+        "description": "My mosques Reorder: note under the main mosque, which always stays number 1. Short."
+    },
+    "move_up": "Переместить вверх",
+    "@move_up": {
+        "description": "My mosques Reorder: button and screen-reader action that moves a mosque one place up the list."
+    },
+    "move_down": "Переместить вниз",
+    "@move_down": {
+        "description": "My mosques Reorder: button and screen-reader action that moves a mosque one place down the list."
+    }
 }

@@ -5131,4 +5131,99 @@ class AppLocalizationsBn extends AppLocalizations {
 
   @override
   String get notifications_are_off => 'বিজ্ঞপ্তি বন্ধ আছে';
+
+  @override
+  String get undo => 'পূর্বাবস্থায় ফেরান';
+
+  @override
+  String get make_main => 'প্রধান করুন';
+
+  @override
+  String get make_main_confirm_title => 'এটিকে আপনার প্রধান মসজিদ করবেন?';
+
+  @override
+  String make_main_alerts_move(Object mosque) {
+    return 'আপনার নামাজের সতর্কতা $mosque থেকে এখানে চলে আসবে';
+  }
+
+  @override
+  String get make_main_widget_moves =>
+      'হোম স্ক্রিন উইজেট এবং লাইভ অ্যাক্টিভিটি এর সময়সূচি দেখাবে';
+
+  @override
+  String get make_main_first =>
+      'এটি প্রথমে খোলে এবং আপনার তালিকায় প্রথমে থাকে';
+
+  @override
+  String now_main_mosque(Object mosque) {
+    return '$mosque এখন আপনার প্রধান মসজিদ';
+  }
+
+  @override
+  String get remove_main_confirm_title => 'আপনার প্রধান মসজিদ সরাবেন?';
+
+  @override
+  String remove_main_confirm_body(Object mosque) {
+    return '$mosque আপনার প্রধান মসজিদ হবে। আপনার সতর্কতা, উইজেট এবং লাইভ অ্যাক্টিভিটি সেখানে চলে যাবে।';
+  }
+
+  @override
+  String mosque_removed_name(Object mosque) {
+    return '$mosque সরানো হয়েছে';
+  }
+
+  @override
+  String mosque_remove_failed(Object mosque) {
+    return '$mosque সরানো যায়নি। আপনার সংযোগ পরীক্ষা করে আবার চেষ্টা করুন।';
+  }
+
+  @override
+  String get only_mosque_cant_remove =>
+      'এটি আপনার একমাত্র মসজিদ, তাই সরানো যাবে না। আগে আরেকটি যোগ করুন।';
+
+  @override
+  String get nearest => 'নিকটতম';
+
+  @override
+  String distance_away(Object distance) {
+    return '$distance দূরে';
+  }
+
+  @override
+  String n_mosques(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$countটি মসজিদ',
+      one: '$countটি মসজিদ',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String n_more_mosques(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'আরও $countটি মসজিদ',
+      one: 'আরও $countটি মসজিদ',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get reorder_mosques => 'পুনর্বিন্যাস';
+
+  @override
+  String get reorder_hint =>
+      'ক্রম বদলাতে হ্যান্ডেল ধরে মসজিদ টেনে আনুন। ১ আপনার প্রধান মসজিদ, সবার নিচে, এবং হোম এই ক্রমে সোয়াইপ হয়।';
+
+  @override
+  String get always_first => 'সবসময় ১ম';
+
+  @override
+  String get move_up => 'উপরে সরান';
+
+  @override
+  String get move_down => 'নিচে সরান';
 }

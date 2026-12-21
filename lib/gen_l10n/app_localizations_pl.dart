@@ -5186,4 +5186,103 @@ class AppLocalizationsPl extends AppLocalizations {
 
   @override
   String get notifications_are_off => 'Powiadomienia są wyłączone';
+
+  @override
+  String get undo => 'Cofnij';
+
+  @override
+  String get make_main => 'Ustaw jako główny';
+
+  @override
+  String get make_main_confirm_title => 'Ustawić jako twój główny meczet?';
+
+  @override
+  String make_main_alerts_move(Object mosque) {
+    return 'Twoje powiadomienia o modlitwie przejdą tutaj z $mosque';
+  }
+
+  @override
+  String get make_main_widget_moves =>
+      'Widżet na ekranie głównym i Aktywność na żywo pokażą jego godziny';
+
+  @override
+  String get make_main_first =>
+      'Otwiera się jako pierwszy i jest pierwszy na twojej liście';
+
+  @override
+  String now_main_mosque(Object mosque) {
+    return '$mosque jest teraz twoim głównym meczetem';
+  }
+
+  @override
+  String get remove_main_confirm_title => 'Usunąć twój główny meczet?';
+
+  @override
+  String remove_main_confirm_body(Object mosque) {
+    return '$mosque stanie się twoim głównym meczetem. Powiadomienia, widżet i Aktywność na żywo przejdą na niego.';
+  }
+
+  @override
+  String mosque_removed_name(Object mosque) {
+    return 'Usunięto $mosque';
+  }
+
+  @override
+  String mosque_remove_failed(Object mosque) {
+    return 'Nie udało się usunąć $mosque. Sprawdź połączenie i spróbuj ponownie.';
+  }
+
+  @override
+  String get only_mosque_cant_remove =>
+      'To twój jedyny meczet, więc nie można go usunąć. Najpierw dodaj inny.';
+
+  @override
+  String get nearest => 'Najbliższy';
+
+  @override
+  String distance_away(Object distance) {
+    return '$distance stąd';
+  }
+
+  @override
+  String n_mosques(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count meczetu',
+      many: '$count meczetów',
+      few: '$count meczety',
+      one: '$count meczet',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String n_more_mosques(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'Jeszcze $count meczetu',
+      many: 'Jeszcze $count meczetów',
+      few: 'Jeszcze $count meczety',
+      one: 'Jeszcze $count meczet',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get reorder_mosques => 'Zmień kolejność';
+
+  @override
+  String get reorder_hint =>
+      'Przeciągnij meczet za uchwyt, aby zmienić kolejność. 1 to twój główny meczet, na dole, a ekran główny przewija się w tej kolejności.';
+
+  @override
+  String get always_first => 'Zawsze 1.';
+
+  @override
+  String get move_up => 'Przesuń w górę';
+
+  @override
+  String get move_down => 'Przesuń w dół';
 }

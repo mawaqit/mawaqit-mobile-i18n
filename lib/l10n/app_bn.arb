@@ -4317,5 +4317,89 @@
     },
     "azkar_reminders_permission_text": "বিজ্ঞপ্তির অনুমতি দিন, পড়ার সময় হলে MAWAQIT আপনাকে মনে করিয়ে দেবে।",
     "azkar_reminders_permission_title": "আপনার আযকার রিমাইন্ডার পান",
-    "notifications_are_off": "বিজ্ঞপ্তি বন্ধ আছে"
+    "notifications_are_off": "বিজ্ঞপ্তি বন্ধ আছে",
+    "undo": "পূর্বাবস্থায় ফেরান",
+    "@undo": {
+        "description": "My mosques: button in the message after a mosque is removed; puts it back. Short."
+    },
+    "make_main": "প্রধান করুন",
+    "@make_main": {
+        "description": "My mosques: button that makes the selected mosque the main mosque (the one whose prayer alerts, widget and Live Activity the app uses). Short button label."
+    },
+    "make_main_confirm_title": "এটিকে আপনার প্রধান মসজিদ করবেন?",
+    "@make_main_confirm_title": {
+        "description": "My mosques: title of the confirmation before changing the main mosque."
+    },
+    "make_main_alerts_move": "আপনার নামাজের সতর্কতা {mosque} থেকে এখানে চলে আসবে",
+    "@make_main_alerts_move": {
+        "description": "My mosques: line in the confirmation before changing the main mosque. {mosque} is the name of the current main mosque, e.g. \"Mosquée de la Paix\"."
+    },
+    "make_main_widget_moves": "হোম স্ক্রিন উইজেট এবং লাইভ অ্যাক্টিভিটি এর সময়সূচি দেখাবে",
+    "@make_main_widget_moves": {
+        "description": "My mosques: line in the confirmation before changing the main mosque. \"Live Activity\" is the iOS lock-screen feature; keep the name as Apple translates it."
+    },
+    "make_main_first": "এটি প্রথমে খোলে এবং আপনার তালিকায় প্রথমে থাকে",
+    "@make_main_first": {
+        "description": "My mosques: line in the confirmation before changing the main mosque: the app opens on it and it is first in the mosque list."
+    },
+    "now_main_mosque": "{mosque} এখন আপনার প্রধান মসজিদ",
+    "@now_main_mosque": {
+        "description": "My mosques: message after the main mosque changed. {mosque} is the mosque name, e.g. \"Mosquée de la Paix\"."
+    },
+    "remove_main_confirm_title": "আপনার প্রধান মসজিদ সরাবেন?",
+    "@remove_main_confirm_title": {
+        "description": "My mosques: title of the confirmation before removing the main mosque."
+    },
+    "remove_main_confirm_body": "{mosque} আপনার প্রধান মসজিদ হবে। আপনার সতর্কতা, উইজেট এবং লাইভ অ্যাক্টিভিটি সেখানে চলে যাবে।",
+    "@remove_main_confirm_body": {
+        "description": "My mosques: confirmation before removing the main mosque. {mosque} is the name of the next mosque, which becomes the main one, e.g. \"Muradiye Camii\"."
+    },
+    "mosque_removed_name": "{mosque} সরানো হয়েছে",
+    "@mosque_removed_name": {
+        "description": "My mosques: short message after a mosque is removed from the favourites, shown next to an Undo button. {mosque} is the mosque name."
+    },
+    "mosque_remove_failed": "{mosque} সরানো যায়নি। আপনার সংযোগ পরীক্ষা করে আবার চেষ্টা করুন।",
+    "@mosque_remove_failed": {
+        "description": "My mosques: error when removing a mosque from the favourites fails. {mosque} is the mosque name."
+    },
+    "only_mosque_cant_remove": "এটি আপনার একমাত্র মসজিদ, তাই সরানো যাবে না। আগে আরেকটি যোগ করুন।",
+    "@only_mosque_cant_remove": {
+        "description": "My mosques: shown when the user has a single favourite mosque, so the remove button is disabled."
+    },
+    "nearest": "নিকটতম",
+    "@nearest": {
+        "description": "My mosques: small tag on the favourite mosque closest to the user. One word if possible."
+    },
+    "distance_away": "{distance} দূরে",
+    "@distance_away": {
+        "description": "My mosques: how far a mosque is from the user. {distance} already includes the unit, e.g. \"1.2 km\"."
+    },
+    "n_mosques": "{count, plural, one{{count}টি মসজিদ} other{{count}টি মসজিদ}}",
+    "@n_mosques": {
+        "description": "My mosques: number of favourite mosques, under the title (ICU plural). Sample value for count: 10"
+    },
+    "n_more_mosques": "{count, plural, one{আরও {count}টি মসজিদ} other{আরও {count}টি মসজিদ}}",
+    "@n_more_mosques": {
+        "description": "My mosques: small button above the stack of mosque cards that scrolls to the ones hidden above (ICU plural). Sample value for count: 3"
+    },
+    "reorder_mosques": "পুনর্বিন্যাস",
+    "@reorder_mosques": {
+        "description": "My mosques: title of the page that changes the order of the favourite mosques, and screen-reader label of its button. Short."
+    },
+    "reorder_hint": "ক্রম বদলাতে হ্যান্ডেল ধরে মসজিদ টেনে আনুন। ১ আপনার প্রধান মসজিদ, সবার নিচে, এবং হোম এই ক্রমে সোয়াইপ হয়।",
+    "@reorder_hint": {
+        "description": "My mosques: hint at the top of the Reorder page. The list is numbered from 1 at the bottom; the home screen shows the mosques in this order when the user swipes."
+    },
+    "always_first": "সবসময় ১ম",
+    "@always_first": {
+        "description": "My mosques Reorder: note under the main mosque, which always stays number 1. Short."
+    },
+    "move_up": "উপরে সরান",
+    "@move_up": {
+        "description": "My mosques Reorder: button and screen-reader action that moves a mosque one place up the list."
+    },
+    "move_down": "নিচে সরান",
+    "@move_down": {
+        "description": "My mosques Reorder: button and screen-reader action that moves a mosque one place down the list."
+    }
 }

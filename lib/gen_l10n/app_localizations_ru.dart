@@ -5198,4 +5198,103 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get notifications_are_off => 'Уведомления выключены';
+
+  @override
+  String get undo => 'Отменить';
+
+  @override
+  String get make_main => 'Сделать главной';
+
+  @override
+  String get make_main_confirm_title => 'Сделать вашей главной мечетью?';
+
+  @override
+  String make_main_alerts_move(Object mosque) {
+    return 'Уведомления о молитвах перейдут сюда с $mosque';
+  }
+
+  @override
+  String get make_main_widget_moves =>
+      'Виджет на главном экране и Live Activity покажут её время';
+
+  @override
+  String get make_main_first =>
+      'Она открывается первой и стоит первой в вашем списке';
+
+  @override
+  String now_main_mosque(Object mosque) {
+    return '$mosque — теперь ваша главная мечеть';
+  }
+
+  @override
+  String get remove_main_confirm_title => 'Удалить вашу главную мечеть?';
+
+  @override
+  String remove_main_confirm_body(Object mosque) {
+    return '$mosque станет вашей главной мечетью. Уведомления, виджет и Live Activity перейдут на неё.';
+  }
+
+  @override
+  String mosque_removed_name(Object mosque) {
+    return 'Удалено: $mosque';
+  }
+
+  @override
+  String mosque_remove_failed(Object mosque) {
+    return 'Не удалось удалить $mosque. Проверьте подключение и повторите попытку.';
+  }
+
+  @override
+  String get only_mosque_cant_remove =>
+      'Это ваша единственная мечеть, поэтому её нельзя удалить. Сначала добавьте другую.';
+
+  @override
+  String get nearest => 'Ближайшая';
+
+  @override
+  String distance_away(Object distance) {
+    return 'в $distance';
+  }
+
+  @override
+  String n_mosques(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count мечети',
+      many: '$count мечетей',
+      few: '$count мечети',
+      one: '$count мечеть',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String n_more_mosques(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'Ещё $count мечети',
+      many: 'Ещё $count мечетей',
+      few: 'Ещё $count мечети',
+      one: 'Ещё $count мечеть',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get reorder_mosques => 'Порядок';
+
+  @override
+  String get reorder_hint =>
+      'Перетащите мечеть за маркер, чтобы изменить порядок. 1 — ваша главная мечеть, внизу; главный экран листается в этом порядке.';
+
+  @override
+  String get always_first => 'Всегда 1-я';
+
+  @override
+  String get move_up => 'Переместить вверх';
+
+  @override
+  String get move_down => 'Переместить вниз';
 }

@@ -5120,4 +5120,98 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get notifications_are_off => 'Bildirimler kapalı';
+
+  @override
+  String get undo => 'Geri al';
+
+  @override
+  String get make_main => 'Ana cami yap';
+
+  @override
+  String get make_main_confirm_title => 'Ana caminiz yapılsın mı?';
+
+  @override
+  String make_main_alerts_move(Object mosque) {
+    return 'Namaz bildirimleriniz $mosque yerine burası için gelir';
+  }
+
+  @override
+  String get make_main_widget_moves =>
+      'Ana ekran widget\'ı ve Canlı Etkinlik bu caminin vakitlerini gösterir';
+
+  @override
+  String get make_main_first => 'İlk açılır ve listenizde ilk sırada yer alır';
+
+  @override
+  String now_main_mosque(Object mosque) {
+    return '$mosque artık ana caminiz';
+  }
+
+  @override
+  String get remove_main_confirm_title => 'Ana caminiz kaldırılsın mı?';
+
+  @override
+  String remove_main_confirm_body(Object mosque) {
+    return '$mosque ana caminiz olur. Bildirimleriniz, widget ve Canlı Etkinlik ona taşınır.';
+  }
+
+  @override
+  String mosque_removed_name(Object mosque) {
+    return '$mosque kaldırıldı';
+  }
+
+  @override
+  String mosque_remove_failed(Object mosque) {
+    return '$mosque kaldırılamadı. Bağlantınızı kontrol edip tekrar deneyin.';
+  }
+
+  @override
+  String get only_mosque_cant_remove =>
+      'Bu tek caminiz, bu yüzden kaldırılamaz. Önce başka bir cami ekleyin.';
+
+  @override
+  String get nearest => 'En yakın';
+
+  @override
+  String distance_away(Object distance) {
+    return '$distance uzaklıkta';
+  }
+
+  @override
+  String n_mosques(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count cami',
+      one: '$count cami',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String n_more_mosques(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count cami daha',
+      one: '$count cami daha',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get reorder_mosques => 'Sırala';
+
+  @override
+  String get reorder_hint =>
+      'Sırayı değiştirmek için bir camiyi tutamağından sürükleyin. 1 ana caminizdir, en altta yer alır ve ana sayfa bu sırayla kaydırılır.';
+
+  @override
+  String get always_first => 'Hep 1.';
+
+  @override
+  String get move_up => 'Yukarı taşı';
+
+  @override
+  String get move_down => 'Aşağı taşı';
 }

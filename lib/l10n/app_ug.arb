@@ -4317,5 +4317,89 @@
     },
     "azkar_reminders_permission_text": "ئۇقتۇرۇشقا رۇخسەت قىلىڭ، ئوقۇش ۋاقتى كەلگەندە MAWAQIT سىزگە ئەسكەرتىدۇ.",
     "azkar_reminders_permission_title": "زىكىر ئەسكەرتىشىنى تاپشۇرۇۋېلىڭ",
-    "notifications_are_off": "ئۇقتۇرۇش تاقالغان"
+    "notifications_are_off": "ئۇقتۇرۇش تاقالغان",
+    "undo": "ئەمەلدىن قالدۇر",
+    "@undo": {
+        "description": "My mosques: button in the message after a mosque is removed; puts it back. Short."
+    },
+    "make_main": "ئاساسىي قىل",
+    "@make_main": {
+        "description": "My mosques: button that makes the selected mosque the main mosque (the one whose prayer alerts, widget and Live Activity the app uses). Short button label."
+    },
+    "make_main_confirm_title": "ئاساسىي مەسچىتىڭىز قىلامسىز؟",
+    "@make_main_confirm_title": {
+        "description": "My mosques: title of the confirmation before changing the main mosque."
+    },
+    "make_main_alerts_move": "ناماز ئەسكەرتمىلىرىڭىز {mosque} دىن بۇ يەرگە يۆتكىلىدۇ",
+    "@make_main_alerts_move": {
+        "description": "My mosques: line in the confirmation before changing the main mosque. {mosque} is the name of the current main mosque, e.g. \"Mosquée de la Paix\"."
+    },
+    "make_main_widget_moves": "باش ئېكران كىچىك قورالى ۋە جانلىق پائالىيەت ئۇنىڭ ۋاقىتلىرىنى كۆرسىتىدۇ",
+    "@make_main_widget_moves": {
+        "description": "My mosques: line in the confirmation before changing the main mosque. \"Live Activity\" is the iOS lock-screen feature; keep the name as Apple translates it."
+    },
+    "make_main_first": "ئۇ ئالدى بىلەن ئېچىلىدۇ ۋە تىزىملىكىڭىزدە بىرىنچى تۇرىدۇ",
+    "@make_main_first": {
+        "description": "My mosques: line in the confirmation before changing the main mosque: the app opens on it and it is first in the mosque list."
+    },
+    "now_main_mosque": "{mosque} ھازىر ئاساسىي مەسچىتىڭىز",
+    "@now_main_mosque": {
+        "description": "My mosques: message after the main mosque changed. {mosque} is the mosque name, e.g. \"Mosquée de la Paix\"."
+    },
+    "remove_main_confirm_title": "ئاساسىي مەسچىتىڭىزنى چىقىرىۋېتەمسىز؟",
+    "@remove_main_confirm_title": {
+        "description": "My mosques: title of the confirmation before removing the main mosque."
+    },
+    "remove_main_confirm_body": "{mosque} ئاساسىي مەسچىتىڭىز بولىدۇ. ئەسكەرتمىلەر، كىچىك قورال ۋە جانلىق پائالىيەت ئۇنىڭغا يۆتكىلىدۇ.",
+    "@remove_main_confirm_body": {
+        "description": "My mosques: confirmation before removing the main mosque. {mosque} is the name of the next mosque, which becomes the main one, e.g. \"Muradiye Camii\"."
+    },
+    "mosque_removed_name": "{mosque} چىقىرىۋېتىلدى",
+    "@mosque_removed_name": {
+        "description": "My mosques: short message after a mosque is removed from the favourites, shown next to an Undo button. {mosque} is the mosque name."
+    },
+    "mosque_remove_failed": "{mosque} نى چىقىرىۋەتكىلى بولمىدى. تورنى تەكشۈرۈپ قايتا سىناڭ.",
+    "@mosque_remove_failed": {
+        "description": "My mosques: error when removing a mosque from the favourites fails. {mosque} is the mosque name."
+    },
+    "only_mosque_cant_remove": "بۇ سىزنىڭ بىردىنبىر مەسچىتىڭىز، شۇڭا چىقىرىۋەتكىلى بولمايدۇ. ئالدى بىلەن باشقا بىرىنى قوشۇڭ.",
+    "@only_mosque_cant_remove": {
+        "description": "My mosques: shown when the user has a single favourite mosque, so the remove button is disabled."
+    },
+    "nearest": "ئەڭ يېقىن",
+    "@nearest": {
+        "description": "My mosques: small tag on the favourite mosque closest to the user. One word if possible."
+    },
+    "distance_away": "{distance} يىراقلىقتا",
+    "@distance_away": {
+        "description": "My mosques: how far a mosque is from the user. {distance} already includes the unit, e.g. \"1.2 km\"."
+    },
+    "n_mosques": "{count, plural, one{{count} مەسچىت} other{{count} مەسچىت}}",
+    "@n_mosques": {
+        "description": "My mosques: number of favourite mosques, under the title (ICU plural). Sample value for count: 10"
+    },
+    "n_more_mosques": "{count, plural, one{يەنە {count} مەسچىت} other{يەنە {count} مەسچىت}}",
+    "@n_more_mosques": {
+        "description": "My mosques: small button above the stack of mosque cards that scrolls to the ones hidden above (ICU plural). Sample value for count: 3"
+    },
+    "reorder_mosques": "تەرتىپلەش",
+    "@reorder_mosques": {
+        "description": "My mosques: title of the page that changes the order of the favourite mosques, and screen-reader label of its button. Short."
+    },
+    "reorder_hint": "تەرتىپنى ئۆزگەرتىش ئۈچۈن مەسچىتنى تۇتقۇچىدىن سۆرەڭ. 1 ئاساسىي مەسچىتىڭىز، ئەڭ ئاستىدا، باش بەت مۇشۇ تەرتىپتە سۈرۈلىدۇ.",
+    "@reorder_hint": {
+        "description": "My mosques: hint at the top of the Reorder page. The list is numbered from 1 at the bottom; the home screen shows the mosques in this order when the user swipes."
+    },
+    "always_first": "ھەمىشە بىرىنچى",
+    "@always_first": {
+        "description": "My mosques Reorder: note under the main mosque, which always stays number 1. Short."
+    },
+    "move_up": "يۇقىرىغا يۆتكە",
+    "@move_up": {
+        "description": "My mosques Reorder: button and screen-reader action that moves a mosque one place up the list."
+    },
+    "move_down": "تۆۋەنگە يۆتكە",
+    "@move_down": {
+        "description": "My mosques Reorder: button and screen-reader action that moves a mosque one place down the list."
+    }
 }

@@ -5136,4 +5136,100 @@ class AppLocalizationsUg extends AppLocalizations {
 
   @override
   String get notifications_are_off => 'ئۇقتۇرۇش تاقالغان';
+
+  @override
+  String get undo => 'ئەمەلدىن قالدۇر';
+
+  @override
+  String get make_main => 'ئاساسىي قىل';
+
+  @override
+  String get make_main_confirm_title => 'ئاساسىي مەسچىتىڭىز قىلامسىز؟';
+
+  @override
+  String make_main_alerts_move(Object mosque) {
+    return 'ناماز ئەسكەرتمىلىرىڭىز $mosque دىن بۇ يەرگە يۆتكىلىدۇ';
+  }
+
+  @override
+  String get make_main_widget_moves =>
+      'باش ئېكران كىچىك قورالى ۋە جانلىق پائالىيەت ئۇنىڭ ۋاقىتلىرىنى كۆرسىتىدۇ';
+
+  @override
+  String get make_main_first =>
+      'ئۇ ئالدى بىلەن ئېچىلىدۇ ۋە تىزىملىكىڭىزدە بىرىنچى تۇرىدۇ';
+
+  @override
+  String now_main_mosque(Object mosque) {
+    return '$mosque ھازىر ئاساسىي مەسچىتىڭىز';
+  }
+
+  @override
+  String get remove_main_confirm_title =>
+      'ئاساسىي مەسچىتىڭىزنى چىقىرىۋېتەمسىز؟';
+
+  @override
+  String remove_main_confirm_body(Object mosque) {
+    return '$mosque ئاساسىي مەسچىتىڭىز بولىدۇ. ئەسكەرتمىلەر، كىچىك قورال ۋە جانلىق پائالىيەت ئۇنىڭغا يۆتكىلىدۇ.';
+  }
+
+  @override
+  String mosque_removed_name(Object mosque) {
+    return '$mosque چىقىرىۋېتىلدى';
+  }
+
+  @override
+  String mosque_remove_failed(Object mosque) {
+    return '$mosque نى چىقىرىۋەتكىلى بولمىدى. تورنى تەكشۈرۈپ قايتا سىناڭ.';
+  }
+
+  @override
+  String get only_mosque_cant_remove =>
+      'بۇ سىزنىڭ بىردىنبىر مەسچىتىڭىز، شۇڭا چىقىرىۋەتكىلى بولمايدۇ. ئالدى بىلەن باشقا بىرىنى قوشۇڭ.';
+
+  @override
+  String get nearest => 'ئەڭ يېقىن';
+
+  @override
+  String distance_away(Object distance) {
+    return '$distance يىراقلىقتا';
+  }
+
+  @override
+  String n_mosques(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count مەسچىت',
+      one: '$count مەسچىت',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String n_more_mosques(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'يەنە $count مەسچىت',
+      one: 'يەنە $count مەسچىت',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get reorder_mosques => 'تەرتىپلەش';
+
+  @override
+  String get reorder_hint =>
+      'تەرتىپنى ئۆزگەرتىش ئۈچۈن مەسچىتنى تۇتقۇچىدىن سۆرەڭ. 1 ئاساسىي مەسچىتىڭىز، ئەڭ ئاستىدا، باش بەت مۇشۇ تەرتىپتە سۈرۈلىدۇ.';
+
+  @override
+  String get always_first => 'ھەمىشە بىرىنچى';
+
+  @override
+  String get move_up => 'يۇقىرىغا يۆتكە';
+
+  @override
+  String get move_down => 'تۆۋەنگە يۆتكە';
 }

@@ -5153,4 +5153,106 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get notifications_are_off => 'الإشعارات متوقفة';
+
+  @override
+  String get undo => 'تراجع';
+
+  @override
+  String get make_main => 'اجعله الرئيسي';
+
+  @override
+  String get make_main_confirm_title => 'جعله مسجدك الرئيسي؟';
+
+  @override
+  String make_main_alerts_move(Object mosque) {
+    return 'تنتقل تنبيهات الصلاة إلى هنا من $mosque';
+  }
+
+  @override
+  String get make_main_widget_moves =>
+      'تعرض أداة الشاشة الرئيسية والنشاط المباشر مواقيته';
+
+  @override
+  String get make_main_first => 'يُفتح أولًا ويأتي أولًا في قائمتك';
+
+  @override
+  String now_main_mosque(Object mosque) {
+    return 'أصبح $mosque مسجدك الرئيسي';
+  }
+
+  @override
+  String get remove_main_confirm_title => 'إزالة مسجدك الرئيسي؟';
+
+  @override
+  String remove_main_confirm_body(Object mosque) {
+    return 'سيصبح $mosque مسجدك الرئيسي. تنتقل إليه تنبيهاتك والأداة والنشاط المباشر.';
+  }
+
+  @override
+  String mosque_removed_name(Object mosque) {
+    return 'تمت إزالة $mosque';
+  }
+
+  @override
+  String mosque_remove_failed(Object mosque) {
+    return 'تعذّرت إزالة $mosque. تحقق من اتصالك وحاول مرة أخرى.';
+  }
+
+  @override
+  String get only_mosque_cant_remove =>
+      'هذا مسجدك الوحيد، لذا لا يمكن إزالته. أضف مسجدًا آخر أولًا.';
+
+  @override
+  String get nearest => 'الأقرب';
+
+  @override
+  String distance_away(Object distance) {
+    return 'على بعد $distance';
+  }
+
+  @override
+  String n_mosques(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count مسجد',
+      many: '$count مسجدًا',
+      few: '$count مساجد',
+      two: 'مسجدان',
+      one: 'مسجد واحد',
+      zero: '$count مسجد',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String n_more_mosques(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count مسجد آخر',
+      many: '$count مسجدًا آخر',
+      few: '$count مساجد أخرى',
+      two: 'مسجدان آخران',
+      one: 'مسجد آخر',
+      zero: '$count مسجد آخر',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get reorder_mosques => 'إعادة الترتيب';
+
+  @override
+  String get reorder_hint =>
+      'اسحب المسجد من مقبضه لتغيير الترتيب. رقم 1 هو مسجدك الرئيسي، في الأسفل، وتتنقل الصفحة الرئيسية بهذا الترتيب.';
+
+  @override
+  String get always_first => 'دائمًا الأول';
+
+  @override
+  String get move_up => 'تحريك لأعلى';
+
+  @override
+  String get move_down => 'تحريك لأسفل';
 }

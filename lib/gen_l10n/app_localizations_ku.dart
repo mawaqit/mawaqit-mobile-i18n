@@ -5145,4 +5145,98 @@ class AppLocalizationsKu extends AppLocalizations {
 
   @override
   String get notifications_are_off => 'ئاگادارکردنەوەکان کوژاونەتەوە';
+
+  @override
+  String get undo => 'گەڕاندنەوە';
+
+  @override
+  String get make_main => 'بیکە بە سەرەکی';
+
+  @override
+  String get make_main_confirm_title => 'بیکەیتە مزگەوتی سەرەکیت؟';
+
+  @override
+  String make_main_alerts_move(Object mosque) {
+    return 'ئاگادارکردنەوەکانی نوێژت لە $mosque دەگوازرێنەوە بۆ ئێرە';
+  }
+
+  @override
+  String get make_main_widget_moves =>
+      'ویجێتی شاشەی سەرەکی و چالاکیی ڕاستەوخۆ کاتەکانی ئەم مزگەوتە پیشان دەدەن';
+
+  @override
+  String get make_main_first => 'یەکەم جار دەکرێتەوە و لە لیستەکەتدا یەکەمە';
+
+  @override
+  String now_main_mosque(Object mosque) {
+    return '$mosque ئێستا مزگەوتی سەرەکیتە';
+  }
+
+  @override
+  String get remove_main_confirm_title => 'مزگەوتی سەرەکیت لابدەیت؟';
+
+  @override
+  String remove_main_confirm_body(Object mosque) {
+    return '$mosque دەبێتە مزگەوتی سەرەکیت. ئاگادارکردنەوەکان، ویجێت و چالاکیی ڕاستەوخۆ دەگوازرێنەوە بۆی.';
+  }
+
+  @override
+  String mosque_removed_name(Object mosque) {
+    return '$mosque لابرا';
+  }
+
+  @override
+  String mosque_remove_failed(Object mosque) {
+    return 'نەتوانرا $mosque لاببرێت. پەیوەندییەکەت بپشکنە و دووبارە هەوڵ بدەرەوە.';
+  }
+
+  @override
+  String get only_mosque_cant_remove =>
+      'ئەمە تاکە مزگەوتتە، بۆیە ناتوانرێت لاببرێت. سەرەتا یەکێکی تر زیاد بکە.';
+
+  @override
+  String get nearest => 'نزیکترین';
+
+  @override
+  String distance_away(Object distance) {
+    return '$distance دوور';
+  }
+
+  @override
+  String n_mosques(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count مزگەوت',
+      one: '$count مزگەوت',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String n_more_mosques(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count مزگەوتی تر',
+      one: '$count مزگەوتی تر',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get reorder_mosques => 'ڕیزکردنەوە';
+
+  @override
+  String get reorder_hint =>
+      'بۆ گۆڕینی ڕیزبەندی، مزگەوتێک لە دەسکەکەیەوە ڕابکێشە. ١ مزگەوتی سەرەکیتە، لە خوارەوە، و پەڕەی سەرەکی بەم ڕیزبەندییە دەجووڵێت.';
+
+  @override
+  String get always_first => 'هەمیشە یەکەم';
+
+  @override
+  String get move_up => 'بۆ سەرەوە';
+
+  @override
+  String get move_down => 'بۆ خوارەوە';
 }
