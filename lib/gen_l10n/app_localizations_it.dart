@@ -5166,4 +5166,19 @@ class AppLocalizationsIt extends AppLocalizations {
   @override
   String get semantic_qibla_ar_button_hint =>
       'Tieni premuto per attivare o disattivare l\'apertura della fotocamera alzando il telefono';
+
+  @override
+  String get azkar_reminders_notifications_off =>
+      'Attiva le notifiche di MAWAQIT per ricevere i tuoi promemoria azkar.';
+
+  @override
+  String get azkar_reminders_permission_text =>
+      'Consenti le notifiche e MAWAQIT ti ricorderà quando è il momento di leggere.';
+
+  @override
+  String get azkar_reminders_permission_title =>
+      'Ricevi i tuoi promemoria azkar';
+
+  @override
+  String get notifications_are_off => 'Le notifiche sono disattivate';
 }

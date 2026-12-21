@@ -5139,4 +5139,18 @@ class AppLocalizationsAr extends AppLocalizations {
   @override
   String get semantic_qibla_ar_button_hint =>
       'اضغط مطولًا لتفعيل أو إيقاف فتح الكاميرا عند رفع الهاتف';
+
+  @override
+  String get azkar_reminders_notifications_off =>
+      'فعّل الإشعارات لتطبيق MAWAQIT لتصلك تذكيرات الأذكار.';
+
+  @override
+  String get azkar_reminders_permission_text =>
+      'اسمح بالإشعارات وسيذكّرك MAWAQIT عندما يحين وقت القراءة.';
+
+  @override
+  String get azkar_reminders_permission_title => 'احصل على تذكيرات الأذكار';
+
+  @override
+  String get notifications_are_off => 'الإشعارات متوقفة';
 }

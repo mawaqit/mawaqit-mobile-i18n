@@ -4310,5 +4310,12 @@
     "semantic_qibla_ar_button_hint": "Tieni premuto per attivare o disattivare l'apertura della fotocamera alzando il telefono",
     "@semantic_qibla_ar_button_hint": {
         "description": "Screen reader: hint on the camera card in the Qibla screen. A long press turns on or off opening the camera view by raising the phone."
-    }
+    },
+    "azkar_reminders_notifications_off": "Attiva le notifiche di MAWAQIT per ricevere i tuoi promemoria azkar.",
+    "@azkar_reminders_notifications_off": {
+        "description": "Shown when notifications are off for the app, on the warning tile of the Azkar reminder settings page and on the permission sheet above \"Enable Notifications\". Keep MAWAQIT in capitals and untranslated. Use the same word for Azkar as in azkar_reminders. (#3276)"
+    },
+    "azkar_reminders_permission_text": "Consenti le notifiche e MAWAQIT ti ricorderà quando è il momento di leggere.",
+    "azkar_reminders_permission_title": "Ricevi i tuoi promemoria azkar",
+    "notifications_are_off": "Le notifiche sono disattivate"
 }

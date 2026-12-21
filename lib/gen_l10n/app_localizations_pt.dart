@@ -5158,4 +5158,19 @@ class AppLocalizationsPt extends AppLocalizations {
   @override
   String get semantic_qibla_ar_button_hint =>
       'Toque sem soltar para ativar ou desativar a abertura da câmara ao levantar o telemóvel';
+
+  @override
+  String get azkar_reminders_notifications_off =>
+      'Ative as notificações do MAWAQIT para receber os seus lembretes de azkar.';
+
+  @override
+  String get azkar_reminders_permission_text =>
+      'Permita as notificações e o MAWAQIT irá lembrá-lo quando for altura de ler.';
+
+  @override
+  String get azkar_reminders_permission_title =>
+      'Receba os seus lembretes de azkar';
+
+  @override
+  String get notifications_are_off => 'As notificações estão desativadas';
 }

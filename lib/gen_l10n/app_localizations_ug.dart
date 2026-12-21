@@ -5121,4 +5121,19 @@ class AppLocalizationsUg extends AppLocalizations {
   @override
   String get semantic_qibla_ar_button_hint =>
       'تېلېفوننى كۆتۈرگەندە كامېرانىڭ ئېچىلىشىنى ئاچماق ياكى تاقاش ئۈچۈن ئۇزۇن بېسىڭ';
+
+  @override
+  String get azkar_reminders_notifications_off =>
+      'زىكىر ئەسكەرتىشىنى تاپشۇرۇۋېلىش ئۈچۈن MAWAQIT نىڭ ئۇقتۇرۇشىنى ئېچىڭ.';
+
+  @override
+  String get azkar_reminders_permission_text =>
+      'ئۇقتۇرۇشقا رۇخسەت قىلىڭ، ئوقۇش ۋاقتى كەلگەندە MAWAQIT سىزگە ئەسكەرتىدۇ.';
+
+  @override
+  String get azkar_reminders_permission_title =>
+      'زىكىر ئەسكەرتىشىنى تاپشۇرۇۋېلىڭ';
+
+  @override
+  String get notifications_are_off => 'ئۇقتۇرۇش تاقالغان';
 }

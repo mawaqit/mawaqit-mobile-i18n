@@ -5165,4 +5165,18 @@ class AppLocalizationsBs extends AppLocalizations {
   @override
   String get semantic_qibla_ar_button_hint =>
       'Dugo pritisnite da uključite ili isključite otvaranje kamere podizanjem telefona';
+
+  @override
+  String get azkar_reminders_notifications_off =>
+      'Uključite obavijesti za MAWAQIT da biste primali podsjetnike za zikr.';
+
+  @override
+  String get azkar_reminders_permission_text =>
+      'Dozvolite obavijesti i MAWAQIT će vas podsjetiti kada je vrijeme za učenje.';
+
+  @override
+  String get azkar_reminders_permission_title => 'Primajte podsjetnike za zikr';
+
+  @override
+  String get notifications_are_off => 'Obavijesti su isključene';
 }

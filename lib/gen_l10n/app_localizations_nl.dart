@@ -5145,4 +5145,19 @@ class AppLocalizationsNl extends AppLocalizations {
   @override
   String get semantic_qibla_ar_button_hint =>
       'Lang drukken om het openen van de camera door de telefoon op te tillen in of uit te schakelen';
+
+  @override
+  String get azkar_reminders_notifications_off =>
+      'Schakel meldingen voor MAWAQIT in om je azkar-herinneringen te ontvangen.';
+
+  @override
+  String get azkar_reminders_permission_text =>
+      'Sta meldingen toe en MAWAQIT herinnert je eraan wanneer het tijd is om te lezen.';
+
+  @override
+  String get azkar_reminders_permission_title =>
+      'Ontvang je azkar-herinneringen';
+
+  @override
+  String get notifications_are_off => 'Meldingen staan uit';
 }

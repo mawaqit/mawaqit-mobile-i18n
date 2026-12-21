@@ -9268,6 +9268,30 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Long press to turn raising the phone to open the camera on or off'**
   String get semantic_qibla_ar_button_hint;
+
+  /// Shown when notifications are off for the app, on the warning tile of the Azkar reminder settings page and on the permission sheet above "Enable Notifications". Keep MAWAQIT in capitals and untranslated. Use the same word for Azkar as in azkar_reminders. (#3276)
+  ///
+  /// In en, this message translates to:
+  /// **'Turn on notifications for MAWAQIT to get your Azkar reminders.'**
+  String get azkar_reminders_notifications_off;
+
+  /// No description provided for @azkar_reminders_permission_text.
+  ///
+  /// In en, this message translates to:
+  /// **'Allow notifications and MAWAQIT will remind you when it\'s time to read.'**
+  String get azkar_reminders_permission_text;
+
+  /// No description provided for @azkar_reminders_permission_title.
+  ///
+  /// In en, this message translates to:
+  /// **'Get your Azkar reminders'**
+  String get azkar_reminders_permission_title;
+
+  /// No description provided for @notifications_are_off.
+  ///
+  /// In en, this message translates to:
+  /// **'Notifications are off'**
+  String get notifications_are_off;
 }
 
 class _AppLocalizationsDelegate

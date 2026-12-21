@@ -5130,4 +5130,19 @@ class AppLocalizationsKu extends AppLocalizations {
   @override
   String get semantic_qibla_ar_button_hint =>
       'بۆ هەڵکردن یان کوژاندنەوەی کردنەوەی کامێرا بە بەرزکردنەوەی مۆبایل، درێژ دایبگرە';
+
+  @override
+  String get azkar_reminders_notifications_off =>
+      'بۆ وەرگرتنی بیرخستنەوەی ئەذکار، ئاگادارکردنەوەکانی MAWAQIT کارا بکە.';
+
+  @override
+  String get azkar_reminders_permission_text =>
+      'ڕێگە بە ئاگادارکردنەوە بدە و MAWAQIT کاتی خوێندنەوە بیرت دەخاتەوە.';
+
+  @override
+  String get azkar_reminders_permission_title =>
+      'بیرخستنەوەی ئەذکارەکانت وەربگرە';
+
+  @override
+  String get notifications_are_off => 'ئاگادارکردنەوەکان کوژاونەتەوە';
 }
