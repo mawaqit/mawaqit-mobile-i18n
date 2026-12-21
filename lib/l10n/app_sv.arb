@@ -1,5 +1,5 @@
 {
-    "@@locale": "sv",
+    "@@locale": "sv-SE",
     "bottomNavbar_mawaqit": "MAWAQIT",
     "@bottomNavbar_mawaqit": {
         "description": "_",
@@ -2224,7 +2224,7 @@
     "@duas_ruqyah_ruqyah": {
         "description": "Category of recordings: ruqyah, Quran verses and prophetic supplications recited for healing and protection."
     },
-    "duas_ruqyah_duas": "Duas",
+    "duas_ruqyah_duas": "Åkallan ",
     "@duas_ruqyah_duas": {
         "description": "Category of recordings: supplications (duas)."
     },
@@ -2453,7 +2453,7 @@
     "@wt_pre_prayer_bell": {
         "description": "Feature walkthrough, session 4, part 1: tooltip on the bell of the next prayer on Home. \"This prayer\" is the highlighted one. The reminder is the Before Adhan notification set in the sheet."
     },
-    "wt_pre_prayer_setting": "Slå på ”Före adhan” för att få en notis före bönen.",
+    "wt_pre_prayer_setting": "Slå på ”Före böneutrop ” för att få en notis före bönen.",
     "@wt_pre_prayer_setting": {
         "description": "Feature walkthrough, session 4, part 2: tooltip on the Before Adhan switch in the sheet. \"Before Adhan\" is that switch's label (key before_adhan)."
     },
@@ -4310,5 +4310,12 @@
     "semantic_qibla_ar_button_hint": "Tryck länge för att slå på eller av att kameran öppnas när du lyfter telefonen",
     "@semantic_qibla_ar_button_hint": {
         "description": "Screen reader: hint on the camera card in the Qibla screen. A long press turns on or off opening the camera view by raising the phone."
-    }
+    },
+    "azkar_reminders_notifications_off": "Aktivera aviseringar för MAWAQIT för att få dina påminnelser om åminnelser.",
+    "@azkar_reminders_notifications_off": {
+        "description": "Shown when notifications are off for the app, on the warning tile of the Azkar reminder settings page and on the permission sheet above \"Enable Notifications\". Keep MAWAQIT in capitals and untranslated. Use the same word for Azkar as in azkar_reminders. (#3276)"
+    },
+    "azkar_reminders_permission_text": "Tillåt aviseringar så påminner MAWAQIT dig när det är dags att läsa.",
+    "azkar_reminders_permission_title": "Få dina påminnelser om åminnelser",
+    "notifications_are_off": "Aviseringar är avstängda"
 }
