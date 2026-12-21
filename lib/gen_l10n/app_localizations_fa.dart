@@ -5098,6 +5098,20 @@ class AppLocalizationsFa extends AppLocalizations {
   @override
   String get semantic_qibla_ar_button_hint =>
       'برای روشن یا خاموش کردن باز شدن دوربین با بالا آوردن گوشی، لمس طولانی کنید';
+
+  @override
+  String get azkar_reminders_notifications_off =>
+      'برای دریافت یادآوری اذکار، اعلان‌های MAWAQIT را فعال کنید.';
+
+  @override
+  String get azkar_reminders_permission_text =>
+      'اعلان‌ها را مجاز کنید تا MAWAQIT هنگام خواندن به شما یادآوری کند.';
+
+  @override
+  String get azkar_reminders_permission_title => 'یادآوری اذکار را دریافت کنید';
+
+  @override
+  String get notifications_are_off => 'اعلان‌ها خاموش است';
 }
 
 /// The translations for Persian, as used in Afghanistan (`fa_AF`).
@@ -10208,4 +10222,18 @@ class AppLocalizationsFaAf extends AppLocalizationsFa {
   @override
   String get semantic_qibla_ar_button_hint =>
       'Long press to turn raising the phone to open the camera on or off';
+
+  @override
+  String get azkar_reminders_notifications_off =>
+      'Turn on notifications for MAWAQIT to get your Azkar reminders.';
+
+  @override
+  String get azkar_reminders_permission_text =>
+      'Allow notifications and MAWAQIT will remind you when it\'s time to read.';
+
+  @override
+  String get azkar_reminders_permission_title => 'Get your Azkar reminders';
+
+  @override
+  String get notifications_are_off => 'Notifications are off';
 }

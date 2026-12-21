@@ -5105,4 +5105,19 @@ class AppLocalizationsId extends AppLocalizations {
   @override
   String get semantic_qibla_ar_button_hint =>
       'Tekan lama untuk mengaktifkan atau menonaktifkan pembukaan kamera saat ponsel diangkat';
+
+  @override
+  String get azkar_reminders_notifications_off =>
+      'Aktifkan notifikasi untuk MAWAQIT agar menerima pengingat azkar Anda.';
+
+  @override
+  String get azkar_reminders_permission_text =>
+      'Izinkan notifikasi dan MAWAQIT akan mengingatkan Anda saat waktunya membaca.';
+
+  @override
+  String get azkar_reminders_permission_title =>
+      'Dapatkan pengingat azkar Anda';
+
+  @override
+  String get notifications_are_off => 'Notifikasi nonaktif';
 }

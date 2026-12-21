@@ -5183,4 +5183,19 @@ class AppLocalizationsRu extends AppLocalizations {
   @override
   String get semantic_qibla_ar_button_hint =>
       'Долгое нажатие включает или выключает открытие камеры при поднятии телефона';
+
+  @override
+  String get azkar_reminders_notifications_off =>
+      'Включите уведомления для MAWAQIT, чтобы получать напоминания об азкарах.';
+
+  @override
+  String get azkar_reminders_permission_text =>
+      'Разрешите уведомления, и MAWAQIT напомнит вам, когда придёт время читать.';
+
+  @override
+  String get azkar_reminders_permission_title =>
+      'Получайте напоминания об азкарах';
+
+  @override
+  String get notifications_are_off => 'Уведомления выключены';
 }

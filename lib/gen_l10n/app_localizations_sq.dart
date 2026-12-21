@@ -5164,4 +5164,18 @@ class AppLocalizationsSq extends AppLocalizations {
   @override
   String get semantic_qibla_ar_button_hint =>
       'Shtypni gjatë për të aktivizuar ose çaktivizuar hapjen e kamerës kur ngrini telefonin';
+
+  @override
+  String get azkar_reminders_notifications_off =>
+      'Aktivizoni njoftimet për MAWAQIT për të marrë kujtesat e dhikrit.';
+
+  @override
+  String get azkar_reminders_permission_text =>
+      'Lejoni njoftimet dhe MAWAQIT do t\'ju kujtojë kur të jetë koha për të lexuar.';
+
+  @override
+  String get azkar_reminders_permission_title => 'Merrni kujtesat e dhikrit';
+
+  @override
+  String get notifications_are_off => 'Njoftimet janë të çaktivizuara';
 }

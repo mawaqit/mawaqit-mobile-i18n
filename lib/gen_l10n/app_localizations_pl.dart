@@ -5171,4 +5171,19 @@ class AppLocalizationsPl extends AppLocalizations {
   @override
   String get semantic_qibla_ar_button_hint =>
       'Przytrzymaj, aby włączyć lub wyłączyć otwieranie aparatu po podniesieniu telefonu';
+
+  @override
+  String get azkar_reminders_notifications_off =>
+      'Włącz powiadomienia dla MAWAQIT, aby otrzymywać przypomnienia o azkar.';
+
+  @override
+  String get azkar_reminders_permission_text =>
+      'Zezwól na powiadomienia, a MAWAQIT przypomni Ci, gdy nadejdzie czas na czytanie.';
+
+  @override
+  String get azkar_reminders_permission_title =>
+      'Otrzymuj przypomnienia o azkar';
+
+  @override
+  String get notifications_are_off => 'Powiadomienia są wyłączone';
 }

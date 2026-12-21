@@ -5192,4 +5192,18 @@ class AppLocalizationsFr extends AppLocalizations {
   @override
   String get semantic_qibla_ar_button_hint =>
       'Appui long pour activer ou désactiver l\'ouverture de la caméra en levant le téléphone';
+
+  @override
+  String get azkar_reminders_notifications_off =>
+      'Activez les notifications de MAWAQIT pour recevoir vos rappels d\'azkar.';
+
+  @override
+  String get azkar_reminders_permission_text =>
+      'Autorisez les notifications et MAWAQIT vous rappellera quand il est temps de lire.';
+
+  @override
+  String get azkar_reminders_permission_title => 'Recevez vos rappels d\'azkar';
+
+  @override
+  String get notifications_are_off => 'Les notifications sont désactivées';
 }

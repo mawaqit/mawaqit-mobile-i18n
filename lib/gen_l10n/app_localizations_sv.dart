@@ -3540,7 +3540,7 @@ class AppLocalizationsSv extends AppLocalizations {
   String get duas_ruqyah_ruqyah => 'Ruqyah';
 
   @override
-  String get duas_ruqyah_duas => 'Duas';
+  String get duas_ruqyah_duas => 'Åkallan ';
 
   @override
   String get duas_player_background => 'Bakgrund';
@@ -3710,7 +3710,7 @@ class AppLocalizationsSv extends AppLocalizations {
 
   @override
   String get wt_pre_prayer_setting =>
-      'Slå på ”Före adhan” för att få en notis före bönen.';
+      'Slå på ”Före böneutrop ” för att få en notis före bönen.';
 
   @override
   String get wt_full_adhan_bell =>
@@ -5114,4 +5114,19 @@ class AppLocalizationsSv extends AppLocalizations {
   @override
   String get semantic_qibla_ar_button_hint =>
       'Tryck länge för att slå på eller av att kameran öppnas när du lyfter telefonen';
+
+  @override
+  String get azkar_reminders_notifications_off =>
+      'Aktivera aviseringar för MAWAQIT för att få dina påminnelser om åminnelser.';
+
+  @override
+  String get azkar_reminders_permission_text =>
+      'Tillåt aviseringar så påminner MAWAQIT dig när det är dags att läsa.';
+
+  @override
+  String get azkar_reminders_permission_title =>
+      'Få dina påminnelser om åminnelser';
+
+  @override
+  String get notifications_are_off => 'Aviseringar är avstängda';
 }

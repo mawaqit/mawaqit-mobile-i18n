@@ -5105,4 +5105,19 @@ class AppLocalizationsTr extends AppLocalizations {
   @override
   String get semantic_qibla_ar_button_hint =>
       'Telefon kaldırıldığında kameranın açılmasını açmak veya kapatmak için uzun basın';
+
+  @override
+  String get azkar_reminders_notifications_off =>
+      'Zikir hatırlatmalarını almak için MAWAQIT bildirimlerini açın.';
+
+  @override
+  String get azkar_reminders_permission_text =>
+      'Bildirimlere izin verin, okuma vakti geldiğinde MAWAQIT size hatırlatsın.';
+
+  @override
+  String get azkar_reminders_permission_title =>
+      'Zikir hatırlatmalarınızı alın';
+
+  @override
+  String get notifications_are_off => 'Bildirimler kapalı';
 }

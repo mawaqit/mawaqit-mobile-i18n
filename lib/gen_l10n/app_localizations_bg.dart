@@ -5123,4 +5123,18 @@ class AppLocalizationsBg extends AppLocalizations {
   @override
   String get semantic_qibla_ar_button_hint =>
       'Long press to turn raising the phone to open the camera on or off';
+
+  @override
+  String get azkar_reminders_notifications_off =>
+      'Turn on notifications for MAWAQIT to get your Azkar reminders.';
+
+  @override
+  String get azkar_reminders_permission_text =>
+      'Allow notifications and MAWAQIT will remind you when it\'s time to read.';
+
+  @override
+  String get azkar_reminders_permission_title => 'Get your Azkar reminders';
+
+  @override
+  String get notifications_are_off => 'Notifications are off';
 }

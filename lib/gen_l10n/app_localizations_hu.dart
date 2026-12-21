@@ -5139,4 +5139,19 @@ class AppLocalizationsHu extends AppLocalizations {
   @override
   String get semantic_qibla_ar_button_hint =>
       'Hosszan nyomva be- vagy kikapcsolhatja, hogy a kamera megnyíljon a telefon felemelésekor';
+
+  @override
+  String get azkar_reminders_notifications_off =>
+      'Kapcsold be a MAWAQIT értesítéseit, hogy megkapd az Azkár-emlékeztetőket.';
+
+  @override
+  String get azkar_reminders_permission_text =>
+      'Engedélyezd az értesítéseket, és a MAWAQIT szól, amikor ideje olvasni.';
+
+  @override
+  String get azkar_reminders_permission_title =>
+      'Kapd meg az azkár-emlékeztetőket';
+
+  @override
+  String get notifications_are_off => 'Az értesítések ki vannak kapcsolva';
 }

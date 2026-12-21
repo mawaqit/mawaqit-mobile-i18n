@@ -5117,4 +5117,18 @@ class AppLocalizationsBn extends AppLocalizations {
   @override
   String get semantic_qibla_ar_button_hint =>
       'ফোন তুললে ক্যামেরা খোলা চালু বা বন্ধ করতে দীর্ঘক্ষণ চাপুন';
+
+  @override
+  String get azkar_reminders_notifications_off =>
+      'আপনার আযকার রিমাইন্ডার পেতে MAWAQIT-এর বিজ্ঞপ্তি চালু করুন।';
+
+  @override
+  String get azkar_reminders_permission_text =>
+      'বিজ্ঞপ্তির অনুমতি দিন, পড়ার সময় হলে MAWAQIT আপনাকে মনে করিয়ে দেবে।';
+
+  @override
+  String get azkar_reminders_permission_title => 'আপনার আযকার রিমাইন্ডার পান';
+
+  @override
+  String get notifications_are_off => 'বিজ্ঞপ্তি বন্ধ আছে';
 }
