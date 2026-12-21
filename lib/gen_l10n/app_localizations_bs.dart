@@ -5268,11 +5268,15 @@ class AppLocalizationsBs extends AppLocalizations {
       'Povucite džamiju za ručku da promijenite redoslijed. 1 je vaša glavna džamija, na dnu, a početna stranica se lista ovim redoslijedom.';
 
   @override
-  String get always_first => 'Uvijek 1.';
+  String get always_first => 'Always 1st';
 
   @override
   String get move_up => 'Pomjeri gore';
 
   @override
   String get move_down => 'Pomjeri dolje';
+
+  @override
+  String get reorder_hold_hint =>
+      'Zadržite džamiju i povucite je da promijenite redoslijed. Broj 1 je vaša glavna džamija.';
 }

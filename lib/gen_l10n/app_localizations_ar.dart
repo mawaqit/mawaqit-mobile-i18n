@@ -5248,11 +5248,15 @@ class AppLocalizationsAr extends AppLocalizations {
       'اسحب المسجد من مقبضه لتغيير الترتيب. رقم 1 هو مسجدك الرئيسي، في الأسفل، وتتنقل الصفحة الرئيسية بهذا الترتيب.';
 
   @override
-  String get always_first => 'دائمًا الأول';
+  String get always_first => 'Always 1st';
 
   @override
   String get move_up => 'تحريك لأعلى';
 
   @override
   String get move_down => 'تحريك لأسفل';
+
+  @override
+  String get reorder_hold_hint =>
+      'اضغط مطولًا على مسجد واسحبه لتغيير الترتيب. المسجد رقم 1 هو مسجدك الرئيسي.';
 }

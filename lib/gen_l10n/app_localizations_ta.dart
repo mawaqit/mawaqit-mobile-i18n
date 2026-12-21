@@ -5228,4 +5228,8 @@ class AppLocalizationsTa extends AppLocalizations {
 
   @override
   String get move_down => 'Move down';
+
+  @override
+  String get reorder_hold_hint =>
+      'Hold a mosque and drag it to change the order. Number 1 is your main mosque.';
 }

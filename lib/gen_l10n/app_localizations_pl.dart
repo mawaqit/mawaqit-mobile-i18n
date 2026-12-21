@@ -5278,11 +5278,15 @@ class AppLocalizationsPl extends AppLocalizations {
       'Przeciągnij meczet za uchwyt, aby zmienić kolejność. 1 to twój główny meczet, na dole, a ekran główny przewija się w tej kolejności.';
 
   @override
-  String get always_first => 'Zawsze 1.';
+  String get always_first => 'Always 1st';
 
   @override
   String get move_up => 'Przesuń w górę';
 
   @override
   String get move_down => 'Przesuń w dół';
+
+  @override
+  String get reorder_hold_hint =>
+      'Przytrzymaj meczet i przeciągnij go, aby zmienić kolejność. Numer 1 to twój główny meczet.';
 }

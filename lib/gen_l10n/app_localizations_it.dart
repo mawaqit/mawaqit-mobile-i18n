@@ -5270,11 +5270,15 @@ class AppLocalizationsIt extends AppLocalizations {
       'Trascina una moschea dalla maniglia per cambiare l\'ordine. L\'1 è la tua moschea principale, in basso, e la Home scorre in quest\'ordine.';
 
   @override
-  String get always_first => 'Sempre 1ª';
+  String get always_first => 'Always 1st';
 
   @override
   String get move_up => 'Sposta su';
 
   @override
   String get move_down => 'Sposta giù';
+
+  @override
+  String get reorder_hold_hint =>
+      'Tieni premuta una moschea e trascinala per cambiare l\'ordine. La numero 1 è la tua moschea principale.';
 }

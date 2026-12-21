@@ -9418,6 +9418,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Move down'**
   String get move_down;
+
+  /// My mosques Reorder: hint pinned under the header. People change the order by holding a mosque (long press) and dragging it; the mosque numbered 1 is their main mosque.
+  ///
+  /// In en, this message translates to:
+  /// **'Hold a mosque and drag it to change the order. Number 1 is your main mosque.'**
+  String get reorder_hold_hint;
 }
 
 class _AppLocalizationsDelegate

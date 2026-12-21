@@ -5290,11 +5290,15 @@ class AppLocalizationsRu extends AppLocalizations {
       'Перетащите мечеть за маркер, чтобы изменить порядок. 1 — ваша главная мечеть, внизу; главный экран листается в этом порядке.';
 
   @override
-  String get always_first => 'Всегда 1-я';
+  String get always_first => 'Always 1st';
 
   @override
   String get move_up => 'Переместить вверх';
 
   @override
   String get move_down => 'Переместить вниз';
+
+  @override
+  String get reorder_hold_hint =>
+      'Удерживайте мечеть и перетащите её, чтобы изменить порядок. Номер 1 — ваша основная мечеть.';
 }

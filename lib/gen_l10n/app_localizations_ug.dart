@@ -5225,11 +5225,15 @@ class AppLocalizationsUg extends AppLocalizations {
       'تەرتىپنى ئۆزگەرتىش ئۈچۈن مەسچىتنى تۇتقۇچىدىن سۆرەڭ. 1 ئاساسىي مەسچىتىڭىز، ئەڭ ئاستىدا، باش بەت مۇشۇ تەرتىپتە سۈرۈلىدۇ.';
 
   @override
-  String get always_first => 'ھەمىشە بىرىنچى';
+  String get always_first => 'Always 1st';
 
   @override
   String get move_up => 'يۇقىرىغا يۆتكە';
 
   @override
   String get move_down => 'تۆۋەنگە يۆتكە';
+
+  @override
+  String get reorder_hold_hint =>
+      'تەرتىپنى ئۆزگەرتىش ئۈچۈن مەسچىتنى بېسىپ تۇرۇپ سۆرەڭ. 1-نومۇرلۇق مەسچىت ئاساسىي مەسچىتىڭىز.';
 }
