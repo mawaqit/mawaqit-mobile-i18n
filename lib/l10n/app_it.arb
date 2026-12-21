@@ -4317,5 +4317,89 @@
     },
     "azkar_reminders_permission_text": "Consenti le notifiche e MAWAQIT ti ricorderà quando è il momento di leggere.",
     "azkar_reminders_permission_title": "Ricevi i tuoi promemoria azkar",
-    "notifications_are_off": "Le notifiche sono disattivate"
+    "notifications_are_off": "Le notifiche sono disattivate",
+    "undo": "Annulla",
+    "@undo": {
+        "description": "My mosques: button in the message after a mosque is removed; puts it back. Short."
+    },
+    "make_main": "Rendi principale",
+    "@make_main": {
+        "description": "My mosques: button that makes the selected mosque the main mosque (the one whose prayer alerts, widget and Live Activity the app uses). Short button label."
+    },
+    "make_main_confirm_title": "Renderla la tua moschea principale?",
+    "@make_main_confirm_title": {
+        "description": "My mosques: title of the confirmation before changing the main mosque."
+    },
+    "make_main_alerts_move": "I tuoi avvisi di preghiera si spostano qui da {mosque}",
+    "@make_main_alerts_move": {
+        "description": "My mosques: line in the confirmation before changing the main mosque. {mosque} is the name of the current main mosque, e.g. \"Mosquée de la Paix\"."
+    },
+    "make_main_widget_moves": "Il widget della schermata Home e l'Attività Live mostrano i suoi orari",
+    "@make_main_widget_moves": {
+        "description": "My mosques: line in the confirmation before changing the main mosque. \"Live Activity\" is the iOS lock-screen feature; keep the name as Apple translates it."
+    },
+    "make_main_first": "Si apre per prima ed è la prima del tuo elenco",
+    "@make_main_first": {
+        "description": "My mosques: line in the confirmation before changing the main mosque: the app opens on it and it is first in the mosque list."
+    },
+    "now_main_mosque": "{mosque} è ora la tua moschea principale",
+    "@now_main_mosque": {
+        "description": "My mosques: message after the main mosque changed. {mosque} is the mosque name, e.g. \"Mosquée de la Paix\"."
+    },
+    "remove_main_confirm_title": "Rimuovere la tua moschea principale?",
+    "@remove_main_confirm_title": {
+        "description": "My mosques: title of the confirmation before removing the main mosque."
+    },
+    "remove_main_confirm_body": "{mosque} diventa la tua moschea principale. Avvisi, widget e Attività Live passano a lei.",
+    "@remove_main_confirm_body": {
+        "description": "My mosques: confirmation before removing the main mosque. {mosque} is the name of the next mosque, which becomes the main one, e.g. \"Muradiye Camii\"."
+    },
+    "mosque_removed_name": "{mosque} rimossa",
+    "@mosque_removed_name": {
+        "description": "My mosques: short message after a mosque is removed from the favourites, shown next to an Undo button. {mosque} is the mosque name."
+    },
+    "mosque_remove_failed": "Impossibile rimuovere {mosque}. Controlla la connessione e riprova.",
+    "@mosque_remove_failed": {
+        "description": "My mosques: error when removing a mosque from the favourites fails. {mosque} is the mosque name."
+    },
+    "only_mosque_cant_remove": "Questa è la tua unica moschea, quindi non può essere rimossa. Aggiungine prima un'altra.",
+    "@only_mosque_cant_remove": {
+        "description": "My mosques: shown when the user has a single favourite mosque, so the remove button is disabled."
+    },
+    "nearest": "Più vicina",
+    "@nearest": {
+        "description": "My mosques: small tag on the favourite mosque closest to the user. One word if possible."
+    },
+    "distance_away": "a {distance}",
+    "@distance_away": {
+        "description": "My mosques: how far a mosque is from the user. {distance} already includes the unit, e.g. \"1.2 km\"."
+    },
+    "n_mosques": "{count, plural, one{{count} moschea} other{{count} moschee}}",
+    "@n_mosques": {
+        "description": "My mosques: number of favourite mosques, under the title (ICU plural). Sample value for count: 10"
+    },
+    "n_more_mosques": "{count, plural, one{Ancora {count} moschea} other{Altre {count} moschee}}",
+    "@n_more_mosques": {
+        "description": "My mosques: small button above the stack of mosque cards that scrolls to the ones hidden above (ICU plural). Sample value for count: 3"
+    },
+    "reorder_mosques": "Riordina",
+    "@reorder_mosques": {
+        "description": "My mosques: title of the page that changes the order of the favourite mosques, and screen-reader label of its button. Short."
+    },
+    "reorder_hint": "Trascina una moschea dalla maniglia per cambiare l'ordine. L'1 è la tua moschea principale, in basso, e la Home scorre in quest'ordine.",
+    "@reorder_hint": {
+        "description": "My mosques: hint at the top of the Reorder page. The list is numbered from 1 at the bottom; the home screen shows the mosques in this order when the user swipes."
+    },
+    "always_first": "Sempre 1ª",
+    "@always_first": {
+        "description": "My mosques Reorder: note under the main mosque, which always stays number 1. Short."
+    },
+    "move_up": "Sposta su",
+    "@move_up": {
+        "description": "My mosques Reorder: button and screen-reader action that moves a mosque one place up the list."
+    },
+    "move_down": "Sposta giù",
+    "@move_down": {
+        "description": "My mosques Reorder: button and screen-reader action that moves a mosque one place down the list."
+    }
 }
