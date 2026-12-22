@@ -4405,5 +4405,261 @@
     "reorder_hold_hint": "Sırayı değiştirmek için bir camiye basılı tutup sürükleyin. 1 numara ana caminizdir.",
     "@reorder_hold_hint": {
         "description": "My mosques Reorder: hint pinned under the header. People change the order by holding a mosque (long press) and dragging it; the mosque numbered 1 is their main mosque."
+    },
+    "garmin_section_watch": "Watch",
+    "@garmin_section_watch": {
+        "description": "Section heading above the watch row."
+    },
+    "garmin_watch": "Garmin watch",
+    "@garmin_watch": {
+        "description": "Fallback name when the watch’s own name is unknown; it is what {watch} is replaced with."
+    },
+    "garmin_need_help": "Need help?",
+    "@garmin_need_help": {
+        "description": "Link to the help screen."
+    },
+    "garmin_bt_title": "Allow Bluetooth",
+    "@garmin_bt_title": {
+        "description": "Setup step, title: asks for Bluetooth permission."
+    },
+    "garmin_bt_body": "MAWAQIT uses Bluetooth to send prayer times to your Garmin watch.",
+    "@garmin_bt_body": {
+        "description": "Setup step, text under \"Allow Bluetooth\"."
+    },
+    "garmin_bt_off_title": "Bluetooth is off",
+    "@garmin_bt_off_title": {
+        "description": "Setup step, title when Bluetooth is not allowed or off."
+    },
+    "garmin_bt_off_body": "Turn it on for MAWAQIT in Settings, then come back here.",
+    "@garmin_bt_off_body": {
+        "description": "Text under \"Bluetooth is off\". Settings means the phone’s settings."
+    },
+    "garmin_choose_title": "Choose your watch",
+    "@garmin_choose_title": {
+        "description": "Setup step, title for picking a watch; also the button under help tip 5."
+    },
+    "garmin_choose_body": "Garmin Connect opens. Pick your watch, then come back to MAWAQIT.",
+    "@garmin_choose_body": {
+        "description": "Text under \"Choose your watch\"."
+    },
+    "garmin_install_title": "Get the watch app",
+    "@garmin_install_title": {
+        "description": "Setup step, title for installing MAWAQIT on the watch."
+    },
+    "garmin_install_body": "Install MAWAQIT from the Connect IQ Store, then open it on your {watch}.",
+    "@garmin_install_body": {
+        "description": "Text under \"Get the watch app\". {watch} is the watch’s model name, e.g. Forerunner 255, or \"Garmin watch\"."
+    },
+    "garmin_open_store": "Open Store",
+    "@garmin_open_store": {
+        "description": "Button that opens the Connect IQ Store."
+    },
+    "garmin_installed_it": "I’ve installed it",
+    "@garmin_installed_it": {
+        "description": "Button the user taps after installing the watch app."
+    },
+    "garmin_not_installed_yet": "MAWAQIT isn’t on your watch yet. Wait for the install to finish, then try again.",
+    "@garmin_not_installed_yet": {
+        "description": "Message when the app is still not found after \"I’ve installed it\"."
+    },
+    "garmin_all_set_body": "Prayer times for {mosque} are on your {watch}. Open MAWAQIT on the watch to see them.",
+    "@garmin_all_set_body": {
+        "description": "Last setup screen, under \"You’re All Set\". {mosque} is the chosen mosque’s name; {watch} is the watch’s model name or \"Garmin watch\"."
+    },
+    "garmin_ready_title": "Your watch is ready",
+    "@garmin_ready_title": {
+        "description": "Watch status screen, title when everything works."
+    },
+    "garmin_ready_body": "Updated each time you open MAWAQIT.",
+    "@garmin_ready_body": {
+        "description": "Status screen, text under \"Your watch is ready\"."
+    },
+    "garmin_sending_title": "Sending prayer times…",
+    "@garmin_sending_title": {
+        "description": "Title while prayer times are being sent."
+    },
+    "garmin_sending_body": "Keep MAWAQIT open for a moment.",
+    "@garmin_sending_body": {
+        "description": "Text under \"Sending prayer times…\"."
+    },
+    "garmin_sending": "Sending…",
+    "@garmin_sending": {
+        "description": "Button label while sending, and the value of the \"Last sent\" row."
+    },
+    "garmin_not_sent_title": "Prayer times not sent yet",
+    "@garmin_not_sent_title": {
+        "description": "Status screen, title when sending has not succeeded."
+    },
+    "garmin_not_sent_body": "Keep your watch close and MAWAQIT open, then try again.",
+    "@garmin_not_sent_body": {
+        "description": "Text under \"Prayer times not sent yet\"."
+    },
+    "garmin_not_yet": "Not yet",
+    "@garmin_not_yet": {
+        "description": "Value of the \"Last sent\" row when nothing was ever sent."
+    },
+    "garmin_not_nearby_title": "Your watch isn’t nearby",
+    "@garmin_not_nearby_title": {
+        "description": "Status screen, title when the watch is out of reach."
+    },
+    "garmin_not_nearby_body": "Its prayer times still work. Open MAWAQIT near your watch to update them.",
+    "@garmin_not_nearby_body": {
+        "description": "Text under \"Your watch isn’t nearby\". \"Its\" means the watch’s."
+    },
+    "garmin_status_bt_off_body": "Your watch keeps its prayer times. Turn Bluetooth on to update them.",
+    "@garmin_status_bt_off_body": {
+        "description": "Status screen, text when Bluetooth is off."
+    },
+    "garmin_app_missing_title": "App not on your watch",
+    "@garmin_app_missing_title": {
+        "description": "Status screen, title when MAWAQIT is not installed on the watch."
+    },
+    "garmin_app_missing_body": "Install it again from the Connect IQ Store, then open it on your watch.",
+    "@garmin_app_missing_body": {
+        "description": "Text under \"App not on your watch\"."
+    },
+    "garmin_open_ciq_store": "Open Connect IQ Store",
+    "@garmin_open_ciq_store": {
+        "description": "Button under that text."
+    },
+    "garmin_ending_title": "{days, plural, one{Prayer times end in {days} day} other{Prayer times end in {days} days}}",
+    "@garmin_ending_title": {
+        "description": "Status screen, title when the times on the watch are about to run out. {days} is the number of days left."
+    },
+    "garmin_ended_title": "Prayer times on your watch have ended",
+    "@garmin_ended_title": {
+        "description": "Status screen, title after the times on the watch have run out."
+    },
+    "garmin_ending_body": "Open MAWAQIT near your watch to send the next 30 days.",
+    "@garmin_ending_body": {
+        "description": "Text under the \"Prayer times end…\" and \"…have ended\" titles."
+    },
+    "garmin_last_sent": "Last sent",
+    "@garmin_last_sent": {
+        "description": "Label of the row showing when times were last sent."
+    },
+    "garmin_send_again": "Send prayer times again",
+    "@garmin_send_again": {
+        "description": "Button on the status screen."
+    },
+    "garmin_connected": "Connected",
+    "@garmin_connected": {
+        "description": "Short watch status."
+    },
+    "garmin_not_connected": "Not connected",
+    "@garmin_not_connected": {
+        "description": "Short watch status."
+    },
+    "garmin_app_missing": "App missing",
+    "@garmin_app_missing": {
+        "description": "Short watch status: MAWAQIT is not installed on the watch."
+    },
+    "garmin_needs_attention": "Needs attention",
+    "@garmin_needs_attention": {
+        "description": "Short watch status: something needs the user’s action."
+    },
+    "garmin_watches": "{count, plural, one{{count} watch} other{{count} watches}}",
+    "@garmin_watches": {
+        "description": "Number of watches, shown as a short summary. {count} is that number."
+    },
+    "garmin_not_syncing": "Watch not syncing?",
+    "@garmin_not_syncing": {
+        "description": "Link to the help screen, and its title."
+    },
+    "garmin_face_title": "Next prayer on your watch face",
+    "@garmin_face_title": {
+        "description": "Row linking to a guide about the watch face."
+    },
+    "garmin_face_body": "Glance and watch face guide",
+    "@garmin_face_body": {
+        "description": "Second line of that row. \"Glance\" and \"watch face\" are Garmin watch features."
+    },
+    "garmin_choose_other": "Choose a different watch",
+    "@garmin_choose_other": {
+        "description": "Row or button to replace the chosen watch."
+    },
+    "garmin_keeps_30_days": "Your watch keeps 30 days of times. Open MAWAQIT once a month to keep them fresh.",
+    "@garmin_keeps_30_days": {
+        "description": "Note on the status screen."
+    },
+    "garmin_android_title": "Your watch gets prayer times on its own",
+    "@garmin_android_title": {
+        "description": "Android only, title: no setup is needed."
+    },
+    "garmin_android_body": "Nothing to set up. Just keep your watch connected in Garmin Connect.",
+    "@garmin_android_body": {
+        "description": "Text under \"Your watch gets prayer times on its own\"."
+    },
+    "garmin_help_intro": "Try these in order. Check your watch after each one.",
+    "@garmin_help_intro": {
+        "description": "Help screen \"Watch not syncing?\", text under the title."
+    },
+    "garmin_help_still": "Still not working?",
+    "@garmin_help_still": {
+        "description": "Help screen, heading of the last card."
+    },
+    "garmin_help_still_body": "Tell us your phone and watch model and we’ll help.",
+    "@garmin_help_still_body": {
+        "description": "Text under \"Still not working?\"."
+    },
+    "garmin_help_guide": "Read the full guide",
+    "@garmin_help_guide": {
+        "description": "Help screen, link to a help-center article."
+    },
+    "garmin_help_contact": "Contact support",
+    "@garmin_help_contact": {
+        "description": "Help screen, link to contact support."
+    },
+    "garmin_tip_1_title": "Open MAWAQIT and wait a minute",
+    "@garmin_tip_1_title": {
+        "description": "Help screen, title of tip 1 of 6."
+    },
+    "garmin_tip_1_body": "Keep your watch near your phone. Times are sent within a minute.",
+    "@garmin_tip_1_body": {
+        "description": "Help screen, text of tip 1."
+    },
+    "garmin_tip_2_title": "Check Garmin Connect",
+    "@garmin_tip_2_title": {
+        "description": "Help screen, title of tip 2 of 6."
+    },
+    "garmin_tip_2_body": "Your watch should show as Connected. If not, sync it there first.",
+    "@garmin_tip_2_body": {
+        "description": "Help screen, text of tip 2. \"Connected\" is the status Garmin Connect shows; \"there\" means in Garmin Connect."
+    },
+    "garmin_tip_2_action": "Open Garmin Connect",
+    "@garmin_tip_2_action": {
+        "description": "Help screen, button under tip 2."
+    },
+    "garmin_tip_3_title": "Turn Bluetooth off and on",
+    "@garmin_tip_3_title": {
+        "description": "Help screen, title of tip 3 of 6."
+    },
+    "garmin_tip_3_body": "Turn Bluetooth off, wait 10 seconds, turn it on, then open MAWAQIT.",
+    "@garmin_tip_3_body": {
+        "description": "Help screen, text of tip 3."
+    },
+    "garmin_tip_4_title": "Allow Bluetooth for MAWAQIT",
+    "@garmin_tip_4_title": {
+        "description": "Help screen, title of tip 4 of 6."
+    },
+    "garmin_tip_4_body": "In iPhone Settings › MAWAQIT, turn on Bluetooth.",
+    "@garmin_tip_4_body": {
+        "description": "Help screen, text of tip 4. \"iPhone Settings › MAWAQIT\" is a path in the iPhone’s settings; › separates the levels."
+    },
+    "garmin_tip_5_title": "Choose your watch again",
+    "@garmin_tip_5_title": {
+        "description": "Help screen, title of tip 5 of 6."
+    },
+    "garmin_tip_5_body": "Pick your watch in Garmin Connect, then come back.",
+    "@garmin_tip_5_body": {
+        "description": "Help screen, text of tip 5."
+    },
+    "garmin_tip_6_title": "Restart your watch and phone",
+    "@garmin_tip_6_title": {
+        "description": "Help screen, title of tip 6 of 6."
+    },
+    "garmin_tip_6_body": "Restart both, open Garmin Connect, then open MAWAQIT.",
+    "@garmin_tip_6_body": {
+        "description": "Help screen, text of tip 6."
     }
 }
