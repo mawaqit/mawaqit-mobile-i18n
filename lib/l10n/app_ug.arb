@@ -4390,7 +4390,7 @@
     "@reorder_hint": {
         "description": "My mosques: hint at the top of the Reorder page. The list is numbered from 1 at the bottom; the home screen shows the mosques in this order when the user swipes."
     },
-    "always_first": "Always 1st",
+    "always_first": "ھەمىشە بىرىنچى",
     "@always_first": {
         "description": "My mosques Reorder: note under the main mosque, which always stays number 1. Short."
     },
@@ -4405,5 +4405,261 @@
     "reorder_hold_hint": "تەرتىپنى ئۆزگەرتىش ئۈچۈن مەسچىتنى بېسىپ تۇرۇپ سۆرەڭ. 1-نومۇرلۇق مەسچىت ئاساسىي مەسچىتىڭىز.",
     "@reorder_hold_hint": {
         "description": "My mosques Reorder: hint pinned under the header. People change the order by holding a mosque (long press) and dragging it; the mosque numbered 1 is their main mosque."
+    },
+    "garmin_section_watch": "كۆزەت",
+    "@garmin_section_watch": {
+        "description": "Section heading above the watch row."
+    },
+    "garmin_watch": "Garmin سائىتى",
+    "@garmin_watch": {
+        "description": "Fallback name when the watch’s own name is unknown; it is what {watch} is replaced with."
+    },
+    "garmin_need_help": "ياردەم كېرەكمۇ؟",
+    "@garmin_need_help": {
+        "description": "Link to the help screen."
+    },
+    "garmin_bt_title": "كۆكچىشقا يول قويىدۇ",
+    "@garmin_bt_title": {
+        "description": "Setup step, title: asks for Bluetooth permission."
+    },
+    "garmin_bt_body": "مەۋاقىت كۆكچىش ئارقىلىق ناماز ۋاقتىنى Garmin سائىتىگە يوللايدۇ.",
+    "@garmin_bt_body": {
+        "description": "Setup step, text under \"Allow Bluetooth\"."
+    },
+    "garmin_bt_off_title": "كۆكچىش تاقاق",
+    "@garmin_bt_off_title": {
+        "description": "Setup step, title when Bluetooth is not allowed or off."
+    },
+    "garmin_bt_off_body": "تەڭشەكتە مەۋاقىت ئۈچۈن كۆكچىشنى ئېچىپ ئاندىن بۇ جايغا قايتىڭ.",
+    "@garmin_bt_off_body": {
+        "description": "Text under \"Bluetooth is off\". Settings means the phone’s settings."
+    },
+    "garmin_choose_title": "سائەت تاللىنىدۇ",
+    "@garmin_choose_title": {
+        "description": "Setup step, title for picking a watch; also the button under help tip 5."
+    },
+    "garmin_choose_body": "Garmin باغلىنىشى ئوچۇق. سائەتنى تاللاپ ئاندىن مەۋاقىتقا قايتىڭ.",
+    "@garmin_choose_body": {
+        "description": "Text under \"Choose your watch\"."
+    },
+    "garmin_install_title": "سائەت ئەپكە ئېرىش",
+    "@garmin_install_title": {
+        "description": "Setup step, title for installing MAWAQIT on the watch."
+    },
+    "garmin_install_body": "باغلانغان IQ دۇكىنىدىن مەۋاقىتنى ئورنىتىپ ئاندىن {watch} دا ئېچىڭ.",
+    "@garmin_install_body": {
+        "description": "Text under \"Get the watch app\". {watch} is the watch’s model name, e.g. Forerunner 255, or \"Garmin watch\"."
+    },
+    "garmin_open_store": "دۇكاننى ئاچ",
+    "@garmin_open_store": {
+        "description": "Button that opens the Connect IQ Store."
+    },
+    "garmin_installed_it": "ئورناتتىم",
+    "@garmin_installed_it": {
+        "description": "Button the user taps after installing the watch app."
+    },
+    "garmin_not_installed_yet": "سائىتىڭىزدە تېخى مەۋاقىت يوق. ئورنىتىشنىڭ تاماملىنىشىنى كۈتۈپ ئاندىن قايتا سىناڭ.",
+    "@garmin_not_installed_yet": {
+        "description": "Message when the app is still not found after \"I’ve installed it\"."
+    },
+    "garmin_all_set_body": "{mosque} نىڭ ناماز ۋاقتى {watch} سائىتىڭىزدە. مەۋاقىتنى سائىتىڭىزدە ئېچىپ ئۇلارنى كۆرەلەيسىز.",
+    "@garmin_all_set_body": {
+        "description": "Last setup screen, under \"You’re All Set\". {mosque} is the chosen mosque’s name; {watch} is the watch’s model name or \"Garmin watch\"."
+    },
+    "garmin_ready_title": "سائىتىڭىز تەييار بولدى",
+    "@garmin_ready_title": {
+        "description": "Watch status screen, title when everything works."
+    },
+    "garmin_ready_body": "ھەر قېتىم مەۋاقىتنى ئاچقاندا يېڭىلىنىدۇ.",
+    "@garmin_ready_body": {
+        "description": "Status screen, text under \"Your watch is ready\"."
+    },
+    "garmin_sending_title": "ناماز ۋاقتىنى يوللاۋاتىدۇ…",
+    "@garmin_sending_title": {
+        "description": "Title while prayer times are being sent."
+    },
+    "garmin_sending_body": "مەۋاقىتنى ئازراق ۋاقىت ئوچۇق قويۇڭ.",
+    "@garmin_sending_body": {
+        "description": "Text under \"Sending prayer times…\"."
+    },
+    "garmin_sending": "يوللاۋاتىدۇ…",
+    "@garmin_sending": {
+        "description": "Button label while sending, and the value of the \"Last sent\" row."
+    },
+    "garmin_not_sent_title": "ناماز ۋاقتى تېخى يوللانمىدى",
+    "@garmin_not_sent_title": {
+        "description": "Status screen, title when sending has not succeeded."
+    },
+    "garmin_not_sent_body": "مەۋاقىتنى ئوچۇق قويۇپ، سائىتىڭىزنى تاقاپ، ئاندىن قايتا سىناڭ.",
+    "@garmin_not_sent_body": {
+        "description": "Text under \"Prayer times not sent yet\"."
+    },
+    "garmin_not_yet": "ياق تېخى",
+    "@garmin_not_yet": {
+        "description": "Value of the \"Last sent\" row when nothing was ever sent."
+    },
+    "garmin_not_nearby_title": "سائىتىڭىز يېقىن ئەتراپتا ئەمەسمۇ",
+    "@garmin_not_nearby_title": {
+        "description": "Status screen, title when the watch is out of reach."
+    },
+    "garmin_not_nearby_body": "ناماز ۋاقىتى ئىشلەۋاتىدۇ. ئۇلارنى يېڭىلاش ئۈچۈن مەۋاقىتنى سائىتىڭىزنىڭ ئەتراپىدا ئېچىڭ.",
+    "@garmin_not_nearby_body": {
+        "description": "Text under \"Your watch isn’t nearby\". \"Its\" means the watch’s."
+    },
+    "garmin_status_bt_off_body": "سائىتىڭىز ئۆزىدىكى ناماز ۋاقتىنى ساقلاپ قالىدۇ. ئۇلارنى يېڭىلاش ئۈچۈن كۆكچىشنى ئېچىڭ.",
+    "@garmin_status_bt_off_body": {
+        "description": "Status screen, text when Bluetooth is off."
+    },
+    "garmin_app_missing_title": "سائىتىڭىزدە ئەپ يوق",
+    "@garmin_app_missing_title": {
+        "description": "Status screen, title when MAWAQIT is not installed on the watch."
+    },
+    "garmin_app_missing_body": "باغلانغان IQ دۇكىنىدىن مەۋاقىتنى ئورنىتىپ ئاندىن ئۇنى سائىتىڭىزدە ئېچىڭ.",
+    "@garmin_app_missing_body": {
+        "description": "Text under \"App not on your watch\"."
+    },
+    "garmin_open_ciq_store": "باغلانغان IQ دۇكىنىنى ئاچ",
+    "@garmin_open_ciq_store": {
+        "description": "Button under that text."
+    },
+    "garmin_ending_title": "{days, plural, one{ناماز ۋاقتى {days} كۈندە ئاخىرلىشىدۇ} other{ناماز ۋاقتى {days} كۈندە ئاخىرلىشىدۇ}}",
+    "@garmin_ending_title": {
+        "description": "Status screen, title when the times on the watch are about to run out. {days} is the number of days left."
+    },
+    "garmin_ended_title": "سائىتىڭىزدىكى ناماز ۋاقتى ئاخىرلاشتى",
+    "@garmin_ended_title": {
+        "description": "Status screen, title after the times on the watch have run out."
+    },
+    "garmin_ending_body": "كېيىنكى 30 كۈننى يوللاش ئۈچۈن مەۋاقىتنى سائىتىڭىزنىڭ ئەتراپىدا ئېچىڭ.",
+    "@garmin_ending_body": {
+        "description": "Text under the \"Prayer times end…\" and \"…have ended\" titles."
+    },
+    "garmin_last_sent": "ئاخىرقى يوللىغان ۋاقىت",
+    "@garmin_last_sent": {
+        "description": "Label of the row showing when times were last sent."
+    },
+    "garmin_send_again": "ناماز ۋاقتىنى قايتا يوللا",
+    "@garmin_send_again": {
+        "description": "Button on the status screen."
+    },
+    "garmin_connected": "باغلاندى",
+    "@garmin_connected": {
+        "description": "Short watch status."
+    },
+    "garmin_not_connected": "باغلانمىدى",
+    "@garmin_not_connected": {
+        "description": "Short watch status."
+    },
+    "garmin_app_missing": "ئەپ كەم",
+    "@garmin_app_missing": {
+        "description": "Short watch status: MAWAQIT is not installed on the watch."
+    },
+    "garmin_needs_attention": "دىققەت قىلىڭ",
+    "@garmin_needs_attention": {
+        "description": "Short watch status: something needs the user’s action."
+    },
+    "garmin_watches": "{count, plural, one{{count} سائەت} other{{count} سائەت}}",
+    "@garmin_watches": {
+        "description": "Number of watches, shown as a short summary. {count} is that number."
+    },
+    "garmin_not_syncing": "سائەت قەدەمداشلانمىدىمۇ؟",
+    "@garmin_not_syncing": {
+        "description": "Link to the help screen, and its title."
+    },
+    "garmin_face_title": "كېيىنكى ناماز ۋاقتى سائىتىڭىزنىڭ يۈزىدە",
+    "@garmin_face_title": {
+        "description": "Row linking to a guide about the watch face."
+    },
+    "garmin_face_body": "قاراش ۋە سائەت يۈزى قوللانمىسى",
+    "@garmin_face_body": {
+        "description": "Second line of that row. \"Glance\" and \"watch face\" are Garmin watch features."
+    },
+    "garmin_choose_other": "پەرقلىق سائەت تاللىنىدۇ",
+    "@garmin_choose_other": {
+        "description": "Row or button to replace the chosen watch."
+    },
+    "garmin_keeps_30_days": "سائىتىڭىز 30 كۈنلۈك ناماز ۋاقتىنى ساقلايدۇ. ئۇلارنى يېڭىلاش ئۈچۈن مەۋاقىتنى ئايدا بىر ئېچىڭ.",
+    "@garmin_keeps_30_days": {
+        "description": "Note on the status screen."
+    },
+    "garmin_android_title": "سائىتىڭىز ئۆزىدىكى ناماز ۋاقتغا ئېرىشىدۇ",
+    "@garmin_android_title": {
+        "description": "Android only, title: no setup is needed."
+    },
+    "garmin_android_body": "ھېچنېمە تەڭشەلمىگەن. Garmin باغلىنىشتا سائىتىڭىزنى باغلىنىش ھالىتىدە تۇتۇڭ.",
+    "@garmin_android_body": {
+        "description": "Text under \"Your watch gets prayer times on its own\"."
+    },
+    "garmin_help_intro": "بۇلارنى تەرتىپ بويىچە سىناڭ. ھەر بىرىنى سىناپ سائىتىڭىزنى تەكشۈرۈڭ.",
+    "@garmin_help_intro": {
+        "description": "Help screen \"Watch not syncing?\", text under the title."
+    },
+    "garmin_help_still": "يەنىلا ئىشلىمەيۋاتامدۇ؟",
+    "@garmin_help_still": {
+        "description": "Help screen, heading of the last card."
+    },
+    "garmin_help_still_body": "تېلېفون ۋە سائىتىڭىزنىڭ ماركىسىنى بىزگە ئېيتسىڭىز ياردەم قىلىمىز.",
+    "@garmin_help_still_body": {
+        "description": "Text under \"Still not working?\"."
+    },
+    "garmin_help_guide": "تولۇق قوللانمىنى ئوقۇڭ",
+    "@garmin_help_guide": {
+        "description": "Help screen, link to a help-center article."
+    },
+    "garmin_help_contact": "قوللاش مۇلازىمىتى بىلەن ئالاقىلىشىڭ",
+    "@garmin_help_contact": {
+        "description": "Help screen, link to contact support."
+    },
+    "garmin_tip_1_title": "مەۋاقىتنى ئېچىپ ئاندىن سەل كۈتۈڭ",
+    "@garmin_tip_1_title": {
+        "description": "Help screen, title of tip 1 of 6."
+    },
+    "garmin_tip_1_body": "سائىتىڭىزنى تېلېفونىڭىزغا يېقىن تۇتۇڭ. ناماز ۋاقتى بىر مىنۇت ئىچىدە يوللىنىدۇ.",
+    "@garmin_tip_1_body": {
+        "description": "Help screen, text of tip 1."
+    },
+    "garmin_tip_2_title": "Garmin سائىتىنىڭ باغلىنىشىنى تەكشۈرۈڭ",
+    "@garmin_tip_2_title": {
+        "description": "Help screen, title of tip 2 of 6."
+    },
+    "garmin_tip_2_body": "سائىتىڭىز باغلاندى دەپ كۆرۈنۈشى كېرەك. ئەگەر ئۇنداق بولمىسا، ئالدى بىلەن ئۇنى قەدەمداشلاڭ.",
+    "@garmin_tip_2_body": {
+        "description": "Help screen, text of tip 2. \"Connected\" is the status Garmin Connect shows; \"there\" means in Garmin Connect."
+    },
+    "garmin_tip_2_action": "Garmin سائىتىنىڭ باغلىنىشىنى ئېچىڭ",
+    "@garmin_tip_2_action": {
+        "description": "Help screen, button under tip 2."
+    },
+    "garmin_tip_3_title": "كۆكچىشنى تاقاپ ئاندىن ئېچىڭ",
+    "@garmin_tip_3_title": {
+        "description": "Help screen, title of tip 3 of 6."
+    },
+    "garmin_tip_3_body": "كۆكچىشنى تاقاپ، 10 سېكۇنت كۈتۈپ، ئۇنى قايتا ئېچىپ، ئاندىن مەۋاقىتنى ئېچىڭ.",
+    "@garmin_tip_3_body": {
+        "description": "Help screen, text of tip 3."
+    },
+    "garmin_tip_4_title": "مەۋاقىتنىڭ كۆكچىش ئىشلىتىشىگە يول قويىدۇ",
+    "@garmin_tip_4_title": {
+        "description": "Help screen, title of tip 4 of 6."
+    },
+    "garmin_tip_4_body": "iPhone تەڭشىكى › مەۋاقىت، كۆكچىشنى ئېچىڭ.",
+    "@garmin_tip_4_body": {
+        "description": "Help screen, text of tip 4. \"iPhone Settings › MAWAQIT\" is a path in the iPhone’s settings; › separates the levels."
+    },
+    "garmin_tip_5_title": "سائىتىڭىزنى قايتا تاللاڭ",
+    "@garmin_tip_5_title": {
+        "description": "Help screen, title of tip 5 of 6."
+    },
+    "garmin_tip_5_body": "Garmin باغلىنىشتا سائىتىڭىزنى تاللاپ ئاندىن قايتىپ كېلىڭ.",
+    "@garmin_tip_5_body": {
+        "description": "Help screen, text of tip 5."
+    },
+    "garmin_tip_6_title": "سائەت ۋە تېلېفوننى قايتا قوزغىتىڭ",
+    "@garmin_tip_6_title": {
+        "description": "Help screen, title of tip 6 of 6."
+    },
+    "garmin_tip_6_body": "ھەر ئىككىسىنى قايتا قوزغىتىپ، Garmin باغلىنىشنى ئېچىپ ئاندىن مەۋاقىتنى ئېچىڭ.",
+    "@garmin_tip_6_body": {
+        "description": "Help screen, text of tip 6."
     }
 }
