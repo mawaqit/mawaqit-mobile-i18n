@@ -5191,7 +5191,7 @@ class AppLocalizationsDe extends AppLocalizations {
   String get undo => 'Rückgängig';
 
   @override
-  String get make_main => 'Zur Hauptmoschee';
+  String get make_main => 'Als Hauptmoschee';
 
   @override
   String get make_main_confirm_title => 'Zu Ihrer Hauptmoschee machen?';

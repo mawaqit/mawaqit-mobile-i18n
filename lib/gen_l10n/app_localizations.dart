@@ -9302,7 +9302,7 @@ abstract class AppLocalizations {
   /// My mosques: button that makes the selected mosque the main mosque (the one whose prayer alerts, widget and Live Activity the app uses). Short button label.
   ///
   /// In en, this message translates to:
-  /// **'Make main'**
+  /// **'Set as main'**
   String get make_main;
 
   /// My mosques: title of the confirmation before changing the main mosque.

@@ -5159,7 +5159,7 @@ class AppLocalizationsHu extends AppLocalizations {
   String get undo => 'Visszavonás';
 
   @override
-  String get make_main => 'Legyen a főmecset';
+  String get make_main => 'Legyen főmecset';
 
   @override
   String get make_main_confirm_title => 'Legyen ez a főmecset?';

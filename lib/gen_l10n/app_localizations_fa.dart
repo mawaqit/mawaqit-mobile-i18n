@@ -10572,7 +10572,7 @@ class AppLocalizationsFaAf extends AppLocalizationsFa {
   String get undo => 'Undo';
 
   @override
-  String get make_main => 'Make main';
+  String get make_main => 'Set as main';
 
   @override
   String get make_main_confirm_title => 'Make it your main mosque?';
