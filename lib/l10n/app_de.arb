@@ -4470,7 +4470,7 @@
     "@garmin_ready_title": {
         "description": "Watch status screen, title when everything works."
     },
-    "garmin_ready_body": "Wird bei jedem Öffnen von MAWAQIT aktualisiert.",
+    "garmin_ready_body": "Die Gebetszeiten werden bei jedem Öffnen von MAWAQIT aktualisiert.",
     "@garmin_ready_body": {
         "description": "Status screen, text under \"Your watch is ready\"."
     },
