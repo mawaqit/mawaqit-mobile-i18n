@@ -5245,233 +5245,234 @@ class AppLocalizationsKu extends AppLocalizations {
       'بۆ گۆڕینی ڕیزبەندی، مزگەوتێک ڕابگرە و ڕایبکێشە. ژمارە 1 مزگەوتی سەرەکیی تۆیە.';
 
   @override
-  String get garmin_section_watch => 'Watch';
+  String get garmin_section_watch => 'کاتژمێر';
 
   @override
-  String get garmin_watch => 'Garmin watch';
+  String get garmin_watch => 'کاتژمێری Garmin';
 
   @override
-  String get garmin_need_help => 'Need help?';
+  String get garmin_need_help => 'یارمەتیت دەوێت؟';
 
   @override
-  String get garmin_bt_title => 'Allow Bluetooth';
+  String get garmin_bt_title => 'ڕێگەدان بە بلوتووس';
 
   @override
   String get garmin_bt_body =>
-      'MAWAQIT uses Bluetooth to send prayer times to your Garmin watch.';
+      'ئەپی MAWAQIT بە بلوتووس کاتەکانی نوێژ بۆ کاتژمێری Garmin دەنێرێت.';
 
   @override
-  String get garmin_bt_off_title => 'Bluetooth is off';
+  String get garmin_bt_off_title => 'بلوتووس کوژاوەتەوە';
 
   @override
   String get garmin_bt_off_body =>
-      'Turn it on for MAWAQIT in Settings, then come back here.';
+      'لە ڕێکخستنەکان بۆ MAWAQIT چالاکی بکە، پاشان بگەڕێوە ئێرە.';
 
   @override
-  String get garmin_choose_title => 'Choose your watch';
+  String get garmin_choose_title => 'کاتژمێرەکەت هەڵبژێرە';
 
   @override
   String get garmin_choose_body =>
-      'Garmin Connect opens. Pick your watch, then come back to MAWAQIT.';
+      'ئەپی Garmin Connect دەکرێتەوە. کاتژمێرەکەت هەڵبژێرە، پاشان بگەڕێوە بۆ MAWAQIT.';
 
   @override
-  String get garmin_install_title => 'Get the watch app';
+  String get garmin_install_title => 'ئەپی کاتژمێر دابمەزرێنە';
 
   @override
   String garmin_install_body(Object watch) {
-    return 'Install MAWAQIT from the Connect IQ Store, then open it on your $watch.';
+    return 'ئەپی MAWAQIT لە Connect IQ Store دابمەزرێنە، پاشان لەسەر $watch بیکەرەوە.';
   }
 
   @override
-  String get garmin_open_store => 'Open Store';
+  String get garmin_open_store => 'کردنەوەی فرۆشگا';
 
   @override
-  String get garmin_installed_it => 'I’ve installed it';
+  String get garmin_installed_it => 'داممەزراند';
 
   @override
   String get garmin_not_installed_yet =>
-      'MAWAQIT isn’t on your watch yet. Wait for the install to finish, then try again.';
+      'ئەپی MAWAQIT هێشتا لەسەر کاتژمێرەکەت نییە. چاوەڕێ بکە تا دامەزراندنەکە تەواو دەبێت، پاشان دووبارە هەوڵ بدەرەوە.';
 
   @override
   String garmin_all_set_body(Object mosque, Object watch) {
-    return 'Prayer times for $mosque are on your $watch. Open MAWAQIT on the watch to see them.';
+    return 'کاتەکانی نوێژی $mosque ئێستا لەسەر $watch هەن. بۆ بینینیان، MAWAQIT لەسەر کاتژمێرەکە بکەرەوە.';
   }
 
   @override
-  String get garmin_ready_title => 'Your watch is ready';
+  String get garmin_ready_title => 'کاتژمێرەکەت ئامادەیە';
 
   @override
-  String get garmin_ready_body => 'Updated each time you open MAWAQIT.';
+  String get garmin_ready_body => 'هەر جارێک MAWAQIT بکەیتەوە، نوێ دەبێتەوە.';
 
   @override
-  String get garmin_sending_title => 'Sending prayer times…';
+  String get garmin_sending_title => 'کاتەکانی نوێژ دەنێردرێن…';
 
   @override
-  String get garmin_sending_body => 'Keep MAWAQIT open for a moment.';
+  String get garmin_sending_body =>
+      'بۆ چەند ساتێک MAWAQIT بە کراوەیی بهێڵەرەوە.';
 
   @override
-  String get garmin_sending => 'Sending…';
+  String get garmin_sending => 'دەنێردرێت…';
 
   @override
-  String get garmin_not_sent_title => 'Prayer times not sent yet';
+  String get garmin_not_sent_title => 'کاتەکانی نوێژ هێشتا نەنێردراون';
 
   @override
   String get garmin_not_sent_body =>
-      'Keep your watch close and MAWAQIT open, then try again.';
+      'کاتژمێرەکەت لە نزیک خۆت و MAWAQIT بە کراوەیی بهێڵەرەوە، پاشان دووبارە هەوڵ بدەرەوە.';
 
   @override
-  String get garmin_not_yet => 'Not yet';
+  String get garmin_not_yet => 'هێشتا نەنێردراوە';
 
   @override
-  String get garmin_not_nearby_title => 'Your watch isn’t nearby';
+  String get garmin_not_nearby_title => 'کاتژمێرەکەت لە نزیک نییە';
 
   @override
   String get garmin_not_nearby_body =>
-      'Its prayer times still work. Open MAWAQIT near your watch to update them.';
+      'کاتەکانی نوێژ هێشتا لەسەر کاتژمێرەکە بەردەستن. بۆ نوێکردنەوەیان، MAWAQIT لە نزیک کاتژمێرەکەت بکەرەوە.';
 
   @override
   String get garmin_status_bt_off_body =>
-      'Your watch keeps its prayer times. Turn Bluetooth on to update them.';
+      'کاتەکانی نوێژ لەسەر کاتژمێرەکەت دەمێننەوە. بۆ نوێکردنەوەیان، بلوتووس چالاک بکە.';
 
   @override
-  String get garmin_app_missing_title => 'App not on your watch';
+  String get garmin_app_missing_title => 'ئەپەکە لەسەر کاتژمێرەکەت نییە';
 
   @override
   String get garmin_app_missing_body =>
-      'Install it again from the Connect IQ Store, then open it on your watch.';
+      'دووبارە لە Connect IQ Store دایبمەزرێنەوە، پاشان لەسەر کاتژمێرەکەت بیکەرەوە.';
 
   @override
-  String get garmin_open_ciq_store => 'Open Connect IQ Store';
+  String get garmin_open_ciq_store => 'کردنەوەی Connect IQ Store';
 
   @override
   String garmin_ending_title(num days) {
     String _temp0 = intl.Intl.pluralLogic(
       days,
       locale: localeName,
-      other: 'Prayer times end in $days days',
-      one: 'Prayer times end in $days day',
+      other: 'کاتەکانی نوێژ دوای $days ڕۆژ تەواو دەبن',
+      one: 'کاتەکانی نوێژ دوای $days ڕۆژ تەواو دەبن',
     );
     return '$_temp0';
   }
 
   @override
-  String get garmin_ended_title => 'Prayer times on your watch have ended';
+  String get garmin_ended_title => 'کاتەکانی نوێژی سەر کاتژمێرەکەت تەواو بوون';
 
   @override
   String get garmin_ending_body =>
-      'Open MAWAQIT near your watch to send the next 30 days.';
+      'بۆ ناردنی کاتەکانی 30 ڕۆژی داهاتوو، MAWAQIT لە نزیک کاتژمێرەکەت بکەرەوە.';
 
   @override
-  String get garmin_last_sent => 'Last sent';
+  String get garmin_last_sent => 'دوایین ناردن';
 
   @override
-  String get garmin_send_again => 'Send prayer times again';
+  String get garmin_send_again => 'دووبارە ناردنی کاتەکانی نوێژ';
 
   @override
-  String get garmin_connected => 'Connected';
+  String get garmin_connected => 'پەیوەستە';
 
   @override
-  String get garmin_not_connected => 'Not connected';
+  String get garmin_not_connected => 'پەیوەست نییە';
 
   @override
-  String get garmin_app_missing => 'App missing';
+  String get garmin_app_missing => 'ئەپەکە دانەمەزراوە';
 
   @override
-  String get garmin_needs_attention => 'Needs attention';
+  String get garmin_needs_attention => 'پێویستی بە سەرنجە';
 
   @override
   String garmin_watches(num count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count watches',
-      one: '$count watch',
+      other: '$count کاتژمێری زیرەک',
+      one: '$count کاتژمێری زیرەک',
     );
     return '$_temp0';
   }
 
   @override
-  String get garmin_not_syncing => 'Watch not syncing?';
+  String get garmin_not_syncing => 'کاتژمێرەکە هاوکات نابێت؟';
 
   @override
-  String get garmin_face_title => 'Next prayer on your watch face';
+  String get garmin_face_title => 'نوێژی داهاتوو لەسەر ڕووی کاتژمێرەکەت';
 
   @override
-  String get garmin_face_body => 'Glance and watch face guide';
+  String get garmin_face_body => 'ڕێنمایی کورتەبینی و ڕووی کاتژمێر';
 
   @override
-  String get garmin_choose_other => 'Choose a different watch';
+  String get garmin_choose_other => 'کاتژمێرێکی تر هەڵبژێرە';
 
   @override
   String get garmin_keeps_30_days =>
-      'Your watch keeps 30 days of times. Open MAWAQIT once a month to keep them fresh.';
+      'کاتژمێرەکەت کاتەکانی 30 ڕۆژ هەڵدەگرێت. مانگی جارێک MAWAQIT بکەرەوە بۆ ئەوەی نوێ بمێننەوە.';
 
   @override
-  String get garmin_android_title => 'Your watch gets prayer times on its own';
+  String get garmin_android_title => 'کاتژمێرەکەت خۆی کاتەکانی نوێژ وەردەگرێت';
 
   @override
   String get garmin_android_body =>
-      'Nothing to set up. Just keep your watch connected in Garmin Connect.';
+      'پێویست بە هیچ ئامادەکردنێک ناکات. تەنها کاتژمێرەکەت لە Garmin Connect بە پەیوەستی بهێڵەرەوە.';
 
   @override
   String get garmin_help_intro =>
-      'Try these in order. Check your watch after each one.';
+      'ئەمانە بە ڕیز تاقی بکەرەوە. دوای هەر یەکێکیان کاتژمێرەکەت بپشکنە.';
 
   @override
-  String get garmin_help_still => 'Still not working?';
+  String get garmin_help_still => 'هێشتا کار ناکات؟';
 
   @override
   String get garmin_help_still_body =>
-      'Tell us your phone and watch model and we’ll help.';
+      'مۆدێلی مۆبایل و کاتژمێرەکەتمان پێ بڵێ، یارمەتیت دەدەین.';
 
   @override
-  String get garmin_help_guide => 'Read the full guide';
+  String get garmin_help_guide => 'ڕێنمایی تەواو بخوێنەوە';
 
   @override
-  String get garmin_help_contact => 'Contact support';
+  String get garmin_help_contact => 'پەیوەندی بە پشتگیرییەوە';
 
   @override
-  String get garmin_tip_1_title => 'Open MAWAQIT and wait a minute';
+  String get garmin_tip_1_title => 'ئەپی MAWAQIT بکەرەوە و خولەکێک چاوەڕێ بکە';
 
   @override
   String get garmin_tip_1_body =>
-      'Keep your watch near your phone. Times are sent within a minute.';
+      'کاتژمێرەکەت لە نزیک مۆبایلەکەت دابنێ. کاتەکان لە ماوەی خولەکێکدا دەنێردرێن.';
 
   @override
-  String get garmin_tip_2_title => 'Check Garmin Connect';
+  String get garmin_tip_2_title => 'ئەپی Garmin Connect بپشکنە';
 
   @override
   String get garmin_tip_2_body =>
-      'Your watch should show as Connected. If not, sync it there first.';
+      'دەبێت دۆخی کاتژمێرەکەت «پەیوەستە» بێت. ئەگەر وا نەبوو، سەرەتا لەوێ هاوکاتی بکە.';
 
   @override
-  String get garmin_tip_2_action => 'Open Garmin Connect';
+  String get garmin_tip_2_action => 'کردنەوەی Garmin Connect';
 
   @override
-  String get garmin_tip_3_title => 'Turn Bluetooth off and on';
+  String get garmin_tip_3_title => 'بلوتووس بکوژێنەوە و چالاکی بکەرەوە';
 
   @override
   String get garmin_tip_3_body =>
-      'Turn Bluetooth off, wait 10 seconds, turn it on, then open MAWAQIT.';
+      'بلوتووس بکوژێنەوە، 10 چرکە چاوەڕێ بکە، چالاکی بکەرەوە، پاشان MAWAQIT بکەرەوە.';
 
   @override
-  String get garmin_tip_4_title => 'Allow Bluetooth for MAWAQIT';
+  String get garmin_tip_4_title => 'ڕێگە بە بلوتووس بدە بۆ MAWAQIT';
 
   @override
   String get garmin_tip_4_body =>
-      'In iPhone Settings › MAWAQIT, turn on Bluetooth.';
+      'لە iPhone، بڕۆ بۆ ڕێکخستنەکان › MAWAQIT و بلوتووس چالاک بکە.';
 
   @override
-  String get garmin_tip_5_title => 'Choose your watch again';
+  String get garmin_tip_5_title => 'دووبارە کاتژمێرەکەت هەڵبژێرە';
 
   @override
   String get garmin_tip_5_body =>
-      'Pick your watch in Garmin Connect, then come back.';
+      'کاتژمێرەکەت لە Garmin Connect هەڵبژێرە، پاشان بگەڕێوە.';
 
   @override
-  String get garmin_tip_6_title => 'Restart your watch and phone';
+  String get garmin_tip_6_title => 'کاتژمێر و مۆبایلەکەت ڕیستارت بکە';
 
   @override
   String get garmin_tip_6_body =>
-      'Restart both, open Garmin Connect, then open MAWAQIT.';
+      'هەردووکیان ڕیستارت بکە، Garmin Connect بکەرەوە، پاشان MAWAQIT بکەرەوە.';
 }

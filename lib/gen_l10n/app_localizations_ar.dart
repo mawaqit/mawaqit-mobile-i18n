@@ -5261,233 +5261,240 @@ class AppLocalizationsAr extends AppLocalizations {
       'اضغط مطولًا على مسجد واسحبه لتغيير الترتيب. المسجد رقم 1 هو مسجدك الرئيسي.';
 
   @override
-  String get garmin_section_watch => 'Watch';
+  String get garmin_section_watch => 'الساعة';
 
   @override
-  String get garmin_watch => 'Garmin watch';
+  String get garmin_watch => 'ساعة Garmin';
 
   @override
-  String get garmin_need_help => 'Need help?';
+  String get garmin_need_help => 'تحتاج إلى مساعدة؟';
 
   @override
-  String get garmin_bt_title => 'Allow Bluetooth';
+  String get garmin_bt_title => 'السماح بالبلوتوث';
 
   @override
   String get garmin_bt_body =>
-      'MAWAQIT uses Bluetooth to send prayer times to your Garmin watch.';
+      'يستخدم MAWAQIT البلوتوث لإرسال أوقات الصلاة إلى ساعة Garmin الخاصة بك.';
 
   @override
-  String get garmin_bt_off_title => 'Bluetooth is off';
+  String get garmin_bt_off_title => 'البلوتوث متوقف';
 
   @override
   String get garmin_bt_off_body =>
-      'Turn it on for MAWAQIT in Settings, then come back here.';
+      'فعّله لتطبيق MAWAQIT من الإعدادات، ثم عُد إلى هنا.';
 
   @override
-  String get garmin_choose_title => 'Choose your watch';
+  String get garmin_choose_title => 'اختر ساعتك';
 
   @override
   String get garmin_choose_body =>
-      'Garmin Connect opens. Pick your watch, then come back to MAWAQIT.';
+      'سيُفتح Garmin Connect. اختر ساعتك، ثم عُد إلى MAWAQIT.';
 
   @override
-  String get garmin_install_title => 'Get the watch app';
+  String get garmin_install_title => 'ثبّت تطبيق الساعة';
 
   @override
   String garmin_install_body(Object watch) {
-    return 'Install MAWAQIT from the Connect IQ Store, then open it on your $watch.';
+    return 'ثبّت MAWAQIT من Connect IQ Store، ثم افتحه على $watch.';
   }
 
   @override
-  String get garmin_open_store => 'Open Store';
+  String get garmin_open_store => 'افتح المتجر';
 
   @override
-  String get garmin_installed_it => 'I’ve installed it';
+  String get garmin_installed_it => 'تم التثبيت';
 
   @override
   String get garmin_not_installed_yet =>
-      'MAWAQIT isn’t on your watch yet. Wait for the install to finish, then try again.';
+      'لم يُثبَّت MAWAQIT على ساعتك بعد. انتظر حتى يكتمل التثبيت، ثم حاول مرة أخرى.';
 
   @override
   String garmin_all_set_body(Object mosque, Object watch) {
-    return 'Prayer times for $mosque are on your $watch. Open MAWAQIT on the watch to see them.';
+    return 'أوقات الصلاة في $mosque موجودة الآن على $watch. افتح MAWAQIT على الساعة لعرضها.';
   }
 
   @override
-  String get garmin_ready_title => 'Your watch is ready';
+  String get garmin_ready_title => 'ساعتك جاهزة';
 
   @override
-  String get garmin_ready_body => 'Updated each time you open MAWAQIT.';
+  String get garmin_ready_body => 'تُحدَّث الأوقات كلما فتحت MAWAQIT.';
 
   @override
-  String get garmin_sending_title => 'Sending prayer times…';
+  String get garmin_sending_title => 'جارٍ إرسال أوقات الصلاة…';
 
   @override
-  String get garmin_sending_body => 'Keep MAWAQIT open for a moment.';
+  String get garmin_sending_body => 'أبقِ MAWAQIT مفتوحًا للحظات.';
 
   @override
-  String get garmin_sending => 'Sending…';
+  String get garmin_sending => 'جارٍ الإرسال…';
 
   @override
-  String get garmin_not_sent_title => 'Prayer times not sent yet';
+  String get garmin_not_sent_title => 'لم تُرسَل أوقات الصلاة بعد';
 
   @override
   String get garmin_not_sent_body =>
-      'Keep your watch close and MAWAQIT open, then try again.';
+      'أبقِ ساعتك قريبة منك وتطبيق MAWAQIT مفتوحًا، ثم حاول مرة أخرى.';
 
   @override
-  String get garmin_not_yet => 'Not yet';
+  String get garmin_not_yet => 'لم يتم بعد';
 
   @override
-  String get garmin_not_nearby_title => 'Your watch isn’t nearby';
+  String get garmin_not_nearby_title => 'ساعتك ليست قريبة';
 
   @override
   String get garmin_not_nearby_body =>
-      'Its prayer times still work. Open MAWAQIT near your watch to update them.';
+      'ما زالت أوقات الصلاة متاحة عليها. افتح MAWAQIT بالقرب منها لتحديث الأوقات.';
 
   @override
   String get garmin_status_bt_off_body =>
-      'Your watch keeps its prayer times. Turn Bluetooth on to update them.';
+      'تحتفظ ساعتك بأوقات الصلاة. شغّل البلوتوث لتحديثها.';
 
   @override
-  String get garmin_app_missing_title => 'App not on your watch';
+  String get garmin_app_missing_title => 'التطبيق ليس على ساعتك';
 
   @override
   String get garmin_app_missing_body =>
-      'Install it again from the Connect IQ Store, then open it on your watch.';
+      'ثبّته مجددًا من Connect IQ Store، ثم افتحه على ساعتك.';
 
   @override
-  String get garmin_open_ciq_store => 'Open Connect IQ Store';
+  String get garmin_open_ciq_store => 'افتح Connect IQ Store';
 
   @override
   String garmin_ending_title(num days) {
     String _temp0 = intl.Intl.pluralLogic(
       days,
       locale: localeName,
-      other: 'Prayer times end in $days days',
-      one: 'Prayer times end in $days day',
+      other: 'تنتهي أوقات الصلاة بعد $days يوم',
+      many: 'تنتهي أوقات الصلاة بعد $days يومًا',
+      few: 'تنتهي أوقات الصلاة بعد $days أيام',
+      two: 'تنتهي أوقات الصلاة بعد $days يوم',
+      one: 'تنتهي أوقات الصلاة بعد $days يوم',
+      zero: 'تنتهي أوقات الصلاة بعد $days يوم',
     );
     return '$_temp0';
   }
 
   @override
-  String get garmin_ended_title => 'Prayer times on your watch have ended';
+  String get garmin_ended_title => 'انتهت أوقات الصلاة على ساعتك';
 
   @override
   String get garmin_ending_body =>
-      'Open MAWAQIT near your watch to send the next 30 days.';
+      'افتح MAWAQIT بالقرب من ساعتك لإرسال أوقات الـ 30 يومًا القادمة.';
 
   @override
-  String get garmin_last_sent => 'Last sent';
+  String get garmin_last_sent => 'آخر إرسال';
 
   @override
-  String get garmin_send_again => 'Send prayer times again';
+  String get garmin_send_again => 'أعد إرسال أوقات الصلاة';
 
   @override
-  String get garmin_connected => 'Connected';
+  String get garmin_connected => 'متصلة';
 
   @override
-  String get garmin_not_connected => 'Not connected';
+  String get garmin_not_connected => 'غير متصلة';
 
   @override
-  String get garmin_app_missing => 'App missing';
+  String get garmin_app_missing => 'التطبيق غير مثبّت';
 
   @override
-  String get garmin_needs_attention => 'Needs attention';
+  String get garmin_needs_attention => 'تحتاج إلى انتباهك';
 
   @override
   String garmin_watches(num count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count watches',
-      one: '$count watch',
+      other: '$count ساعة ذكية',
+      many: '$count ساعة ذكية',
+      few: '$count ساعات ذكية',
+      two: '$count ساعة ذكية',
+      one: '$count ساعة ذكية',
+      zero: '$count ساعة ذكية',
     );
     return '$_temp0';
   }
 
   @override
-  String get garmin_not_syncing => 'Watch not syncing?';
+  String get garmin_not_syncing => 'الساعة لا تتزامن؟';
 
   @override
-  String get garmin_face_title => 'Next prayer on your watch face';
+  String get garmin_face_title => 'الصلاة التالية على واجهة ساعتك';
 
   @override
-  String get garmin_face_body => 'Glance and watch face guide';
+  String get garmin_face_body => 'دليل اللمحات وواجهة الساعة';
 
   @override
-  String get garmin_choose_other => 'Choose a different watch';
+  String get garmin_choose_other => 'اختر ساعة أخرى';
 
   @override
   String get garmin_keeps_30_days =>
-      'Your watch keeps 30 days of times. Open MAWAQIT once a month to keep them fresh.';
+      'تحتفظ ساعتك بأوقات 30 يومًا. افتح MAWAQIT مرة في الشهر لتبقى محدّثة.';
 
   @override
-  String get garmin_android_title => 'Your watch gets prayer times on its own';
+  String get garmin_android_title => 'تتلقى ساعتك أوقات الصلاة تلقائيًا';
 
   @override
   String get garmin_android_body =>
-      'Nothing to set up. Just keep your watch connected in Garmin Connect.';
+      'لا حاجة إلى أي إعداد. يكفي أن تبقى ساعتك متصلة في Garmin Connect.';
 
   @override
   String get garmin_help_intro =>
-      'Try these in order. Check your watch after each one.';
+      'جرّب هذه الخطوات بالترتيب، وتحقق من ساعتك بعد كل خطوة.';
 
   @override
-  String get garmin_help_still => 'Still not working?';
+  String get garmin_help_still => 'ما زالت المشكلة قائمة؟';
 
   @override
-  String get garmin_help_still_body =>
-      'Tell us your phone and watch model and we’ll help.';
+  String get garmin_help_still_body => 'أخبرنا بطراز هاتفك وساعتك وسنساعدك.';
 
   @override
-  String get garmin_help_guide => 'Read the full guide';
+  String get garmin_help_guide => 'اقرأ الدليل الكامل';
 
   @override
-  String get garmin_help_contact => 'Contact support';
+  String get garmin_help_contact => 'تواصل مع الدعم';
 
   @override
-  String get garmin_tip_1_title => 'Open MAWAQIT and wait a minute';
+  String get garmin_tip_1_title => 'افتح MAWAQIT وانتظر دقيقة';
 
   @override
   String get garmin_tip_1_body =>
-      'Keep your watch near your phone. Times are sent within a minute.';
+      'أبقِ ساعتك قريبة من هاتفك. تُرسَل الأوقات خلال دقيقة.';
 
   @override
-  String get garmin_tip_2_title => 'Check Garmin Connect';
+  String get garmin_tip_2_title => 'تحقق من Garmin Connect';
 
   @override
   String get garmin_tip_2_body =>
-      'Your watch should show as Connected. If not, sync it there first.';
+      'يجب أن تظهر ساعتك «متصلة». إن لم تكن كذلك، فزامنها هناك أولًا.';
 
   @override
-  String get garmin_tip_2_action => 'Open Garmin Connect';
+  String get garmin_tip_2_action => 'افتح Garmin Connect';
 
   @override
-  String get garmin_tip_3_title => 'Turn Bluetooth off and on';
+  String get garmin_tip_3_title => 'أوقف البلوتوث ثم شغّله';
 
   @override
   String get garmin_tip_3_body =>
-      'Turn Bluetooth off, wait 10 seconds, turn it on, then open MAWAQIT.';
+      'أوقف البلوتوث، وانتظر 10 ثوانٍ، ثم شغّله وافتح MAWAQIT.';
 
   @override
-  String get garmin_tip_4_title => 'Allow Bluetooth for MAWAQIT';
+  String get garmin_tip_4_title => 'اسمح بالبلوتوث لتطبيق MAWAQIT';
 
   @override
   String get garmin_tip_4_body =>
-      'In iPhone Settings › MAWAQIT, turn on Bluetooth.';
+      'على iPhone، افتح الإعدادات › MAWAQIT وشغّل البلوتوث.';
 
   @override
-  String get garmin_tip_5_title => 'Choose your watch again';
+  String get garmin_tip_5_title => 'اختر ساعتك من جديد';
 
   @override
   String get garmin_tip_5_body =>
-      'Pick your watch in Garmin Connect, then come back.';
+      'اختر ساعتك في Garmin Connect، ثم عُد إلى هنا.';
 
   @override
-  String get garmin_tip_6_title => 'Restart your watch and phone';
+  String get garmin_tip_6_title => 'أعد تشغيل ساعتك وهاتفك';
 
   @override
   String get garmin_tip_6_body =>
-      'Restart both, open Garmin Connect, then open MAWAQIT.';
+      'أعد تشغيلهما، ثم افتح Garmin Connect، وبعده افتح MAWAQIT.';
 }

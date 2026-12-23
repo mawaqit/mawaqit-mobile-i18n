@@ -5238,7 +5238,7 @@ class AppLocalizationsUg extends AppLocalizations {
       'تەرتىپنى ئۆزگەرتىش ئۈچۈن مەسچىتنى بېسىپ تۇرۇپ سۆرەڭ. 1-نومۇرلۇق مەسچىت ئاساسىي مەسچىتىڭىز.';
 
   @override
-  String get garmin_section_watch => 'كۆزەت';
+  String get garmin_section_watch => 'سائەت';
 
   @override
   String get garmin_watch => 'Garmin سائىتى';
@@ -5265,14 +5265,14 @@ class AppLocalizationsUg extends AppLocalizations {
 
   @override
   String get garmin_choose_body =>
-      'Garmin باغلىنىشى ئوچۇق. سائەتنى تاللاپ ئاندىن مەۋاقىتقا قايتىڭ.';
+      'Garmin Connect ئېچىلىدۇ. سائىتىڭىزنى تاللاپ، MAWAQIT قا قايتىپ كېلىڭ.';
 
   @override
   String get garmin_install_title => 'سائەت ئەپكە ئېرىش';
 
   @override
   String garmin_install_body(Object watch) {
-    return 'باغلانغان IQ دۇكىنىدىن مەۋاقىتنى ئورنىتىپ ئاندىن $watch دا ئېچىڭ.';
+    return '$watch ئۈچۈن Connect IQ Store دىن MAWAQIT نى ئورنىتىڭ، ئاندىن ئۇنى سائەتتە ئېچىڭ.';
   }
 
   @override
@@ -5310,13 +5310,13 @@ class AppLocalizationsUg extends AppLocalizations {
 
   @override
   String get garmin_not_sent_body =>
-      'مەۋاقىتنى ئوچۇق قويۇپ، سائىتىڭىزنى تاقاپ، ئاندىن قايتا سىناڭ.';
+      'سائىتىڭىزنى يېقىن، MAWAQIT نى ئوچۇق تۇتۇپ، قايتا سىناڭ.';
 
   @override
   String get garmin_not_yet => 'ياق تېخى';
 
   @override
-  String get garmin_not_nearby_title => 'سائىتىڭىز يېقىن ئەتراپتا ئەمەسمۇ';
+  String get garmin_not_nearby_title => 'سائىتىڭىز يېقىن ئەتراپتا ئەمەس';
 
   @override
   String get garmin_not_nearby_body =>
@@ -5331,10 +5331,10 @@ class AppLocalizationsUg extends AppLocalizations {
 
   @override
   String get garmin_app_missing_body =>
-      'باغلانغان IQ دۇكىنىدىن مەۋاقىتنى ئورنىتىپ ئاندىن ئۇنى سائىتىڭىزدە ئېچىڭ.';
+      'ئۇنى Connect IQ Store دىن قايتا ئورنىتىڭ، ئاندىن سائىتىڭىزدا ئېچىڭ.';
 
   @override
-  String get garmin_open_ciq_store => 'باغلانغان IQ دۇكىنىنى ئاچ';
+  String get garmin_open_ciq_store => 'Connect IQ Store نى ئېچىش';
 
   @override
   String garmin_ending_title(num days) {
@@ -5377,8 +5377,8 @@ class AppLocalizationsUg extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count سائەت',
-      one: '$count سائەت',
+      other: '$count دانە سائەت',
+      one: '$count دانە سائەت',
     );
     return '$_temp0';
   }
@@ -5400,11 +5400,11 @@ class AppLocalizationsUg extends AppLocalizations {
       'سائىتىڭىز 30 كۈنلۈك ناماز ۋاقتىنى ساقلايدۇ. ئۇلارنى يېڭىلاش ئۈچۈن مەۋاقىتنى ئايدا بىر ئېچىڭ.';
 
   @override
-  String get garmin_android_title => 'سائىتىڭىز ئۆزىدىكى ناماز ۋاقتغا ئېرىشىدۇ';
+  String get garmin_android_title => 'سائىتىڭىز ناماز ۋاقىتلىرىنى ئۆزى ئالىدۇ';
 
   @override
   String get garmin_android_body =>
-      'ھېچنېمە تەڭشەلمىگەن. Garmin باغلىنىشتا سائىتىڭىزنى باغلىنىش ھالىتىدە تۇتۇڭ.';
+      'ھېچنېمىنى تەڭشەش كېرەك ئەمەس. سائىتىڭىزنى Garmin Connect تە ئۇلانغان ھالەتتە تۇتسىڭىزلا بولىدۇ.';
 
   @override
   String get garmin_help_intro =>
@@ -5431,14 +5431,14 @@ class AppLocalizationsUg extends AppLocalizations {
       'سائىتىڭىزنى تېلېفونىڭىزغا يېقىن تۇتۇڭ. ناماز ۋاقتى بىر مىنۇت ئىچىدە يوللىنىدۇ.';
 
   @override
-  String get garmin_tip_2_title => 'Garmin سائىتىنىڭ باغلىنىشىنى تەكشۈرۈڭ';
+  String get garmin_tip_2_title => 'Garmin Connect نى تەكشۈرۈڭ';
 
   @override
   String get garmin_tip_2_body =>
       'سائىتىڭىز باغلاندى دەپ كۆرۈنۈشى كېرەك. ئەگەر ئۇنداق بولمىسا، ئالدى بىلەن ئۇنى قەدەمداشلاڭ.';
 
   @override
-  String get garmin_tip_2_action => 'Garmin سائىتىنىڭ باغلىنىشىنى ئېچىڭ';
+  String get garmin_tip_2_action => 'Garmin Connect نى ئېچىش';
 
   @override
   String get garmin_tip_3_title => 'كۆكچىشنى تاقاپ ئاندىن ئېچىڭ';
@@ -5458,12 +5458,12 @@ class AppLocalizationsUg extends AppLocalizations {
 
   @override
   String get garmin_tip_5_body =>
-      'Garmin باغلىنىشتا سائىتىڭىزنى تاللاپ ئاندىن قايتىپ كېلىڭ.';
+      'Garmin Connect تە سائىتىڭىزنى تاللاڭ، ئاندىن قايتىپ كېلىڭ.';
 
   @override
   String get garmin_tip_6_title => 'سائەت ۋە تېلېفوننى قايتا قوزغىتىڭ';
 
   @override
   String get garmin_tip_6_body =>
-      'ھەر ئىككىسىنى قايتا قوزغىتىپ، Garmin باغلىنىشنى ئېچىپ ئاندىن مەۋاقىتنى ئېچىڭ.';
+      'ھەر ئىككىسىنى قايتا قوزغىتىڭ، Garmin Connect نى ئېچىڭ، ئاندىن MAWAQIT نى ئېچىڭ.';
 }
