@@ -1,5 +1,5 @@
 {
-    "@@locale": "fa_AF",
+    "@@locale": "fa-AF",
     "bottomNavbar_mawaqit": "مواقیت",
     "@bottomNavbar_mawaqit": {
         "description": "_",
@@ -4470,7 +4470,7 @@
     "@garmin_ready_title": {
         "description": "Watch status screen, title when everything works."
     },
-    "garmin_ready_body": "Updated each time you open MAWAQIT.",
+    "garmin_ready_body": "Prayer times update each time you open MAWAQIT.",
     "@garmin_ready_body": {
         "description": "Status screen, text under \"Your watch is ready\"."
     },
