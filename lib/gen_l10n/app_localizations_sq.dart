@@ -5335,7 +5335,8 @@ class AppLocalizationsSq extends AppLocalizations {
   String get garmin_ready_title => 'Ora jote është gati';
 
   @override
-  String get garmin_ready_body => 'Përditësohet sa herë që hap MAWAQIT.';
+  String get garmin_ready_body =>
+      'Kohët e namazit përditësohen sa herë që hap MAWAQIT.';
 
   @override
   String get garmin_sending_title => 'Po dërgohen kohët e namazit…';

@@ -5276,7 +5276,7 @@ class AppLocalizationsId extends AppLocalizations {
 
   @override
   String get garmin_ready_body =>
-      'Diperbarui setiap kali kamu membuka MAWAQIT.';
+      'Jadwal salat diperbarui setiap kali kamu membuka MAWAQIT.';
 
   @override
   String get garmin_sending_title => 'Mengirim jadwal salat…';

@@ -5310,7 +5310,8 @@ class AppLocalizationsHu extends AppLocalizations {
   String get garmin_ready_title => 'Az órád készen áll';
 
   @override
-  String get garmin_ready_body => 'A MAWAQIT minden megnyitásakor frissül.';
+  String get garmin_ready_body =>
+      'Az imaidők a MAWAQIT minden megnyitásakor frissülnek.';
 
   @override
   String get garmin_sending_title => 'Imaidők küldése…';

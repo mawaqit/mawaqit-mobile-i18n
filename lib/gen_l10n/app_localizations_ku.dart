@@ -5301,7 +5301,8 @@ class AppLocalizationsKu extends AppLocalizations {
   String get garmin_ready_title => 'کاتژمێرەکەت ئامادەیە';
 
   @override
-  String get garmin_ready_body => 'هەر جارێک MAWAQIT بکەیتەوە، نوێ دەبێتەوە.';
+  String get garmin_ready_body =>
+      'هەر جارێک MAWAQIT بکەیتەوە، کاتەکانی نوێژ نوێ دەبنەوە.';
 
   @override
   String get garmin_sending_title => 'کاتەکانی نوێژ دەنێردرێن…';

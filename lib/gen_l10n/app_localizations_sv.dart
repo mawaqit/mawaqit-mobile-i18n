@@ -5285,7 +5285,8 @@ class AppLocalizationsSv extends AppLocalizations {
   String get garmin_ready_title => 'Din klocka är redo';
 
   @override
-  String get garmin_ready_body => 'Uppdateras varje gång du öppnar MAWAQIT.';
+  String get garmin_ready_body =>
+      'Bönetiderna uppdateras varje gång du öppnar MAWAQIT.';
 
   @override
   String get garmin_sending_title => 'Skickar bönetider...';

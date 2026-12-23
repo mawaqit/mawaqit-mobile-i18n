@@ -9524,7 +9524,7 @@ abstract class AppLocalizations {
   /// Status screen, text under "Your watch is ready".
   ///
   /// In en, this message translates to:
-  /// **'Updated each time you open MAWAQIT.'**
+  /// **'Prayer times update each time you open MAWAQIT.'**
   String get garmin_ready_body;
 
   /// Title while prayer times are being sent.

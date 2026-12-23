@@ -5294,7 +5294,8 @@ class AppLocalizationsUg extends AppLocalizations {
   String get garmin_ready_title => 'سائىتىڭىز تەييار بولدى';
 
   @override
-  String get garmin_ready_body => 'ھەر قېتىم مەۋاقىتنى ئاچقاندا يېڭىلىنىدۇ.';
+  String get garmin_ready_body =>
+      'ناماز ۋاقىتلىرى ھەر قېتىم مەۋاقىتنى ئاچقاندا يېڭىلىنىدۇ.';
 
   @override
   String get garmin_sending_title => 'ناماز ۋاقتىنى يوللاۋاتىدۇ…';

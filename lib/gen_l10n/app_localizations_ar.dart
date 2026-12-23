@@ -5317,7 +5317,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get garmin_ready_title => 'ساعتك جاهزة';
 
   @override
-  String get garmin_ready_body => 'تُحدَّث الأوقات كلما فتحت MAWAQIT.';
+  String get garmin_ready_body => 'تُحدَّث أوقات الصلاة كلما فتحت MAWAQIT.';
 
   @override
   String get garmin_sending_title => 'جارٍ إرسال أوقات الصلاة…';

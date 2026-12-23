@@ -5337,7 +5337,8 @@ class AppLocalizationsBs extends AppLocalizations {
   String get garmin_ready_title => 'Tvoj sat je spreman';
 
   @override
-  String get garmin_ready_body => 'Ažurira se svaki put kad otvoriš MAWAQIT.';
+  String get garmin_ready_body =>
+      'Namaska vremena se ažuriraju svaki put kad otvoriš MAWAQIT.';
 
   @override
   String get garmin_sending_title => 'Slanje namaskih vremena…';

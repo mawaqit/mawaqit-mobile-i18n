@@ -5359,7 +5359,8 @@ class AppLocalizationsRu extends AppLocalizations {
   String get garmin_ready_title => 'Ваши часы готовы';
 
   @override
-  String get garmin_ready_body => 'Обновляются при каждом открытии MAWAQIT.';
+  String get garmin_ready_body =>
+      'Время намазов обновляется при каждом открытии MAWAQIT.';
 
   @override
   String get garmin_sending_title => 'Отправляем время намазов…';
