@@ -5225,7 +5225,7 @@ class AppLocalizationsUg extends AppLocalizations {
       'تەرتىپنى ئۆزگەرتىش ئۈچۈن مەسچىتنى تۇتقۇچىدىن سۆرەڭ. 1 ئاساسىي مەسچىتىڭىز، ئەڭ ئاستىدا، باش بەت مۇشۇ تەرتىپتە سۈرۈلىدۇ.';
 
   @override
-  String get always_first => 'Always 1st';
+  String get always_first => 'ھەمىشە بىرىنچى';
 
   @override
   String get move_up => 'يۇقىرىغا يۆتكە';
@@ -5236,4 +5236,234 @@ class AppLocalizationsUg extends AppLocalizations {
   @override
   String get reorder_hold_hint =>
       'تەرتىپنى ئۆزگەرتىش ئۈچۈن مەسچىتنى بېسىپ تۇرۇپ سۆرەڭ. 1-نومۇرلۇق مەسچىت ئاساسىي مەسچىتىڭىز.';
+
+  @override
+  String get garmin_section_watch => 'كۆزەت';
+
+  @override
+  String get garmin_watch => 'Garmin سائىتى';
+
+  @override
+  String get garmin_need_help => 'ياردەم كېرەكمۇ؟';
+
+  @override
+  String get garmin_bt_title => 'كۆكچىشقا يول قويىدۇ';
+
+  @override
+  String get garmin_bt_body =>
+      'مەۋاقىت كۆكچىش ئارقىلىق ناماز ۋاقتىنى Garmin سائىتىگە يوللايدۇ.';
+
+  @override
+  String get garmin_bt_off_title => 'كۆكچىش تاقاق';
+
+  @override
+  String get garmin_bt_off_body =>
+      'تەڭشەكتە مەۋاقىت ئۈچۈن كۆكچىشنى ئېچىپ ئاندىن بۇ جايغا قايتىڭ.';
+
+  @override
+  String get garmin_choose_title => 'سائەت تاللىنىدۇ';
+
+  @override
+  String get garmin_choose_body =>
+      'Garmin باغلىنىشى ئوچۇق. سائەتنى تاللاپ ئاندىن مەۋاقىتقا قايتىڭ.';
+
+  @override
+  String get garmin_install_title => 'سائەت ئەپكە ئېرىش';
+
+  @override
+  String garmin_install_body(Object watch) {
+    return 'باغلانغان IQ دۇكىنىدىن مەۋاقىتنى ئورنىتىپ ئاندىن $watch دا ئېچىڭ.';
+  }
+
+  @override
+  String get garmin_open_store => 'دۇكاننى ئاچ';
+
+  @override
+  String get garmin_installed_it => 'ئورناتتىم';
+
+  @override
+  String get garmin_not_installed_yet =>
+      'سائىتىڭىزدە تېخى مەۋاقىت يوق. ئورنىتىشنىڭ تاماملىنىشىنى كۈتۈپ ئاندىن قايتا سىناڭ.';
+
+  @override
+  String garmin_all_set_body(Object mosque, Object watch) {
+    return '$mosque نىڭ ناماز ۋاقتى $watch سائىتىڭىزدە. مەۋاقىتنى سائىتىڭىزدە ئېچىپ ئۇلارنى كۆرەلەيسىز.';
+  }
+
+  @override
+  String get garmin_ready_title => 'سائىتىڭىز تەييار بولدى';
+
+  @override
+  String get garmin_ready_body => 'ھەر قېتىم مەۋاقىتنى ئاچقاندا يېڭىلىنىدۇ.';
+
+  @override
+  String get garmin_sending_title => 'ناماز ۋاقتىنى يوللاۋاتىدۇ…';
+
+  @override
+  String get garmin_sending_body => 'مەۋاقىتنى ئازراق ۋاقىت ئوچۇق قويۇڭ.';
+
+  @override
+  String get garmin_sending => 'يوللاۋاتىدۇ…';
+
+  @override
+  String get garmin_not_sent_title => 'ناماز ۋاقتى تېخى يوللانمىدى';
+
+  @override
+  String get garmin_not_sent_body =>
+      'مەۋاقىتنى ئوچۇق قويۇپ، سائىتىڭىزنى تاقاپ، ئاندىن قايتا سىناڭ.';
+
+  @override
+  String get garmin_not_yet => 'ياق تېخى';
+
+  @override
+  String get garmin_not_nearby_title => 'سائىتىڭىز يېقىن ئەتراپتا ئەمەسمۇ';
+
+  @override
+  String get garmin_not_nearby_body =>
+      'ناماز ۋاقىتى ئىشلەۋاتىدۇ. ئۇلارنى يېڭىلاش ئۈچۈن مەۋاقىتنى سائىتىڭىزنىڭ ئەتراپىدا ئېچىڭ.';
+
+  @override
+  String get garmin_status_bt_off_body =>
+      'سائىتىڭىز ئۆزىدىكى ناماز ۋاقتىنى ساقلاپ قالىدۇ. ئۇلارنى يېڭىلاش ئۈچۈن كۆكچىشنى ئېچىڭ.';
+
+  @override
+  String get garmin_app_missing_title => 'سائىتىڭىزدە ئەپ يوق';
+
+  @override
+  String get garmin_app_missing_body =>
+      'باغلانغان IQ دۇكىنىدىن مەۋاقىتنى ئورنىتىپ ئاندىن ئۇنى سائىتىڭىزدە ئېچىڭ.';
+
+  @override
+  String get garmin_open_ciq_store => 'باغلانغان IQ دۇكىنىنى ئاچ';
+
+  @override
+  String garmin_ending_title(num days) {
+    String _temp0 = intl.Intl.pluralLogic(
+      days,
+      locale: localeName,
+      other: 'ناماز ۋاقتى $days كۈندە ئاخىرلىشىدۇ',
+      one: 'ناماز ۋاقتى $days كۈندە ئاخىرلىشىدۇ',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get garmin_ended_title => 'سائىتىڭىزدىكى ناماز ۋاقتى ئاخىرلاشتى';
+
+  @override
+  String get garmin_ending_body =>
+      'كېيىنكى 30 كۈننى يوللاش ئۈچۈن مەۋاقىتنى سائىتىڭىزنىڭ ئەتراپىدا ئېچىڭ.';
+
+  @override
+  String get garmin_last_sent => 'ئاخىرقى يوللىغان ۋاقىت';
+
+  @override
+  String get garmin_send_again => 'ناماز ۋاقتىنى قايتا يوللا';
+
+  @override
+  String get garmin_connected => 'باغلاندى';
+
+  @override
+  String get garmin_not_connected => 'باغلانمىدى';
+
+  @override
+  String get garmin_app_missing => 'ئەپ كەم';
+
+  @override
+  String get garmin_needs_attention => 'دىققەت قىلىڭ';
+
+  @override
+  String garmin_watches(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count سائەت',
+      one: '$count سائەت',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get garmin_not_syncing => 'سائەت قەدەمداشلانمىدىمۇ؟';
+
+  @override
+  String get garmin_face_title => 'كېيىنكى ناماز ۋاقتى سائىتىڭىزنىڭ يۈزىدە';
+
+  @override
+  String get garmin_face_body => 'قاراش ۋە سائەت يۈزى قوللانمىسى';
+
+  @override
+  String get garmin_choose_other => 'پەرقلىق سائەت تاللىنىدۇ';
+
+  @override
+  String get garmin_keeps_30_days =>
+      'سائىتىڭىز 30 كۈنلۈك ناماز ۋاقتىنى ساقلايدۇ. ئۇلارنى يېڭىلاش ئۈچۈن مەۋاقىتنى ئايدا بىر ئېچىڭ.';
+
+  @override
+  String get garmin_android_title => 'سائىتىڭىز ئۆزىدىكى ناماز ۋاقتغا ئېرىشىدۇ';
+
+  @override
+  String get garmin_android_body =>
+      'ھېچنېمە تەڭشەلمىگەن. Garmin باغلىنىشتا سائىتىڭىزنى باغلىنىش ھالىتىدە تۇتۇڭ.';
+
+  @override
+  String get garmin_help_intro =>
+      'بۇلارنى تەرتىپ بويىچە سىناڭ. ھەر بىرىنى سىناپ سائىتىڭىزنى تەكشۈرۈڭ.';
+
+  @override
+  String get garmin_help_still => 'يەنىلا ئىشلىمەيۋاتامدۇ؟';
+
+  @override
+  String get garmin_help_still_body =>
+      'تېلېفون ۋە سائىتىڭىزنىڭ ماركىسىنى بىزگە ئېيتسىڭىز ياردەم قىلىمىز.';
+
+  @override
+  String get garmin_help_guide => 'تولۇق قوللانمىنى ئوقۇڭ';
+
+  @override
+  String get garmin_help_contact => 'قوللاش مۇلازىمىتى بىلەن ئالاقىلىشىڭ';
+
+  @override
+  String get garmin_tip_1_title => 'مەۋاقىتنى ئېچىپ ئاندىن سەل كۈتۈڭ';
+
+  @override
+  String get garmin_tip_1_body =>
+      'سائىتىڭىزنى تېلېفونىڭىزغا يېقىن تۇتۇڭ. ناماز ۋاقتى بىر مىنۇت ئىچىدە يوللىنىدۇ.';
+
+  @override
+  String get garmin_tip_2_title => 'Garmin سائىتىنىڭ باغلىنىشىنى تەكشۈرۈڭ';
+
+  @override
+  String get garmin_tip_2_body =>
+      'سائىتىڭىز باغلاندى دەپ كۆرۈنۈشى كېرەك. ئەگەر ئۇنداق بولمىسا، ئالدى بىلەن ئۇنى قەدەمداشلاڭ.';
+
+  @override
+  String get garmin_tip_2_action => 'Garmin سائىتىنىڭ باغلىنىشىنى ئېچىڭ';
+
+  @override
+  String get garmin_tip_3_title => 'كۆكچىشنى تاقاپ ئاندىن ئېچىڭ';
+
+  @override
+  String get garmin_tip_3_body =>
+      'كۆكچىشنى تاقاپ، 10 سېكۇنت كۈتۈپ، ئۇنى قايتا ئېچىپ، ئاندىن مەۋاقىتنى ئېچىڭ.';
+
+  @override
+  String get garmin_tip_4_title => 'مەۋاقىتنىڭ كۆكچىش ئىشلىتىشىگە يول قويىدۇ';
+
+  @override
+  String get garmin_tip_4_body => 'iPhone تەڭشىكى › مەۋاقىت، كۆكچىشنى ئېچىڭ.';
+
+  @override
+  String get garmin_tip_5_title => 'سائىتىڭىزنى قايتا تاللاڭ';
+
+  @override
+  String get garmin_tip_5_body =>
+      'Garmin باغلىنىشتا سائىتىڭىزنى تاللاپ ئاندىن قايتىپ كېلىڭ.';
+
+  @override
+  String get garmin_tip_6_title => 'سائەت ۋە تېلېفوننى قايتا قوزغىتىڭ';
+
+  @override
+  String get garmin_tip_6_body =>
+      'ھەر ئىككىسىنى قايتا قوزغىتىپ، Garmin باغلىنىشنى ئېچىپ ئاندىن مەۋاقىتنى ئېچىڭ.';
 }
