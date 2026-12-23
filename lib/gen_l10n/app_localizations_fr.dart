@@ -5211,7 +5211,7 @@ class AppLocalizationsFr extends AppLocalizations {
   String get undo => 'Annuler';
 
   @override
-  String get make_main => 'Définir comme principale';
+  String get make_main => 'Rendre principale';
 
   @override
   String get make_main_confirm_title => 'En faire votre mosquée principale ?';

@@ -5165,7 +5165,7 @@ class AppLocalizationsNl extends AppLocalizations {
   String get undo => 'Ongedaan maken';
 
   @override
-  String get make_main => 'Hoofdmoskee maken';
+  String get make_main => 'Als hoofdmoskee';
 
   @override
   String get make_main_confirm_title => 'Uw hoofdmoskee maken?';

@@ -1182,7 +1182,7 @@ class AppLocalizationsBn extends AppLocalizations {
       'অর্ডার পরিবর্তন এবং প্রধান মসজিদ সেট করতে মসজিদগুলি টেনে আনুন এবং ছেড়ে দিন';
 
   @override
-  String get remove => 'সংরক্ষণ';
+  String get remove => 'সরান';
 
   @override
   String get save => 'সেভ করুন';

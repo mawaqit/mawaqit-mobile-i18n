@@ -4322,7 +4322,7 @@
     "@undo": {
         "description": "My mosques: button in the message after a mosque is removed; puts it back. Short."
     },
-    "make_main": "Zur Hauptmoschee",
+    "make_main": "Als Hauptmoschee",
     "@make_main": {
         "description": "My mosques: button that makes the selected mosque the main mosque (the one whose prayer alerts, widget and Live Activity the app uses). Short button label."
     },
