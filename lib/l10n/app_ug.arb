@@ -4470,7 +4470,7 @@
     "@garmin_ready_title": {
         "description": "Watch status screen, title when everything works."
     },
-    "garmin_ready_body": "ھەر قېتىم مەۋاقىتنى ئاچقاندا يېڭىلىنىدۇ.",
+    "garmin_ready_body": "ناماز ۋاقىتلىرى ھەر قېتىم مەۋاقىتنى ئاچقاندا يېڭىلىنىدۇ.",
     "@garmin_ready_body": {
         "description": "Status screen, text under \"Your watch is ready\"."
     },
