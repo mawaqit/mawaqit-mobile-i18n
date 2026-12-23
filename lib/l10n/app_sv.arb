@@ -1,5 +1,5 @@
 {
-    "@@locale": "sv",
+    "@@locale": "sv-SE",
     "bottomNavbar_mawaqit": "MAWAQIT",
     "@bottomNavbar_mawaqit": {
         "description": "_",
@@ -4410,255 +4410,255 @@
     "@garmin_section_watch": {
         "description": "Section heading above the watch row."
     },
-    "garmin_watch": "Garmin-klocka\n",
+    "garmin_watch": "Garmin-klocka",
     "@garmin_watch": {
         "description": "Fallback name when the watch’s own name is unknown; it is what {watch} is replaced with."
     },
-    "garmin_need_help": "Behöver du hjälp?\n",
+    "garmin_need_help": "Behöver du hjälp?",
     "@garmin_need_help": {
         "description": "Link to the help screen."
     },
-    "garmin_bt_title": "Tillåt Bluetooth\n",
+    "garmin_bt_title": "Tillåt Bluetooth",
     "@garmin_bt_title": {
         "description": "Setup step, title: asks for Bluetooth permission."
     },
-    "garmin_bt_body": "MAWAQIT använder Bluetooth för att skicka bönetider till din Garmin-klocka.\n",
+    "garmin_bt_body": "MAWAQIT använder Bluetooth för att skicka bönetider till din Garmin-klocka.",
     "@garmin_bt_body": {
         "description": "Setup step, text under \"Allow Bluetooth\"."
     },
-    "garmin_bt_off_title": "Bluetooth är avstängt\n",
+    "garmin_bt_off_title": "Bluetooth är avstängt",
     "@garmin_bt_off_title": {
         "description": "Setup step, title when Bluetooth is not allowed or off."
     },
-    "garmin_bt_off_body": "Slå på det för MAWAQIT i Inställningar och kom sedan tillbaka hit.\n",
+    "garmin_bt_off_body": "Slå på det för MAWAQIT i Inställningar och kom sedan tillbaka hit.",
     "@garmin_bt_off_body": {
         "description": "Text under \"Bluetooth is off\". Settings means the phone’s settings."
     },
-    "garmin_choose_title": "Välj din klocka\n",
+    "garmin_choose_title": "Välj din klocka",
     "@garmin_choose_title": {
         "description": "Setup step, title for picking a watch; also the button under help tip 5."
     },
-    "garmin_choose_body": "Garmin Connect öppnas. Välj din klocka och kom sedan tillbaka till MAWAQIT.\n",
+    "garmin_choose_body": "Garmin Connect öppnas. Välj din klocka och kom sedan tillbaka till MAWAQIT.",
     "@garmin_choose_body": {
         "description": "Text under \"Choose your watch\"."
     },
-    "garmin_install_title": "Hämta klockappen\n",
+    "garmin_install_title": "Hämta klockappen",
     "@garmin_install_title": {
         "description": "Setup step, title for installing MAWAQIT on the watch."
     },
-    "garmin_install_body": "Installera MAWAQIT från Connect IQ Store och öppna den sedan på din {watch}.\n",
+    "garmin_install_body": "Installera MAWAQIT från Connect IQ Store och öppna den sedan på din {watch}.",
     "@garmin_install_body": {
         "description": "Text under \"Get the watch app\". {watch} is the watch’s model name, e.g. Forerunner 255, or \"Garmin watch\"."
     },
-    "garmin_open_store": "Öppna butiken\n",
+    "garmin_open_store": "Öppna butiken",
     "@garmin_open_store": {
         "description": "Button that opens the Connect IQ Store."
     },
-    "garmin_installed_it": "Jag har installerat den\n",
+    "garmin_installed_it": "Jag har installerat den",
     "@garmin_installed_it": {
         "description": "Button the user taps after installing the watch app."
     },
-    "garmin_not_installed_yet": "MAWAQIT finns inte på din klocka ännu. Vänta tills installationen är klar och försök igen.\n",
+    "garmin_not_installed_yet": "MAWAQIT finns inte på din klocka ännu. Vänta tills installationen är klar och försök igen.",
     "@garmin_not_installed_yet": {
         "description": "Message when the app is still not found after \"I’ve installed it\"."
     },
-    "garmin_all_set_body": "Bönetiderna för {mosque} finns på din {watch}. Öppna MAWAQIT på klockan för att se dem.\n",
+    "garmin_all_set_body": "Bönetiderna för {mosque} finns på din {watch}. Öppna MAWAQIT på klockan för att se dem.",
     "@garmin_all_set_body": {
         "description": "Last setup screen, under \"You’re All Set\". {mosque} is the chosen mosque’s name; {watch} is the watch’s model name or \"Garmin watch\"."
     },
-    "garmin_ready_title": "Din klocka är redo\n",
+    "garmin_ready_title": "Din klocka är redo",
     "@garmin_ready_title": {
         "description": "Watch status screen, title when everything works."
     },
-    "garmin_ready_body": "Uppdateras varje gång du öppnar MAWAQIT.\n",
+    "garmin_ready_body": "Uppdateras varje gång du öppnar MAWAQIT.",
     "@garmin_ready_body": {
         "description": "Status screen, text under \"Your watch is ready\"."
     },
-    "garmin_sending_title": "Skickar bönetider...\n",
+    "garmin_sending_title": "Skickar bönetider...",
     "@garmin_sending_title": {
         "description": "Title while prayer times are being sent."
     },
-    "garmin_sending_body": "Håll MAWAQIT öppet en liten stund.\n",
+    "garmin_sending_body": "Håll MAWAQIT öppet en liten stund.",
     "@garmin_sending_body": {
         "description": "Text under \"Sending prayer times…\"."
     },
-    "garmin_sending": "Skickar...\n",
+    "garmin_sending": "Skickar...",
     "@garmin_sending": {
         "description": "Button label while sending, and the value of the \"Last sent\" row."
     },
-    "garmin_not_sent_title": "Bönetider har inte skickats ännu\n",
+    "garmin_not_sent_title": "Bönetider har inte skickats ännu",
     "@garmin_not_sent_title": {
         "description": "Status screen, title when sending has not succeeded."
     },
-    "garmin_not_sent_body": "Håll klockan nära och MAWAQIT öppet och försök sedan igen.\n",
+    "garmin_not_sent_body": "Håll klockan nära och MAWAQIT öppet och försök sedan igen.",
     "@garmin_not_sent_body": {
         "description": "Text under \"Prayer times not sent yet\"."
     },
-    "garmin_not_yet": "Inte ännu\n",
+    "garmin_not_yet": "Inte ännu",
     "@garmin_not_yet": {
         "description": "Value of the \"Last sent\" row when nothing was ever sent."
     },
-    "garmin_not_nearby_title": "Din klocka är inte i närheten\n",
+    "garmin_not_nearby_title": "Din klocka är inte i närheten",
     "@garmin_not_nearby_title": {
         "description": "Status screen, title when the watch is out of reach."
     },
-    "garmin_not_nearby_body": "Bönetiderna på den fungerar fortfarande. Öppna MAWAQIT nära din klocka för att uppdatera dem.\n",
+    "garmin_not_nearby_body": "Bönetiderna på den fungerar fortfarande. Öppna MAWAQIT nära din klocka för att uppdatera dem.",
     "@garmin_not_nearby_body": {
         "description": "Text under \"Your watch isn’t nearby\". \"Its\" means the watch’s."
     },
-    "garmin_status_bt_off_body": "Din klocka behåller sina bönetider. Slå på Bluetooth för att uppdatera dem.\n",
+    "garmin_status_bt_off_body": "Din klocka behåller sina bönetider. Slå på Bluetooth för att uppdatera dem.",
     "@garmin_status_bt_off_body": {
         "description": "Status screen, text when Bluetooth is off."
     },
-    "garmin_app_missing_title": "Appen finns inte på din klocka\n",
+    "garmin_app_missing_title": "Appen finns inte på din klocka",
     "@garmin_app_missing_title": {
         "description": "Status screen, title when MAWAQIT is not installed on the watch."
     },
-    "garmin_app_missing_body": "Installera den igen från Connect IQ Store och öppna den sedan på din klocka.\n",
+    "garmin_app_missing_body": "Installera den igen från Connect IQ Store och öppna den sedan på din klocka.",
     "@garmin_app_missing_body": {
         "description": "Text under \"App not on your watch\"."
     },
-    "garmin_open_ciq_store": "Öppna Connect IQ Store\n",
+    "garmin_open_ciq_store": "Öppna Connect IQ Store",
     "@garmin_open_ciq_store": {
         "description": "Button under that text."
     },
-    "garmin_ending_title": "{days, plural, one{Bönetiderna tar slut om {days} dag} other{Bönetiderna tar slut om {days} dagar}}\n",
+    "garmin_ending_title": "{days, plural, one{Bönetiderna tar slut om {days} dag} other{Bönetiderna tar slut om {days} dagar}}",
     "@garmin_ending_title": {
         "description": "Status screen, title when the times on the watch are about to run out. {days} is the number of days left."
     },
-    "garmin_ended_title": "Bönetiderna på din klocka har tagit slut\n",
+    "garmin_ended_title": "Bönetiderna på din klocka har tagit slut",
     "@garmin_ended_title": {
         "description": "Status screen, title after the times on the watch have run out."
     },
-    "garmin_ending_body": "Öppna MAWAQIT nära din klocka för att skicka de kommande 30 dagarna.\n",
+    "garmin_ending_body": "Öppna MAWAQIT nära din klocka för att skicka de kommande 30 dagarna.",
     "@garmin_ending_body": {
         "description": "Text under the \"Prayer times end…\" and \"…have ended\" titles."
     },
-    "garmin_last_sent": "Senast skickat\n",
+    "garmin_last_sent": "Senast skickat",
     "@garmin_last_sent": {
         "description": "Label of the row showing when times were last sent."
     },
-    "garmin_send_again": "Skicka bönetider igen\n",
+    "garmin_send_again": "Skicka bönetider igen",
     "@garmin_send_again": {
         "description": "Button on the status screen."
     },
-    "garmin_connected": "Ansluten\n",
+    "garmin_connected": "Ansluten",
     "@garmin_connected": {
         "description": "Short watch status."
     },
-    "garmin_not_connected": "Inte ansluten\n",
+    "garmin_not_connected": "Inte ansluten",
     "@garmin_not_connected": {
         "description": "Short watch status."
     },
-    "garmin_app_missing": "Appen saknas\n",
+    "garmin_app_missing": "Appen saknas",
     "@garmin_app_missing": {
         "description": "Short watch status: MAWAQIT is not installed on the watch."
     },
-    "garmin_needs_attention": "Kräver åtgärd\n",
+    "garmin_needs_attention": "Kräver åtgärd",
     "@garmin_needs_attention": {
         "description": "Short watch status: something needs the user’s action."
     },
-    "garmin_watches": "{count, plural, one{{count} klocka} other{{count} klockor}}\n",
+    "garmin_watches": "{count, plural, one{{count} klocka} other{{count} klockor}}",
     "@garmin_watches": {
         "description": "Number of watches, shown as a short summary. {count} is that number."
     },
-    "garmin_not_syncing": "Synkroniserar inte klockan?\n",
+    "garmin_not_syncing": "Synkroniserar inte klockan?",
     "@garmin_not_syncing": {
         "description": "Link to the help screen, and its title."
     },
-    "garmin_face_title": "Nästa bön på din urtavla\n",
+    "garmin_face_title": "Nästa bön på din urtavla",
     "@garmin_face_title": {
         "description": "Row linking to a guide about the watch face."
     },
-    "garmin_face_body": "Guide för överblickar och urtavlor\n",
+    "garmin_face_body": "Guide för överblickar och urtavlor",
     "@garmin_face_body": {
         "description": "Second line of that row. \"Glance\" and \"watch face\" are Garmin watch features."
     },
-    "garmin_choose_other": "Välj en annan klocka\n",
+    "garmin_choose_other": "Välj en annan klocka",
     "@garmin_choose_other": {
         "description": "Row or button to replace the chosen watch."
     },
-    "garmin_keeps_30_days": "Din klocka sparar tider för 30 dagar. Öppna MAWAQIT en gång i månaden för att hålla dem uppdaterade.\n",
+    "garmin_keeps_30_days": "Din klocka sparar tider för 30 dagar. Öppna MAWAQIT en gång i månaden för att hålla dem uppdaterade.",
     "@garmin_keeps_30_days": {
         "description": "Note on the status screen."
     },
-    "garmin_android_title": "Din klocka hämtar bönetider på egen hand\n",
+    "garmin_android_title": "Din klocka hämtar bönetider på egen hand",
     "@garmin_android_title": {
         "description": "Android only, title: no setup is needed."
     },
-    "garmin_android_body": "Inget att ställa in. Håll bara din klocka ansluten i Garmin Connect.\n",
+    "garmin_android_body": "Inget att ställa in. Håll bara din klocka ansluten i Garmin Connect.",
     "@garmin_android_body": {
         "description": "Text under \"Your watch gets prayer times on its own\"."
     },
-    "garmin_help_intro": "Prova dessa i tur och ordning. Kontrollera din klocka efter varje steg.\n",
+    "garmin_help_intro": "Prova dessa i tur och ordning. Kontrollera din klocka efter varje steg.",
     "@garmin_help_intro": {
         "description": "Help screen \"Watch not syncing?\", text under the title."
     },
-    "garmin_help_still": "Fungerar det fortfarande inte?\n",
+    "garmin_help_still": "Fungerar det fortfarande inte?",
     "@garmin_help_still": {
         "description": "Help screen, heading of the last card."
     },
-    "garmin_help_still_body": "Berätta vilken telefon- och klockmodell du har så hjälper vi dig.\n",
+    "garmin_help_still_body": "Berätta vilken telefon- och klockmodell du har så hjälper vi dig.",
     "@garmin_help_still_body": {
         "description": "Text under \"Still not working?\"."
     },
-    "garmin_help_guide": "Läs hela guiden\n",
+    "garmin_help_guide": "Läs hela guiden",
     "@garmin_help_guide": {
         "description": "Help screen, link to a help-center article."
     },
-    "garmin_help_contact": "Kontakta supporten\n",
+    "garmin_help_contact": "Kontakta supporten",
     "@garmin_help_contact": {
         "description": "Help screen, link to contact support."
     },
-    "garmin_tip_1_title": "Öppna MAWAQIT och vänta en minut\n",
+    "garmin_tip_1_title": "Öppna MAWAQIT och vänta en minut",
     "@garmin_tip_1_title": {
         "description": "Help screen, title of tip 1 of 6."
     },
-    "garmin_tip_1_body": "Håll din klocka nära din telefon. Tiderna skickas inom en minut.\n",
+    "garmin_tip_1_body": "Håll din klocka nära din telefon. Tiderna skickas inom en minut.",
     "@garmin_tip_1_body": {
         "description": "Help screen, text of tip 1."
     },
-    "garmin_tip_2_title": "Kontrollera Garmin Connect\n",
+    "garmin_tip_2_title": "Kontrollera Garmin Connect",
     "@garmin_tip_2_title": {
         "description": "Help screen, title of tip 2 of 6."
     },
-    "garmin_tip_2_body": "Din klocka ska visas som Ansluten. Om inte, synkronisera den där först.\n",
+    "garmin_tip_2_body": "Din klocka ska visas som Ansluten. Om inte, synkronisera den där först.",
     "@garmin_tip_2_body": {
         "description": "Help screen, text of tip 2. \"Connected\" is the status Garmin Connect shows; \"there\" means in Garmin Connect."
     },
-    "garmin_tip_2_action": "Öppna Garmin Connect\n",
+    "garmin_tip_2_action": "Öppna Garmin Connect",
     "@garmin_tip_2_action": {
         "description": "Help screen, button under tip 2."
     },
-    "garmin_tip_3_title": "Stäng av och slå på Bluetooth\n",
+    "garmin_tip_3_title": "Stäng av och slå på Bluetooth",
     "@garmin_tip_3_title": {
         "description": "Help screen, title of tip 3 of 6."
     },
-    "garmin_tip_3_body": "Stäng av Bluetooth, vänta 10 sekunder, slå på det och öppna sedan MAWAQIT.\n",
+    "garmin_tip_3_body": "Stäng av Bluetooth, vänta 10 sekunder, slå på det och öppna sedan MAWAQIT.",
     "@garmin_tip_3_body": {
         "description": "Help screen, text of tip 3."
     },
-    "garmin_tip_4_title": "Tillåt Bluetooth för MAWAQIT\n",
+    "garmin_tip_4_title": "Tillåt Bluetooth för MAWAQIT",
     "@garmin_tip_4_title": {
         "description": "Help screen, title of tip 4 of 6."
     },
-    "garmin_tip_4_body": "Slå på Bluetooth i iPhone Inställningar > MAWAQIT.\n",
+    "garmin_tip_4_body": "Slå på Bluetooth i iPhone Inställningar > MAWAQIT.",
     "@garmin_tip_4_body": {
         "description": "Help screen, text of tip 4. \"iPhone Settings › MAWAQIT\" is a path in the iPhone’s settings; › separates the levels."
     },
-    "garmin_tip_5_title": "Välj din klocka igen\n",
+    "garmin_tip_5_title": "Välj din klocka igen",
     "@garmin_tip_5_title": {
         "description": "Help screen, title of tip 5 of 6."
     },
-    "garmin_tip_5_body": "Välj din klocka i Garmin Connect och kom sedan tillbaka.\n",
+    "garmin_tip_5_body": "Välj din klocka i Garmin Connect och kom sedan tillbaka.",
     "@garmin_tip_5_body": {
         "description": "Help screen, text of tip 5."
     },
-    "garmin_tip_6_title": "Starta om din klocka och telefon\n",
+    "garmin_tip_6_title": "Starta om din klocka och telefon",
     "@garmin_tip_6_title": {
         "description": "Help screen, title of tip 6 of 6."
     },
-    "garmin_tip_6_body": "Starta om båda, öppna Garmin Connect och öppna sedan MAWAQIT.\n",
+    "garmin_tip_6_body": "Starta om båda, öppna Garmin Connect och öppna sedan MAWAQIT.",
     "@garmin_tip_6_body": {
         "description": "Help screen, text of tip 6."
     }
