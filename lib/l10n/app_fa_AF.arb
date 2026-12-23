@@ -1,5 +1,5 @@
 {
-    "@@locale": "fa_AF",
+    "@@locale": "fa-AF",
     "bottomNavbar_mawaqit": "مواقیت",
     "@bottomNavbar_mawaqit": {
         "description": "_",
@@ -4322,7 +4322,7 @@
     "@undo": {
         "description": "My mosques: button in the message after a mosque is removed; puts it back. Short."
     },
-    "make_main": "Make main",
+    "make_main": "Set as main",
     "@make_main": {
         "description": "My mosques: button that makes the selected mosque the main mosque (the one whose prayer alerts, widget and Live Activity the app uses). Short button label."
     },
