@@ -1633,7 +1633,7 @@
     "admin_logOut": "Logga ut",
     "admin_noMosques": "Inga moskéer hittades.",
     "admin_archivedNotConfigurable": "Den här moskén är arkiverad — går inte att konfigurera.",
-    "admin_mosqueId": "ID",
+    "admin_mosqueId": "ID: {id}",
     "@admin_mosqueId": {
         "placeholders": {
             "id": {
