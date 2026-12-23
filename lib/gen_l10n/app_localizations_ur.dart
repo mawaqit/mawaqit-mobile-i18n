@@ -5281,7 +5281,8 @@ class AppLocalizationsUr extends AppLocalizations {
   String get garmin_ready_title => 'آپ کی گھڑی تیار ہے';
 
   @override
-  String get garmin_ready_body => 'ہر بار MAWAQIT کھولنے پر اپ ڈیٹ ہوتی ہے۔';
+  String get garmin_ready_body =>
+      'ہر بار MAWAQIT کھولنے پر نماز کے اوقات اپ ڈیٹ ہوتے ہیں۔';
 
   @override
   String get garmin_sending_title => 'نماز کے اوقات بھیجے جا رہے ہیں…';

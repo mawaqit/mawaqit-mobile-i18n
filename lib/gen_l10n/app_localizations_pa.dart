@@ -5285,7 +5285,8 @@ class AppLocalizationsPa extends AppLocalizations {
   String get garmin_ready_title => 'Your watch is ready';
 
   @override
-  String get garmin_ready_body => 'Updated each time you open MAWAQIT.';
+  String get garmin_ready_body =>
+      'Prayer times update each time you open MAWAQIT.';
 
   @override
   String get garmin_sending_title => 'Sending prayer times…';

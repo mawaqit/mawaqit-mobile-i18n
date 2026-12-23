@@ -4470,7 +4470,7 @@
     "@garmin_ready_title": {
         "description": "Watch status screen, title when everything works."
     },
-    "garmin_ready_body": "هەر جارێک MAWAQIT بکەیتەوە، نوێ دەبێتەوە.",
+    "garmin_ready_body": "هەر جارێک MAWAQIT بکەیتەوە، کاتەکانی نوێژ نوێ دەبنەوە.",
     "@garmin_ready_body": {
         "description": "Status screen, text under \"Your watch is ready\"."
     },

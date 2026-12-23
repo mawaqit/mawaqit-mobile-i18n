@@ -5339,7 +5339,8 @@ class AppLocalizationsIt extends AppLocalizations {
   String get garmin_ready_title => 'Il tuo orologio è pronto';
 
   @override
-  String get garmin_ready_body => 'Si aggiorna ogni volta che apri MAWAQIT.';
+  String get garmin_ready_body =>
+      'Gli orari di preghiera si aggiornano ogni volta che apri MAWAQIT.';
 
   @override
   String get garmin_sending_title => 'Invio degli orari di preghiera…';

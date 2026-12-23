@@ -5269,7 +5269,7 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get garmin_ready_body =>
-      'هر بار که MAWAQIT را باز کنید، به‌روز می‌شود.';
+      'هر بار که MAWAQIT را باز کنید، اوقات نماز به‌روز می‌شود.';
 
   @override
   String get garmin_sending_title => 'در حال ارسال اوقات نماز…';
@@ -10723,7 +10723,8 @@ class AppLocalizationsFaAf extends AppLocalizationsFa {
   String get garmin_ready_title => 'Your watch is ready';
 
   @override
-  String get garmin_ready_body => 'Updated each time you open MAWAQIT.';
+  String get garmin_ready_body =>
+      'Prayer times update each time you open MAWAQIT.';
 
   @override
   String get garmin_sending_title => 'Sending prayer times…';

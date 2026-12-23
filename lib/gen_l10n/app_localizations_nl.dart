@@ -5318,7 +5318,7 @@ class AppLocalizationsNl extends AppLocalizations {
 
   @override
   String get garmin_ready_body =>
-      'Wordt bijgewerkt telkens als je MAWAQIT opent.';
+      'De gebedstijden worden bijgewerkt telkens als je MAWAQIT opent.';
 
   @override
   String get garmin_sending_title => 'Gebedstijden verzenden…';
