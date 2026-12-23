@@ -1,5 +1,5 @@
 {
-    "@@locale": "ur",
+    "@@locale": "ur-PK",
     "bottomNavbar_mawaqit": "مواقیت",
     "@bottomNavbar_mawaqit": {
         "description": "_",
@@ -4470,7 +4470,7 @@
     "@garmin_ready_title": {
         "description": "Watch status screen, title when everything works."
     },
-    "garmin_ready_body": "ہر بار MAWAQIT کھولنے پر اپ ڈیٹ ہوتی ہے۔",
+    "garmin_ready_body": "ہر بار MAWAQIT کھولنے پر نماز کے اوقات اپ ڈیٹ ہوتے ہیں۔",
     "@garmin_ready_body": {
         "description": "Status screen, text under \"Your watch is ready\"."
     },
