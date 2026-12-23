@@ -9424,6 +9424,390 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Hold a mosque and drag it to change the order. Number 1 is your main mosque.'**
   String get reorder_hold_hint;
+
+  /// Section heading above the watch row.
+  ///
+  /// In en, this message translates to:
+  /// **'Watch'**
+  String get garmin_section_watch;
+
+  /// Fallback name when the watch’s own name is unknown; it is what {watch} is replaced with.
+  ///
+  /// In en, this message translates to:
+  /// **'Garmin watch'**
+  String get garmin_watch;
+
+  /// Link to the help screen.
+  ///
+  /// In en, this message translates to:
+  /// **'Need help?'**
+  String get garmin_need_help;
+
+  /// Setup step, title: asks for Bluetooth permission.
+  ///
+  /// In en, this message translates to:
+  /// **'Allow Bluetooth'**
+  String get garmin_bt_title;
+
+  /// Setup step, text under "Allow Bluetooth".
+  ///
+  /// In en, this message translates to:
+  /// **'MAWAQIT uses Bluetooth to send prayer times to your Garmin watch.'**
+  String get garmin_bt_body;
+
+  /// Setup step, title when Bluetooth is not allowed or off.
+  ///
+  /// In en, this message translates to:
+  /// **'Bluetooth is off'**
+  String get garmin_bt_off_title;
+
+  /// Text under "Bluetooth is off". Settings means the phone’s settings.
+  ///
+  /// In en, this message translates to:
+  /// **'Turn it on for MAWAQIT in Settings, then come back here.'**
+  String get garmin_bt_off_body;
+
+  /// Setup step, title for picking a watch; also the button under help tip 5.
+  ///
+  /// In en, this message translates to:
+  /// **'Choose your watch'**
+  String get garmin_choose_title;
+
+  /// Text under "Choose your watch".
+  ///
+  /// In en, this message translates to:
+  /// **'Garmin Connect opens. Pick your watch, then come back to MAWAQIT.'**
+  String get garmin_choose_body;
+
+  /// Setup step, title for installing MAWAQIT on the watch.
+  ///
+  /// In en, this message translates to:
+  /// **'Get the watch app'**
+  String get garmin_install_title;
+
+  /// Text under "Get the watch app". {watch} is the watch’s model name, e.g. Forerunner 255, or "Garmin watch".
+  ///
+  /// In en, this message translates to:
+  /// **'Install MAWAQIT from the Connect IQ Store, then open it on your {watch}.'**
+  String garmin_install_body(Object watch);
+
+  /// Button that opens the Connect IQ Store.
+  ///
+  /// In en, this message translates to:
+  /// **'Open Store'**
+  String get garmin_open_store;
+
+  /// Button the user taps after installing the watch app.
+  ///
+  /// In en, this message translates to:
+  /// **'I’ve installed it'**
+  String get garmin_installed_it;
+
+  /// Message when the app is still not found after "I’ve installed it".
+  ///
+  /// In en, this message translates to:
+  /// **'MAWAQIT isn’t on your watch yet. Wait for the install to finish, then try again.'**
+  String get garmin_not_installed_yet;
+
+  /// Last setup screen, under "You’re All Set". {mosque} is the chosen mosque’s name; {watch} is the watch’s model name or "Garmin watch".
+  ///
+  /// In en, this message translates to:
+  /// **'Prayer times for {mosque} are on your {watch}. Open MAWAQIT on the watch to see them.'**
+  String garmin_all_set_body(Object mosque, Object watch);
+
+  /// Watch status screen, title when everything works.
+  ///
+  /// In en, this message translates to:
+  /// **'Your watch is ready'**
+  String get garmin_ready_title;
+
+  /// Status screen, text under "Your watch is ready".
+  ///
+  /// In en, this message translates to:
+  /// **'Updated each time you open MAWAQIT.'**
+  String get garmin_ready_body;
+
+  /// Title while prayer times are being sent.
+  ///
+  /// In en, this message translates to:
+  /// **'Sending prayer times…'**
+  String get garmin_sending_title;
+
+  /// Text under "Sending prayer times…".
+  ///
+  /// In en, this message translates to:
+  /// **'Keep MAWAQIT open for a moment.'**
+  String get garmin_sending_body;
+
+  /// Button label while sending, and the value of the "Last sent" row.
+  ///
+  /// In en, this message translates to:
+  /// **'Sending…'**
+  String get garmin_sending;
+
+  /// Status screen, title when sending has not succeeded.
+  ///
+  /// In en, this message translates to:
+  /// **'Prayer times not sent yet'**
+  String get garmin_not_sent_title;
+
+  /// Text under "Prayer times not sent yet".
+  ///
+  /// In en, this message translates to:
+  /// **'Keep your watch close and MAWAQIT open, then try again.'**
+  String get garmin_not_sent_body;
+
+  /// Value of the "Last sent" row when nothing was ever sent.
+  ///
+  /// In en, this message translates to:
+  /// **'Not yet'**
+  String get garmin_not_yet;
+
+  /// Status screen, title when the watch is out of reach.
+  ///
+  /// In en, this message translates to:
+  /// **'Your watch isn’t nearby'**
+  String get garmin_not_nearby_title;
+
+  /// Text under "Your watch isn’t nearby". "Its" means the watch’s.
+  ///
+  /// In en, this message translates to:
+  /// **'Its prayer times still work. Open MAWAQIT near your watch to update them.'**
+  String get garmin_not_nearby_body;
+
+  /// Status screen, text when Bluetooth is off.
+  ///
+  /// In en, this message translates to:
+  /// **'Your watch keeps its prayer times. Turn Bluetooth on to update them.'**
+  String get garmin_status_bt_off_body;
+
+  /// Status screen, title when MAWAQIT is not installed on the watch.
+  ///
+  /// In en, this message translates to:
+  /// **'App not on your watch'**
+  String get garmin_app_missing_title;
+
+  /// Text under "App not on your watch".
+  ///
+  /// In en, this message translates to:
+  /// **'Install it again from the Connect IQ Store, then open it on your watch.'**
+  String get garmin_app_missing_body;
+
+  /// Button under that text.
+  ///
+  /// In en, this message translates to:
+  /// **'Open Connect IQ Store'**
+  String get garmin_open_ciq_store;
+
+  /// Status screen, title when the times on the watch are about to run out. {days} is the number of days left.
+  ///
+  /// In en, this message translates to:
+  /// **'{days, plural, one{Prayer times end in {days} day} other{Prayer times end in {days} days}}'**
+  String garmin_ending_title(num days);
+
+  /// Status screen, title after the times on the watch have run out.
+  ///
+  /// In en, this message translates to:
+  /// **'Prayer times on your watch have ended'**
+  String get garmin_ended_title;
+
+  /// Text under the "Prayer times end…" and "…have ended" titles.
+  ///
+  /// In en, this message translates to:
+  /// **'Open MAWAQIT near your watch to send the next 30 days.'**
+  String get garmin_ending_body;
+
+  /// Label of the row showing when times were last sent.
+  ///
+  /// In en, this message translates to:
+  /// **'Last sent'**
+  String get garmin_last_sent;
+
+  /// Button on the status screen.
+  ///
+  /// In en, this message translates to:
+  /// **'Send prayer times again'**
+  String get garmin_send_again;
+
+  /// Short watch status.
+  ///
+  /// In en, this message translates to:
+  /// **'Connected'**
+  String get garmin_connected;
+
+  /// Short watch status.
+  ///
+  /// In en, this message translates to:
+  /// **'Not connected'**
+  String get garmin_not_connected;
+
+  /// Short watch status: MAWAQIT is not installed on the watch.
+  ///
+  /// In en, this message translates to:
+  /// **'App missing'**
+  String get garmin_app_missing;
+
+  /// Short watch status: something needs the user’s action.
+  ///
+  /// In en, this message translates to:
+  /// **'Needs attention'**
+  String get garmin_needs_attention;
+
+  /// Number of watches, shown as a short summary. {count} is that number.
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, one{{count} watch} other{{count} watches}}'**
+  String garmin_watches(num count);
+
+  /// Link to the help screen, and its title.
+  ///
+  /// In en, this message translates to:
+  /// **'Watch not syncing?'**
+  String get garmin_not_syncing;
+
+  /// Row linking to a guide about the watch face.
+  ///
+  /// In en, this message translates to:
+  /// **'Next prayer on your watch face'**
+  String get garmin_face_title;
+
+  /// Second line of that row. "Glance" and "watch face" are Garmin watch features.
+  ///
+  /// In en, this message translates to:
+  /// **'Glance and watch face guide'**
+  String get garmin_face_body;
+
+  /// Row or button to replace the chosen watch.
+  ///
+  /// In en, this message translates to:
+  /// **'Choose a different watch'**
+  String get garmin_choose_other;
+
+  /// Note on the status screen.
+  ///
+  /// In en, this message translates to:
+  /// **'Your watch keeps 30 days of times. Open MAWAQIT once a month to keep them fresh.'**
+  String get garmin_keeps_30_days;
+
+  /// Android only, title: no setup is needed.
+  ///
+  /// In en, this message translates to:
+  /// **'Your watch gets prayer times on its own'**
+  String get garmin_android_title;
+
+  /// Text under "Your watch gets prayer times on its own".
+  ///
+  /// In en, this message translates to:
+  /// **'Nothing to set up. Just keep your watch connected in Garmin Connect.'**
+  String get garmin_android_body;
+
+  /// Help screen "Watch not syncing?", text under the title.
+  ///
+  /// In en, this message translates to:
+  /// **'Try these in order. Check your watch after each one.'**
+  String get garmin_help_intro;
+
+  /// Help screen, heading of the last card.
+  ///
+  /// In en, this message translates to:
+  /// **'Still not working?'**
+  String get garmin_help_still;
+
+  /// Text under "Still not working?".
+  ///
+  /// In en, this message translates to:
+  /// **'Tell us your phone and watch model and we’ll help.'**
+  String get garmin_help_still_body;
+
+  /// Help screen, link to a help-center article.
+  ///
+  /// In en, this message translates to:
+  /// **'Read the full guide'**
+  String get garmin_help_guide;
+
+  /// Help screen, link to contact support.
+  ///
+  /// In en, this message translates to:
+  /// **'Contact support'**
+  String get garmin_help_contact;
+
+  /// Help screen, title of tip 1 of 6.
+  ///
+  /// In en, this message translates to:
+  /// **'Open MAWAQIT and wait a minute'**
+  String get garmin_tip_1_title;
+
+  /// Help screen, text of tip 1.
+  ///
+  /// In en, this message translates to:
+  /// **'Keep your watch near your phone. Times are sent within a minute.'**
+  String get garmin_tip_1_body;
+
+  /// Help screen, title of tip 2 of 6.
+  ///
+  /// In en, this message translates to:
+  /// **'Check Garmin Connect'**
+  String get garmin_tip_2_title;
+
+  /// Help screen, text of tip 2. "Connected" is the status Garmin Connect shows; "there" means in Garmin Connect.
+  ///
+  /// In en, this message translates to:
+  /// **'Your watch should show as Connected. If not, sync it there first.'**
+  String get garmin_tip_2_body;
+
+  /// Help screen, button under tip 2.
+  ///
+  /// In en, this message translates to:
+  /// **'Open Garmin Connect'**
+  String get garmin_tip_2_action;
+
+  /// Help screen, title of tip 3 of 6.
+  ///
+  /// In en, this message translates to:
+  /// **'Turn Bluetooth off and on'**
+  String get garmin_tip_3_title;
+
+  /// Help screen, text of tip 3.
+  ///
+  /// In en, this message translates to:
+  /// **'Turn Bluetooth off, wait 10 seconds, turn it on, then open MAWAQIT.'**
+  String get garmin_tip_3_body;
+
+  /// Help screen, title of tip 4 of 6.
+  ///
+  /// In en, this message translates to:
+  /// **'Allow Bluetooth for MAWAQIT'**
+  String get garmin_tip_4_title;
+
+  /// Help screen, text of tip 4. "iPhone Settings › MAWAQIT" is a path in the iPhone’s settings; › separates the levels.
+  ///
+  /// In en, this message translates to:
+  /// **'In iPhone Settings › MAWAQIT, turn on Bluetooth.'**
+  String get garmin_tip_4_body;
+
+  /// Help screen, title of tip 5 of 6.
+  ///
+  /// In en, this message translates to:
+  /// **'Choose your watch again'**
+  String get garmin_tip_5_title;
+
+  /// Help screen, text of tip 5.
+  ///
+  /// In en, this message translates to:
+  /// **'Pick your watch in Garmin Connect, then come back.'**
+  String get garmin_tip_5_body;
+
+  /// Help screen, title of tip 6 of 6.
+  ///
+  /// In en, this message translates to:
+  /// **'Restart your watch and phone'**
+  String get garmin_tip_6_title;
+
+  /// Help screen, text of tip 6.
+  ///
+  /// In en, this message translates to:
+  /// **'Restart both, open Garmin Connect, then open MAWAQIT.'**
+  String get garmin_tip_6_body;
 }
 
 class _AppLocalizationsDelegate
