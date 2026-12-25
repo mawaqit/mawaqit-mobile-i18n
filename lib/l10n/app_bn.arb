@@ -4733,5 +4733,129 @@
     "duas_player_next_recording": "Next recording",
     "@duas_player_next_recording": {
         "description": "Screen reader: button in the Duas and Ruqyah player, to the next recording of the same reciter."
+    },
+    "calm": "শান্ত",
+    "@calm": {
+        "description": "Name of a Home layout, next to 360, Grid and List: a quiet view with one circle in the middle. One short word."
+    },
+    "calm_center_circle": "মাঝের বৃত্ত",
+    "@calm_center_circle": {
+        "description": "Calm layout: title of the sheet where the user picks the circle in the middle of the screen."
+    },
+    "calm_only_countdown": "শুধু কাউন্টডাউন দেখান",
+    "@calm_only_countdown": {
+        "description": "Calm layout, screen reader hint: a tap on the circle hides everything except the countdown."
+    },
+    "calm_show_everything": "সবকিছু দেখান",
+    "@calm_show_everything": {
+        "description": "Calm layout, screen reader hint: a tap on the circle brings back the prayer times and buttons."
+    },
+    "calm_newer_news": "আরও নতুন সংবাদ",
+    "@calm_newer_news": {
+        "description": "Calm layout, screen reader label of the arrow that opens the newer mosque news item."
+    },
+    "calm_older_news": "আরও পুরোনো সংবাদ",
+    "@calm_older_news": {
+        "description": "Calm layout, screen reader label of the arrow that opens the older mosque news item."
+    },
+    "calm_back_to_today": "আজকের দিনে ফিরুন",
+    "@calm_back_to_today": {
+        "description": "Calm layout, calendar: screen reader label, returns to today's date."
+    },
+    "calm_show_month_grid": "মাসটি গ্রিড আকারে দেখান",
+    "@calm_show_month_grid": {
+        "description": "Calm layout, calendar: screen reader label of the button that shows the usual month grid."
+    },
+    "calm_show_month_ring": "মাসটি বৃত্ত আকারে দেখান",
+    "@calm_show_month_ring": {
+        "description": "Calm layout, calendar: screen reader label of the button that shows the days around a circle."
+    },
+    "calm_circle_soft": "কোমল",
+    "@calm_circle_soft": {
+        "description": "Name of a center circle in the Calm layout: a soft lilac ring. Adjective."
+    },
+    "calm_circle_soft_about": "নীরব: কোমল লাইলাক",
+    "@calm_circle_soft_about": {
+        "description": "Short description of the circle named Soft."
+    },
+    "calm_circle_glass": "কাচ",
+    "@calm_circle_glass": {
+        "description": "Name of a center circle in the Calm layout: looks like glass (the material)."
+    },
+    "calm_circle_glass_about": "গভীর ও সমৃদ্ধ: আমাদের বেগুনি",
+    "@calm_circle_glass_about": {
+        "description": "Short description of the circle named Glass. \"Our violet\" is the MAWAQIT brand colour."
+    },
+    "calm_circle_pearl_fold": "মুক্তার ভাঁজ",
+    "@calm_circle_pearl_fold": {
+        "description": "Name of a center circle in the Calm layout: thin lines that fold like a pearl shell."
+    },
+    "calm_circle_pearl_fold_about": "আমাদের লোগোর মতো নির্মল",
+    "@calm_circle_pearl_fold_about": {
+        "description": "Short description of the circle named Pearl Fold."
+    },
+    "calm_circle_violet_mesh": "বেগুনি জাল",
+    "@calm_circle_violet_mesh": {
+        "description": "Name of a center circle in the Calm layout: two woven ribbons of violet lines."
+    },
+    "calm_circle_violet_mesh_about": "আলোর দুটি ফিতা: বেগুনি ও লাইলাক",
+    "@calm_circle_violet_mesh_about": {
+        "description": "Short description of the circle named Violet Mesh."
+    },
+    "calm_circle_star_dust": "তারার ধূলি",
+    "@calm_circle_star_dust": {
+        "description": "Name of a center circle in the Calm layout: many small dots around a ring."
+    },
+    "calm_circle_star_dust_about": "আলতোভাবে ছড়ানো ছোট ছোট তারা",
+    "@calm_circle_star_dust_about": {
+        "description": "Short description of the circle named Star Dust."
+    },
+    "calm_circle_lilac_glass": "লাইলাক কাচ",
+    "@calm_circle_lilac_glass": {
+        "description": "Name of a center circle in the Calm layout: one thin lilac line, like the edge of a glass."
+    },
+    "calm_circle_lilac_glass_about": "লাইলাক আলোর একটি সরু রেখা",
+    "@calm_circle_lilac_glass_about": {
+        "description": "Short description of the circle named Lilac Glass."
+    },
+    "calm_circle_aurora": "মেরুজ্যোতি",
+    "@calm_circle_aurora": {
+        "description": "Name of a center circle in the Calm layout: like the northern lights."
+    },
+    "calm_circle_aurora_about": "আকাশে আলো: বেগুনি ও অর্কিড",
+    "@calm_circle_aurora_about": {
+        "description": "Short description of the circle named Aurora. Orchid is a pink-purple colour."
+    },
+    "calm_circle_lunar_fold": "চাঁদের ভাঁজ",
+    "@calm_circle_lunar_fold": {
+        "description": "Name of a center circle in the Calm layout: a fold of glass, like a thin moon."
+    },
+    "calm_circle_lunar_fold_about": "আমাদের গভীরতম বেগুনি, কাচের একটি ভাঁজ",
+    "@calm_circle_lunar_fold_about": {
+        "description": "Short description of the circle named Lunar Fold."
+    },
+    "calm_circle_vesper": "সন্ধ্যার ফিতা",
+    "@calm_circle_vesper": {
+        "description": "Name of a center circle in the Calm layout: a silk ribbon in evening light. Means the evening, not a church service."
+    },
+    "calm_circle_vesper_about": "রেশম: লাইলাক ও গাঢ় বেগুনি",
+    "@calm_circle_vesper_about": {
+        "description": "Short description of the circle named Vesper."
+    },
+    "calm_circle_tidal_loom": "ঢেউয়ের বুনন",
+    "@calm_circle_tidal_loom": {
+        "description": "Name of a center circle in the Calm layout: woven threads that move like waves."
+    },
+    "calm_circle_tidal_loom_about": "বোনা সুতা: নীল ও বেগুনি",
+    "@calm_circle_tidal_loom_about": {
+        "description": "Short description of the circle named Tidal Loom."
+    },
+    "calm_circle_dusk_eclipse": "গোধূলি",
+    "@calm_circle_dusk_eclipse": {
+        "description": "Name of a center circle in the Calm layout: two thin rings that cross at sunset."
+    },
+    "calm_circle_dusk_eclipse_about": "দুই আলোর মিলন: অর্কিড ও হালকা লাইলাক",
+    "@calm_circle_dusk_eclipse_about": {
+        "description": "Short description of the circle named Dusk Eclipse. Orchid is a pink-purple colour."
     }
 }
