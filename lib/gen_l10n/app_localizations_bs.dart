@@ -5513,4 +5513,199 @@ class AppLocalizationsBs extends AppLocalizations {
   @override
   String get garmin_tip_6_body =>
       'Ponovo pokreni oba uređaja, otvori Garmin Connect, pa MAWAQIT.';
+
+  @override
+  String get duas_ruqyah_trust =>
+      'Ruqyah is recited with trust in Allah, alongside medical care.';
+
+  @override
+  String get duas_ruqyah_short => 'Short';
+
+  @override
+  String get duas_ruqyah_long => 'Long';
+
+  @override
+  String get duas_ruqyah_qunut => 'Qunut';
+
+  @override
+  String get duas_ruqyah_khatm => 'Khatm al-Quran';
+
+  @override
+  String get duas_ruqyah_more_reciters => 'More reciters';
+
+  @override
+  String duas_ruqyah_only_short(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'These reciters only have a short ruqyah.',
+      one: 'This reciter only has a short ruqyah.',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String duas_ruqyah_only_long(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'These reciters only have a long ruqyah.',
+      one: 'This reciter only has a long ruqyah.',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String duas_ruqyah_only_qunut(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'These reciters only have the Qunut dua.',
+      one: 'This reciter only has the Qunut dua.',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String duas_ruqyah_only_khatm(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'These reciters only have the Khatm al-Quran dua.',
+      one: 'This reciter only has the Khatm al-Quran dua.',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String duas_ruqyah_more_recordings(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '+$count more',
+      one: '+$count more',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get duas_ruqyah_offline_some =>
+      'You’re offline. Downloaded recordings still play.';
+
+  @override
+  String get duas_ruqyah_offline_none =>
+      'You’re offline. Connect to the internet to listen.';
+
+  @override
+  String get duas_ruqyah_offline_tap =>
+      'Not downloaded. Connect to the internet to play it.';
+
+  @override
+  String get duas_ruqyah_load_error => 'Couldn’t load the recordings';
+
+  @override
+  String get duas_player_choose_reciter => 'Choose reciter';
+
+  @override
+  String get duas_player_previous_recording => 'Previous recording';
+
+  @override
+  String get duas_player_next_recording => 'Next recording';
+
+  @override
+  String get calm => 'Mirno';
+
+  @override
+  String get calm_center_circle => 'Krug u sredini';
+
+  @override
+  String get calm_only_countdown => 'Prikaži samo odbrojavanje';
+
+  @override
+  String get calm_show_everything => 'Prikaži sve';
+
+  @override
+  String get calm_newer_news => 'Novija objava';
+
+  @override
+  String get calm_older_news => 'Starija objava';
+
+  @override
+  String get calm_back_to_today => 'Nazad na danas';
+
+  @override
+  String get calm_show_month_grid => 'Prikaži mjesec kao mrežu';
+
+  @override
+  String get calm_show_month_ring => 'Prikaži mjesec kao prsten';
+
+  @override
+  String get calm_circle_soft => 'Nježni';
+
+  @override
+  String get calm_circle_soft_about => 'Tih: nježna lila';
+
+  @override
+  String get calm_circle_glass => 'Staklo';
+
+  @override
+  String get calm_circle_glass_about => 'Dubok i bogat: naša ljubičasta';
+
+  @override
+  String get calm_circle_pearl_fold => 'Sedefni nabor';
+
+  @override
+  String get calm_circle_pearl_fold_about => 'Čist, kao naš logo';
+
+  @override
+  String get calm_circle_violet_mesh => 'Ljubičasto tkanje';
+
+  @override
+  String get calm_circle_violet_mesh_about =>
+      'Dvije trake svjetla: ljubičasta i lila';
+
+  @override
+  String get calm_circle_star_dust => 'Zvjezdana prašina';
+
+  @override
+  String get calm_circle_star_dust_about => 'Male zvijezde, nježno rasute';
+
+  @override
+  String get calm_circle_lilac_glass => 'Lila staklo';
+
+  @override
+  String get calm_circle_lilac_glass_about => 'Jedna tanka linija lila svjetla';
+
+  @override
+  String get calm_circle_aurora => 'Polarna svjetlost';
+
+  @override
+  String get calm_circle_aurora_about =>
+      'Svjetlo na nebu: ljubičasta i orhideja';
+
+  @override
+  String get calm_circle_lunar_fold => 'Mjesečev nabor';
+
+  @override
+  String get calm_circle_lunar_fold_about =>
+      'Naša najdublja ljubičasta, jedan nabor stakla';
+
+  @override
+  String get calm_circle_vesper => 'Večernja traka';
+
+  @override
+  String get calm_circle_vesper_about => 'Svila: lila i tamnoljubičasta';
+
+  @override
+  String get calm_circle_tidal_loom => 'Tkanje valova';
+
+  @override
+  String get calm_circle_tidal_loom_about => 'Utkane niti: indigo i ljubičasta';
+
+  @override
+  String get calm_circle_dusk_eclipse => 'Sumrak';
+
+  @override
+  String get calm_circle_dusk_eclipse_about =>
+      'Susret dva svjetla: orhideja i blijeda lila';
 }

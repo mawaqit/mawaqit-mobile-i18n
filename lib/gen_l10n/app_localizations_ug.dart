@@ -5467,4 +5467,201 @@ class AppLocalizationsUg extends AppLocalizations {
   @override
   String get garmin_tip_6_body =>
       'ھەر ئىككىسىنى قايتا قوزغىتىڭ، Garmin Connect نى ئېچىڭ، ئاندىن MAWAQIT نى ئېچىڭ.';
+
+  @override
+  String get duas_ruqyah_trust =>
+      'Ruqyah is recited with trust in Allah, alongside medical care.';
+
+  @override
+  String get duas_ruqyah_short => 'Short';
+
+  @override
+  String get duas_ruqyah_long => 'Long';
+
+  @override
+  String get duas_ruqyah_qunut => 'Qunut';
+
+  @override
+  String get duas_ruqyah_khatm => 'Khatm al-Quran';
+
+  @override
+  String get duas_ruqyah_more_reciters => 'More reciters';
+
+  @override
+  String duas_ruqyah_only_short(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'These reciters only have a short ruqyah.',
+      one: 'This reciter only has a short ruqyah.',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String duas_ruqyah_only_long(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'These reciters only have a long ruqyah.',
+      one: 'This reciter only has a long ruqyah.',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String duas_ruqyah_only_qunut(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'These reciters only have the Qunut dua.',
+      one: 'This reciter only has the Qunut dua.',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String duas_ruqyah_only_khatm(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'These reciters only have the Khatm al-Quran dua.',
+      one: 'This reciter only has the Khatm al-Quran dua.',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String duas_ruqyah_more_recordings(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '+$count more',
+      one: '+$count more',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get duas_ruqyah_offline_some =>
+      'You’re offline. Downloaded recordings still play.';
+
+  @override
+  String get duas_ruqyah_offline_none =>
+      'You’re offline. Connect to the internet to listen.';
+
+  @override
+  String get duas_ruqyah_offline_tap =>
+      'Not downloaded. Connect to the internet to play it.';
+
+  @override
+  String get duas_ruqyah_load_error => 'Couldn’t load the recordings';
+
+  @override
+  String get duas_player_choose_reciter => 'Choose reciter';
+
+  @override
+  String get duas_player_previous_recording => 'Previous recording';
+
+  @override
+  String get duas_player_next_recording => 'Next recording';
+
+  @override
+  String get calm => 'تىنچ';
+
+  @override
+  String get calm_center_circle => 'ئوتتۇرىدىكى چەمبەر';
+
+  @override
+  String get calm_only_countdown => 'پەقەت تەتۈر ساناقنىلا كۆرسىتىش';
+
+  @override
+  String get calm_show_everything => 'ھەممىنى كۆرسىتىش';
+
+  @override
+  String get calm_newer_news => 'يېڭىراق خەۋەر';
+
+  @override
+  String get calm_older_news => 'كونىراق خەۋەر';
+
+  @override
+  String get calm_back_to_today => 'بۈگۈنگە قايتىش';
+
+  @override
+  String get calm_show_month_grid => 'ئاينى تور شەكلىدە كۆرسىتىش';
+
+  @override
+  String get calm_show_month_ring => 'ئاينى ھالقا شەكلىدە كۆرسىتىش';
+
+  @override
+  String get calm_circle_soft => 'يۇمشاق';
+
+  @override
+  String get calm_circle_soft_about => 'جىمجىت: يۇمشاق سۇس بىنەپشە';
+
+  @override
+  String get calm_circle_glass => 'ئەينەك';
+
+  @override
+  String get calm_circle_glass_about => 'چوڭقۇر ۋە قېنىق: بىزنىڭ بىنەپشىمىز';
+
+  @override
+  String get calm_circle_pearl_fold => 'مەرۋايىت قاتلىمى';
+
+  @override
+  String get calm_circle_pearl_fold_about => 'بەلگىمىزدەك ساپ';
+
+  @override
+  String get calm_circle_violet_mesh => 'بىنەپشە تور';
+
+  @override
+  String get calm_circle_violet_mesh_about =>
+      'ئىككى نۇر لېنتىسى: بىنەپشە ۋە سۇس بىنەپشە';
+
+  @override
+  String get calm_circle_star_dust => 'يۇلتۇز توزىڭى';
+
+  @override
+  String get calm_circle_star_dust_about => 'يېنىك چېچىلغان كىچىك يۇلتۇزلار';
+
+  @override
+  String get calm_circle_lilac_glass => 'سۇس بىنەپشە ئەينەك';
+
+  @override
+  String get calm_circle_lilac_glass_about =>
+      'بىر تال ئىنچىكە سۇس بىنەپشە نۇر سىزىقى';
+
+  @override
+  String get calm_circle_aurora => 'قۇتۇپ نۇرى';
+
+  @override
+  String get calm_circle_aurora_about =>
+      'ئاسماندىكى نۇر: بىنەپشە ۋە ھالرەڭ بىنەپشە';
+
+  @override
+  String get calm_circle_lunar_fold => 'ئاي قاتلىمى';
+
+  @override
+  String get calm_circle_lunar_fold_about =>
+      'ئەڭ چوڭقۇر بىنەپشىمىز، بىر قات ئەينەك';
+
+  @override
+  String get calm_circle_vesper => 'كەچ لېنتىسى';
+
+  @override
+  String get calm_circle_vesper_about => 'يىپەك: سۇس بىنەپشە ۋە توق بىنەپشە';
+
+  @override
+  String get calm_circle_tidal_loom => 'دولقۇن توقۇلمىسى';
+
+  @override
+  String get calm_circle_tidal_loom_about =>
+      'توقۇلغان يىپلار: كۆك بىنەپشە ۋە بىنەپشە';
+
+  @override
+  String get calm_circle_dusk_eclipse => 'گۇگۇم';
+
+  @override
+  String get calm_circle_dusk_eclipse_about =>
+      'ئىككى نۇرنىڭ ئۇچرىشىشى: ھالرەڭ بىنەپشە ۋە ئاچ بىنەپشە';
 }

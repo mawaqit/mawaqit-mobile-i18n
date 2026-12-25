@@ -5539,4 +5539,200 @@ class AppLocalizationsFr extends AppLocalizations {
   @override
   String get garmin_tip_6_body =>
       'Redémarrez les deux, ouvrez Garmin Connect, puis ouvrez MAWAQIT.';
+
+  @override
+  String get duas_ruqyah_trust =>
+      'Ruqyah is recited with trust in Allah, alongside medical care.';
+
+  @override
+  String get duas_ruqyah_short => 'Short';
+
+  @override
+  String get duas_ruqyah_long => 'Long';
+
+  @override
+  String get duas_ruqyah_qunut => 'Qunut';
+
+  @override
+  String get duas_ruqyah_khatm => 'Khatm al-Quran';
+
+  @override
+  String get duas_ruqyah_more_reciters => 'More reciters';
+
+  @override
+  String duas_ruqyah_only_short(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'These reciters only have a short ruqyah.',
+      one: 'This reciter only has a short ruqyah.',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String duas_ruqyah_only_long(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'These reciters only have a long ruqyah.',
+      one: 'This reciter only has a long ruqyah.',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String duas_ruqyah_only_qunut(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'These reciters only have the Qunut dua.',
+      one: 'This reciter only has the Qunut dua.',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String duas_ruqyah_only_khatm(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'These reciters only have the Khatm al-Quran dua.',
+      one: 'This reciter only has the Khatm al-Quran dua.',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String duas_ruqyah_more_recordings(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '+$count more',
+      one: '+$count more',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get duas_ruqyah_offline_some =>
+      'You’re offline. Downloaded recordings still play.';
+
+  @override
+  String get duas_ruqyah_offline_none =>
+      'You’re offline. Connect to the internet to listen.';
+
+  @override
+  String get duas_ruqyah_offline_tap =>
+      'Not downloaded. Connect to the internet to play it.';
+
+  @override
+  String get duas_ruqyah_load_error => 'Couldn’t load the recordings';
+
+  @override
+  String get duas_player_choose_reciter => 'Choose reciter';
+
+  @override
+  String get duas_player_previous_recording => 'Previous recording';
+
+  @override
+  String get duas_player_next_recording => 'Next recording';
+
+  @override
+  String get calm => 'Calme';
+
+  @override
+  String get calm_center_circle => 'Cercle central';
+
+  @override
+  String get calm_only_countdown => 'Afficher seulement le compte à rebours';
+
+  @override
+  String get calm_show_everything => 'Tout afficher';
+
+  @override
+  String get calm_newer_news => 'Actualité plus récente';
+
+  @override
+  String get calm_older_news => 'Actualité plus ancienne';
+
+  @override
+  String get calm_back_to_today => 'Revenir à aujourd’hui';
+
+  @override
+  String get calm_show_month_grid => 'Afficher le mois en grille';
+
+  @override
+  String get calm_show_month_ring => 'Afficher le mois en cercle';
+
+  @override
+  String get calm_circle_soft => 'Doux';
+
+  @override
+  String get calm_circle_soft_about => 'Paisible : lilas doux';
+
+  @override
+  String get calm_circle_glass => 'Verre';
+
+  @override
+  String get calm_circle_glass_about => 'Profond et riche : notre violet';
+
+  @override
+  String get calm_circle_pearl_fold => 'Pli de nacre';
+
+  @override
+  String get calm_circle_pearl_fold_about => 'Pur, comme notre logo';
+
+  @override
+  String get calm_circle_violet_mesh => 'Maille violette';
+
+  @override
+  String get calm_circle_violet_mesh_about =>
+      'Deux rubans de lumière : violet et lilas';
+
+  @override
+  String get calm_circle_star_dust => 'Poussière d’étoiles';
+
+  @override
+  String get calm_circle_star_dust_about =>
+      'De petites étoiles, dispersées en douceur';
+
+  @override
+  String get calm_circle_lilac_glass => 'Verre lilas';
+
+  @override
+  String get calm_circle_lilac_glass_about => 'Une fine ligne de lumière lilas';
+
+  @override
+  String get calm_circle_aurora => 'Aurore';
+
+  @override
+  String get calm_circle_aurora_about =>
+      'Lumière dans le ciel : violet et orchidée';
+
+  @override
+  String get calm_circle_lunar_fold => 'Pli de lune';
+
+  @override
+  String get calm_circle_lunar_fold_about =>
+      'Notre violet le plus profond, un pli de verre';
+
+  @override
+  String get calm_circle_vesper => 'Ruban du soir';
+
+  @override
+  String get calm_circle_vesper_about => 'Soie : lilas et violet profond';
+
+  @override
+  String get calm_circle_tidal_loom => 'Tissage des vagues';
+
+  @override
+  String get calm_circle_tidal_loom_about => 'Fils tissés : indigo et violet';
+
+  @override
+  String get calm_circle_dusk_eclipse => 'Crépuscule';
+
+  @override
+  String get calm_circle_dusk_eclipse_about =>
+      'Deux lumières se rencontrent : orchidée et lilas pâle';
 }

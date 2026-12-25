@@ -5485,4 +5485,199 @@ class AppLocalizationsHu extends AppLocalizations {
   @override
   String get garmin_tip_6_body =>
       'Indítsd újra mindkettőt, nyisd meg a Garmin Connectet, majd a MAWAQIT alkalmazást.';
+
+  @override
+  String get duas_ruqyah_trust =>
+      'Ruqyah is recited with trust in Allah, alongside medical care.';
+
+  @override
+  String get duas_ruqyah_short => 'Short';
+
+  @override
+  String get duas_ruqyah_long => 'Long';
+
+  @override
+  String get duas_ruqyah_qunut => 'Qunut';
+
+  @override
+  String get duas_ruqyah_khatm => 'Khatm al-Quran';
+
+  @override
+  String get duas_ruqyah_more_reciters => 'More reciters';
+
+  @override
+  String duas_ruqyah_only_short(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'These reciters only have a short ruqyah.',
+      one: 'This reciter only has a short ruqyah.',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String duas_ruqyah_only_long(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'These reciters only have a long ruqyah.',
+      one: 'This reciter only has a long ruqyah.',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String duas_ruqyah_only_qunut(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'These reciters only have the Qunut dua.',
+      one: 'This reciter only has the Qunut dua.',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String duas_ruqyah_only_khatm(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'These reciters only have the Khatm al-Quran dua.',
+      one: 'This reciter only has the Khatm al-Quran dua.',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String duas_ruqyah_more_recordings(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '+$count more',
+      one: '+$count more',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get duas_ruqyah_offline_some =>
+      'You’re offline. Downloaded recordings still play.';
+
+  @override
+  String get duas_ruqyah_offline_none =>
+      'You’re offline. Connect to the internet to listen.';
+
+  @override
+  String get duas_ruqyah_offline_tap =>
+      'Not downloaded. Connect to the internet to play it.';
+
+  @override
+  String get duas_ruqyah_load_error => 'Couldn’t load the recordings';
+
+  @override
+  String get duas_player_choose_reciter => 'Choose reciter';
+
+  @override
+  String get duas_player_previous_recording => 'Previous recording';
+
+  @override
+  String get duas_player_next_recording => 'Next recording';
+
+  @override
+  String get calm => 'Nyugodt';
+
+  @override
+  String get calm_center_circle => 'Középső kör';
+
+  @override
+  String get calm_only_countdown => 'Csak a visszaszámlálás megjelenítése';
+
+  @override
+  String get calm_show_everything => 'Minden megjelenítése';
+
+  @override
+  String get calm_newer_news => 'Újabb hír';
+
+  @override
+  String get calm_older_news => 'Régebbi hír';
+
+  @override
+  String get calm_back_to_today => 'Vissza a mai naphoz';
+
+  @override
+  String get calm_show_month_grid => 'Hónap megjelenítése rácsként';
+
+  @override
+  String get calm_show_month_ring => 'Hónap megjelenítése gyűrűként';
+
+  @override
+  String get calm_circle_soft => 'Lágy';
+
+  @override
+  String get calm_circle_soft_about => 'Csendes: lágy orgonalila';
+
+  @override
+  String get calm_circle_glass => 'Üveg';
+
+  @override
+  String get calm_circle_glass_about => 'Mély és gazdag: a mi lilánk';
+
+  @override
+  String get calm_circle_pearl_fold => 'Gyöngyházredő';
+
+  @override
+  String get calm_circle_pearl_fold_about => 'Tiszta, mint a logónk';
+
+  @override
+  String get calm_circle_violet_mesh => 'Lila háló';
+
+  @override
+  String get calm_circle_violet_mesh_about =>
+      'Két fényszalag: ibolya és orgonalila';
+
+  @override
+  String get calm_circle_star_dust => 'Csillagpor';
+
+  @override
+  String get calm_circle_star_dust_about =>
+      'Apró csillagok, finoman szétszórva';
+
+  @override
+  String get calm_circle_lilac_glass => 'Orgonalila üveg';
+
+  @override
+  String get calm_circle_lilac_glass_about => 'Egy vékony orgonalila fénysáv';
+
+  @override
+  String get calm_circle_aurora => 'Sarki fény';
+
+  @override
+  String get calm_circle_aurora_about => 'Fény az égen: ibolya és orchidea';
+
+  @override
+  String get calm_circle_lunar_fold => 'Holdredő';
+
+  @override
+  String get calm_circle_lunar_fold_about =>
+      'A legmélyebb lilánk, egyetlen üvegredő';
+
+  @override
+  String get calm_circle_vesper => 'Esti szalag';
+
+  @override
+  String get calm_circle_vesper_about => 'Selyem: orgonalila és mélylila';
+
+  @override
+  String get calm_circle_tidal_loom => 'Hullámszövet';
+
+  @override
+  String get calm_circle_tidal_loom_about => 'Szőtt szálak: indigó és ibolya';
+
+  @override
+  String get calm_circle_dusk_eclipse => 'Alkony';
+
+  @override
+  String get calm_circle_dusk_eclipse_about =>
+      'Két fény találkozása: orchidea és halvány orgonalila';
 }

@@ -5510,4 +5510,202 @@ class AppLocalizationsSq extends AppLocalizations {
   @override
   String get garmin_tip_6_body =>
       'Rinisi të dyja pajisjet, hap Garmin Connect, pastaj hap MAWAQIT.';
+
+  @override
+  String get duas_ruqyah_trust =>
+      'Ruqyah is recited with trust in Allah, alongside medical care.';
+
+  @override
+  String get duas_ruqyah_short => 'Short';
+
+  @override
+  String get duas_ruqyah_long => 'Long';
+
+  @override
+  String get duas_ruqyah_qunut => 'Qunut';
+
+  @override
+  String get duas_ruqyah_khatm => 'Khatm al-Quran';
+
+  @override
+  String get duas_ruqyah_more_reciters => 'More reciters';
+
+  @override
+  String duas_ruqyah_only_short(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'These reciters only have a short ruqyah.',
+      one: 'This reciter only has a short ruqyah.',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String duas_ruqyah_only_long(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'These reciters only have a long ruqyah.',
+      one: 'This reciter only has a long ruqyah.',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String duas_ruqyah_only_qunut(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'These reciters only have the Qunut dua.',
+      one: 'This reciter only has the Qunut dua.',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String duas_ruqyah_only_khatm(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'These reciters only have the Khatm al-Quran dua.',
+      one: 'This reciter only has the Khatm al-Quran dua.',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String duas_ruqyah_more_recordings(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '+$count more',
+      one: '+$count more',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get duas_ruqyah_offline_some =>
+      'You’re offline. Downloaded recordings still play.';
+
+  @override
+  String get duas_ruqyah_offline_none =>
+      'You’re offline. Connect to the internet to listen.';
+
+  @override
+  String get duas_ruqyah_offline_tap =>
+      'Not downloaded. Connect to the internet to play it.';
+
+  @override
+  String get duas_ruqyah_load_error => 'Couldn’t load the recordings';
+
+  @override
+  String get duas_player_choose_reciter => 'Choose reciter';
+
+  @override
+  String get duas_player_previous_recording => 'Previous recording';
+
+  @override
+  String get duas_player_next_recording => 'Next recording';
+
+  @override
+  String get calm => 'Qetësi';
+
+  @override
+  String get calm_center_circle => 'Rrethi në qendër';
+
+  @override
+  String get calm_only_countdown => 'Shfaq vetëm numërimin mbrapsht';
+
+  @override
+  String get calm_show_everything => 'Shfaq gjithçka';
+
+  @override
+  String get calm_newer_news => 'Njoftim më i ri';
+
+  @override
+  String get calm_older_news => 'Njoftim më i vjetër';
+
+  @override
+  String get calm_back_to_today => 'Kthehu te sot';
+
+  @override
+  String get calm_show_month_grid => 'Shfaq muajin si rrjetë';
+
+  @override
+  String get calm_show_month_ring => 'Shfaq muajin si unazë';
+
+  @override
+  String get calm_circle_soft => 'I butë';
+
+  @override
+  String get calm_circle_soft_about => 'I qetë: jargavan i butë';
+
+  @override
+  String get calm_circle_glass => 'Qelq';
+
+  @override
+  String get calm_circle_glass_about => 'I thellë dhe i pasur: vjollca jonë';
+
+  @override
+  String get calm_circle_pearl_fold => 'Palë perle';
+
+  @override
+  String get calm_circle_pearl_fold_about => 'I pastër, si logoja jonë';
+
+  @override
+  String get calm_circle_violet_mesh => 'Thurje vjollcë';
+
+  @override
+  String get calm_circle_violet_mesh_about =>
+      'Dy shirita drite: vjollcë dhe jargavan';
+
+  @override
+  String get calm_circle_star_dust => 'Pluhur yjesh';
+
+  @override
+  String get calm_circle_star_dust_about =>
+      'Yje të vegjël, të shpërndarë butësisht';
+
+  @override
+  String get calm_circle_lilac_glass => 'Qelq jargavani';
+
+  @override
+  String get calm_circle_lilac_glass_about =>
+      'Një vijë e hollë drite ngjyrë jargavani';
+
+  @override
+  String get calm_circle_aurora => 'Aurora';
+
+  @override
+  String get calm_circle_aurora_about => 'Dritë në qiell: vjollcë dhe orkide';
+
+  @override
+  String get calm_circle_lunar_fold => 'Palë hëne';
+
+  @override
+  String get calm_circle_lunar_fold_about =>
+      'Vjollca jonë më e thellë, një palë qelqi';
+
+  @override
+  String get calm_circle_vesper => 'Shirit mbrëmjeje';
+
+  @override
+  String get calm_circle_vesper_about =>
+      'Mëndafsh: jargavan dhe vjollcë e thellë';
+
+  @override
+  String get calm_circle_tidal_loom => 'Thurje valësh';
+
+  @override
+  String get calm_circle_tidal_loom_about =>
+      'Fije të thurura: indigo dhe vjollcë';
+
+  @override
+  String get calm_circle_dusk_eclipse => 'Muzg';
+
+  @override
+  String get calm_circle_dusk_eclipse_about =>
+      'Dy drita takohen: orkide dhe jargavan i zbehtë';
 }

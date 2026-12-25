@@ -5450,4 +5450,198 @@ class AppLocalizationsTr extends AppLocalizations {
   @override
   String get garmin_tip_6_body =>
       'İkisini de yeniden başlat, Garmin Connect’i aç, sonra MAWAQIT’i aç.';
+
+  @override
+  String get duas_ruqyah_trust =>
+      'Ruqyah is recited with trust in Allah, alongside medical care.';
+
+  @override
+  String get duas_ruqyah_short => 'Short';
+
+  @override
+  String get duas_ruqyah_long => 'Long';
+
+  @override
+  String get duas_ruqyah_qunut => 'Qunut';
+
+  @override
+  String get duas_ruqyah_khatm => 'Khatm al-Quran';
+
+  @override
+  String get duas_ruqyah_more_reciters => 'More reciters';
+
+  @override
+  String duas_ruqyah_only_short(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'These reciters only have a short ruqyah.',
+      one: 'This reciter only has a short ruqyah.',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String duas_ruqyah_only_long(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'These reciters only have a long ruqyah.',
+      one: 'This reciter only has a long ruqyah.',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String duas_ruqyah_only_qunut(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'These reciters only have the Qunut dua.',
+      one: 'This reciter only has the Qunut dua.',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String duas_ruqyah_only_khatm(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'These reciters only have the Khatm al-Quran dua.',
+      one: 'This reciter only has the Khatm al-Quran dua.',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String duas_ruqyah_more_recordings(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '+$count more',
+      one: '+$count more',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get duas_ruqyah_offline_some =>
+      'You’re offline. Downloaded recordings still play.';
+
+  @override
+  String get duas_ruqyah_offline_none =>
+      'You’re offline. Connect to the internet to listen.';
+
+  @override
+  String get duas_ruqyah_offline_tap =>
+      'Not downloaded. Connect to the internet to play it.';
+
+  @override
+  String get duas_ruqyah_load_error => 'Couldn’t load the recordings';
+
+  @override
+  String get duas_player_choose_reciter => 'Choose reciter';
+
+  @override
+  String get duas_player_previous_recording => 'Previous recording';
+
+  @override
+  String get duas_player_next_recording => 'Next recording';
+
+  @override
+  String get calm => 'Sakin';
+
+  @override
+  String get calm_center_circle => 'Ortadaki daire';
+
+  @override
+  String get calm_only_countdown => 'Yalnızca geri sayımı göster';
+
+  @override
+  String get calm_show_everything => 'Her şeyi göster';
+
+  @override
+  String get calm_newer_news => 'Daha yeni haber';
+
+  @override
+  String get calm_older_news => 'Daha eski haber';
+
+  @override
+  String get calm_back_to_today => 'Bugüne dön';
+
+  @override
+  String get calm_show_month_grid => 'Ayı ızgara olarak göster';
+
+  @override
+  String get calm_show_month_ring => 'Ayı halka olarak göster';
+
+  @override
+  String get calm_circle_soft => 'Yumuşak';
+
+  @override
+  String get calm_circle_soft_about => 'Sessiz: yumuşak leylak';
+
+  @override
+  String get calm_circle_glass => 'Cam';
+
+  @override
+  String get calm_circle_glass_about => 'Derin ve zengin: bizim morumuz';
+
+  @override
+  String get calm_circle_pearl_fold => 'Sedef Kıvrımı';
+
+  @override
+  String get calm_circle_pearl_fold_about => 'Logomuz gibi saf';
+
+  @override
+  String get calm_circle_violet_mesh => 'Mor Örgü';
+
+  @override
+  String get calm_circle_violet_mesh_about => 'İki ışık şeridi: mor ve leylak';
+
+  @override
+  String get calm_circle_star_dust => 'Yıldız Tozu';
+
+  @override
+  String get calm_circle_star_dust_about => 'Usulca dağılmış küçük yıldızlar';
+
+  @override
+  String get calm_circle_lilac_glass => 'Leylak Cam';
+
+  @override
+  String get calm_circle_lilac_glass_about => 'İnce bir leylak ışık çizgisi';
+
+  @override
+  String get calm_circle_aurora => 'Kutup Işığı';
+
+  @override
+  String get calm_circle_aurora_about => 'Gökyüzünde ışık: mor ve orkide';
+
+  @override
+  String get calm_circle_lunar_fold => 'Ay Kıvrımı';
+
+  @override
+  String get calm_circle_lunar_fold_about =>
+      'En derin morumuz, tek bir cam kıvrımı';
+
+  @override
+  String get calm_circle_vesper => 'Akşam Kurdelesi';
+
+  @override
+  String get calm_circle_vesper_about => 'İpek: leylak ve koyu mor';
+
+  @override
+  String get calm_circle_tidal_loom => 'Dalga Dokuması';
+
+  @override
+  String get calm_circle_tidal_loom_about =>
+      'Dokunmuş iplikler: çivit mavisi ve mor';
+
+  @override
+  String get calm_circle_dusk_eclipse => 'Alacakaranlık';
+
+  @override
+  String get calm_circle_dusk_eclipse_about =>
+      'İki ışık buluşuyor: orkide ve açık leylak';
 }
