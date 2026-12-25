@@ -9808,6 +9808,300 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Restart both, open Garmin Connect, then open MAWAQIT.'**
   String get garmin_tip_6_body;
+
+  /// Ruqyah page, under the title. Ruqyah: Quran and duas recited for healing and protection. It does not replace medical care.
+  ///
+  /// In en, this message translates to:
+  /// **'Ruqyah is recited with trust in Allah, alongside medical care.'**
+  String get duas_ruqyah_trust;
+
+  /// Ruqyah page, filter chip: recordings under 30 minutes. Describes a ruqyah (feminine in Arabic).
+  ///
+  /// In en, this message translates to:
+  /// **'Short'**
+  String get duas_ruqyah_short;
+
+  /// Ruqyah page, filter chip: recordings of 30 minutes or more. Describes a ruqyah (feminine in Arabic).
+  ///
+  /// In en, this message translates to:
+  /// **'Long'**
+  String get duas_ruqyah_long;
+
+  /// Duas page, filter chip, and title of a recording: the Qunut dua recited in prayer. Same spelling as azkar_short_qunut_witr.
+  ///
+  /// In en, this message translates to:
+  /// **'Qunut'**
+  String get duas_ruqyah_qunut;
+
+  /// Duas page, filter chip, and title of a recording: the dua made on completing the Quran.
+  ///
+  /// In en, this message translates to:
+  /// **'Khatm al-Quran'**
+  String get duas_ruqyah_khatm;
+
+  /// Duas and Ruqyah pages: heading over the reciters who have no recording for the chosen chip.
+  ///
+  /// In en, this message translates to:
+  /// **'More reciters'**
+  String get duas_ruqyah_more_reciters;
+
+  /// Ruqyah page, under More reciters when the Long chip is chosen. {count} is how many reciters are in the list; it is not shown in the English.
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, one{This reciter only has a short ruqyah.} other{These reciters only have a short ruqyah.}}'**
+  String duas_ruqyah_only_short(num count);
+
+  /// Ruqyah page, under More reciters when the Short chip is chosen. {count} is how many reciters are in the list; it is not shown in the English.
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, one{This reciter only has a long ruqyah.} other{These reciters only have a long ruqyah.}}'**
+  String duas_ruqyah_only_long(num count);
+
+  /// Duas page, under More reciters when the Khatm al-Quran chip is chosen. {count} is how many reciters are in the list; it is not shown in the English.
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, one{This reciter only has the Qunut dua.} other{These reciters only have the Qunut dua.}}'**
+  String duas_ruqyah_only_qunut(num count);
+
+  /// Duas page, under More reciters when the Qunut chip is chosen. {count} is how many reciters are in the list; it is not shown in the English.
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, one{This reciter only has the Khatm al-Quran dua.} other{These reciters only have the Khatm al-Quran dua.}}'**
+  String duas_ruqyah_only_khatm(num count);
+
+  /// Reciter tile, after the length of the recording, as in 13 min · +2 more: how many other recordings he has. Keep it very short.
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, one{+{count} more} other{+{count} more}}'**
+  String duas_ruqyah_more_recordings(num count);
+
+  /// Duas and Ruqyah pages, notice without internet when some recordings are saved on the phone.
+  ///
+  /// In en, this message translates to:
+  /// **'You’re offline. Downloaded recordings still play.'**
+  String get duas_ruqyah_offline_some;
+
+  /// Duas and Ruqyah pages, notice without internet when no recording is saved on the phone.
+  ///
+  /// In en, this message translates to:
+  /// **'You’re offline. Connect to the internet to listen.'**
+  String get duas_ruqyah_offline_none;
+
+  /// Message after tapping a recording that is not saved on the phone, without internet.
+  ///
+  /// In en, this message translates to:
+  /// **'Not downloaded. Connect to the internet to play it.'**
+  String get duas_ruqyah_offline_tap;
+
+  /// Duas and Ruqyah pages: the list could not be loaded. A Try again button is under it.
+  ///
+  /// In en, this message translates to:
+  /// **'Couldn’t load the recordings'**
+  String get duas_ruqyah_load_error;
+
+  /// Duas and Ruqyah player: title of the sheet with the reciters, and screen reader hint on the reciter name.
+  ///
+  /// In en, this message translates to:
+  /// **'Choose reciter'**
+  String get duas_player_choose_reciter;
+
+  /// Screen reader: button in the Duas and Ruqyah player, to the previous recording of the same reciter.
+  ///
+  /// In en, this message translates to:
+  /// **'Previous recording'**
+  String get duas_player_previous_recording;
+
+  /// Screen reader: button in the Duas and Ruqyah player, to the next recording of the same reciter.
+  ///
+  /// In en, this message translates to:
+  /// **'Next recording'**
+  String get duas_player_next_recording;
+
+  /// Name of a Home layout, next to 360, Grid and List: a quiet view with one circle in the middle. One short word.
+  ///
+  /// In en, this message translates to:
+  /// **'Calm'**
+  String get calm;
+
+  /// Calm layout: title of the sheet where the user picks the circle in the middle of the screen.
+  ///
+  /// In en, this message translates to:
+  /// **'Center circle'**
+  String get calm_center_circle;
+
+  /// Calm layout, screen reader hint: a tap on the circle hides everything except the countdown.
+  ///
+  /// In en, this message translates to:
+  /// **'Show only the countdown'**
+  String get calm_only_countdown;
+
+  /// Calm layout, screen reader hint: a tap on the circle brings back the prayer times and buttons.
+  ///
+  /// In en, this message translates to:
+  /// **'Show everything'**
+  String get calm_show_everything;
+
+  /// Calm layout, screen reader label of the arrow that opens the newer mosque news item.
+  ///
+  /// In en, this message translates to:
+  /// **'Newer news'**
+  String get calm_newer_news;
+
+  /// Calm layout, screen reader label of the arrow that opens the older mosque news item.
+  ///
+  /// In en, this message translates to:
+  /// **'Older news'**
+  String get calm_older_news;
+
+  /// Calm layout, calendar: screen reader label, returns to today's date.
+  ///
+  /// In en, this message translates to:
+  /// **'Back to today'**
+  String get calm_back_to_today;
+
+  /// Calm layout, calendar: screen reader label of the button that shows the usual month grid.
+  ///
+  /// In en, this message translates to:
+  /// **'Show the month as a grid'**
+  String get calm_show_month_grid;
+
+  /// Calm layout, calendar: screen reader label of the button that shows the days around a circle.
+  ///
+  /// In en, this message translates to:
+  /// **'Show the month as a ring'**
+  String get calm_show_month_ring;
+
+  /// Name of a center circle in the Calm layout: a soft lilac ring. Adjective.
+  ///
+  /// In en, this message translates to:
+  /// **'Soft'**
+  String get calm_circle_soft;
+
+  /// Short description of the circle named Soft.
+  ///
+  /// In en, this message translates to:
+  /// **'Quiet: soft lilac'**
+  String get calm_circle_soft_about;
+
+  /// Name of a center circle in the Calm layout: looks like glass (the material).
+  ///
+  /// In en, this message translates to:
+  /// **'Glass'**
+  String get calm_circle_glass;
+
+  /// Short description of the circle named Glass. "Our violet" is the MAWAQIT brand colour.
+  ///
+  /// In en, this message translates to:
+  /// **'Deep and rich: our violet'**
+  String get calm_circle_glass_about;
+
+  /// Name of a center circle in the Calm layout: thin lines that fold like a pearl shell.
+  ///
+  /// In en, this message translates to:
+  /// **'Pearl Fold'**
+  String get calm_circle_pearl_fold;
+
+  /// Short description of the circle named Pearl Fold.
+  ///
+  /// In en, this message translates to:
+  /// **'Pure, like our logo'**
+  String get calm_circle_pearl_fold_about;
+
+  /// Name of a center circle in the Calm layout: two woven ribbons of violet lines.
+  ///
+  /// In en, this message translates to:
+  /// **'Violet Mesh'**
+  String get calm_circle_violet_mesh;
+
+  /// Short description of the circle named Violet Mesh.
+  ///
+  /// In en, this message translates to:
+  /// **'Two light ribbons: violet and lilac'**
+  String get calm_circle_violet_mesh_about;
+
+  /// Name of a center circle in the Calm layout: many small dots around a ring.
+  ///
+  /// In en, this message translates to:
+  /// **'Star Dust'**
+  String get calm_circle_star_dust;
+
+  /// Short description of the circle named Star Dust.
+  ///
+  /// In en, this message translates to:
+  /// **'Small stars, spread gently'**
+  String get calm_circle_star_dust_about;
+
+  /// Name of a center circle in the Calm layout: one thin lilac line, like the edge of a glass.
+  ///
+  /// In en, this message translates to:
+  /// **'Lilac Glass'**
+  String get calm_circle_lilac_glass;
+
+  /// Short description of the circle named Lilac Glass.
+  ///
+  /// In en, this message translates to:
+  /// **'One thin line of lilac light'**
+  String get calm_circle_lilac_glass_about;
+
+  /// Name of a center circle in the Calm layout: like the northern lights.
+  ///
+  /// In en, this message translates to:
+  /// **'Aurora'**
+  String get calm_circle_aurora;
+
+  /// Short description of the circle named Aurora. Orchid is a pink-purple colour.
+  ///
+  /// In en, this message translates to:
+  /// **'Light in the sky: violet and orchid'**
+  String get calm_circle_aurora_about;
+
+  /// Name of a center circle in the Calm layout: a fold of glass, like a thin moon.
+  ///
+  /// In en, this message translates to:
+  /// **'Lunar Fold'**
+  String get calm_circle_lunar_fold;
+
+  /// Short description of the circle named Lunar Fold.
+  ///
+  /// In en, this message translates to:
+  /// **'Our deepest purple, one fold of glass'**
+  String get calm_circle_lunar_fold_about;
+
+  /// Name of a center circle in the Calm layout: a silk ribbon in evening light. Means the evening, not a church service.
+  ///
+  /// In en, this message translates to:
+  /// **'Vesper'**
+  String get calm_circle_vesper;
+
+  /// Short description of the circle named Vesper.
+  ///
+  /// In en, this message translates to:
+  /// **'Silk: lilac and deep purple'**
+  String get calm_circle_vesper_about;
+
+  /// Name of a center circle in the Calm layout: woven threads that move like waves.
+  ///
+  /// In en, this message translates to:
+  /// **'Tidal Loom'**
+  String get calm_circle_tidal_loom;
+
+  /// Short description of the circle named Tidal Loom.
+  ///
+  /// In en, this message translates to:
+  /// **'Woven threads: indigo and violet'**
+  String get calm_circle_tidal_loom_about;
+
+  /// Name of a center circle in the Calm layout: two thin rings that cross at sunset.
+  ///
+  /// In en, this message translates to:
+  /// **'Dusk Eclipse'**
+  String get calm_circle_dusk_eclipse;
+
+  /// Short description of the circle named Dusk Eclipse. Orchid is a pink-purple colour.
+  ///
+  /// In en, this message translates to:
+  /// **'Two lights meet: orchid and pale lilac'**
+  String get calm_circle_dusk_eclipse_about;
 }
 
 class _AppLocalizationsDelegate

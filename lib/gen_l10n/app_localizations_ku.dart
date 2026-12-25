@@ -5476,4 +5476,200 @@ class AppLocalizationsKu extends AppLocalizations {
   @override
   String get garmin_tip_6_body =>
       'هەردووکیان ڕیستارت بکە، Garmin Connect بکەرەوە، پاشان MAWAQIT بکەرەوە.';
+
+  @override
+  String get duas_ruqyah_trust =>
+      'Ruqyah is recited with trust in Allah, alongside medical care.';
+
+  @override
+  String get duas_ruqyah_short => 'Short';
+
+  @override
+  String get duas_ruqyah_long => 'Long';
+
+  @override
+  String get duas_ruqyah_qunut => 'Qunut';
+
+  @override
+  String get duas_ruqyah_khatm => 'Khatm al-Quran';
+
+  @override
+  String get duas_ruqyah_more_reciters => 'More reciters';
+
+  @override
+  String duas_ruqyah_only_short(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'These reciters only have a short ruqyah.',
+      one: 'This reciter only has a short ruqyah.',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String duas_ruqyah_only_long(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'These reciters only have a long ruqyah.',
+      one: 'This reciter only has a long ruqyah.',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String duas_ruqyah_only_qunut(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'These reciters only have the Qunut dua.',
+      one: 'This reciter only has the Qunut dua.',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String duas_ruqyah_only_khatm(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'These reciters only have the Khatm al-Quran dua.',
+      one: 'This reciter only has the Khatm al-Quran dua.',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String duas_ruqyah_more_recordings(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '+$count more',
+      one: '+$count more',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get duas_ruqyah_offline_some =>
+      'You’re offline. Downloaded recordings still play.';
+
+  @override
+  String get duas_ruqyah_offline_none =>
+      'You’re offline. Connect to the internet to listen.';
+
+  @override
+  String get duas_ruqyah_offline_tap =>
+      'Not downloaded. Connect to the internet to play it.';
+
+  @override
+  String get duas_ruqyah_load_error => 'Couldn’t load the recordings';
+
+  @override
+  String get duas_player_choose_reciter => 'Choose reciter';
+
+  @override
+  String get duas_player_previous_recording => 'Previous recording';
+
+  @override
+  String get duas_player_next_recording => 'Next recording';
+
+  @override
+  String get calm => 'ئارام';
+
+  @override
+  String get calm_center_circle => 'بازنەی ناوەڕاست';
+
+  @override
+  String get calm_only_countdown => 'تەنها ژماردنی پێچەوانە پیشان بدە';
+
+  @override
+  String get calm_show_everything => 'هەموو شتێک پیشان بدە';
+
+  @override
+  String get calm_newer_news => 'هەواڵی نوێتر';
+
+  @override
+  String get calm_older_news => 'هەواڵی کۆنتر';
+
+  @override
+  String get calm_back_to_today => 'گەڕانەوە بۆ ئەمڕۆ';
+
+  @override
+  String get calm_show_month_grid => 'مانگەکە وەک تۆڕ پیشان بدە';
+
+  @override
+  String get calm_show_month_ring => 'مانگەکە وەک بازنە پیشان بدە';
+
+  @override
+  String get calm_circle_soft => 'نەرم';
+
+  @override
+  String get calm_circle_soft_about => 'هێمن: مۆری کاڵی نەرم';
+
+  @override
+  String get calm_circle_glass => 'شووشە';
+
+  @override
+  String get calm_circle_glass_about => 'قووڵ و دەوڵەمەند: وەنەوشەیی خۆمان';
+
+  @override
+  String get calm_circle_pearl_fold => 'چینی مرواری';
+
+  @override
+  String get calm_circle_pearl_fold_about => 'پاک، وەک لۆگۆکەمان';
+
+  @override
+  String get calm_circle_violet_mesh => 'تۆڕی وەنەوشەیی';
+
+  @override
+  String get calm_circle_violet_mesh_about =>
+      'دوو شریتی ڕووناکی: وەنەوشەیی و مۆری کاڵ';
+
+  @override
+  String get calm_circle_star_dust => 'تۆزی ئەستێرە';
+
+  @override
+  String get calm_circle_star_dust_about =>
+      'ئەستێرەی بچووک، بە نەرمی بڵاوبوونەتەوە';
+
+  @override
+  String get calm_circle_lilac_glass => 'شووشەی مۆری کاڵ';
+
+  @override
+  String get calm_circle_lilac_glass_about =>
+      'هێڵێکی باریک لە ڕووناکی مۆری کاڵ';
+
+  @override
+  String get calm_circle_aurora => 'شەفەق';
+
+  @override
+  String get calm_circle_aurora_about =>
+      'ڕووناکی لە ئاسمان: وەنەوشەیی و ئۆرکیدی';
+
+  @override
+  String get calm_circle_lunar_fold => 'چینی مانگ';
+
+  @override
+  String get calm_circle_lunar_fold_about => 'قووڵترین مۆرمان، یەک چینی شووشە';
+
+  @override
+  String get calm_circle_vesper => 'شریتی ئێوارە';
+
+  @override
+  String get calm_circle_vesper_about => 'ئاوریشم: مۆری کاڵ و مۆری تۆخ';
+
+  @override
+  String get calm_circle_tidal_loom => 'چنینی شەپۆل';
+
+  @override
+  String get calm_circle_tidal_loom_about => 'داوی چنراو: نیلی و وەنەوشەیی';
+
+  @override
+  String get calm_circle_dusk_eclipse => 'خۆرئاوابوون';
+
+  @override
+  String get calm_circle_dusk_eclipse_about =>
+      'دوو ڕووناکی بەیەک دەگەن: ئۆرکیدی و مۆری زۆر کاڵ';
 }

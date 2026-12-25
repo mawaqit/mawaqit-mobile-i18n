@@ -811,7 +811,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get my_likes => 'المفضلة';
 
   @override
-  String get cancel => 'إغلاق';
+  String get cancel => 'إلغاء';
 
   @override
   String get next => 'التالي';
@@ -5497,4 +5497,216 @@ class AppLocalizationsAr extends AppLocalizations {
   @override
   String get garmin_tip_6_body =>
       'أعد تشغيلهما، ثم افتح Garmin Connect، وبعده افتح MAWAQIT.';
+
+  @override
+  String get duas_ruqyah_trust =>
+      'تُقرأ الرقية مع التوكل على الله، إلى جانب العلاج الطبي.';
+
+  @override
+  String get duas_ruqyah_short => 'قصيرة';
+
+  @override
+  String get duas_ruqyah_long => 'طويلة';
+
+  @override
+  String get duas_ruqyah_qunut => 'القنوت';
+
+  @override
+  String get duas_ruqyah_khatm => 'ختم القرآن';
+
+  @override
+  String get duas_ruqyah_more_reciters => 'قرّاء آخرون';
+
+  @override
+  String duas_ruqyah_only_short(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'تتوفر لهؤلاء القرّاء رقية قصيرة فقط.',
+      many: 'تتوفر لهؤلاء القرّاء رقية قصيرة فقط.',
+      few: 'تتوفر لهؤلاء القرّاء رقية قصيرة فقط.',
+      two: 'تتوفر لهذين القارئين رقية قصيرة فقط.',
+      one: 'تتوفر لهذا القارئ رقية قصيرة فقط.',
+      zero: 'تتوفر لهؤلاء القرّاء رقية قصيرة فقط.',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String duas_ruqyah_only_long(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'تتوفر لهؤلاء القرّاء رقية طويلة فقط.',
+      many: 'تتوفر لهؤلاء القرّاء رقية طويلة فقط.',
+      few: 'تتوفر لهؤلاء القرّاء رقية طويلة فقط.',
+      two: 'تتوفر لهذين القارئين رقية طويلة فقط.',
+      one: 'تتوفر لهذا القارئ رقية طويلة فقط.',
+      zero: 'تتوفر لهؤلاء القرّاء رقية طويلة فقط.',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String duas_ruqyah_only_qunut(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'يتوفر لهؤلاء القرّاء دعاء القنوت فقط.',
+      many: 'يتوفر لهؤلاء القرّاء دعاء القنوت فقط.',
+      few: 'يتوفر لهؤلاء القرّاء دعاء القنوت فقط.',
+      two: 'يتوفر لهذين القارئين دعاء القنوت فقط.',
+      one: 'يتوفر لهذا القارئ دعاء القنوت فقط.',
+      zero: 'يتوفر لهؤلاء القرّاء دعاء القنوت فقط.',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String duas_ruqyah_only_khatm(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'يتوفر لهؤلاء القرّاء دعاء ختم القرآن فقط.',
+      many: 'يتوفر لهؤلاء القرّاء دعاء ختم القرآن فقط.',
+      few: 'يتوفر لهؤلاء القرّاء دعاء ختم القرآن فقط.',
+      two: 'يتوفر لهذين القارئين دعاء ختم القرآن فقط.',
+      one: 'يتوفر لهذا القارئ دعاء ختم القرآن فقط.',
+      zero: 'يتوفر لهؤلاء القرّاء دعاء ختم القرآن فقط.',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String duas_ruqyah_more_recordings(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '+$count أخرى',
+      many: '+$count أخرى',
+      few: '+$count أخرى',
+      two: '+$count أخرى',
+      one: '+$count آخر',
+      zero: '+$count أخرى',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get duas_ruqyah_offline_some =>
+      'أنت غير متصل. التسجيلات المنزّلة ما زالت تعمل.';
+
+  @override
+  String get duas_ruqyah_offline_none =>
+      'أنت غير متصل. اتصل بالإنترنت للاستماع.';
+
+  @override
+  String get duas_ruqyah_offline_tap => 'غير منزّل. اتصل بالإنترنت لتشغيله.';
+
+  @override
+  String get duas_ruqyah_load_error => 'تعذّر تحميل التسجيلات';
+
+  @override
+  String get duas_player_choose_reciter => 'اختر القارئ';
+
+  @override
+  String get duas_player_previous_recording => 'التسجيل السابق';
+
+  @override
+  String get duas_player_next_recording => 'التسجيل التالي';
+
+  @override
+  String get calm => 'هادئ';
+
+  @override
+  String get calm_center_circle => 'الدائرة الوسطى';
+
+  @override
+  String get calm_only_countdown => 'إظهار العد التنازلي فقط';
+
+  @override
+  String get calm_show_everything => 'إظهار كل شيء';
+
+  @override
+  String get calm_newer_news => 'أخبار أحدث';
+
+  @override
+  String get calm_older_news => 'أخبار أقدم';
+
+  @override
+  String get calm_back_to_today => 'العودة إلى اليوم';
+
+  @override
+  String get calm_show_month_grid => 'عرض الشهر كشبكة';
+
+  @override
+  String get calm_show_month_ring => 'عرض الشهر كدائرة';
+
+  @override
+  String get calm_circle_soft => 'ناعمة';
+
+  @override
+  String get calm_circle_soft_about => 'هادئة: ليلكي ناعم';
+
+  @override
+  String get calm_circle_glass => 'زجاج';
+
+  @override
+  String get calm_circle_glass_about => 'عميقة وغنية: البنفسجي الخاص بنا';
+
+  @override
+  String get calm_circle_pearl_fold => 'طيّات لؤلؤية';
+
+  @override
+  String get calm_circle_pearl_fold_about => 'نقية كشعارنا';
+
+  @override
+  String get calm_circle_violet_mesh => 'شبكة بنفسجية';
+
+  @override
+  String get calm_circle_violet_mesh_about => 'شريطان من الضوء: بنفسجي وليلكي';
+
+  @override
+  String get calm_circle_star_dust => 'غبار النجوم';
+
+  @override
+  String get calm_circle_star_dust_about => 'نجوم صغيرة متناثرة بلطف';
+
+  @override
+  String get calm_circle_lilac_glass => 'زجاج ليلكي';
+
+  @override
+  String get calm_circle_lilac_glass_about => 'خط رفيع من الضوء الليلكي';
+
+  @override
+  String get calm_circle_aurora => 'الشفق';
+
+  @override
+  String get calm_circle_aurora_about => 'ضوء في السماء: بنفسجي وأرجواني';
+
+  @override
+  String get calm_circle_lunar_fold => 'طيّة القمر';
+
+  @override
+  String get calm_circle_lunar_fold_about =>
+      'أعمق بنفسجي لدينا، طيّة واحدة من الزجاج';
+
+  @override
+  String get calm_circle_vesper => 'شريط المساء';
+
+  @override
+  String get calm_circle_vesper_about => 'كالحرير: ليلكي وبنفسجي عميق';
+
+  @override
+  String get calm_circle_tidal_loom => 'نسيج الموج';
+
+  @override
+  String get calm_circle_tidal_loom_about => 'خيوط منسوجة: نيلي وبنفسجي';
+
+  @override
+  String get calm_circle_dusk_eclipse => 'غروب';
+
+  @override
+  String get calm_circle_dusk_eclipse_about =>
+      'لقاء ضوءين: أرجواني وليلكي فاتح';
 }

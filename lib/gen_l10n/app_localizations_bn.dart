@@ -5462,4 +5462,197 @@ class AppLocalizationsBn extends AppLocalizations {
   @override
   String get garmin_tip_6_body =>
       'দুটিই রিস্টার্ট করুন, Garmin Connect খুলুন, তারপর MAWAQIT খুলুন।';
+
+  @override
+  String get duas_ruqyah_trust =>
+      'Ruqyah is recited with trust in Allah, alongside medical care.';
+
+  @override
+  String get duas_ruqyah_short => 'Short';
+
+  @override
+  String get duas_ruqyah_long => 'Long';
+
+  @override
+  String get duas_ruqyah_qunut => 'Qunut';
+
+  @override
+  String get duas_ruqyah_khatm => 'Khatm al-Quran';
+
+  @override
+  String get duas_ruqyah_more_reciters => 'More reciters';
+
+  @override
+  String duas_ruqyah_only_short(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'These reciters only have a short ruqyah.',
+      one: 'This reciter only has a short ruqyah.',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String duas_ruqyah_only_long(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'These reciters only have a long ruqyah.',
+      one: 'This reciter only has a long ruqyah.',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String duas_ruqyah_only_qunut(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'These reciters only have the Qunut dua.',
+      one: 'This reciter only has the Qunut dua.',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String duas_ruqyah_only_khatm(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'These reciters only have the Khatm al-Quran dua.',
+      one: 'This reciter only has the Khatm al-Quran dua.',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String duas_ruqyah_more_recordings(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '+$count more',
+      one: '+$count more',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get duas_ruqyah_offline_some =>
+      'You’re offline. Downloaded recordings still play.';
+
+  @override
+  String get duas_ruqyah_offline_none =>
+      'You’re offline. Connect to the internet to listen.';
+
+  @override
+  String get duas_ruqyah_offline_tap =>
+      'Not downloaded. Connect to the internet to play it.';
+
+  @override
+  String get duas_ruqyah_load_error => 'Couldn’t load the recordings';
+
+  @override
+  String get duas_player_choose_reciter => 'Choose reciter';
+
+  @override
+  String get duas_player_previous_recording => 'Previous recording';
+
+  @override
+  String get duas_player_next_recording => 'Next recording';
+
+  @override
+  String get calm => 'শান্ত';
+
+  @override
+  String get calm_center_circle => 'মাঝের বৃত্ত';
+
+  @override
+  String get calm_only_countdown => 'শুধু কাউন্টডাউন দেখান';
+
+  @override
+  String get calm_show_everything => 'সবকিছু দেখান';
+
+  @override
+  String get calm_newer_news => 'আরও নতুন সংবাদ';
+
+  @override
+  String get calm_older_news => 'আরও পুরোনো সংবাদ';
+
+  @override
+  String get calm_back_to_today => 'আজকের দিনে ফিরুন';
+
+  @override
+  String get calm_show_month_grid => 'মাসটি গ্রিড আকারে দেখান';
+
+  @override
+  String get calm_show_month_ring => 'মাসটি বৃত্ত আকারে দেখান';
+
+  @override
+  String get calm_circle_soft => 'কোমল';
+
+  @override
+  String get calm_circle_soft_about => 'নীরব: কোমল লাইলাক';
+
+  @override
+  String get calm_circle_glass => 'কাচ';
+
+  @override
+  String get calm_circle_glass_about => 'গভীর ও সমৃদ্ধ: আমাদের বেগুনি';
+
+  @override
+  String get calm_circle_pearl_fold => 'মুক্তার ভাঁজ';
+
+  @override
+  String get calm_circle_pearl_fold_about => 'আমাদের লোগোর মতো নির্মল';
+
+  @override
+  String get calm_circle_violet_mesh => 'বেগুনি জাল';
+
+  @override
+  String get calm_circle_violet_mesh_about => 'আলোর দুটি ফিতা: বেগুনি ও লাইলাক';
+
+  @override
+  String get calm_circle_star_dust => 'তারার ধূলি';
+
+  @override
+  String get calm_circle_star_dust_about => 'আলতোভাবে ছড়ানো ছোট ছোট তারা';
+
+  @override
+  String get calm_circle_lilac_glass => 'লাইলাক কাচ';
+
+  @override
+  String get calm_circle_lilac_glass_about => 'লাইলাক আলোর একটি সরু রেখা';
+
+  @override
+  String get calm_circle_aurora => 'মেরুজ্যোতি';
+
+  @override
+  String get calm_circle_aurora_about => 'আকাশে আলো: বেগুনি ও অর্কিড';
+
+  @override
+  String get calm_circle_lunar_fold => 'চাঁদের ভাঁজ';
+
+  @override
+  String get calm_circle_lunar_fold_about =>
+      'আমাদের গভীরতম বেগুনি, কাচের একটি ভাঁজ';
+
+  @override
+  String get calm_circle_vesper => 'সন্ধ্যার ফিতা';
+
+  @override
+  String get calm_circle_vesper_about => 'রেশম: লাইলাক ও গাঢ় বেগুনি';
+
+  @override
+  String get calm_circle_tidal_loom => 'ঢেউয়ের বুনন';
+
+  @override
+  String get calm_circle_tidal_loom_about => 'বোনা সুতা: নীল ও বেগুনি';
+
+  @override
+  String get calm_circle_dusk_eclipse => 'গোধূলি';
+
+  @override
+  String get calm_circle_dusk_eclipse_about =>
+      'দুই আলোর মিলন: অর্কিড ও হালকা লাইলাক';
 }

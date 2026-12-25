@@ -4661,5 +4661,201 @@
     "garmin_tip_6_body": "أعد تشغيلهما، ثم افتح Garmin Connect، وبعده افتح MAWAQIT.",
     "@garmin_tip_6_body": {
         "description": "Help screen, text of tip 6."
+    },
+    "duas_ruqyah_trust": "تُقرأ الرقية مع التوكل على الله، إلى جانب العلاج الطبي.",
+    "@duas_ruqyah_trust": {
+        "description": "Ruqyah page, under the title. Ruqyah: Quran and duas recited for healing and protection. It does not replace medical care."
+    },
+    "duas_ruqyah_short": "قصيرة",
+    "@duas_ruqyah_short": {
+        "description": "Ruqyah page, filter chip: recordings under 30 minutes. Describes a ruqyah (feminine in Arabic)."
+    },
+    "duas_ruqyah_long": "طويلة",
+    "@duas_ruqyah_long": {
+        "description": "Ruqyah page, filter chip: recordings of 30 minutes or more. Describes a ruqyah (feminine in Arabic)."
+    },
+    "duas_ruqyah_qunut": "القنوت",
+    "@duas_ruqyah_qunut": {
+        "description": "Duas page, filter chip, and title of a recording: the Qunut dua recited in prayer. Same spelling as azkar_short_qunut_witr."
+    },
+    "duas_ruqyah_khatm": "ختم القرآن",
+    "@duas_ruqyah_khatm": {
+        "description": "Duas page, filter chip, and title of a recording: the dua made on completing the Quran."
+    },
+    "duas_ruqyah_more_reciters": "قرّاء آخرون",
+    "@duas_ruqyah_more_reciters": {
+        "description": "Duas and Ruqyah pages: heading over the reciters who have no recording for the chosen chip."
+    },
+    "duas_ruqyah_only_short": "{count, plural, zero{تتوفر لهؤلاء القرّاء رقية قصيرة فقط.} one{تتوفر لهذا القارئ رقية قصيرة فقط.} two{تتوفر لهذين القارئين رقية قصيرة فقط.} few{تتوفر لهؤلاء القرّاء رقية قصيرة فقط.} many{تتوفر لهؤلاء القرّاء رقية قصيرة فقط.} other{تتوفر لهؤلاء القرّاء رقية قصيرة فقط.}}",
+    "@duas_ruqyah_only_short": {
+        "description": "Ruqyah page, under More reciters when the Long chip is chosen. {count} is how many reciters are in the list; it is not shown in the English."
+    },
+    "duas_ruqyah_only_long": "{count, plural, zero{تتوفر لهؤلاء القرّاء رقية طويلة فقط.} one{تتوفر لهذا القارئ رقية طويلة فقط.} two{تتوفر لهذين القارئين رقية طويلة فقط.} few{تتوفر لهؤلاء القرّاء رقية طويلة فقط.} many{تتوفر لهؤلاء القرّاء رقية طويلة فقط.} other{تتوفر لهؤلاء القرّاء رقية طويلة فقط.}}",
+    "@duas_ruqyah_only_long": {
+        "description": "Ruqyah page, under More reciters when the Short chip is chosen. {count} is how many reciters are in the list; it is not shown in the English."
+    },
+    "duas_ruqyah_only_qunut": "{count, plural, zero{يتوفر لهؤلاء القرّاء دعاء القنوت فقط.} one{يتوفر لهذا القارئ دعاء القنوت فقط.} two{يتوفر لهذين القارئين دعاء القنوت فقط.} few{يتوفر لهؤلاء القرّاء دعاء القنوت فقط.} many{يتوفر لهؤلاء القرّاء دعاء القنوت فقط.} other{يتوفر لهؤلاء القرّاء دعاء القنوت فقط.}}",
+    "@duas_ruqyah_only_qunut": {
+        "description": "Duas page, under More reciters when the Khatm al-Quran chip is chosen. {count} is how many reciters are in the list; it is not shown in the English."
+    },
+    "duas_ruqyah_only_khatm": "{count, plural, zero{يتوفر لهؤلاء القرّاء دعاء ختم القرآن فقط.} one{يتوفر لهذا القارئ دعاء ختم القرآن فقط.} two{يتوفر لهذين القارئين دعاء ختم القرآن فقط.} few{يتوفر لهؤلاء القرّاء دعاء ختم القرآن فقط.} many{يتوفر لهؤلاء القرّاء دعاء ختم القرآن فقط.} other{يتوفر لهؤلاء القرّاء دعاء ختم القرآن فقط.}}",
+    "@duas_ruqyah_only_khatm": {
+        "description": "Duas page, under More reciters when the Qunut chip is chosen. {count} is how many reciters are in the list; it is not shown in the English."
+    },
+    "duas_ruqyah_more_recordings": "{count, plural, zero{+{count} أخرى} one{+{count} آخر} two{+{count} أخرى} few{+{count} أخرى} many{+{count} أخرى} other{+{count} أخرى}}",
+    "@duas_ruqyah_more_recordings": {
+        "description": "Reciter tile, after the length of the recording, as in 13 min · +2 more: how many other recordings he has. Keep it very short."
+    },
+    "duas_ruqyah_offline_some": "أنت غير متصل. التسجيلات المنزّلة ما زالت تعمل.",
+    "@duas_ruqyah_offline_some": {
+        "description": "Duas and Ruqyah pages, notice without internet when some recordings are saved on the phone."
+    },
+    "duas_ruqyah_offline_none": "أنت غير متصل. اتصل بالإنترنت للاستماع.",
+    "@duas_ruqyah_offline_none": {
+        "description": "Duas and Ruqyah pages, notice without internet when no recording is saved on the phone."
+    },
+    "duas_ruqyah_offline_tap": "غير منزّل. اتصل بالإنترنت لتشغيله.",
+    "@duas_ruqyah_offline_tap": {
+        "description": "Message after tapping a recording that is not saved on the phone, without internet."
+    },
+    "duas_ruqyah_load_error": "تعذّر تحميل التسجيلات",
+    "@duas_ruqyah_load_error": {
+        "description": "Duas and Ruqyah pages: the list could not be loaded. A Try again button is under it."
+    },
+    "duas_player_choose_reciter": "اختر القارئ",
+    "@duas_player_choose_reciter": {
+        "description": "Duas and Ruqyah player: title of the sheet with the reciters, and screen reader hint on the reciter name."
+    },
+    "duas_player_previous_recording": "التسجيل السابق",
+    "@duas_player_previous_recording": {
+        "description": "Screen reader: button in the Duas and Ruqyah player, to the previous recording of the same reciter."
+    },
+    "duas_player_next_recording": "التسجيل التالي",
+    "@duas_player_next_recording": {
+        "description": "Screen reader: button in the Duas and Ruqyah player, to the next recording of the same reciter."
+    },
+    "calm": "هادئ",
+    "@calm": {
+        "description": "Name of a Home layout, next to 360, Grid and List: a quiet view with one circle in the middle. One short word."
+    },
+    "calm_center_circle": "الدائرة الوسطى",
+    "@calm_center_circle": {
+        "description": "Calm layout: title of the sheet where the user picks the circle in the middle of the screen."
+    },
+    "calm_only_countdown": "إظهار العد التنازلي فقط",
+    "@calm_only_countdown": {
+        "description": "Calm layout, screen reader hint: a tap on the circle hides everything except the countdown."
+    },
+    "calm_show_everything": "إظهار كل شيء",
+    "@calm_show_everything": {
+        "description": "Calm layout, screen reader hint: a tap on the circle brings back the prayer times and buttons."
+    },
+    "calm_newer_news": "أخبار أحدث",
+    "@calm_newer_news": {
+        "description": "Calm layout, screen reader label of the arrow that opens the newer mosque news item."
+    },
+    "calm_older_news": "أخبار أقدم",
+    "@calm_older_news": {
+        "description": "Calm layout, screen reader label of the arrow that opens the older mosque news item."
+    },
+    "calm_back_to_today": "العودة إلى اليوم",
+    "@calm_back_to_today": {
+        "description": "Calm layout, calendar: screen reader label, returns to today's date."
+    },
+    "calm_show_month_grid": "عرض الشهر كشبكة",
+    "@calm_show_month_grid": {
+        "description": "Calm layout, calendar: screen reader label of the button that shows the usual month grid."
+    },
+    "calm_show_month_ring": "عرض الشهر كدائرة",
+    "@calm_show_month_ring": {
+        "description": "Calm layout, calendar: screen reader label of the button that shows the days around a circle."
+    },
+    "calm_circle_soft": "ناعمة",
+    "@calm_circle_soft": {
+        "description": "Name of a center circle in the Calm layout: a soft lilac ring. Adjective."
+    },
+    "calm_circle_soft_about": "هادئة: ليلكي ناعم",
+    "@calm_circle_soft_about": {
+        "description": "Short description of the circle named Soft."
+    },
+    "calm_circle_glass": "زجاج",
+    "@calm_circle_glass": {
+        "description": "Name of a center circle in the Calm layout: looks like glass (the material)."
+    },
+    "calm_circle_glass_about": "عميقة وغنية: البنفسجي الخاص بنا",
+    "@calm_circle_glass_about": {
+        "description": "Short description of the circle named Glass. \"Our violet\" is the MAWAQIT brand colour."
+    },
+    "calm_circle_pearl_fold": "طيّات لؤلؤية",
+    "@calm_circle_pearl_fold": {
+        "description": "Name of a center circle in the Calm layout: thin lines that fold like a pearl shell."
+    },
+    "calm_circle_pearl_fold_about": "نقية كشعارنا",
+    "@calm_circle_pearl_fold_about": {
+        "description": "Short description of the circle named Pearl Fold."
+    },
+    "calm_circle_violet_mesh": "شبكة بنفسجية",
+    "@calm_circle_violet_mesh": {
+        "description": "Name of a center circle in the Calm layout: two woven ribbons of violet lines."
+    },
+    "calm_circle_violet_mesh_about": "شريطان من الضوء: بنفسجي وليلكي",
+    "@calm_circle_violet_mesh_about": {
+        "description": "Short description of the circle named Violet Mesh."
+    },
+    "calm_circle_star_dust": "غبار النجوم",
+    "@calm_circle_star_dust": {
+        "description": "Name of a center circle in the Calm layout: many small dots around a ring."
+    },
+    "calm_circle_star_dust_about": "نجوم صغيرة متناثرة بلطف",
+    "@calm_circle_star_dust_about": {
+        "description": "Short description of the circle named Star Dust."
+    },
+    "calm_circle_lilac_glass": "زجاج ليلكي",
+    "@calm_circle_lilac_glass": {
+        "description": "Name of a center circle in the Calm layout: one thin lilac line, like the edge of a glass."
+    },
+    "calm_circle_lilac_glass_about": "خط رفيع من الضوء الليلكي",
+    "@calm_circle_lilac_glass_about": {
+        "description": "Short description of the circle named Lilac Glass."
+    },
+    "calm_circle_aurora": "الشفق",
+    "@calm_circle_aurora": {
+        "description": "Name of a center circle in the Calm layout: like the northern lights."
+    },
+    "calm_circle_aurora_about": "ضوء في السماء: بنفسجي وأرجواني",
+    "@calm_circle_aurora_about": {
+        "description": "Short description of the circle named Aurora. Orchid is a pink-purple colour."
+    },
+    "calm_circle_lunar_fold": "طيّة القمر",
+    "@calm_circle_lunar_fold": {
+        "description": "Name of a center circle in the Calm layout: a fold of glass, like a thin moon."
+    },
+    "calm_circle_lunar_fold_about": "أعمق بنفسجي لدينا، طيّة واحدة من الزجاج",
+    "@calm_circle_lunar_fold_about": {
+        "description": "Short description of the circle named Lunar Fold."
+    },
+    "calm_circle_vesper": "شريط المساء",
+    "@calm_circle_vesper": {
+        "description": "Name of a center circle in the Calm layout: a silk ribbon in evening light. Means the evening, not a church service."
+    },
+    "calm_circle_vesper_about": "كالحرير: ليلكي وبنفسجي عميق",
+    "@calm_circle_vesper_about": {
+        "description": "Short description of the circle named Vesper."
+    },
+    "calm_circle_tidal_loom": "نسيج الموج",
+    "@calm_circle_tidal_loom": {
+        "description": "Name of a center circle in the Calm layout: woven threads that move like waves."
+    },
+    "calm_circle_tidal_loom_about": "خيوط منسوجة: نيلي وبنفسجي",
+    "@calm_circle_tidal_loom_about": {
+        "description": "Short description of the circle named Tidal Loom."
+    },
+    "calm_circle_dusk_eclipse": "غروب",
+    "@calm_circle_dusk_eclipse": {
+        "description": "Name of a center circle in the Calm layout: two thin rings that cross at sunset."
+    },
+    "calm_circle_dusk_eclipse_about": "لقاء ضوءين: أرجواني وليلكي فاتح",
+    "@calm_circle_dusk_eclipse_about": {
+        "description": "Short description of the circle named Dusk Eclipse. Orchid is a pink-purple colour."
     }
 }

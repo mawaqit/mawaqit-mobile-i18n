@@ -5459,4 +5459,198 @@ class AppLocalizationsSv extends AppLocalizations {
   @override
   String get garmin_tip_6_body =>
       'Starta om båda, öppna Garmin Connect och öppna sedan MAWAQIT.';
+
+  @override
+  String get duas_ruqyah_trust =>
+      'Ruqyah is recited with trust in Allah, alongside medical care.';
+
+  @override
+  String get duas_ruqyah_short => 'Short';
+
+  @override
+  String get duas_ruqyah_long => 'Long';
+
+  @override
+  String get duas_ruqyah_qunut => 'Qunut';
+
+  @override
+  String get duas_ruqyah_khatm => 'Khatm al-Quran';
+
+  @override
+  String get duas_ruqyah_more_reciters => 'More reciters';
+
+  @override
+  String duas_ruqyah_only_short(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'These reciters only have a short ruqyah.',
+      one: 'This reciter only has a short ruqyah.',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String duas_ruqyah_only_long(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'These reciters only have a long ruqyah.',
+      one: 'This reciter only has a long ruqyah.',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String duas_ruqyah_only_qunut(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'These reciters only have the Qunut dua.',
+      one: 'This reciter only has the Qunut dua.',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String duas_ruqyah_only_khatm(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'These reciters only have the Khatm al-Quran dua.',
+      one: 'This reciter only has the Khatm al-Quran dua.',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String duas_ruqyah_more_recordings(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '+$count more',
+      one: '+$count more',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get duas_ruqyah_offline_some =>
+      'You’re offline. Downloaded recordings still play.';
+
+  @override
+  String get duas_ruqyah_offline_none =>
+      'You’re offline. Connect to the internet to listen.';
+
+  @override
+  String get duas_ruqyah_offline_tap =>
+      'Not downloaded. Connect to the internet to play it.';
+
+  @override
+  String get duas_ruqyah_load_error => 'Couldn’t load the recordings';
+
+  @override
+  String get duas_player_choose_reciter => 'Choose reciter';
+
+  @override
+  String get duas_player_previous_recording => 'Previous recording';
+
+  @override
+  String get duas_player_next_recording => 'Next recording';
+
+  @override
+  String get calm => 'Lugn';
+
+  @override
+  String get calm_center_circle => 'Cirkeln i mitten';
+
+  @override
+  String get calm_only_countdown => 'Visa bara nedräkningen';
+
+  @override
+  String get calm_show_everything => 'Visa allt';
+
+  @override
+  String get calm_newer_news => 'Nyare nyhet';
+
+  @override
+  String get calm_older_news => 'Äldre nyhet';
+
+  @override
+  String get calm_back_to_today => 'Tillbaka till idag';
+
+  @override
+  String get calm_show_month_grid => 'Visa månaden som rutnät';
+
+  @override
+  String get calm_show_month_ring => 'Visa månaden som en ring';
+
+  @override
+  String get calm_circle_soft => 'Mjuk';
+
+  @override
+  String get calm_circle_soft_about => 'Stilla: mjuk syrenlila';
+
+  @override
+  String get calm_circle_glass => 'Glas';
+
+  @override
+  String get calm_circle_glass_about => 'Djup och rik: vår violett';
+
+  @override
+  String get calm_circle_pearl_fold => 'Pärlemorveck';
+
+  @override
+  String get calm_circle_pearl_fold_about => 'Ren, som vår logotyp';
+
+  @override
+  String get calm_circle_violet_mesh => 'Violett väv';
+
+  @override
+  String get calm_circle_violet_mesh_about =>
+      'Två band av ljus: violett och syrenlila';
+
+  @override
+  String get calm_circle_star_dust => 'Stjärnstoft';
+
+  @override
+  String get calm_circle_star_dust_about => 'Små stjärnor, varsamt utspridda';
+
+  @override
+  String get calm_circle_lilac_glass => 'Syrenglas';
+
+  @override
+  String get calm_circle_lilac_glass_about => 'En tunn linje av syrenlila ljus';
+
+  @override
+  String get calm_circle_aurora => 'Norrsken';
+
+  @override
+  String get calm_circle_aurora_about => 'Ljus på himlen: violett och orkidé';
+
+  @override
+  String get calm_circle_lunar_fold => 'Månveck';
+
+  @override
+  String get calm_circle_lunar_fold_about =>
+      'Vår djupaste lila, ett veck av glas';
+
+  @override
+  String get calm_circle_vesper => 'Kvällsband';
+
+  @override
+  String get calm_circle_vesper_about => 'Siden: syrenlila och djuplila';
+
+  @override
+  String get calm_circle_tidal_loom => 'Vågväv';
+
+  @override
+  String get calm_circle_tidal_loom_about => 'Vävda trådar: indigo och violett';
+
+  @override
+  String get calm_circle_dusk_eclipse => 'Skymning';
+
+  @override
+  String get calm_circle_dusk_eclipse_about =>
+      'Två ljus möts: orkidé och blek syrenlila';
 }
