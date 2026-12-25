@@ -4733,5 +4733,129 @@
     "duas_player_next_recording": "Next recording",
     "@duas_player_next_recording": {
         "description": "Screen reader: button in the Duas and Ruqyah player, to the next recording of the same reciter."
+    },
+    "calm": "Calma",
+    "@calm": {
+        "description": "Name of a Home layout, next to 360, Grid and List: a quiet view with one circle in the middle. One short word."
+    },
+    "calm_center_circle": "Círculo central",
+    "@calm_center_circle": {
+        "description": "Calm layout: title of the sheet where the user picks the circle in the middle of the screen."
+    },
+    "calm_only_countdown": "Mostrar apenas a contagem regressiva",
+    "@calm_only_countdown": {
+        "description": "Calm layout, screen reader hint: a tap on the circle hides everything except the countdown."
+    },
+    "calm_show_everything": "Mostrar tudo",
+    "@calm_show_everything": {
+        "description": "Calm layout, screen reader hint: a tap on the circle brings back the prayer times and buttons."
+    },
+    "calm_newer_news": "Notícia mais recente",
+    "@calm_newer_news": {
+        "description": "Calm layout, screen reader label of the arrow that opens the newer mosque news item."
+    },
+    "calm_older_news": "Notícia mais antiga",
+    "@calm_older_news": {
+        "description": "Calm layout, screen reader label of the arrow that opens the older mosque news item."
+    },
+    "calm_back_to_today": "Voltar a hoje",
+    "@calm_back_to_today": {
+        "description": "Calm layout, calendar: screen reader label, returns to today's date."
+    },
+    "calm_show_month_grid": "Mostrar o mês em grelha",
+    "@calm_show_month_grid": {
+        "description": "Calm layout, calendar: screen reader label of the button that shows the usual month grid."
+    },
+    "calm_show_month_ring": "Mostrar o mês em círculo",
+    "@calm_show_month_ring": {
+        "description": "Calm layout, calendar: screen reader label of the button that shows the days around a circle."
+    },
+    "calm_circle_soft": "Suave",
+    "@calm_circle_soft": {
+        "description": "Name of a center circle in the Calm layout: a soft lilac ring. Adjective."
+    },
+    "calm_circle_soft_about": "Tranquilo: lilás suave",
+    "@calm_circle_soft_about": {
+        "description": "Short description of the circle named Soft."
+    },
+    "calm_circle_glass": "Vidro",
+    "@calm_circle_glass": {
+        "description": "Name of a center circle in the Calm layout: looks like glass (the material)."
+    },
+    "calm_circle_glass_about": "Profundo e intenso: o nosso violeta",
+    "@calm_circle_glass_about": {
+        "description": "Short description of the circle named Glass. \"Our violet\" is the MAWAQIT brand colour."
+    },
+    "calm_circle_pearl_fold": "Dobra de pérola",
+    "@calm_circle_pearl_fold": {
+        "description": "Name of a center circle in the Calm layout: thin lines that fold like a pearl shell."
+    },
+    "calm_circle_pearl_fold_about": "Puro, como o nosso logótipo",
+    "@calm_circle_pearl_fold_about": {
+        "description": "Short description of the circle named Pearl Fold."
+    },
+    "calm_circle_violet_mesh": "Malha violeta",
+    "@calm_circle_violet_mesh": {
+        "description": "Name of a center circle in the Calm layout: two woven ribbons of violet lines."
+    },
+    "calm_circle_violet_mesh_about": "Duas fitas de luz: violeta e lilás",
+    "@calm_circle_violet_mesh_about": {
+        "description": "Short description of the circle named Violet Mesh."
+    },
+    "calm_circle_star_dust": "Poeira de estrelas",
+    "@calm_circle_star_dust": {
+        "description": "Name of a center circle in the Calm layout: many small dots around a ring."
+    },
+    "calm_circle_star_dust_about": "Pequenas estrelas, espalhadas com suavidade",
+    "@calm_circle_star_dust_about": {
+        "description": "Short description of the circle named Star Dust."
+    },
+    "calm_circle_lilac_glass": "Vidro lilás",
+    "@calm_circle_lilac_glass": {
+        "description": "Name of a center circle in the Calm layout: one thin lilac line, like the edge of a glass."
+    },
+    "calm_circle_lilac_glass_about": "Uma linha fina de luz lilás",
+    "@calm_circle_lilac_glass_about": {
+        "description": "Short description of the circle named Lilac Glass."
+    },
+    "calm_circle_aurora": "Aurora",
+    "@calm_circle_aurora": {
+        "description": "Name of a center circle in the Calm layout: like the northern lights."
+    },
+    "calm_circle_aurora_about": "Luz no céu: violeta e orquídea",
+    "@calm_circle_aurora_about": {
+        "description": "Short description of the circle named Aurora. Orchid is a pink-purple colour."
+    },
+    "calm_circle_lunar_fold": "Dobra lunar",
+    "@calm_circle_lunar_fold": {
+        "description": "Name of a center circle in the Calm layout: a fold of glass, like a thin moon."
+    },
+    "calm_circle_lunar_fold_about": "O nosso roxo mais profundo, uma dobra de vidro",
+    "@calm_circle_lunar_fold_about": {
+        "description": "Short description of the circle named Lunar Fold."
+    },
+    "calm_circle_vesper": "Fita do entardecer",
+    "@calm_circle_vesper": {
+        "description": "Name of a center circle in the Calm layout: a silk ribbon in evening light. Means the evening, not a church service."
+    },
+    "calm_circle_vesper_about": "Seda: lilás e roxo profundo",
+    "@calm_circle_vesper_about": {
+        "description": "Short description of the circle named Vesper."
+    },
+    "calm_circle_tidal_loom": "Tecido de ondas",
+    "@calm_circle_tidal_loom": {
+        "description": "Name of a center circle in the Calm layout: woven threads that move like waves."
+    },
+    "calm_circle_tidal_loom_about": "Fios entrelaçados: índigo e violeta",
+    "@calm_circle_tidal_loom_about": {
+        "description": "Short description of the circle named Tidal Loom."
+    },
+    "calm_circle_dusk_eclipse": "Crepúsculo",
+    "@calm_circle_dusk_eclipse": {
+        "description": "Name of a center circle in the Calm layout: two thin rings that cross at sunset."
+    },
+    "calm_circle_dusk_eclipse_about": "Duas luzes encontram-se: orquídea e lilás claro",
+    "@calm_circle_dusk_eclipse_about": {
+        "description": "Short description of the circle named Dusk Eclipse. Orchid is a pink-purple colour."
     }
 }
