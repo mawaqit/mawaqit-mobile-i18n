@@ -4661,5 +4661,77 @@
     "garmin_tip_6_body": "دونوں کو ری اسٹارٹ کریں، Garmin Connect کھولیں، پھر MAWAQIT کھولیں۔",
     "@garmin_tip_6_body": {
         "description": "Help screen, text of tip 6."
+    },
+    "duas_ruqyah_trust": "Ruqyah is recited with trust in Allah, alongside medical care.",
+    "@duas_ruqyah_trust": {
+        "description": "Ruqyah page, under the title. Ruqyah: Quran and duas recited for healing and protection. It does not replace medical care."
+    },
+    "duas_ruqyah_short": "Short",
+    "@duas_ruqyah_short": {
+        "description": "Ruqyah page, filter chip: recordings under 30 minutes. Describes a ruqyah (feminine in Arabic)."
+    },
+    "duas_ruqyah_long": "Long",
+    "@duas_ruqyah_long": {
+        "description": "Ruqyah page, filter chip: recordings of 30 minutes or more. Describes a ruqyah (feminine in Arabic)."
+    },
+    "duas_ruqyah_qunut": "Qunut",
+    "@duas_ruqyah_qunut": {
+        "description": "Duas page, filter chip, and title of a recording: the Qunut dua recited in prayer. Same spelling as azkar_short_qunut_witr."
+    },
+    "duas_ruqyah_khatm": "Khatm al-Quran",
+    "@duas_ruqyah_khatm": {
+        "description": "Duas page, filter chip, and title of a recording: the dua made on completing the Quran."
+    },
+    "duas_ruqyah_more_reciters": "More reciters",
+    "@duas_ruqyah_more_reciters": {
+        "description": "Duas and Ruqyah pages: heading over the reciters who have no recording for the chosen chip."
+    },
+    "duas_ruqyah_only_short": "{count, plural, one{This reciter only has a short ruqyah.} other{These reciters only have a short ruqyah.}}",
+    "@duas_ruqyah_only_short": {
+        "description": "Ruqyah page, under More reciters when the Long chip is chosen. {count} is how many reciters are in the list; it is not shown in the English."
+    },
+    "duas_ruqyah_only_long": "{count, plural, one{This reciter only has a long ruqyah.} other{These reciters only have a long ruqyah.}}",
+    "@duas_ruqyah_only_long": {
+        "description": "Ruqyah page, under More reciters when the Short chip is chosen. {count} is how many reciters are in the list; it is not shown in the English."
+    },
+    "duas_ruqyah_only_qunut": "{count, plural, one{This reciter only has the Qunut dua.} other{These reciters only have the Qunut dua.}}",
+    "@duas_ruqyah_only_qunut": {
+        "description": "Duas page, under More reciters when the Khatm al-Quran chip is chosen. {count} is how many reciters are in the list; it is not shown in the English."
+    },
+    "duas_ruqyah_only_khatm": "{count, plural, one{This reciter only has the Khatm al-Quran dua.} other{These reciters only have the Khatm al-Quran dua.}}",
+    "@duas_ruqyah_only_khatm": {
+        "description": "Duas page, under More reciters when the Qunut chip is chosen. {count} is how many reciters are in the list; it is not shown in the English."
+    },
+    "duas_ruqyah_more_recordings": "{count, plural, one{+{count} more} other{+{count} more}}",
+    "@duas_ruqyah_more_recordings": {
+        "description": "Reciter tile, after the length of the recording, as in 13 min · +2 more: how many other recordings he has. Keep it very short."
+    },
+    "duas_ruqyah_offline_some": "You’re offline. Downloaded recordings still play.",
+    "@duas_ruqyah_offline_some": {
+        "description": "Duas and Ruqyah pages, notice without internet when some recordings are saved on the phone."
+    },
+    "duas_ruqyah_offline_none": "You’re offline. Connect to the internet to listen.",
+    "@duas_ruqyah_offline_none": {
+        "description": "Duas and Ruqyah pages, notice without internet when no recording is saved on the phone."
+    },
+    "duas_ruqyah_offline_tap": "Not downloaded. Connect to the internet to play it.",
+    "@duas_ruqyah_offline_tap": {
+        "description": "Message after tapping a recording that is not saved on the phone, without internet."
+    },
+    "duas_ruqyah_load_error": "Couldn’t load the recordings",
+    "@duas_ruqyah_load_error": {
+        "description": "Duas and Ruqyah pages: the list could not be loaded. A Try again button is under it."
+    },
+    "duas_player_choose_reciter": "Choose reciter",
+    "@duas_player_choose_reciter": {
+        "description": "Duas and Ruqyah player: title of the sheet with the reciters, and screen reader hint on the reciter name."
+    },
+    "duas_player_previous_recording": "Previous recording",
+    "@duas_player_previous_recording": {
+        "description": "Screen reader: button in the Duas and Ruqyah player, to the previous recording of the same reciter."
+    },
+    "duas_player_next_recording": "Next recording",
+    "@duas_player_next_recording": {
+        "description": "Screen reader: button in the Duas and Ruqyah player, to the next recording of the same reciter."
     }
 }
