@@ -5721,4 +5721,10 @@ class AppLocalizationsPl extends AppLocalizations {
   @override
   String get calm_circle_dusk_eclipse_about =>
       'Spotkanie dwóch świateł: orchidea i jasny liliowy';
+
+  @override
+  String get masahif => 'Mushafy';
+
+  @override
+  String get sure_remove_mushaf => 'Czy na pewno chcesz usunąć ten Mushaf?';
 }

@@ -5709,4 +5709,10 @@ class AppLocalizationsAr extends AppLocalizations {
   @override
   String get calm_circle_dusk_eclipse_about =>
       'لقاء ضوءين: أرجواني وليلكي فاتح';
+
+  @override
+  String get masahif => 'المصاحف';
+
+  @override
+  String get sure_remove_mushaf => 'هل أنت متأكد أنك تريد إزالة هذا المصحف؟';
 }

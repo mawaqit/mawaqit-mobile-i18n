@@ -5664,4 +5664,10 @@ class AppLocalizationsUg extends AppLocalizations {
   @override
   String get calm_circle_dusk_eclipse_about =>
       'ئىككى نۇرنىڭ ئۇچرىشىشى: ھالرەڭ بىنەپشە ۋە ئاچ بىنەپشە';
+
+  @override
+  String get masahif => 'مۇسھەفلەر';
+
+  @override
+  String get sure_remove_mushaf => 'بۇ مۇسھەفنى راستتىنلا چىقىرىۋېتەمسىز؟';
 }

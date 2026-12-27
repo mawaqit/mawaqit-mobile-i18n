@@ -5734,4 +5734,11 @@ class AppLocalizationsRu extends AppLocalizations {
   @override
   String get calm_circle_dusk_eclipse_about =>
       'Встреча двух огней: орхидея и светло-сиреневый';
+
+  @override
+  String get masahif => 'Мусхафы';
+
+  @override
+  String get sure_remove_mushaf =>
+      'Вы уверены, что хотите удалить этот мусхаф?';
 }

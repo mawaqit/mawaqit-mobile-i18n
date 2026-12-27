@@ -5462,32 +5462,32 @@ class AppLocalizationsSv extends AppLocalizations {
 
   @override
   String get duas_ruqyah_trust =>
-      'Ruqyah is recited with trust in Allah, alongside medical care.';
+      'Ruqyah reciteras med tillit till Allah, vid sidan av medicinsk vård.\n';
 
   @override
-  String get duas_ruqyah_short => 'Short';
+  String get duas_ruqyah_short => 'Kort\n';
 
   @override
-  String get duas_ruqyah_long => 'Long';
+  String get duas_ruqyah_long => 'Lång\n';
 
   @override
-  String get duas_ruqyah_qunut => 'Qunut';
+  String get duas_ruqyah_qunut => 'Hängiven bön (Qunut)';
 
   @override
-  String get duas_ruqyah_khatm => 'Khatm al-Quran';
+  String get duas_ruqyah_khatm => 'Avslutande av Koranen (Khatm)';
 
   @override
-  String get duas_ruqyah_more_reciters => 'More reciters';
+  String get duas_ruqyah_more_reciters => 'Fler recitatörer\n';
 
   @override
   String duas_ruqyah_only_short(num count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'These reciters only have a short ruqyah.',
-      one: 'This reciter only has a short ruqyah.',
+      other: 'Dessa recitatörer har bara en kort ruqyah.',
+      one: 'Denna recitatör har bara en kort ruqyah.',
     );
-    return '$_temp0';
+    return '$_temp0\n';
   }
 
   @override
@@ -5495,10 +5495,10 @@ class AppLocalizationsSv extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'These reciters only have a long ruqyah.',
-      one: 'This reciter only has a long ruqyah.',
+      other: 'Dessa recitatörer har bara en lång ruqyah.',
+      one: 'Denna recitatör har bara en lång ruqyah.',
     );
-    return '$_temp0';
+    return '$_temp0\n';
   }
 
   @override
@@ -5506,10 +5506,10 @@ class AppLocalizationsSv extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'These reciters only have the Qunut dua.',
-      one: 'This reciter only has the Qunut dua.',
+      other: 'Dessa recitatörer har bara Qunut-duan.',
+      one: 'Denna recitatör har bara Qunut-duan.',
     );
-    return '$_temp0';
+    return '$_temp0\n';
   }
 
   @override
@@ -5517,10 +5517,10 @@ class AppLocalizationsSv extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'These reciters only have the Khatm al-Quran dua.',
-      one: 'This reciter only has the Khatm al-Quran dua.',
+      other: 'Dessa recitatörer har bara Khatm al-Quran-duan.',
+      one: 'Denna recitatör har bara Khatm al-Quran-duan.',
     );
-    return '$_temp0';
+    return '$_temp0\n';
   }
 
   @override
@@ -5528,35 +5528,36 @@ class AppLocalizationsSv extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '+$count more',
-      one: '+$count more',
+      other: '+$count till',
+      one: '+$count till',
     );
-    return '$_temp0';
+    return '$_temp0\n';
   }
 
   @override
   String get duas_ruqyah_offline_some =>
-      'You’re offline. Downloaded recordings still play.';
+      'Du är offline. Nedladdade inspelningar spelas fortfarande upp.\n';
 
   @override
   String get duas_ruqyah_offline_none =>
-      'You’re offline. Connect to the internet to listen.';
+      'Du är offline. Anslut till internet för att lyssna.\n';
 
   @override
   String get duas_ruqyah_offline_tap =>
-      'Not downloaded. Connect to the internet to play it.';
+      'Inte nedladdad. Anslut till internet för att spela upp den.\n';
 
   @override
-  String get duas_ruqyah_load_error => 'Couldn’t load the recordings';
+  String get duas_ruqyah_load_error =>
+      'Det gick inte att läsa in inspelningarna\n';
 
   @override
-  String get duas_player_choose_reciter => 'Choose reciter';
+  String get duas_player_choose_reciter => 'Välj recitatör\n';
 
   @override
-  String get duas_player_previous_recording => 'Previous recording';
+  String get duas_player_previous_recording => 'Föregående inspelning\n';
 
   @override
-  String get duas_player_next_recording => 'Next recording';
+  String get duas_player_next_recording => 'Nästa inspelning\n';
 
   @override
   String get calm => 'Lugn';
@@ -5636,7 +5637,7 @@ class AppLocalizationsSv extends AppLocalizations {
       'Vår djupaste lila, ett veck av glas';
 
   @override
-  String get calm_circle_vesper => 'Kvällsband';
+  String get calm_circle_vesper => 'Skymning\n';
 
   @override
   String get calm_circle_vesper_about => 'Siden: syrenlila och djuplila';
@@ -5648,9 +5649,15 @@ class AppLocalizationsSv extends AppLocalizations {
   String get calm_circle_tidal_loom_about => 'Vävda trådar: indigo och violett';
 
   @override
-  String get calm_circle_dusk_eclipse => 'Skymning';
+  String get calm_circle_dusk_eclipse => 'Skymningsförmörkelse\n';
 
   @override
   String get calm_circle_dusk_eclipse_about =>
       'Två ljus möts: orkidé och blek syrenlila';
+
+  @override
+  String get masahif => 'Mushafer';
+
+  @override
+  String get sure_remove_mushaf => 'Vill du verkligen ta bort denna Mushaf?';
 }

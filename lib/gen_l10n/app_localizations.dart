@@ -10102,6 +10102,18 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Two lights meet: orchid and pale lilac'**
   String get calm_circle_dusk_eclipse_about;
+
+  /// Title of the screen where the user chooses which mushaf (printed edition of the Quran: Hafs, Warsh, ...) to read. Masahif is the plural of mushaf. Use your language's own usual word for several mushafs, for example Mushaflar in Turkish; do not keep Masahif if people would not understand it.
+  ///
+  /// In en, this message translates to:
+  /// **'Masahif'**
+  String get masahif;
+
+  /// Question before a downloaded mushaf is removed from the phone. The name of the mushaf follows in brackets.
+  ///
+  /// In en, this message translates to:
+  /// **'Are you sure you want to remove this Mushaf?'**
+  String get sure_remove_mushaf;
 }
 
 class _AppLocalizationsDelegate

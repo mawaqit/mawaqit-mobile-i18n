@@ -5636,6 +5636,13 @@ class AppLocalizationsFa extends AppLocalizations {
   @override
   String get calm_circle_dusk_eclipse_about =>
       'دیدار دو نور: ارکیده‌ای و یاسی روشن';
+
+  @override
+  String get masahif => 'مصحف‌ها';
+
+  @override
+  String get sure_remove_mushaf =>
+      'آیا مطمئن هستید که می‌خواهید این مصحف را حذف کنید؟';
 }
 
 /// The translations for Persian, as used in Afghanistan (`fa_AF`).
@@ -11284,4 +11291,11 @@ class AppLocalizationsFaAf extends AppLocalizationsFa {
   @override
   String get calm_circle_dusk_eclipse_about =>
       'Two lights meet: orchid and pale lilac';
+
+  @override
+  String get masahif => 'Masahif';
+
+  @override
+  String get sure_remove_mushaf =>
+      'Are you sure you want to remove this Mushaf?';
 }

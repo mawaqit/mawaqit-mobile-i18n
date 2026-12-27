@@ -5708,4 +5708,11 @@ class AppLocalizationsSq extends AppLocalizations {
   @override
   String get calm_circle_dusk_eclipse_about =>
       'Dy drita takohen: orkide dhe jargavan i zbehtë';
+
+  @override
+  String get masahif => 'Mushafet';
+
+  @override
+  String get sure_remove_mushaf =>
+      'A jeni të sigurt që dëshironi ta hiqni këtë Mushaf?';
 }
