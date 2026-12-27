@@ -5654,4 +5654,10 @@ class AppLocalizationsSv extends AppLocalizations {
   @override
   String get calm_circle_dusk_eclipse_about =>
       'Två ljus möts: orkidé och blek syrenlila';
+
+  @override
+  String get masahif => 'Mushafer';
+
+  @override
+  String get sure_remove_mushaf => 'Vill du verkligen ta bort denna Mushaf?';
 }

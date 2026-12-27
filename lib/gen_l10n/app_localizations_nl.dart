@@ -5687,4 +5687,11 @@ class AppLocalizationsNl extends AppLocalizations {
   @override
   String get calm_circle_dusk_eclipse_about =>
       'Twee lichten ontmoeten elkaar: orchidee en licht lila';
+
+  @override
+  String get masahif => 'Mushafs';
+
+  @override
+  String get sure_remove_mushaf =>
+      'Weet u zeker dat u deze Mushaf wilt verwijderen?';
 }

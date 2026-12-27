@@ -5680,4 +5680,11 @@ class AppLocalizationsHu extends AppLocalizations {
   @override
   String get calm_circle_dusk_eclipse_about =>
       'Két fény találkozása: orchidea és halvány orgonalila';
+
+  @override
+  String get masahif => 'Mushafok';
+
+  @override
+  String get sure_remove_mushaf =>
+      'Biztosan el szeretné távolítani ezt a Mushafot?';
 }

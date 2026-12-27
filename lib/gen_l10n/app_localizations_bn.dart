@@ -5655,4 +5655,11 @@ class AppLocalizationsBn extends AppLocalizations {
   @override
   String get calm_circle_dusk_eclipse_about =>
       'দুই আলোর মিলন: অর্কিড ও হালকা লাইলাক';
+
+  @override
+  String get masahif => 'মুসহাফসমূহ';
+
+  @override
+  String get sure_remove_mushaf =>
+      'আপনি কি নিশ্চিত যে আপনি এই মুসহাফটি সরাতে চান?';
 }

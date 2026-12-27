@@ -5708,4 +5708,11 @@ class AppLocalizationsBs extends AppLocalizations {
   @override
   String get calm_circle_dusk_eclipse_about =>
       'Susret dva svjetla: orhideja i blijeda lila';
+
+  @override
+  String get masahif => 'Mushafi';
+
+  @override
+  String get sure_remove_mushaf =>
+      'Jeste li sigurni da želite ukloniti ovaj Mushaf?';
 }

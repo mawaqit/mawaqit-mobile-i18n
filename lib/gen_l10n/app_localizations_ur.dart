@@ -5653,4 +5653,10 @@ class AppLocalizationsUr extends AppLocalizations {
   @override
   String get calm_circle_dusk_eclipse_about =>
       'دو روشنیوں کا ملاپ: گلابی جامنی اور مدھم جامنی';
+
+  @override
+  String get masahif => 'مصاحف';
+
+  @override
+  String get sure_remove_mushaf => 'کیا آپ واقعی اس مصحف کو ہٹانا چاہتے ہیں؟';
 }

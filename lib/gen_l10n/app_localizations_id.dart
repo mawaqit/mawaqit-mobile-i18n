@@ -5642,4 +5642,11 @@ class AppLocalizationsId extends AppLocalizations {
   @override
   String get calm_circle_dusk_eclipse_about =>
       'Dua cahaya bertemu: anggrek dan lila muda';
+
+  @override
+  String get masahif => 'Mushaf';
+
+  @override
+  String get sure_remove_mushaf =>
+      'Apakah Anda yakin ingin menghapus Mushaf ini?';
 }

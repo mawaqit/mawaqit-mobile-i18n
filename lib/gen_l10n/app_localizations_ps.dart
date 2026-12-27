@@ -5653,4 +5653,11 @@ class AppLocalizationsPs extends AppLocalizations {
   @override
   String get calm_circle_dusk_eclipse_about =>
       'Two lights meet: orchid and pale lilac';
+
+  @override
+  String get masahif => 'Masahif';
+
+  @override
+  String get sure_remove_mushaf =>
+      'Are you sure you want to remove this Mushaf?';
 }

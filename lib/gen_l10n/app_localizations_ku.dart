@@ -5672,4 +5672,11 @@ class AppLocalizationsKu extends AppLocalizations {
   @override
   String get calm_circle_dusk_eclipse_about =>
       'دوو ڕووناکی بەیەک دەگەن: ئۆرکیدی و مۆری زۆر کاڵ';
+
+  @override
+  String get masahif => 'موسحەفەکان';
+
+  @override
+  String get sure_remove_mushaf =>
+      'ئایا دڵنیایت کە دەتەوێت ئەم موسحەفە بسڕیتەوە؟';
 }

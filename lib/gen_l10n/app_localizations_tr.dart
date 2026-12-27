@@ -5644,4 +5644,11 @@ class AppLocalizationsTr extends AppLocalizations {
   @override
   String get calm_circle_dusk_eclipse_about =>
       'İki ışık buluşuyor: orkide ve açık leylak';
+
+  @override
+  String get masahif => 'Mushaflar';
+
+  @override
+  String get sure_remove_mushaf =>
+      'Bu Mushafı kaldırmak istediğinizden emin misiniz?';
 }
