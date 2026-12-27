@@ -4857,5 +4857,13 @@
     "calm_circle_dusk_eclipse_about": "দুই আলোর মিলন: অর্কিড ও হালকা লাইলাক",
     "@calm_circle_dusk_eclipse_about": {
         "description": "Short description of the circle named Dusk Eclipse. Orchid is a pink-purple colour."
+    },
+    "masahif": "মুসহাফসমূহ",
+    "@masahif": {
+        "description": "Title of the screen where the user chooses which mushaf (printed edition of the Quran: Hafs, Warsh, ...) to read. Masahif is the plural of mushaf. Use your language's own usual word for several mushafs, for example Mushaflar in Turkish; do not keep Masahif if people would not understand it."
+    },
+    "sure_remove_mushaf": "আপনি কি নিশ্চিত যে আপনি এই মুসহাফটি সরাতে চান?",
+    "@sure_remove_mushaf": {
+        "description": "Question before a downloaded mushaf is removed from the phone. The name of the mushaf follows in brackets."
     }
 }
