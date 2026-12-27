@@ -1,5 +1,5 @@
 {
-    "@@locale": "es",
+    "@@locale": "es-ES",
     "bottomNavbar_mawaqit": "MAWAQIT",
     "@bottomNavbar_mawaqit": {
         "description": "_",
@@ -4857,5 +4857,13 @@
     "calm_circle_dusk_eclipse_about": "Dos luces se encuentran: orquídea y lila pálido",
     "@calm_circle_dusk_eclipse_about": {
         "description": "Short description of the circle named Dusk Eclipse. Orchid is a pink-purple colour."
+    },
+    "masahif": "Mushafs",
+    "@masahif": {
+        "description": "Title of the screen where the user chooses which mushaf (printed edition of the Quran: Hafs, Warsh, ...) to read. Masahif is the plural of mushaf. Use your language's own usual word for several mushafs, for example Mushaflar in Turkish; do not keep Masahif if people would not understand it."
+    },
+    "sure_remove_mushaf": "¿Está seguro de que quiere eliminar este Mushaf?",
+    "@sure_remove_mushaf": {
+        "description": "Question before a downloaded mushaf is removed from the phone. The name of the mushaf follows in brackets."
     }
 }
