@@ -5470,30 +5470,30 @@ class AppLocalizationsUg extends AppLocalizations {
 
   @override
   String get duas_ruqyah_trust =>
-      'Ruqyah is recited with trust in Allah, alongside medical care.';
+      'رۇقيە ئاللاھقا تەۋەككۈل قىلغان ھالدا، داۋالىنىش بىلەن بىرگە ئوقۇلىدۇ.';
 
   @override
-  String get duas_ruqyah_short => 'Short';
+  String get duas_ruqyah_short => 'قىسقا';
 
   @override
-  String get duas_ruqyah_long => 'Long';
+  String get duas_ruqyah_long => 'ئۇزۇن';
 
   @override
-  String get duas_ruqyah_qunut => 'Qunut';
+  String get duas_ruqyah_qunut => 'قۇنۇت';
 
   @override
-  String get duas_ruqyah_khatm => 'Khatm al-Quran';
+  String get duas_ruqyah_khatm => 'خەتمە قۇرئان';
 
   @override
-  String get duas_ruqyah_more_reciters => 'More reciters';
+  String get duas_ruqyah_more_reciters => 'باشقا قارىلار';
 
   @override
   String duas_ruqyah_only_short(num count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'These reciters only have a short ruqyah.',
-      one: 'This reciter only has a short ruqyah.',
+      other: 'بۇ قارىلارنىڭ پەقەت قىسقا رۇقيەسى بار.',
+      one: 'بۇ قارىنىڭ پەقەت قىسقا رۇقيەسى بار.',
     );
     return '$_temp0';
   }
@@ -5503,8 +5503,8 @@ class AppLocalizationsUg extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'These reciters only have a long ruqyah.',
-      one: 'This reciter only has a long ruqyah.',
+      other: 'بۇ قارىلارنىڭ پەقەت ئۇزۇن رۇقيەسى بار.',
+      one: 'بۇ قارىنىڭ پەقەت ئۇزۇن رۇقيەسى بار.',
     );
     return '$_temp0';
   }
@@ -5514,8 +5514,8 @@ class AppLocalizationsUg extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'These reciters only have the Qunut dua.',
-      one: 'This reciter only has the Qunut dua.',
+      other: 'بۇ قارىلارنىڭ پەقەت قۇنۇت دۇئاسى بار.',
+      one: 'بۇ قارىنىڭ پەقەت قۇنۇت دۇئاسى بار.',
     );
     return '$_temp0';
   }
@@ -5525,8 +5525,8 @@ class AppLocalizationsUg extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'These reciters only have the Khatm al-Quran dua.',
-      one: 'This reciter only has the Khatm al-Quran dua.',
+      other: 'بۇ قارىلارنىڭ پەقەت خەتمە قۇرئان دۇئاسى بار.',
+      one: 'بۇ قارىنىڭ پەقەت خەتمە قۇرئان دۇئاسى بار.',
     );
     return '$_temp0';
   }
@@ -5536,35 +5536,35 @@ class AppLocalizationsUg extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '+$count more',
-      one: '+$count more',
+      other: 'يەنە $count',
+      one: 'يەنە $count',
     );
     return '$_temp0';
   }
 
   @override
   String get duas_ruqyah_offline_some =>
-      'You’re offline. Downloaded recordings still play.';
+      'سىز تورسىز ھالەتتە. چۈشۈرۈلگەن ئۈنئالغۇلار يەنىلا قويۇلىدۇ.';
 
   @override
   String get duas_ruqyah_offline_none =>
-      'You’re offline. Connect to the internet to listen.';
+      'سىز تورسىز ھالەتتە. ئاڭلاش ئۈچۈن تورغا ئۇلىنىڭ.';
 
   @override
   String get duas_ruqyah_offline_tap =>
-      'Not downloaded. Connect to the internet to play it.';
+      'چۈشۈرۈلمىگەن. قويۇش ئۈچۈن تورغا ئۇلىنىڭ.';
 
   @override
-  String get duas_ruqyah_load_error => 'Couldn’t load the recordings';
+  String get duas_ruqyah_load_error => 'ئۈنئالغۇلارنى يۈكلىگىلى بولمىدى';
 
   @override
-  String get duas_player_choose_reciter => 'Choose reciter';
+  String get duas_player_choose_reciter => 'قارى تاللاش';
 
   @override
-  String get duas_player_previous_recording => 'Previous recording';
+  String get duas_player_previous_recording => 'ئالدىنقى ئۈنئالغۇ';
 
   @override
-  String get duas_player_next_recording => 'Next recording';
+  String get duas_player_next_recording => 'كېيىنكى ئۈنئالغۇ';
 
   @override
   String get calm => 'تىنچ';

@@ -5495,30 +5495,30 @@ class AppLocalizationsNl extends AppLocalizations {
 
   @override
   String get duas_ruqyah_trust =>
-      'Ruqyah is recited with trust in Allah, alongside medical care.';
+      'Ruqyah wordt gereciteerd met vertrouwen op Allah, naast medische zorg.';
 
   @override
-  String get duas_ruqyah_short => 'Short';
+  String get duas_ruqyah_short => 'Kort';
 
   @override
-  String get duas_ruqyah_long => 'Long';
+  String get duas_ruqyah_long => 'Lang';
 
   @override
   String get duas_ruqyah_qunut => 'Qunut';
 
   @override
-  String get duas_ruqyah_khatm => 'Khatm al-Quran';
+  String get duas_ruqyah_khatm => 'Khatm van de Koran';
 
   @override
-  String get duas_ruqyah_more_reciters => 'More reciters';
+  String get duas_ruqyah_more_reciters => 'Meer reciteerders';
 
   @override
   String duas_ruqyah_only_short(num count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'These reciters only have a short ruqyah.',
-      one: 'This reciter only has a short ruqyah.',
+      other: 'Van deze reciteerders is er alleen een korte ruqyah.',
+      one: 'Van deze reciteerder is er alleen een korte ruqyah.',
     );
     return '$_temp0';
   }
@@ -5528,8 +5528,8 @@ class AppLocalizationsNl extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'These reciters only have a long ruqyah.',
-      one: 'This reciter only has a long ruqyah.',
+      other: 'Van deze reciteerders is er alleen een lange ruqyah.',
+      one: 'Van deze reciteerder is er alleen een lange ruqyah.',
     );
     return '$_temp0';
   }
@@ -5539,8 +5539,8 @@ class AppLocalizationsNl extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'These reciters only have the Qunut dua.',
-      one: 'This reciter only has the Qunut dua.',
+      other: 'Van deze reciteerders is er alleen de qunut-dua.',
+      one: 'Van deze reciteerder is er alleen de qunut-dua.',
     );
     return '$_temp0';
   }
@@ -5550,8 +5550,10 @@ class AppLocalizationsNl extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'These reciters only have the Khatm al-Quran dua.',
-      one: 'This reciter only has the Khatm al-Quran dua.',
+      other:
+          'Van deze reciteerders is er alleen de dua voor de khatm van de Koran.',
+      one:
+          'Van deze reciteerder is er alleen de dua voor de khatm van de Koran.',
     );
     return '$_temp0';
   }
@@ -5561,35 +5563,35 @@ class AppLocalizationsNl extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '+$count more',
-      one: '+$count more',
+      other: '+$count meer',
+      one: '+$count meer',
     );
     return '$_temp0';
   }
 
   @override
   String get duas_ruqyah_offline_some =>
-      'You’re offline. Downloaded recordings still play.';
+      'Je bent offline. Gedownloade opnames spelen nog steeds af.';
 
   @override
   String get duas_ruqyah_offline_none =>
-      'You’re offline. Connect to the internet to listen.';
+      'Je bent offline. Maak verbinding met internet om te luisteren.';
 
   @override
   String get duas_ruqyah_offline_tap =>
-      'Not downloaded. Connect to the internet to play it.';
+      'Niet gedownload. Maak verbinding met internet om de opname af te spelen.';
 
   @override
-  String get duas_ruqyah_load_error => 'Couldn’t load the recordings';
+  String get duas_ruqyah_load_error => 'Kan opnames niet laden';
 
   @override
-  String get duas_player_choose_reciter => 'Choose reciter';
+  String get duas_player_choose_reciter => 'Reciteerder kiezen';
 
   @override
-  String get duas_player_previous_recording => 'Previous recording';
+  String get duas_player_previous_recording => 'Vorige opname';
 
   @override
-  String get duas_player_next_recording => 'Next recording';
+  String get duas_player_next_recording => 'Volgende opname';
 
   @override
   String get calm => 'Rustig';

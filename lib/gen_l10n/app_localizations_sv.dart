@@ -1971,7 +1971,7 @@ class AppLocalizationsSv extends AppLocalizations {
   String get temperature => 'Temperatur';
 
   @override
-  String get tahajjud_time => 'Tahajjud-tid';
+  String get tahajjud_time => 'Tahajjud Nattbön ';
 
   @override
   String get last_third => 'Nattens sista tredjedel';
@@ -5656,7 +5656,7 @@ class AppLocalizationsSv extends AppLocalizations {
       'Två ljus möts: orkidé och blek syrenlila';
 
   @override
-  String get masahif => 'Mushafer';
+  String get masahif => 'Masahif';
 
   @override
   String get sure_remove_mushaf => 'Vill du verkligen ta bort denna Mushaf?';
