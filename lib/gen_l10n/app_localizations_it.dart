@@ -5518,30 +5518,30 @@ class AppLocalizationsIt extends AppLocalizations {
 
   @override
   String get duas_ruqyah_trust =>
-      'Ruqyah is recited with trust in Allah, alongside medical care.';
+      'La ruqyah si recita confidando in Allah, insieme alle cure mediche.';
 
   @override
-  String get duas_ruqyah_short => 'Short';
+  String get duas_ruqyah_short => 'Breve';
 
   @override
-  String get duas_ruqyah_long => 'Long';
+  String get duas_ruqyah_long => 'Lunga';
 
   @override
   String get duas_ruqyah_qunut => 'Qunut';
 
   @override
-  String get duas_ruqyah_khatm => 'Khatm al-Quran';
+  String get duas_ruqyah_khatm => 'Khatm del Corano';
 
   @override
-  String get duas_ruqyah_more_reciters => 'More reciters';
+  String get duas_ruqyah_more_reciters => 'Altri recitatori';
 
   @override
   String duas_ruqyah_only_short(num count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'These reciters only have a short ruqyah.',
-      one: 'This reciter only has a short ruqyah.',
+      other: 'Questi recitatori hanno solo una ruqyah breve.',
+      one: 'Questo recitatore ha solo una ruqyah breve.',
     );
     return '$_temp0';
   }
@@ -5551,8 +5551,8 @@ class AppLocalizationsIt extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'These reciters only have a long ruqyah.',
-      one: 'This reciter only has a long ruqyah.',
+      other: 'Questi recitatori hanno solo una ruqyah lunga.',
+      one: 'Questo recitatore ha solo una ruqyah lunga.',
     );
     return '$_temp0';
   }
@@ -5562,8 +5562,8 @@ class AppLocalizationsIt extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'These reciters only have the Qunut dua.',
-      one: 'This reciter only has the Qunut dua.',
+      other: 'Questi recitatori hanno solo la dua del Qunut.',
+      one: 'Questo recitatore ha solo la dua del Qunut.',
     );
     return '$_temp0';
   }
@@ -5573,8 +5573,8 @@ class AppLocalizationsIt extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'These reciters only have the Khatm al-Quran dua.',
-      one: 'This reciter only has the Khatm al-Quran dua.',
+      other: 'Questi recitatori hanno solo la dua del Khatm del Corano.',
+      one: 'Questo recitatore ha solo la dua del Khatm del Corano.',
     );
     return '$_temp0';
   }
@@ -5584,35 +5584,35 @@ class AppLocalizationsIt extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '+$count more',
-      one: '+$count more',
+      other: '+$count altre',
+      one: '+$count altra',
     );
     return '$_temp0';
   }
 
   @override
   String get duas_ruqyah_offline_some =>
-      'You’re offline. Downloaded recordings still play.';
+      'Sei offline. Le registrazioni scaricate si ascoltano comunque.';
 
   @override
   String get duas_ruqyah_offline_none =>
-      'You’re offline. Connect to the internet to listen.';
+      'Sei offline. Connettiti a internet per ascoltare.';
 
   @override
   String get duas_ruqyah_offline_tap =>
-      'Not downloaded. Connect to the internet to play it.';
+      'Non scaricata. Connettiti a internet per ascoltarla.';
 
   @override
-  String get duas_ruqyah_load_error => 'Couldn’t load the recordings';
+  String get duas_ruqyah_load_error => 'Impossibile caricare le registrazioni';
 
   @override
-  String get duas_player_choose_reciter => 'Choose reciter';
+  String get duas_player_choose_reciter => 'Scegli il recitatore';
 
   @override
-  String get duas_player_previous_recording => 'Previous recording';
+  String get duas_player_previous_recording => 'Registrazione precedente';
 
   @override
-  String get duas_player_next_recording => 'Next recording';
+  String get duas_player_next_recording => 'Registrazione successiva';
 
   @override
   String get calm => 'Calma';

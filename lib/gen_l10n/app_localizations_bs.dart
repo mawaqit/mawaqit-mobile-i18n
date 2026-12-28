@@ -5516,30 +5516,31 @@ class AppLocalizationsBs extends AppLocalizations {
 
   @override
   String get duas_ruqyah_trust =>
-      'Ruqyah is recited with trust in Allah, alongside medical care.';
+      'Rukja se uči s pouzdanjem u Allaha, uz medicinsko liječenje.';
 
   @override
-  String get duas_ruqyah_short => 'Short';
+  String get duas_ruqyah_short => 'Kratka';
 
   @override
-  String get duas_ruqyah_long => 'Long';
+  String get duas_ruqyah_long => 'Duga';
 
   @override
-  String get duas_ruqyah_qunut => 'Qunut';
+  String get duas_ruqyah_qunut => 'Kunut';
 
   @override
-  String get duas_ruqyah_khatm => 'Khatm al-Quran';
+  String get duas_ruqyah_khatm => 'Hatma Kur’ana';
 
   @override
-  String get duas_ruqyah_more_reciters => 'More reciters';
+  String get duas_ruqyah_more_reciters => 'Još učača';
 
   @override
   String duas_ruqyah_only_short(num count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'These reciters only have a short ruqyah.',
-      one: 'This reciter only has a short ruqyah.',
+      other: 'Ovi učači imaju samo kratku rukju.',
+      few: 'Ovi učači imaju samo kratku rukju.',
+      one: 'Ovaj učač ima samo kratku rukju.',
     );
     return '$_temp0';
   }
@@ -5549,8 +5550,9 @@ class AppLocalizationsBs extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'These reciters only have a long ruqyah.',
-      one: 'This reciter only has a long ruqyah.',
+      other: 'Ovi učači imaju samo dugu rukju.',
+      few: 'Ovi učači imaju samo dugu rukju.',
+      one: 'Ovaj učač ima samo dugu rukju.',
     );
     return '$_temp0';
   }
@@ -5560,8 +5562,9 @@ class AppLocalizationsBs extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'These reciters only have the Qunut dua.',
-      one: 'This reciter only has the Qunut dua.',
+      other: 'Ovi učači imaju samo kunut-dovu.',
+      few: 'Ovi učači imaju samo kunut-dovu.',
+      one: 'Ovaj učač ima samo kunut-dovu.',
     );
     return '$_temp0';
   }
@@ -5571,8 +5574,9 @@ class AppLocalizationsBs extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'These reciters only have the Khatm al-Quran dua.',
-      one: 'This reciter only has the Khatm al-Quran dua.',
+      other: 'Ovi učači imaju samo dovu za hatmu Kur’ana.',
+      few: 'Ovi učači imaju samo dovu za hatmu Kur’ana.',
+      one: 'Ovaj učač ima samo dovu za hatmu Kur’ana.',
     );
     return '$_temp0';
   }
@@ -5582,35 +5586,36 @@ class AppLocalizationsBs extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '+$count more',
-      one: '+$count more',
+      other: 'još $count',
+      few: 'još $count',
+      one: 'još $count',
     );
     return '$_temp0';
   }
 
   @override
   String get duas_ruqyah_offline_some =>
-      'You’re offline. Downloaded recordings still play.';
+      'Nisi na mreži. Preuzete snimke i dalje možeš slušati.';
 
   @override
   String get duas_ruqyah_offline_none =>
-      'You’re offline. Connect to the internet to listen.';
+      'Nisi na mreži. Poveži se na internet da slušaš.';
 
   @override
   String get duas_ruqyah_offline_tap =>
-      'Not downloaded. Connect to the internet to play it.';
+      'Nije preuzeto. Poveži se na internet da pustiš snimku.';
 
   @override
-  String get duas_ruqyah_load_error => 'Couldn’t load the recordings';
+  String get duas_ruqyah_load_error => 'Učitavanje snimaka nije uspjelo';
 
   @override
-  String get duas_player_choose_reciter => 'Choose reciter';
+  String get duas_player_choose_reciter => 'Odaberi učača';
 
   @override
-  String get duas_player_previous_recording => 'Previous recording';
+  String get duas_player_previous_recording => 'Prethodna snimka';
 
   @override
-  String get duas_player_next_recording => 'Next recording';
+  String get duas_player_next_recording => 'Sljedeća snimka';
 
   @override
   String get calm => 'Mirno';

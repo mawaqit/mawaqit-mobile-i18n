@@ -5540,30 +5540,32 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get duas_ruqyah_trust =>
-      'Ruqyah is recited with trust in Allah, alongside medical care.';
+      'Рукъю читают с упованием на Аллаха, наряду с медицинским лечением.';
 
   @override
-  String get duas_ruqyah_short => 'Short';
+  String get duas_ruqyah_short => 'Короткая';
 
   @override
-  String get duas_ruqyah_long => 'Long';
+  String get duas_ruqyah_long => 'Длинная';
 
   @override
-  String get duas_ruqyah_qunut => 'Qunut';
+  String get duas_ruqyah_qunut => 'Кунут';
 
   @override
-  String get duas_ruqyah_khatm => 'Khatm al-Quran';
+  String get duas_ruqyah_khatm => 'Хатм Корана';
 
   @override
-  String get duas_ruqyah_more_reciters => 'More reciters';
+  String get duas_ruqyah_more_reciters => 'Другие чтецы';
 
   @override
   String duas_ruqyah_only_short(num count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'These reciters only have a short ruqyah.',
-      one: 'This reciter only has a short ruqyah.',
+      other: 'У этих чтецов есть только короткая рукъя.',
+      many: 'У этих чтецов есть только короткая рукъя.',
+      few: 'У этих чтецов есть только короткая рукъя.',
+      one: 'У этого чтеца есть только короткая рукъя.',
     );
     return '$_temp0';
   }
@@ -5573,8 +5575,10 @@ class AppLocalizationsRu extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'These reciters only have a long ruqyah.',
-      one: 'This reciter only has a long ruqyah.',
+      other: 'У этих чтецов есть только длинная рукъя.',
+      many: 'У этих чтецов есть только длинная рукъя.',
+      few: 'У этих чтецов есть только длинная рукъя.',
+      one: 'У этого чтеца есть только длинная рукъя.',
     );
     return '$_temp0';
   }
@@ -5584,8 +5588,10 @@ class AppLocalizationsRu extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'These reciters only have the Qunut dua.',
-      one: 'This reciter only has the Qunut dua.',
+      other: 'У этих чтецов есть только дуа кунут.',
+      many: 'У этих чтецов есть только дуа кунут.',
+      few: 'У этих чтецов есть только дуа кунут.',
+      one: 'У этого чтеца есть только дуа кунут.',
     );
     return '$_temp0';
   }
@@ -5595,8 +5601,10 @@ class AppLocalizationsRu extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'These reciters only have the Khatm al-Quran dua.',
-      one: 'This reciter only has the Khatm al-Quran dua.',
+      other: 'У этих чтецов есть только дуа хатма Корана.',
+      many: 'У этих чтецов есть только дуа хатма Корана.',
+      few: 'У этих чтецов есть только дуа хатма Корана.',
+      one: 'У этого чтеца есть только дуа хатма Корана.',
     );
     return '$_temp0';
   }
@@ -5606,35 +5614,37 @@ class AppLocalizationsRu extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '+$count more',
-      one: '+$count more',
+      other: 'ещё $count',
+      many: 'ещё $count',
+      few: 'ещё $count',
+      one: 'ещё $count',
     );
     return '$_temp0';
   }
 
   @override
   String get duas_ruqyah_offline_some =>
-      'You’re offline. Downloaded recordings still play.';
+      'Вы не в сети. Скачанные записи по-прежнему доступны.';
 
   @override
   String get duas_ruqyah_offline_none =>
-      'You’re offline. Connect to the internet to listen.';
+      'Вы не в сети. Подключитесь к интернету, чтобы слушать.';
 
   @override
   String get duas_ruqyah_offline_tap =>
-      'Not downloaded. Connect to the internet to play it.';
+      'Не загружено. Подключитесь к интернету, чтобы включить эту запись.';
 
   @override
-  String get duas_ruqyah_load_error => 'Couldn’t load the recordings';
+  String get duas_ruqyah_load_error => 'Не удалось загрузить записи';
 
   @override
-  String get duas_player_choose_reciter => 'Choose reciter';
+  String get duas_player_choose_reciter => 'Выбрать чтеца';
 
   @override
-  String get duas_player_previous_recording => 'Previous recording';
+  String get duas_player_previous_recording => 'Предыдущая запись';
 
   @override
-  String get duas_player_next_recording => 'Next recording';
+  String get duas_player_next_recording => 'Следующая запись';
 
   @override
   String get calm => 'Покой';

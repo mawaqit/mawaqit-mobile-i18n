@@ -5522,13 +5522,13 @@ class AppLocalizationsDe extends AppLocalizations {
 
   @override
   String get duas_ruqyah_trust =>
-      'Ruqyah is recited with trust in Allah, alongside medical care.';
+      'Ruqyah wird im Vertrauen auf Allah rezitiert, ergänzend zur medizinischen Behandlung.';
 
   @override
-  String get duas_ruqyah_short => 'Short';
+  String get duas_ruqyah_short => 'Kurz';
 
   @override
-  String get duas_ruqyah_long => 'Long';
+  String get duas_ruqyah_long => 'Lang';
 
   @override
   String get duas_ruqyah_qunut => 'Qunut';
@@ -5537,15 +5537,15 @@ class AppLocalizationsDe extends AppLocalizations {
   String get duas_ruqyah_khatm => 'Khatm al-Quran';
 
   @override
-  String get duas_ruqyah_more_reciters => 'More reciters';
+  String get duas_ruqyah_more_reciters => 'Weitere Rezitatoren';
 
   @override
   String duas_ruqyah_only_short(num count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'These reciters only have a short ruqyah.',
-      one: 'This reciter only has a short ruqyah.',
+      other: 'Von diesen Rezitatoren gibt es nur eine kurze Ruqyah.',
+      one: 'Von diesem Rezitator gibt es nur eine kurze Ruqyah.',
     );
     return '$_temp0';
   }
@@ -5555,8 +5555,8 @@ class AppLocalizationsDe extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'These reciters only have a long ruqyah.',
-      one: 'This reciter only has a long ruqyah.',
+      other: 'Von diesen Rezitatoren gibt es nur eine lange Ruqyah.',
+      one: 'Von diesem Rezitator gibt es nur eine lange Ruqyah.',
     );
     return '$_temp0';
   }
@@ -5566,8 +5566,8 @@ class AppLocalizationsDe extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'These reciters only have the Qunut dua.',
-      one: 'This reciter only has the Qunut dua.',
+      other: 'Von diesen Rezitatoren gibt es nur das Qunut-Bittgebet.',
+      one: 'Von diesem Rezitator gibt es nur das Qunut-Bittgebet.',
     );
     return '$_temp0';
   }
@@ -5577,8 +5577,9 @@ class AppLocalizationsDe extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'These reciters only have the Khatm al-Quran dua.',
-      one: 'This reciter only has the Khatm al-Quran dua.',
+      other:
+          'Von diesen Rezitatoren gibt es nur das Bittgebet zum Khatm al-Quran.',
+      one: 'Von diesem Rezitator gibt es nur das Bittgebet zum Khatm al-Quran.',
     );
     return '$_temp0';
   }
@@ -5588,35 +5589,35 @@ class AppLocalizationsDe extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '+$count more',
-      one: '+$count more',
+      other: '+$count weitere',
+      one: '+$count weitere',
     );
     return '$_temp0';
   }
 
   @override
   String get duas_ruqyah_offline_some =>
-      'You’re offline. Downloaded recordings still play.';
+      'Du bist offline. Heruntergeladene Aufnahmen laufen weiterhin.';
 
   @override
   String get duas_ruqyah_offline_none =>
-      'You’re offline. Connect to the internet to listen.';
+      'Du bist offline. Verbinde dich mit dem Internet, um zuzuhören.';
 
   @override
   String get duas_ruqyah_offline_tap =>
-      'Not downloaded. Connect to the internet to play it.';
+      'Nicht heruntergeladen. Verbinde dich mit dem Internet, um die Aufnahme abzuspielen.';
 
   @override
-  String get duas_ruqyah_load_error => 'Couldn’t load the recordings';
+  String get duas_ruqyah_load_error => 'Aufnahmen konnten nicht geladen werden';
 
   @override
-  String get duas_player_choose_reciter => 'Choose reciter';
+  String get duas_player_choose_reciter => 'Rezitator auswählen';
 
   @override
-  String get duas_player_previous_recording => 'Previous recording';
+  String get duas_player_previous_recording => 'Vorherige Aufnahme';
 
   @override
-  String get duas_player_next_recording => 'Next recording';
+  String get duas_player_next_recording => 'Nächste Aufnahme';
 
   @override
   String get calm => 'Ruhig';

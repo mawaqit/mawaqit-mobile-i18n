@@ -1277,7 +1277,7 @@
     "real_time_weather_needs_internet": "Väder i realtid kräver internetanslutning för att kunna hämta uppdateringar.",
     "view_detail": "Visa detaljer",
     "temperature": "Temperatur",
-    "tahajjud_time": "Tahajjud-tid",
+    "tahajjud_time": "Tahajjud Nattbön ",
     "last_third": "Nattens sista tredjedel",
     "midnight": "Midnatt",
     "failed_to_update": "Kunde inte uppdatera.",
@@ -4858,7 +4858,7 @@
     "@calm_circle_dusk_eclipse_about": {
         "description": "Short description of the circle named Dusk Eclipse. Orchid is a pink-purple colour."
     },
-    "masahif": "Mushafer",
+    "masahif": "Masahif",
     "@masahif": {
         "description": "Title of the screen where the user chooses which mushaf (printed edition of the Quran: Hafs, Warsh, ...) to read. Masahif is the plural of mushaf. Use your language's own usual word for several mushafs, for example Mushaflar in Turkish; do not keep Masahif if people would not understand it."
     },
