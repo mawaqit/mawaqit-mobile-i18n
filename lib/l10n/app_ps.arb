@@ -4950,7 +4950,7 @@
     "@recite_remove_download": {
         "description": "Recite from memory, settings: button that deletes the downloaded file to free space."
     },
-    "recite_from_ayah": "From ayah {ayah} of {count}",
+    "recite_from_ayah": "From ayah",
     "@recite_from_ayah": {
         "description": "Recite from memory: where the recitation starts. {ayah} is the chosen ayah, {count} the number of ayahs of the surah, e.g. From ayah 3 of 14."
     },
