@@ -10114,6 +10114,606 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Are you sure you want to remove this Mushaf?'**
   String get sure_remove_mushaf;
+
+  /// Name of the feature (tasmee' / تسميع): the user recites the Quran from memory, the phone listens and marks mistakes. Title of the card, the sheet and the menu item.
+  ///
+  /// In en, this message translates to:
+  /// **'Recite from memory'**
+  String get recite_from_memory;
+
+  /// Recite from memory: action in the menu of an ayah; starts at that ayah.
+  ///
+  /// In en, this message translates to:
+  /// **'Recite from memory from here'**
+  String get recite_from_memory_here;
+
+  /// Recite from memory: very short button label (verb). Keep it to one word if possible.
+  ///
+  /// In en, this message translates to:
+  /// **'Recite'**
+  String get recite_short;
+
+  /// Recite from memory: small badge on a new feature.
+  ///
+  /// In en, this message translates to:
+  /// **'New'**
+  String get recite_new;
+
+  /// Recite from memory: one sentence that explains the feature.
+  ///
+  /// In en, this message translates to:
+  /// **'Your phone listens and marks your mistakes.'**
+  String get recite_about;
+
+  /// Recite from memory: short explanation on the small card, one line, no full stop.
+  ///
+  /// In en, this message translates to:
+  /// **'Your phone marks your mistakes'**
+  String get recite_about_short;
+
+  /// Recite from memory: the phone only checks the Hafs rewaya (riwayah) so far.
+  ///
+  /// In en, this message translates to:
+  /// **'Listens in Hafs only for now'**
+  String get recite_hafs_only;
+
+  /// Recite from memory: screen reader label of the button that folds the card.
+  ///
+  /// In en, this message translates to:
+  /// **'Make this card small'**
+  String get recite_make_card_small;
+
+  /// Recite from memory, introduction: title. The words of the Quran page are not visible at first.
+  ///
+  /// In en, this message translates to:
+  /// **'The page is hidden'**
+  String get recite_page_hidden;
+
+  /// Recite from memory, introduction: text under recite_page_hidden.
+  ///
+  /// In en, this message translates to:
+  /// **'Each word appears when you recite it.'**
+  String get recite_page_hidden_text;
+
+  /// Recite from memory, introduction: title.
+  ///
+  /// In en, this message translates to:
+  /// **'Mistakes are marked'**
+  String get recite_marks;
+
+  /// Recite from memory, introduction: text under recite_marks. Which mistakes are marked.
+  ///
+  /// In en, this message translates to:
+  /// **'Wrong, missed and extra words, on the page.'**
+  String get recite_marks_text;
+
+  /// Recite from memory, introduction: title about privacy.
+  ///
+  /// In en, this message translates to:
+  /// **'Your voice stays on your phone'**
+  String get recite_privacy;
+
+  /// Recite from memory, introduction: text under recite_privacy.
+  ///
+  /// In en, this message translates to:
+  /// **'It works offline. Your voice is never saved.'**
+  String get recite_privacy_text;
+
+  /// Recite from memory, introduction: important note. 'It' is the phone's check.
+  ///
+  /// In en, this message translates to:
+  /// **'For practice. It can be wrong, does not replace a teacher, and does not check tajweed.'**
+  String get recite_can_be_wrong;
+
+  /// Recite from memory: button that downloads what is needed for the check. {size} is a number, e.g. 40.
+  ///
+  /// In en, this message translates to:
+  /// **'Download ({size} MB)'**
+  String recite_download_size(Object size);
+
+  /// Recite from memory: shown in the sheet during the download.
+  ///
+  /// In en, this message translates to:
+  /// **'You can close this. The download goes on.'**
+  String get recite_download_may_close;
+
+  /// Recite from memory: button that leads to the choice of surah and ayah.
+  ///
+  /// In en, this message translates to:
+  /// **'Choose where to start'**
+  String get recite_choose_start;
+
+  /// Recite from memory: main button.
+  ///
+  /// In en, this message translates to:
+  /// **'Start reciting'**
+  String get recite_start;
+
+  /// Recite from memory: error message.
+  ///
+  /// In en, this message translates to:
+  /// **'The download did not work. Check your internet and try again.'**
+  String get recite_download_failed;
+
+  /// Recite from memory, settings: button that deletes the downloaded file to free space.
+  ///
+  /// In en, this message translates to:
+  /// **'Remove the download'**
+  String get recite_remove_download;
+
+  /// Recite from memory: where the recitation starts. {ayah} is the chosen ayah, {count} the number of ayahs of the surah, e.g. From ayah 3 of 14.
+  ///
+  /// In en, this message translates to:
+  /// **'From ayah'**
+  String get recite_from_ayah;
+
+  /// Recite from memory: title for users whose mushaf is Warsh. Warsh is the name of a rewaya.
+  ///
+  /// In en, this message translates to:
+  /// **'It cannot check Warsh yet'**
+  String get recite_not_in_warsh;
+
+  /// Recite from memory, Warsh users: heading above an example of a word in Warsh and in Hafs.
+  ///
+  /// In en, this message translates to:
+  /// **'Some words are different in Hafs:'**
+  String get recite_words_differ;
+
+  /// Recite from memory, Warsh users: explanation.
+  ///
+  /// In en, this message translates to:
+  /// **'In Warsh, the phone would mark correct words as mistakes. So it listens in Hafs only.'**
+  String get recite_why_hafs_only;
+
+  /// Recite from memory, Warsh users: button that opens the list of mushafs.
+  ///
+  /// In en, this message translates to:
+  /// **'Choose a Hafs mushaf'**
+  String get recite_choose_hafs;
+
+  /// Recite from memory: title when the app may not use the microphone.
+  ///
+  /// In en, this message translates to:
+  /// **'The microphone is off'**
+  String get recite_microphone_off;
+
+  /// Recite from memory: text under recite_microphone_off.
+  ///
+  /// In en, this message translates to:
+  /// **'Allow the microphone for MAWAQIT in the settings of your phone. Your voice stays on the phone.'**
+  String get recite_no_permission;
+
+  /// Recite from memory: message when the check had to stop.
+  ///
+  /// In en, this message translates to:
+  /// **'This phone is too slow to follow your recitation.'**
+  String get recite_too_slow;
+
+  /// Recite from memory, bar: before the phone listens.
+  ///
+  /// In en, this message translates to:
+  /// **'Getting ready…'**
+  String get recite_preparing;
+
+  /// Recite from memory, bar: the phone listens to the user's recitation. The phone speaks in the first person.
+  ///
+  /// In en, this message translates to:
+  /// **'I am listening'**
+  String get recite_listening;
+
+  /// Recite from memory, bar: the phone is ready, the user should begin.
+  ///
+  /// In en, this message translates to:
+  /// **'Recite now'**
+  String get recite_now;
+
+  /// Recite from memory, bar: friendly words when the user is silent because they forgot the next word.
+  ///
+  /// In en, this message translates to:
+  /// **'Take your time'**
+  String get recite_take_your_time;
+
+  /// Recite from memory, bar: a reciter plays the ayah and the user should listen.
+  ///
+  /// In en, this message translates to:
+  /// **'Listen…'**
+  String get recite_plays_ayah;
+
+  /// Recite from memory, bar: under recite_plays_ayah.
+  ///
+  /// In en, this message translates to:
+  /// **'Then it is your turn'**
+  String get recite_plays_ayah_text;
+
+  /// Recite from memory, bar: the user recited something other than the ayah that was due. The phone speaks in the first person.
+  ///
+  /// In en, this message translates to:
+  /// **'I heard something else'**
+  String get recite_astray;
+
+  /// Recite from memory, help bubble: the user began another ayah than the one that was due. {ayah} is its number.
+  ///
+  /// In en, this message translates to:
+  /// **'This is not ayah {ayah}'**
+  String recite_not_this_ayah(Object ayah);
+
+  /// Recite from memory, help bubble: the user began the right ayah but went on with other words. {ayah} is its number.
+  ///
+  /// In en, this message translates to:
+  /// **'Ayah {ayah} goes on differently'**
+  String recite_ayah_differs(Object ayah);
+
+  /// Recite from memory, help bubble: title when the user is silent for some seconds.
+  ///
+  /// In en, this message translates to:
+  /// **'Need a little help?'**
+  String get recite_need_help;
+
+  /// Recite from memory: short button that plays the ayah (verb).
+  ///
+  /// In en, this message translates to:
+  /// **'Listen'**
+  String get recite_listen;
+
+  /// Recite from memory, help bubble under 'You skipped ayah 5': go back to what was skipped and recite it.
+  ///
+  /// In en, this message translates to:
+  /// **'Go back to it'**
+  String get recite_go_back;
+
+  /// Recite from memory, help bubble under 'You skipped ayah 5': go on reciting without going back.
+  ///
+  /// In en, this message translates to:
+  /// **'Go on'**
+  String get recite_go_on;
+
+  /// Recite from memory, help bubble.
+  ///
+  /// In en, this message translates to:
+  /// **'You skipped some words'**
+  String get recite_skipped_words;
+
+  /// Recite from memory, help bubble. {ayah} is the number of the ayah.
+  ///
+  /// In en, this message translates to:
+  /// **'You skipped ayah {ayah}'**
+  String recite_skipped_ayah(Object ayah);
+
+  /// Recite from memory, help bubble. Several ayahs, e.g. You skipped ayahs 5–8.
+  ///
+  /// In en, this message translates to:
+  /// **'You skipped ayahs {from}–{to}'**
+  String recite_skipped_ayahs(Object from, Object to);
+
+  /// Recite from memory: the phone listens but hears no voice. First person.
+  ///
+  /// In en, this message translates to:
+  /// **'I cannot hear you yet'**
+  String get recite_not_heard;
+
+  /// Recite from memory: under recite_not_heard. 'This' is the message itself.
+  ///
+  /// In en, this message translates to:
+  /// **'This closes when I hear you.'**
+  String get recite_not_heard_text;
+
+  /// Recite from memory: tip when no voice is heard.
+  ///
+  /// In en, this message translates to:
+  /// **'Hold the phone closer to you'**
+  String get recite_not_heard_tip_closer;
+
+  /// Recite from memory: tip when no voice is heard. The hand must not cover the microphone.
+  ///
+  /// In en, this message translates to:
+  /// **'Keep your hand off the microphone'**
+  String get recite_not_heard_tip_hand;
+
+  /// Recite from memory: button that hides the message 'I cannot hear you yet'.
+  ///
+  /// In en, this message translates to:
+  /// **'Hide'**
+  String get recite_hide;
+
+  /// Recite from memory: title when the phone stopped by itself. First person.
+  ///
+  /// In en, this message translates to:
+  /// **'I stopped listening'**
+  String get recite_stopped;
+
+  /// Recite from memory: under recite_stopped. For example a phone call or the adhan.
+  ///
+  /// In en, this message translates to:
+  /// **'Another sound took the microphone.'**
+  String get recite_stopped_text;
+
+  /// Recite from memory: title after a minute of silence.
+  ///
+  /// In en, this message translates to:
+  /// **'Are you still there?'**
+  String get recite_still_there;
+
+  /// Recite from memory: under recite_still_there. First person: the phone stopped listening.
+  ///
+  /// In en, this message translates to:
+  /// **'I stopped after a minute of silence.'**
+  String get recite_still_there_text;
+
+  /// Recite from memory: above the last words the user recited, after listening stopped. {ayah} is a number.
+  ///
+  /// In en, this message translates to:
+  /// **'You were here, in ayah {ayah}'**
+  String recite_you_were_here(Object ayah);
+
+  /// Recite from memory: button that ends the recitation and shows the results.
+  ///
+  /// In en, this message translates to:
+  /// **'Finish here'**
+  String get recite_finish_here;
+
+  /// Recite from memory: on/off switch.
+  ///
+  /// In en, this message translates to:
+  /// **'Vibration'**
+  String get recite_vibration;
+
+  /// Recite from memory: under recite_vibration, when the phone vibrates.
+  ///
+  /// In en, this message translates to:
+  /// **'After every ayah, and at a mistake'**
+  String get recite_vibration_text;
+
+  /// Recite from memory, card: go on where the last recitation ended. {ayah} is a number.
+  ///
+  /// In en, this message translates to:
+  /// **'Go on from ayah {ayah}'**
+  String recite_go_on_from(Object ayah);
+
+  /// Recite from memory, card: under recite_go_on_from. {surah} is the name of the surah.
+  ///
+  /// In en, this message translates to:
+  /// **'Your recitation of {surah}'**
+  String recite_your_recitation(Object surah);
+
+  /// Recite from memory, bar: the results are being prepared.
+  ///
+  /// In en, this message translates to:
+  /// **'One moment…'**
+  String get recite_finishing;
+
+  /// Recite from memory, bar: the recitation has ended.
+  ///
+  /// In en, this message translates to:
+  /// **'Finished'**
+  String get recite_finished;
+
+  /// Recite from memory: button that shows the next hidden word as a hint. Keep it short.
+  ///
+  /// In en, this message translates to:
+  /// **'Show word'**
+  String get recite_show_word;
+
+  /// Recite from memory: button that ends the recitation (verb). Keep it short.
+  ///
+  /// In en, this message translates to:
+  /// **'Finish'**
+  String get recite_finish;
+
+  /// Recite from memory: button.
+  ///
+  /// In en, this message translates to:
+  /// **'Recite again'**
+  String get recite_again;
+
+  /// Recite from memory: very short button label, recite the same part again.
+  ///
+  /// In en, this message translates to:
+  /// **'Again'**
+  String get recite_again_short;
+
+  /// Recite from memory, results: button. {from} and {to} are ayah numbers, e.g. Recite 1–5 again.
+  ///
+  /// In en, this message translates to:
+  /// **'Recite {from}–{to} again'**
+  String recite_range_again(Object from, Object to);
+
+  /// Recite from memory: title of the results of a recitation.
+  ///
+  /// In en, this message translates to:
+  /// **'Results'**
+  String get recite_results;
+
+  /// Recite from memory: what was recited, e.g. Al-Mulk, ayah 3.
+  ///
+  /// In en, this message translates to:
+  /// **'{surah}, ayah {ayah}'**
+  String recite_passage_ayah(Object ayah, Object surah);
+
+  /// Recite from memory: what was recited, e.g. Al-Mulk, ayahs 1–5.
+  ///
+  /// In en, this message translates to:
+  /// **'{surah}, ayahs {from}–{to}'**
+  String recite_passage_ayahs(Object from, Object surah, Object to);
+
+  /// Recite from memory, results: the ayah of a mistake. {ayah} is a number.
+  ///
+  /// In en, this message translates to:
+  /// **'Ayah {ayah}'**
+  String recite_ayah(Object ayah);
+
+  /// Recite from memory, results: note. 'The page' is the page of the mushaf.
+  ///
+  /// In en, this message translates to:
+  /// **'The phone can be wrong. Check with the page.'**
+  String get recite_check_page;
+
+  /// Recite from memory, results.
+  ///
+  /// In en, this message translates to:
+  /// **'No mistakes found'**
+  String get recite_no_mistakes;
+
+  /// Recite from memory, results: the user recited every marked part again, correctly.
+  ///
+  /// In en, this message translates to:
+  /// **'All fixed'**
+  String get recite_all_fixed;
+
+  /// Recite from memory, results: number of mistakes the user can still recite again.
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, one{{count} to fix} other{{count} to fix}}'**
+  String recite_to_fix(num count);
+
+  /// Recite from memory, results: progress, e.g. 2 fixed, 3 to go. Both are numbers of mistakes.
+  ///
+  /// In en, this message translates to:
+  /// **'{fixed} fixed, {left} to go'**
+  String recite_fixed_and_left(Object fixed, Object left);
+
+  /// Recite from memory, results: button. The user recites each marked part again. 'Them' are the mistakes.
+  ///
+  /// In en, this message translates to:
+  /// **'Fix them one by one'**
+  String get recite_fix_all;
+
+  /// Recite from memory: button that goes to the next mistake.
+  ///
+  /// In en, this message translates to:
+  /// **'Next mistake'**
+  String get recite_fix_next;
+
+  /// Recite from memory: title while fixing mistakes, e.g. Mistake 2 of 5.
+  ///
+  /// In en, this message translates to:
+  /// **'Mistake {number} of {count}'**
+  String recite_mistake_of(Object count, Object number);
+
+  /// Recite from memory: under the microphone button while fixing a mistake.
+  ///
+  /// In en, this message translates to:
+  /// **'Tap, then recite this part'**
+  String get recite_tap_and_recite;
+
+  /// Recite from memory: the part was recited again but is still not right. Friendly tone.
+  ///
+  /// In en, this message translates to:
+  /// **'Not the same yet. Listen, then try again.'**
+  String get recite_not_yet;
+
+  /// Recite from memory: the part was recited correctly.
+  ///
+  /// In en, this message translates to:
+  /// **'Right, well done'**
+  String get recite_right;
+
+  /// Recite from memory, results.
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, one{{count} word recited} other{{count} words recited}}'**
+  String recite_words_recited(num count);
+
+  /// Recite from memory, results: how many words the user asked the phone to show.
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, one{{count} word shown as a hint} other{{count} words shown as a hint}}'**
+  String recite_words_shown(num count);
+
+  /// Recite from memory, results: read by screen readers.
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, one{{count} mistake} other{{count} mistakes}}'**
+  String recite_count_mistakes(num count);
+
+  /// Recite from memory, results: number of words the phone could not hear clearly. Read by screen readers.
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, one{{count} not clear} other{{count} not clear}}'**
+  String recite_count_unclear(num count);
+
+  /// Recite from memory, results: read by screen readers.
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, one{{count} skipped part} other{{count} skipped parts}}'**
+  String recite_count_skipped(num count);
+
+  /// Recite from memory, results: added to a mistake that the user corrected.
+  ///
+  /// In en, this message translates to:
+  /// **'Then you recited it right.'**
+  String get recite_corrected;
+
+  /// Recite from memory: button that plays a reciter from this ayah on.
+  ///
+  /// In en, this message translates to:
+  /// **'Listen from this ayah'**
+  String get recite_listen_from_ayah;
+
+  /// Recite from memory: explains a mistake. Careful wording, as the phone can be wrong.
+  ///
+  /// In en, this message translates to:
+  /// **'A letter sounded different here.'**
+  String get recite_slip_letter;
+
+  /// Recite from memory: explains a mistake. Vowel = haraka or long vowel.
+  ///
+  /// In en, this message translates to:
+  /// **'A vowel sounded different here.'**
+  String get recite_slip_vowel;
+
+  /// Recite from memory: explains a mistake. Shadda = the sign of a doubled letter.
+  ///
+  /// In en, this message translates to:
+  /// **'The shadda was not heard here.'**
+  String get recite_slip_missing_shadda;
+
+  /// Recite from memory: explains a mistake. Shadda = the sign of a doubled letter.
+  ///
+  /// In en, this message translates to:
+  /// **'A shadda was heard that is not in the text.'**
+  String get recite_slip_added_shadda;
+
+  /// Recite from memory: explains a mistake.
+  ///
+  /// In en, this message translates to:
+  /// **'Something different was heard here.'**
+  String get recite_slip_other;
+
+  /// Recite from memory: explains a mistake, words were left out. The number itself is not shown.
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, one{This word was not heard.} other{These words were not heard.}}'**
+  String recite_word_not_heard(num count);
+
+  /// Recite from memory: explains a mistake.
+  ///
+  /// In en, this message translates to:
+  /// **'Something extra was heard after this word.'**
+  String get recite_extra;
+
+  /// Recite from memory: the phone could not hear this word clearly.
+  ///
+  /// In en, this message translates to:
+  /// **'This was not clear. Please recite it again.'**
+  String get recite_unclear;
+
+  /// Recite from memory: explains a mark on words the user skipped.
+  ///
+  /// In en, this message translates to:
+  /// **'This part was skipped.'**
+  String get recite_part_skipped;
+
+  /// Recite from memory: title of the list of the ayahs of a surah; the recitation starts at the chosen one.
+  ///
+  /// In en, this message translates to:
+  /// **'Choose an ayah'**
+  String get recite_choose_ayah;
+
+  /// Recite from memory: hint in the search field above the list of ayahs. The user types the number of an ayah, or some of its Arabic words.
+  ///
+  /// In en, this message translates to:
+  /// **'Ayah number or words'**
+  String get recite_search_ayah;
 }
 
 class _AppLocalizationsDelegate

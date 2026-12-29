@@ -5687,4 +5687,401 @@ class AppLocalizationsHu extends AppLocalizations {
   @override
   String get sure_remove_mushaf =>
       'Biztosan el szeretné távolítani ezt a Mushafot?';
+
+  @override
+  String get recite_from_memory => 'Recitálás fejből';
+
+  @override
+  String get recite_from_memory_here => 'Recitálás fejből innen';
+
+  @override
+  String get recite_short => 'Recitálás';
+
+  @override
+  String get recite_new => 'Új';
+
+  @override
+  String get recite_about => 'A telefon hallgatja Önt, és megjelöli a hibáit.';
+
+  @override
+  String get recite_about_short => 'A telefon megjelöli a hibáit';
+
+  @override
+  String get recite_hafs_only => 'Egyelőre csak Hafs szerint ellenőriz';
+
+  @override
+  String get recite_make_card_small => 'Kártya kicsinyítése';
+
+  @override
+  String get recite_page_hidden => 'Az oldal rejtve van';
+
+  @override
+  String get recite_page_hidden_text =>
+      'Minden szó akkor jelenik meg, amikor elrecitálja.';
+
+  @override
+  String get recite_marks => 'A hibák meg vannak jelölve';
+
+  @override
+  String get recite_marks_text =>
+      'Hibás, kihagyott és felesleges szavak, az oldalon.';
+
+  @override
+  String get recite_privacy => 'A hangja a telefonján marad';
+
+  @override
+  String get recite_privacy_text =>
+      'Internet nélkül is működik. A hangját soha nem menti el.';
+
+  @override
+  String get recite_can_be_wrong =>
+      'Gyakorláshoz. Tévedhet, nem helyettesíti a tanárt, és nem ellenőrzi a tadzsídot.';
+
+  @override
+  String recite_download_size(Object size) {
+    return 'Letöltés ($size MB)';
+  }
+
+  @override
+  String get recite_download_may_close =>
+      'Ezt bezárhatja. A letöltés folytatódik.';
+
+  @override
+  String get recite_choose_start => 'Kezdőpont kiválasztása';
+
+  @override
+  String get recite_start => 'Recitálás indítása';
+
+  @override
+  String get recite_download_failed =>
+      'A letöltés nem sikerült. Ellenőrizze az internetkapcsolatot, és próbálja újra.';
+
+  @override
+  String get recite_remove_download => 'Letöltés eltávolítása';
+
+  @override
+  String get recite_from_ayah => 'Kezdő ája';
+
+  @override
+  String get recite_not_in_warsh => 'A Warsh még nem ellenőrizhető';
+
+  @override
+  String get recite_words_differ => 'Néhány szó eltér a Hafs szerint:';
+
+  @override
+  String get recite_why_hafs_only =>
+      'Warsh esetén a telefon helyes szavakat is hibának jelölne. Ezért csak Hafs szerint ellenőriz.';
+
+  @override
+  String get recite_choose_hafs => 'Hafs mushaf kiválasztása';
+
+  @override
+  String get recite_microphone_off => 'A mikrofon ki van kapcsolva';
+
+  @override
+  String get recite_no_permission =>
+      'Engedélyezze a mikrofont a MAWAQIT számára a telefon beállításaiban. A hangja a telefonon marad.';
+
+  @override
+  String get recite_too_slow =>
+      'Ez a telefon túl lassú ahhoz, hogy kövesse a recitálását.';
+
+  @override
+  String get recite_preparing => 'Előkészítés…';
+
+  @override
+  String get recite_listening => 'Hallgatom Önt';
+
+  @override
+  String get recite_now => 'Most recitáljon';
+
+  @override
+  String get recite_take_your_time => 'Nyugodtan, ráérünk';
+
+  @override
+  String get recite_plays_ayah => 'Hallgassa…';
+
+  @override
+  String get recite_plays_ayah_text => 'Utána Ön következik';
+
+  @override
+  String get recite_astray => 'Valami mást hallottam';
+
+  @override
+  String recite_not_this_ayah(Object ayah) {
+    return 'Itt más ája következik: $ayah';
+  }
+
+  @override
+  String recite_ayah_differs(Object ayah) {
+    return 'Másképp folytatódik: $ayah. ája';
+  }
+
+  @override
+  String get recite_need_help => 'Segíthetek egy kicsit?';
+
+  @override
+  String get recite_listen => 'Meghallgatás';
+
+  @override
+  String get recite_go_back => 'Vissza oda';
+
+  @override
+  String get recite_go_on => 'Folytatás';
+
+  @override
+  String get recite_skipped_words => 'Kihagyott néhány szót';
+
+  @override
+  String recite_skipped_ayah(Object ayah) {
+    return 'Kihagyott ája: $ayah';
+  }
+
+  @override
+  String recite_skipped_ayahs(Object from, Object to) {
+    return 'Kihagyott áják: $from–$to';
+  }
+
+  @override
+  String get recite_not_heard => 'Még nem hallom Önt';
+
+  @override
+  String get recite_not_heard_text => 'Ez bezárul, amint meghallom.';
+
+  @override
+  String get recite_not_heard_tip_closer =>
+      'Tartsa közelebb magához a telefont';
+
+  @override
+  String get recite_not_heard_tip_hand => 'Ne takarja el kézzel a mikrofont';
+
+  @override
+  String get recite_hide => 'Elrejtés';
+
+  @override
+  String get recite_stopped => 'Abbahagytam a figyelést';
+
+  @override
+  String get recite_stopped_text => 'Egy másik hang elvette a mikrofont.';
+
+  @override
+  String get recite_still_there => 'Itt van még?';
+
+  @override
+  String get recite_still_there_text => 'Egy perc csend után leálltam.';
+
+  @override
+  String recite_you_were_here(Object ayah) {
+    return 'Itt tartott: $ayah. ája';
+  }
+
+  @override
+  String get recite_finish_here => 'Befejezés itt';
+
+  @override
+  String get recite_vibration => 'Rezgés';
+
+  @override
+  String get recite_vibration_text => 'Minden ája után és hiba esetén';
+
+  @override
+  String recite_go_on_from(Object ayah) {
+    return 'Folytatás innen: $ayah. ája';
+  }
+
+  @override
+  String recite_your_recitation(Object surah) {
+    return 'Az Ön recitálása: $surah';
+  }
+
+  @override
+  String get recite_finishing => 'Egy pillanat…';
+
+  @override
+  String get recite_finished => 'Befejezve';
+
+  @override
+  String get recite_show_word => 'Szó mutatása';
+
+  @override
+  String get recite_finish => 'Befejezés';
+
+  @override
+  String get recite_again => 'Recitálás újra';
+
+  @override
+  String get recite_again_short => 'Újra';
+
+  @override
+  String recite_range_again(Object from, Object to) {
+    return 'Recitálás újra: $from–$to';
+  }
+
+  @override
+  String get recite_results => 'Eredmények';
+
+  @override
+  String recite_passage_ayah(Object ayah, Object surah) {
+    return '$surah, $ayah. ája';
+  }
+
+  @override
+  String recite_passage_ayahs(Object from, Object surah, Object to) {
+    return '$surah, $from–$to. ája';
+  }
+
+  @override
+  String recite_ayah(Object ayah) {
+    return '$ayah. ája';
+  }
+
+  @override
+  String get recite_check_page =>
+      'A telefon tévedhet. Ellenőrizze a mushaf oldalán.';
+
+  @override
+  String get recite_no_mistakes => 'Nem található hiba';
+
+  @override
+  String get recite_all_fixed => 'Minden kijavítva';
+
+  @override
+  String recite_to_fix(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count javítandó',
+      one: '$count javítandó',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String recite_fixed_and_left(Object fixed, Object left) {
+    return '$fixed kijavítva, $left van hátra';
+  }
+
+  @override
+  String get recite_fix_all => 'Javítás egyenként';
+
+  @override
+  String get recite_fix_next => 'Következő hiba';
+
+  @override
+  String recite_mistake_of(Object count, Object number) {
+    return 'Hiba: $number/$count';
+  }
+
+  @override
+  String get recite_tap_and_recite => 'Koppintson, majd recitálja ezt a részt';
+
+  @override
+  String get recite_not_yet =>
+      'Még nem egyezik. Hallgassa meg, majd próbálja újra.';
+
+  @override
+  String get recite_right => 'Helyes, szép munka';
+
+  @override
+  String recite_words_recited(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count elrecitált szó',
+      one: '$count elrecitált szó',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String recite_words_shown(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count szó segítségként megmutatva',
+      one: '$count szó segítségként megmutatva',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String recite_count_mistakes(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count hiba',
+      one: '$count hiba',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String recite_count_unclear(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count nem érthető',
+      one: '$count nem érthető',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String recite_count_skipped(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count kihagyott rész',
+      one: '$count kihagyott rész',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get recite_corrected => 'Ezután helyesen recitálta.';
+
+  @override
+  String get recite_listen_from_ayah => 'Hallgatás ettől az ájától';
+
+  @override
+  String get recite_slip_letter => 'Itt egy betű másképp hangzott.';
+
+  @override
+  String get recite_slip_vowel => 'Itt egy magánhangzó másképp hangzott.';
+
+  @override
+  String get recite_slip_missing_shadda => 'Itt nem hallatszott a sadda.';
+
+  @override
+  String get recite_slip_added_shadda =>
+      'Olyan sadda hallatszott, amely nincs a szövegben.';
+
+  @override
+  String get recite_slip_other => 'Itt valami más hallatszott.';
+
+  @override
+  String recite_word_not_heard(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'Ezek a szavak nem hallatszottak.',
+      one: 'Ez a szó nem hallatszott.',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get recite_extra => 'E szó után valami többlet hallatszott.';
+
+  @override
+  String get recite_unclear => 'Ez nem volt érthető. Kérjük, recitálja újra.';
+
+  @override
+  String get recite_part_skipped => 'Ez a rész kimaradt.';
+
+  @override
+  String get recite_choose_ayah => 'Ája kiválasztása';
+
+  @override
+  String get recite_search_ayah => 'Ája száma vagy szavai';
 }

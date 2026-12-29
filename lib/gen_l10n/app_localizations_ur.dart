@@ -5659,4 +5659,399 @@ class AppLocalizationsUr extends AppLocalizations {
 
   @override
   String get sure_remove_mushaf => 'کیا آپ واقعی اس مصحف کو ہٹانا چاہتے ہیں؟';
+
+  @override
+  String get recite_from_memory => 'زبانی سنائیں';
+
+  @override
+  String get recite_from_memory_here => 'یہاں سے زبانی سنائیں';
+
+  @override
+  String get recite_short => 'سنائیں';
+
+  @override
+  String get recite_new => 'نیا';
+
+  @override
+  String get recite_about =>
+      'آپ کا فون سنتا ہے اور آپ کی غلطیوں پر نشان لگاتا ہے۔';
+
+  @override
+  String get recite_about_short => 'فون آپ کی غلطیوں پر نشان لگاتا ہے';
+
+  @override
+  String get recite_hafs_only => 'فی الحال صرف روایتِ حفص میں سنتا ہے';
+
+  @override
+  String get recite_make_card_small => 'یہ کارڈ چھوٹا کریں';
+
+  @override
+  String get recite_page_hidden => 'صفحہ چھپا ہوا ہے';
+
+  @override
+  String get recite_page_hidden_text => 'ہر لفظ آپ کے پڑھنے پر ظاہر ہوتا ہے۔';
+
+  @override
+  String get recite_marks => 'غلطیوں پر نشان لگتا ہے';
+
+  @override
+  String get recite_marks_text => 'غلط، چھوٹے ہوئے اور زائد الفاظ، صفحے پر۔';
+
+  @override
+  String get recite_privacy => 'آپ کی آواز آپ کے فون پر ہی رہتی ہے';
+
+  @override
+  String get recite_privacy_text =>
+      'یہ انٹرنیٹ کے بغیر کام کرتا ہے۔ آپ کی آواز کبھی محفوظ نہیں کی جاتی۔';
+
+  @override
+  String get recite_can_be_wrong =>
+      'یہ مشق کے لیے ہے۔ اس سے غلطی ہو سکتی ہے، یہ استاد کا متبادل نہیں، اور تجوید کی جانچ نہیں کرتا۔';
+
+  @override
+  String recite_download_size(Object size) {
+    return 'ڈاؤن لوڈ کریں ($size MB)';
+  }
+
+  @override
+  String get recite_download_may_close =>
+      'آپ اسے بند کر سکتے ہیں۔ ڈاؤن لوڈ جاری رہے گا۔';
+
+  @override
+  String get recite_choose_start => 'شروع کرنے کی جگہ منتخب کریں';
+
+  @override
+  String get recite_start => 'سنانا شروع کریں';
+
+  @override
+  String get recite_download_failed =>
+      'ڈاؤن لوڈ نہیں ہو سکا۔ اپنا انٹرنیٹ چیک کریں اور دوبارہ کوشش کریں۔';
+
+  @override
+  String get recite_remove_download => 'ڈاؤن لوڈ ہٹائیں';
+
+  @override
+  String get recite_from_ayah => 'شروع کی آیت';
+
+  @override
+  String get recite_not_in_warsh => 'روایتِ ورش کی جانچ ابھی ممکن نہیں';
+
+  @override
+  String get recite_words_differ => 'روایتِ حفص میں کچھ الفاظ مختلف ہیں:';
+
+  @override
+  String get recite_why_hafs_only =>
+      'روایتِ ورش میں فون درست الفاظ کو بھی غلط قرار دے سکتا ہے۔ اس لیے یہ صرف روایتِ حفص میں سنتا ہے۔';
+
+  @override
+  String get recite_choose_hafs => 'روایتِ حفص کا مصحف منتخب کریں';
+
+  @override
+  String get recite_microphone_off => 'مائیکروفون بند ہے';
+
+  @override
+  String get recite_no_permission =>
+      'اپنے فون کی سیٹنگز میں مواقيت کو مائیکروفون کی اجازت دیں۔ آپ کی آواز فون پر ہی رہتی ہے۔';
+
+  @override
+  String get recite_too_slow =>
+      'یہ فون اتنا تیز نہیں کہ آپ کی تلاوت کا ساتھ دے سکے۔';
+
+  @override
+  String get recite_preparing => 'تیاری ہو رہی ہے…';
+
+  @override
+  String get recite_listening => 'میں سن رہا ہوں';
+
+  @override
+  String get recite_now => 'اب سنائیں';
+
+  @override
+  String get recite_take_your_time => 'اطمینان سے پڑھیں';
+
+  @override
+  String get recite_plays_ayah => 'سنیں…';
+
+  @override
+  String get recite_plays_ayah_text => 'پھر آپ کی باری ہے';
+
+  @override
+  String get recite_astray => 'میں نے کچھ اور سنا';
+
+  @override
+  String recite_not_this_ayah(Object ayah) {
+    return 'یہ آیت $ayah نہیں ہے';
+  }
+
+  @override
+  String recite_ayah_differs(Object ayah) {
+    return 'آیت $ayah آگے مختلف ہے';
+  }
+
+  @override
+  String get recite_need_help => 'تھوڑی مدد چاہیے؟';
+
+  @override
+  String get recite_listen => 'سنیں';
+
+  @override
+  String get recite_go_back => 'وہیں واپس جائیں';
+
+  @override
+  String get recite_go_on => 'آگے بڑھیں';
+
+  @override
+  String get recite_skipped_words => 'آپ سے کچھ الفاظ چھوٹ گئے';
+
+  @override
+  String recite_skipped_ayah(Object ayah) {
+    return 'آپ سے آیت $ayah چھوٹ گئی';
+  }
+
+  @override
+  String recite_skipped_ayahs(Object from, Object to) {
+    return 'آپ سے آیات $from–$to چھوٹ گئیں';
+  }
+
+  @override
+  String get recite_not_heard => 'ابھی آپ کی آواز نہیں آ رہی';
+
+  @override
+  String get recite_not_heard_text => 'آپ کی آواز آتے ہی یہ بند ہو جائے گا۔';
+
+  @override
+  String get recite_not_heard_tip_closer => 'فون کو اپنے قریب رکھیں';
+
+  @override
+  String get recite_not_heard_tip_hand => 'مائیکروفون سے ہاتھ ہٹا کر رکھیں';
+
+  @override
+  String get recite_hide => 'چھپائیں';
+
+  @override
+  String get recite_stopped => 'میں نے سننا روک دیا';
+
+  @override
+  String get recite_stopped_text => 'کسی اور آواز نے مائیکروفون لے لیا۔';
+
+  @override
+  String get recite_still_there => 'کیا آپ ابھی موجود ہیں؟';
+
+  @override
+  String get recite_still_there_text => 'ایک منٹ کی خاموشی کے بعد میں رک گیا۔';
+
+  @override
+  String recite_you_were_here(Object ayah) {
+    return 'آپ یہاں تھے، آیت $ayah میں';
+  }
+
+  @override
+  String get recite_finish_here => 'یہیں ختم کریں';
+
+  @override
+  String get recite_vibration => 'وائبریشن';
+
+  @override
+  String get recite_vibration_text => 'ہر آیت کے بعد، اور غلطی پر';
+
+  @override
+  String recite_go_on_from(Object ayah) {
+    return 'آیت $ayah سے جاری رکھیں';
+  }
+
+  @override
+  String recite_your_recitation(Object surah) {
+    return 'آپ کی تلاوت: $surah';
+  }
+
+  @override
+  String get recite_finishing => 'ایک لمحہ…';
+
+  @override
+  String get recite_finished => 'مکمل ہوا';
+
+  @override
+  String get recite_show_word => 'لفظ دکھائیں';
+
+  @override
+  String get recite_finish => 'ختم کریں';
+
+  @override
+  String get recite_again => 'دوبارہ سنائیں';
+
+  @override
+  String get recite_again_short => 'دوبارہ';
+
+  @override
+  String recite_range_again(Object from, Object to) {
+    return '$from–$to دوبارہ سنائیں';
+  }
+
+  @override
+  String get recite_results => 'نتائج';
+
+  @override
+  String recite_passage_ayah(Object ayah, Object surah) {
+    return '$surah، آیت $ayah';
+  }
+
+  @override
+  String recite_passage_ayahs(Object from, Object surah, Object to) {
+    return '$surah، آیات $from–$to';
+  }
+
+  @override
+  String recite_ayah(Object ayah) {
+    return 'آیت $ayah';
+  }
+
+  @override
+  String get recite_check_page =>
+      'فون سے غلطی ہو سکتی ہے۔ مصحف کے صفحے سے ملا لیں۔';
+
+  @override
+  String get recite_no_mistakes => 'کوئی غلطی نہیں ملی';
+
+  @override
+  String get recite_all_fixed => 'سب درست ہو گئیں';
+
+  @override
+  String recite_to_fix(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count غلطیاں درست کرنی ہیں',
+      one: '$count غلطی درست کرنی ہے',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String recite_fixed_and_left(Object fixed, Object left) {
+    return '$fixed درست، $left باقی';
+  }
+
+  @override
+  String get recite_fix_all => 'ایک ایک کر کے درست کریں';
+
+  @override
+  String get recite_fix_next => 'اگلی غلطی';
+
+  @override
+  String recite_mistake_of(Object count, Object number) {
+    return '$count میں سے غلطی $number';
+  }
+
+  @override
+  String get recite_tap_and_recite => 'دبائیں، پھر یہ حصہ سنائیں';
+
+  @override
+  String get recite_not_yet =>
+      'ابھی ویسا نہیں ہوا۔ سنیں، پھر دوبارہ کوشش کریں۔';
+
+  @override
+  String get recite_right => 'درست، بہت خوب';
+
+  @override
+  String recite_words_recited(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count الفاظ سنائے',
+      one: '$count لفظ سنایا',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String recite_words_shown(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count الفاظ مدد کے لیے دکھائے گئے',
+      one: '$count لفظ مدد کے لیے دکھایا گیا',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String recite_count_mistakes(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count غلطیاں',
+      one: '$count غلطی',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String recite_count_unclear(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count الفاظ واضح نہیں',
+      one: '$count لفظ واضح نہیں',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String recite_count_skipped(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count چھوٹے ہوئے حصے',
+      one: '$count چھوٹا ہوا حصہ',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get recite_corrected => 'پھر آپ نے اسے درست پڑھا۔';
+
+  @override
+  String get recite_listen_from_ayah => 'اس آیت سے سنیں';
+
+  @override
+  String get recite_slip_letter => 'یہاں ایک حرف مختلف سنائی دیا۔';
+
+  @override
+  String get recite_slip_vowel => 'یہاں ایک حرکت مختلف سنائی دی۔';
+
+  @override
+  String get recite_slip_missing_shadda => 'یہاں شدّہ سنائی نہیں دی۔';
+
+  @override
+  String get recite_slip_added_shadda =>
+      'ایسی شدّہ سنائی دی جو متن میں نہیں ہے۔';
+
+  @override
+  String get recite_slip_other => 'یہاں کچھ مختلف سنائی دیا۔';
+
+  @override
+  String recite_word_not_heard(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'یہ الفاظ سنائی نہیں دیے۔',
+      one: 'یہ لفظ سنائی نہیں دیا۔',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get recite_extra => 'اس لفظ کے بعد کچھ زائد سنائی دیا۔';
+
+  @override
+  String get recite_unclear => 'یہ واضح نہیں تھا۔ براہِ کرم دوبارہ پڑھیں۔';
+
+  @override
+  String get recite_part_skipped => 'یہ حصہ چھوٹ گیا۔';
+
+  @override
+  String get recite_choose_ayah => 'آیت منتخب کریں';
+
+  @override
+  String get recite_search_ayah => 'آیت نمبر یا الفاظ';
 }

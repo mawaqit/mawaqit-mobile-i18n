@@ -5644,4 +5644,397 @@ class AppLocalizationsId extends AppLocalizations {
   @override
   String get sure_remove_mushaf =>
       'Apakah Anda yakin ingin menghapus Mushaf ini?';
+
+  @override
+  String get recite_from_memory => 'Baca hafalan';
+
+  @override
+  String get recite_from_memory_here => 'Baca hafalan dari sini';
+
+  @override
+  String get recite_short => 'Hafalan';
+
+  @override
+  String get recite_new => 'Baru';
+
+  @override
+  String get recite_about =>
+      'Ponsel Anda menyimak dan menandai kesalahan Anda.';
+
+  @override
+  String get recite_about_short => 'Ponsel Anda menandai kesalahan Anda';
+
+  @override
+  String get recite_hafs_only => 'Untuk saat ini hanya menyimak riwayat Hafs';
+
+  @override
+  String get recite_make_card_small => 'Perkecil kartu ini';
+
+  @override
+  String get recite_page_hidden => 'Halaman disembunyikan';
+
+  @override
+  String get recite_page_hidden_text =>
+      'Setiap kata muncul saat Anda membacanya.';
+
+  @override
+  String get recite_marks => 'Kesalahan ditandai';
+
+  @override
+  String get recite_marks_text =>
+      'Kata yang salah, terlewat, dan berlebih, langsung di halaman.';
+
+  @override
+  String get recite_privacy => 'Suara Anda tetap di ponsel Anda';
+
+  @override
+  String get recite_privacy_text =>
+      'Berfungsi tanpa internet. Suara Anda tidak pernah disimpan.';
+
+  @override
+  String get recite_can_be_wrong =>
+      'Untuk latihan. Bisa keliru, tidak menggantikan guru, dan tidak memeriksa tajwid.';
+
+  @override
+  String recite_download_size(Object size) {
+    return 'Unduh ($size MB)';
+  }
+
+  @override
+  String get recite_download_may_close =>
+      'Anda boleh menutup ini. Unduhan tetap berjalan.';
+
+  @override
+  String get recite_choose_start => 'Pilih tempat mulai';
+
+  @override
+  String get recite_start => 'Mulai membaca';
+
+  @override
+  String get recite_download_failed =>
+      'Unduhan gagal. Periksa internet Anda dan coba lagi.';
+
+  @override
+  String get recite_remove_download => 'Hapus unduhan';
+
+  @override
+  String get recite_from_ayah => 'Dari ayat';
+
+  @override
+  String get recite_not_in_warsh => 'Riwayat Warsh belum bisa diperiksa';
+
+  @override
+  String get recite_words_differ => 'Beberapa kata berbeda dalam riwayat Hafs:';
+
+  @override
+  String get recite_why_hafs_only =>
+      'Dalam riwayat Warsh, ponsel akan menandai kata yang benar sebagai kesalahan. Karena itu, ponsel hanya menyimak riwayat Hafs.';
+
+  @override
+  String get recite_choose_hafs => 'Pilih mushaf Hafs';
+
+  @override
+  String get recite_microphone_off => 'Mikrofon tidak aktif';
+
+  @override
+  String get recite_no_permission =>
+      'Izinkan mikrofon untuk MAWAQIT di pengaturan ponsel Anda. Suara Anda tetap di ponsel.';
+
+  @override
+  String get recite_too_slow =>
+      'Ponsel ini terlalu lambat untuk mengikuti bacaan Anda.';
+
+  @override
+  String get recite_preparing => 'Menyiapkan…';
+
+  @override
+  String get recite_listening => 'Saya menyimak';
+
+  @override
+  String get recite_now => 'Silakan baca';
+
+  @override
+  String get recite_take_your_time => 'Tidak perlu terburu-buru';
+
+  @override
+  String get recite_plays_ayah => 'Dengarkan…';
+
+  @override
+  String get recite_plays_ayah_text => 'Lalu giliran Anda';
+
+  @override
+  String get recite_astray => 'Saya mendengar bacaan lain';
+
+  @override
+  String recite_not_this_ayah(Object ayah) {
+    return 'Ini bukan ayat $ayah';
+  }
+
+  @override
+  String recite_ayah_differs(Object ayah) {
+    return 'Lanjutan ayat $ayah berbeda';
+  }
+
+  @override
+  String get recite_need_help => 'Perlu sedikit bantuan?';
+
+  @override
+  String get recite_listen => 'Dengarkan';
+
+  @override
+  String get recite_go_back => 'Kembali ke sana';
+
+  @override
+  String get recite_go_on => 'Lanjutkan';
+
+  @override
+  String get recite_skipped_words => 'Anda melewatkan beberapa kata';
+
+  @override
+  String recite_skipped_ayah(Object ayah) {
+    return 'Anda melewatkan ayat $ayah';
+  }
+
+  @override
+  String recite_skipped_ayahs(Object from, Object to) {
+    return 'Anda melewatkan ayat $from–$to';
+  }
+
+  @override
+  String get recite_not_heard => 'Saya belum mendengar Anda';
+
+  @override
+  String get recite_not_heard_text =>
+      'Pesan ini tertutup saat saya mendengar Anda.';
+
+  @override
+  String get recite_not_heard_tip_closer => 'Dekatkan ponsel ke Anda';
+
+  @override
+  String get recite_not_heard_tip_hand =>
+      'Jangan tutupi mikrofon dengan tangan';
+
+  @override
+  String get recite_hide => 'Sembunyikan';
+
+  @override
+  String get recite_stopped => 'Saya berhenti menyimak';
+
+  @override
+  String get recite_stopped_text => 'Mikrofon dipakai oleh suara lain.';
+
+  @override
+  String get recite_still_there => 'Anda masih di sana?';
+
+  @override
+  String get recite_still_there_text =>
+      'Saya berhenti setelah satu menit hening.';
+
+  @override
+  String recite_you_were_here(Object ayah) {
+    return 'Anda sampai di sini, di ayat $ayah';
+  }
+
+  @override
+  String get recite_finish_here => 'Selesai di sini';
+
+  @override
+  String get recite_vibration => 'Getaran';
+
+  @override
+  String get recite_vibration_text =>
+      'Setelah setiap ayat, dan saat ada kesalahan';
+
+  @override
+  String recite_go_on_from(Object ayah) {
+    return 'Lanjutkan dari ayat $ayah';
+  }
+
+  @override
+  String recite_your_recitation(Object surah) {
+    return 'Bacaan Anda: $surah';
+  }
+
+  @override
+  String get recite_finishing => 'Sebentar…';
+
+  @override
+  String get recite_finished => 'Selesai';
+
+  @override
+  String get recite_show_word => 'Tampilkan kata';
+
+  @override
+  String get recite_finish => 'Selesai';
+
+  @override
+  String get recite_again => 'Baca lagi';
+
+  @override
+  String get recite_again_short => 'Ulangi';
+
+  @override
+  String recite_range_again(Object from, Object to) {
+    return 'Baca lagi $from–$to';
+  }
+
+  @override
+  String get recite_results => 'Hasil';
+
+  @override
+  String recite_passage_ayah(Object ayah, Object surah) {
+    return '$surah, ayat $ayah';
+  }
+
+  @override
+  String recite_passage_ayahs(Object from, Object surah, Object to) {
+    return '$surah, ayat $from–$to';
+  }
+
+  @override
+  String recite_ayah(Object ayah) {
+    return 'Ayat $ayah';
+  }
+
+  @override
+  String get recite_check_page =>
+      'Ponsel bisa keliru. Cocokkan dengan halaman mushaf.';
+
+  @override
+  String get recite_no_mistakes => 'Tidak ada kesalahan';
+
+  @override
+  String get recite_all_fixed => 'Semua sudah diperbaiki';
+
+  @override
+  String recite_to_fix(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count perlu diperbaiki',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String recite_fixed_and_left(Object fixed, Object left) {
+    return '$fixed diperbaiki, $left lagi';
+  }
+
+  @override
+  String get recite_fix_all => 'Perbaiki satu per satu';
+
+  @override
+  String get recite_fix_next => 'Kesalahan berikutnya';
+
+  @override
+  String recite_mistake_of(Object count, Object number) {
+    return 'Kesalahan $number dari $count';
+  }
+
+  @override
+  String get recite_tap_and_recite => 'Ketuk, lalu baca bagian ini';
+
+  @override
+  String get recite_not_yet => 'Belum sama. Dengarkan, lalu coba lagi.';
+
+  @override
+  String get recite_right => 'Benar, bagus sekali';
+
+  @override
+  String recite_words_recited(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count kata dibaca',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String recite_words_shown(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count kata ditampilkan sebagai petunjuk',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String recite_count_mistakes(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count kesalahan',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String recite_count_unclear(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count kurang jelas',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String recite_count_skipped(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count bagian terlewat',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get recite_corrected => 'Lalu Anda membacanya dengan benar.';
+
+  @override
+  String get recite_listen_from_ayah => 'Dengarkan dari ayat ini';
+
+  @override
+  String get recite_slip_letter => 'Ada huruf yang terdengar berbeda di sini.';
+
+  @override
+  String get recite_slip_vowel => 'Ada harakat yang terdengar berbeda di sini.';
+
+  @override
+  String get recite_slip_missing_shadda => 'Tasydid tidak terdengar di sini.';
+
+  @override
+  String get recite_slip_added_shadda =>
+      'Terdengar tasydid yang tidak ada dalam teks.';
+
+  @override
+  String get recite_slip_other => 'Terdengar sesuatu yang berbeda di sini.';
+
+  @override
+  String recite_word_not_heard(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'Kata ini tidak terdengar.',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get recite_extra => 'Terdengar tambahan setelah kata ini.';
+
+  @override
+  String get recite_unclear => 'Bagian ini kurang jelas. Silakan baca lagi.';
+
+  @override
+  String get recite_part_skipped => 'Bagian ini terlewat.';
+
+  @override
+  String get recite_choose_ayah => 'Pilih ayat';
+
+  @override
+  String get recite_search_ayah => 'Nomor ayat atau kata';
 }

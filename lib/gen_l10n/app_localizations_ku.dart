@@ -5679,4 +5679,398 @@ class AppLocalizationsKu extends AppLocalizations {
   @override
   String get sure_remove_mushaf =>
       'ئایا دڵنیایت کە دەتەوێت ئەم موسحەفە بسڕیتەوە؟';
+
+  @override
+  String get recite_from_memory => 'خوێندنەوە بە لەبەر';
+
+  @override
+  String get recite_from_memory_here => 'لێرەوە بە لەبەر بخوێنەوە';
+
+  @override
+  String get recite_short => 'بخوێنەوە';
+
+  @override
+  String get recite_new => 'نوێ';
+
+  @override
+  String get recite_about => 'مۆبایلەکەت گوێ دەگرێت و هەڵەکانت دیاری دەکات.';
+
+  @override
+  String get recite_about_short => 'مۆبایلەکەت هەڵەکانت دیاری دەکات';
+
+  @override
+  String get recite_hafs_only => 'ئێستا تەنها گوێ لە ڕیوایەتی حەفس دەگرێت';
+
+  @override
+  String get recite_make_card_small => 'ئەم کارتە بچووک بکەرەوە';
+
+  @override
+  String get recite_page_hidden => 'پەڕەکە شاردراوەتەوە';
+
+  @override
+  String get recite_page_hidden_text =>
+      'هەر وشەیەک کاتێک دەیخوێنیتەوە دەردەکەوێت.';
+
+  @override
+  String get recite_marks => 'هەڵەکان دیاری دەکرێن';
+
+  @override
+  String get recite_marks_text => 'وشەی هەڵە، پەڕێندراو و زیادە، لەسەر پەڕەکە.';
+
+  @override
+  String get recite_privacy => 'دەنگت لەسەر مۆبایلەکەت دەمێنێتەوە';
+
+  @override
+  String get recite_privacy_text =>
+      'بەبێ ئینتەرنێت کار دەکات. دەنگت هەرگیز پاشەکەوت ناکرێت.';
+
+  @override
+  String get recite_can_be_wrong =>
+      'بۆ ڕاهێنانە. لەوانەیە هەڵە بکات، جێگەی مامۆستا ناگرێتەوە و تەجوید ناپشکنێت.';
+
+  @override
+  String recite_download_size(Object size) {
+    return 'داگرتن ($size MB)';
+  }
+
+  @override
+  String get recite_download_may_close =>
+      'دەتوانیت ئەمە دابخەیت. داگرتنەکە بەردەوام دەبێت.';
+
+  @override
+  String get recite_choose_start => 'شوێنی دەستپێکردن هەڵبژێرە';
+
+  @override
+  String get recite_start => 'دەست بە خوێندنەوە بکە';
+
+  @override
+  String get recite_download_failed =>
+      'داگرتنەکە سەرکەوتوو نەبوو. ئینتەرنێتەکەت بپشکنە و دووبارە هەوڵبدەرەوە.';
+
+  @override
+  String get recite_remove_download => 'داگیراوەکە بسڕەوە';
+
+  @override
+  String get recite_from_ayah => 'لە ئایەتی';
+
+  @override
+  String get recite_not_in_warsh => 'هێشتا ناتوانێت ڕیوایەتی وەرش بپشکنێت';
+
+  @override
+  String get recite_words_differ => 'هەندێک وشە لە حەفسدا جیاوازن:';
+
+  @override
+  String get recite_why_hafs_only =>
+      'لە وەرشدا مۆبایلەکە وشەی ڕاست وەک هەڵە دیاری دەکات. بۆیە تەنها گوێ لە حەفس دەگرێت.';
+
+  @override
+  String get recite_choose_hafs => 'موسحەفێکی حەفس هەڵبژێرە';
+
+  @override
+  String get recite_microphone_off => 'مایکرۆفۆنەکە کوژاوەتەوە';
+
+  @override
+  String get recite_no_permission =>
+      'لە ڕێکخستنەکانی مۆبایلەکەتدا ڕێگە بە مەواقیت بدە مایکرۆفۆن بەکاربهێنێت. دەنگت لەسەر مۆبایلەکە دەمێنێتەوە.';
+
+  @override
+  String get recite_too_slow =>
+      'ئەم مۆبایلە زۆر خاوە بۆ ئەوەی شوێن خوێندنەوەکەت بکەوێت.';
+
+  @override
+  String get recite_preparing => 'ئامادە دەبێت…';
+
+  @override
+  String get recite_listening => 'گوێم لێتە';
+
+  @override
+  String get recite_now => 'ئێستا بخوێنەوە';
+
+  @override
+  String get recite_take_your_time => 'پەلە مەکە';
+
+  @override
+  String get recite_plays_ayah => 'گوێ بگرە…';
+
+  @override
+  String get recite_plays_ayah_text => 'پاشان نۆرەی تۆیە';
+
+  @override
+  String get recite_astray => 'شتێکی ترم بیست';
+
+  @override
+  String recite_not_this_ayah(Object ayah) {
+    return 'ئەمە ئایەتی $ayah نییە';
+  }
+
+  @override
+  String recite_ayah_differs(Object ayah) {
+    return 'ئایەتی $ayah بە شێوەیەکی تر بەردەوام دەبێت';
+  }
+
+  @override
+  String get recite_need_help => 'کەمێک یارمەتیت دەوێت؟';
+
+  @override
+  String get recite_listen => 'گوێ بگرە';
+
+  @override
+  String get recite_go_back => 'بگەڕێوە بۆی';
+
+  @override
+  String get recite_go_on => 'بەردەوام بە';
+
+  @override
+  String get recite_skipped_words => 'هەندێک وشەت پەڕاند';
+
+  @override
+  String recite_skipped_ayah(Object ayah) {
+    return 'ئایەتی $ayah پەڕێندرا';
+  }
+
+  @override
+  String recite_skipped_ayahs(Object from, Object to) {
+    return 'ئایەتەکانی $from–$to پەڕێندران';
+  }
+
+  @override
+  String get recite_not_heard => 'هێشتا گوێم لە دەنگت نییە';
+
+  @override
+  String get recite_not_heard_text => 'کە گوێم لێت بوو، ئەمە دادەخرێت.';
+
+  @override
+  String get recite_not_heard_tip_closer => 'مۆبایلەکە لە خۆت نزیک بکەرەوە';
+
+  @override
+  String get recite_not_heard_tip_hand => 'دەستت لەسەر مایکرۆفۆنەکە لابە';
+
+  @override
+  String get recite_hide => 'شاردنەوە';
+
+  @override
+  String get recite_stopped => 'چیتر گوێ ناگرم';
+
+  @override
+  String get recite_stopped_text => 'دەنگێکی تر مایکرۆفۆنەکەی گرت.';
+
+  @override
+  String get recite_still_there => 'هێشتا لەوێیت؟';
+
+  @override
+  String get recite_still_there_text => 'دوای خولەکێک بێدەنگی وەستام.';
+
+  @override
+  String recite_you_were_here(Object ayah) {
+    return 'تۆ لێرە بوویت، لە ئایەتی $ayah';
+  }
+
+  @override
+  String get recite_finish_here => 'لێرە تەواوی بکە';
+
+  @override
+  String get recite_vibration => 'لەرینەوە';
+
+  @override
+  String get recite_vibration_text => 'دوای هەر ئایەتێک و لە کاتی هەڵەدا';
+
+  @override
+  String recite_go_on_from(Object ayah) {
+    return 'بەردەوام بە لە ئایەتی $ayah';
+  }
+
+  @override
+  String recite_your_recitation(Object surah) {
+    return 'خوێندنەوەکەت: سورەتی $surah';
+  }
+
+  @override
+  String get recite_finishing => 'چرکەیەک…';
+
+  @override
+  String get recite_finished => 'تەواو بوو';
+
+  @override
+  String get recite_show_word => 'وشەکە پیشان بدە';
+
+  @override
+  String get recite_finish => 'تەواوکردن';
+
+  @override
+  String get recite_again => 'دووبارە بخوێنەوە';
+
+  @override
+  String get recite_again_short => 'دووبارە';
+
+  @override
+  String recite_range_again(Object from, Object to) {
+    return '$from–$to دووبارە بخوێنەوە';
+  }
+
+  @override
+  String get recite_results => 'ئەنجامەکان';
+
+  @override
+  String recite_passage_ayah(Object ayah, Object surah) {
+    return '$surah، ئایەتی $ayah';
+  }
+
+  @override
+  String recite_passage_ayahs(Object from, Object surah, Object to) {
+    return '$surah، ئایەتەکانی $from–$to';
+  }
+
+  @override
+  String recite_ayah(Object ayah) {
+    return 'ئایەتی $ayah';
+  }
+
+  @override
+  String get recite_check_page =>
+      'مۆبایلەکە لەوانەیە هەڵە بکات. لەگەڵ پەڕەکەدا بەراوردی بکە.';
+
+  @override
+  String get recite_no_mistakes => 'هیچ هەڵەیەک نەدۆزرایەوە';
+
+  @override
+  String get recite_all_fixed => 'هەمووی ڕاستکرایەوە';
+
+  @override
+  String recite_to_fix(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count بۆ ڕاستکردنەوە',
+      one: '$count بۆ ڕاستکردنەوە',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String recite_fixed_and_left(Object fixed, Object left) {
+    return '$fixed ڕاستکرایەوە، $left ماوە';
+  }
+
+  @override
+  String get recite_fix_all => 'یەک بە یەک ڕاستیان بکەرەوە';
+
+  @override
+  String get recite_fix_next => 'هەڵەی داهاتوو';
+
+  @override
+  String recite_mistake_of(Object count, Object number) {
+    return 'هەڵەی $number لە $count';
+  }
+
+  @override
+  String get recite_tap_and_recite => 'دەستی لێ بدە، پاشان ئەم بەشە بخوێنەوە';
+
+  @override
+  String get recite_not_yet =>
+      'هێشتا وەک خۆی نییە. گوێ بگرە، پاشان دووبارە هەوڵبدەرەوە.';
+
+  @override
+  String get recite_right => 'ڕاستە، ئافەرین';
+
+  @override
+  String recite_words_recited(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count وشە خوێندرانەوە',
+      one: '$count وشە خوێندرایەوە',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String recite_words_shown(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count وشە وەک یارمەتی پیشان دران',
+      one: '$count وشە وەک یارمەتی پیشان درا',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String recite_count_mistakes(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count هەڵە',
+      one: '$count هەڵە',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String recite_count_unclear(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count وشەی ناڕوون',
+      one: '$count وشەی ناڕوون',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String recite_count_skipped(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count بەشی پەڕێندراو',
+      one: '$count بەشی پەڕێندراو',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get recite_corrected => 'پاشان بە دروستی خوێندتەوە.';
+
+  @override
+  String get recite_listen_from_ayah => 'لەم ئایەتەوە گوێ بگرە';
+
+  @override
+  String get recite_slip_letter => 'لێرەدا پیتێک بە جیاوازی بیسترا.';
+
+  @override
+  String get recite_slip_vowel => 'لێرەدا بزوێنێک بە جیاوازی بیسترا.';
+
+  @override
+  String get recite_slip_missing_shadda => 'لێرەدا شەددەکە نەبیسترا.';
+
+  @override
+  String get recite_slip_added_shadda => 'شەددەیەک بیسترا کە لە دەقەکەدا نییە.';
+
+  @override
+  String get recite_slip_other => 'لێرەدا شتێکی جیاواز بیسترا.';
+
+  @override
+  String recite_word_not_heard(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'ئەم وشانە نەبیستران.',
+      one: 'ئەم وشەیە نەبیسترا.',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get recite_extra => 'دوای ئەم وشەیە شتێکی زیادە بیسترا.';
+
+  @override
+  String get recite_unclear => 'ئەمە ڕوون نەبوو. تکایە دووبارە بیخوێنەوە.';
+
+  @override
+  String get recite_part_skipped => 'ئەم بەشە پەڕێندرا.';
+
+  @override
+  String get recite_choose_ayah => 'ئایەتێک هەڵبژێرە';
+
+  @override
+  String get recite_search_ayah => 'ژمارەی ئایەت یان وشەکانی';
 }

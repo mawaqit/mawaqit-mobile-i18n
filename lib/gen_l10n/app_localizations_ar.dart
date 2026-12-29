@@ -5715,4 +5715,423 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get sure_remove_mushaf => 'هل أنت متأكد أنك تريد إزالة هذا المصحف؟';
+
+  @override
+  String get recite_from_memory => 'التسميع من الحفظ';
+
+  @override
+  String get recite_from_memory_here => 'التسميع من الحفظ من هنا';
+
+  @override
+  String get recite_short => 'تسميع';
+
+  @override
+  String get recite_new => 'جديد';
+
+  @override
+  String get recite_about => 'يستمع هاتفك إليك ويحدّد أخطاءك.';
+
+  @override
+  String get recite_about_short => 'هاتفك يحدّد أخطاءك';
+
+  @override
+  String get recite_hafs_only => 'الاستماع برواية حفص فقط حاليًا';
+
+  @override
+  String get recite_make_card_small => 'تصغير هذه البطاقة';
+
+  @override
+  String get recite_page_hidden => 'الصفحة مخفية';
+
+  @override
+  String get recite_page_hidden_text => 'تظهر كل كلمة عند تلاوتها.';
+
+  @override
+  String get recite_marks => 'تحديد الأخطاء';
+
+  @override
+  String get recite_marks_text =>
+      'الكلمات الخاطئة والمتروكة والزائدة، على الصفحة.';
+
+  @override
+  String get recite_privacy => 'صوتك يبقى على هاتفك';
+
+  @override
+  String get recite_privacy_text =>
+      'تعمل الميزة دون اتصال، ولا يُحفظ صوتك أبدًا.';
+
+  @override
+  String get recite_can_be_wrong =>
+      'للتدرّب فقط. قد يخطئ الهاتف، ولا يغني عن المعلّم، ولا يتحقّق من التجويد.';
+
+  @override
+  String recite_download_size(Object size) {
+    return 'تحميل ($size ميغابايت)';
+  }
+
+  @override
+  String get recite_download_may_close =>
+      'يمكنك إغلاق هذه النافذة. سيستمر التحميل.';
+
+  @override
+  String get recite_choose_start => 'اختر موضع البداية';
+
+  @override
+  String get recite_start => 'ابدأ التسميع';
+
+  @override
+  String get recite_download_failed =>
+      'تعذّر التحميل. تحقّق من اتصالك بالإنترنت وحاول مرة أخرى.';
+
+  @override
+  String get recite_remove_download => 'إزالة الملف المحمّل';
+
+  @override
+  String get recite_from_ayah => 'من الآية';
+
+  @override
+  String get recite_not_in_warsh => 'التسميع برواية ورش غير متاح بعد';
+
+  @override
+  String get recite_words_differ => 'بعض الكلمات تختلف في رواية حفص:';
+
+  @override
+  String get recite_why_hafs_only =>
+      'في رواية ورش، قد يحدّد الهاتف كلمات صحيحة على أنها أخطاء. لذلك يستمع برواية حفص فقط.';
+
+  @override
+  String get recite_choose_hafs => 'اختر مصحفًا برواية حفص';
+
+  @override
+  String get recite_microphone_off => 'الميكروفون معطّل';
+
+  @override
+  String get recite_no_permission =>
+      'اسمح لتطبيق مواقيت باستخدام الميكروفون من إعدادات هاتفك. صوتك يبقى على الهاتف.';
+
+  @override
+  String get recite_too_slow => 'هذا الهاتف أبطأ من أن يتابع تلاوتك.';
+
+  @override
+  String get recite_preparing => 'جارٍ الاستعداد…';
+
+  @override
+  String get recite_listening => 'أستمع إليك';
+
+  @override
+  String get recite_now => 'اتلُ الآن';
+
+  @override
+  String get recite_take_your_time => 'على مهلك';
+
+  @override
+  String get recite_plays_ayah => 'استمع…';
+
+  @override
+  String get recite_plays_ayah_text => 'ثم يأتي دورك';
+
+  @override
+  String get recite_astray => 'سمعتُ شيئًا آخر';
+
+  @override
+  String recite_not_this_ayah(Object ayah) {
+    return 'هذه ليست الآية $ayah';
+  }
+
+  @override
+  String recite_ayah_differs(Object ayah) {
+    return 'تتمّة الآية $ayah مختلفة';
+  }
+
+  @override
+  String get recite_need_help => 'هل تحتاج إلى مساعدة بسيطة؟';
+
+  @override
+  String get recite_listen => 'استمع';
+
+  @override
+  String get recite_go_back => 'العودة إليها';
+
+  @override
+  String get recite_go_on => 'متابعة';
+
+  @override
+  String get recite_skipped_words => 'تخطّيت بعض الكلمات';
+
+  @override
+  String recite_skipped_ayah(Object ayah) {
+    return 'تخطّيت الآية $ayah';
+  }
+
+  @override
+  String recite_skipped_ayahs(Object from, Object to) {
+    return 'تخطّيت الآيات $from–$to';
+  }
+
+  @override
+  String get recite_not_heard => 'لا أسمعك بعد';
+
+  @override
+  String get recite_not_heard_text => 'تختفي هذه الرسالة عندما أسمعك.';
+
+  @override
+  String get recite_not_heard_tip_closer => 'قرّب الهاتف منك';
+
+  @override
+  String get recite_not_heard_tip_hand => 'أبعد يدك عن الميكروفون';
+
+  @override
+  String get recite_hide => 'إخفاء';
+
+  @override
+  String get recite_stopped => 'توقّفتُ عن الاستماع';
+
+  @override
+  String get recite_stopped_text => 'استخدم صوت آخر الميكروفون.';
+
+  @override
+  String get recite_still_there => 'هل ما زلت هنا؟';
+
+  @override
+  String get recite_still_there_text => 'توقّفتُ بعد دقيقة من الصمت.';
+
+  @override
+  String recite_you_were_here(Object ayah) {
+    return 'كنت هنا، في الآية $ayah';
+  }
+
+  @override
+  String get recite_finish_here => 'إنهاء هنا';
+
+  @override
+  String get recite_vibration => 'الاهتزاز';
+
+  @override
+  String get recite_vibration_text => 'بعد كل آية، وعند الخطأ';
+
+  @override
+  String recite_go_on_from(Object ayah) {
+    return 'المتابعة من الآية $ayah';
+  }
+
+  @override
+  String recite_your_recitation(Object surah) {
+    return 'تلاوتك لسورة $surah';
+  }
+
+  @override
+  String get recite_finishing => 'لحظة من فضلك…';
+
+  @override
+  String get recite_finished => 'انتهى التسميع';
+
+  @override
+  String get recite_show_word => 'إظهار كلمة';
+
+  @override
+  String get recite_finish => 'إنهاء';
+
+  @override
+  String get recite_again => 'إعادة التسميع';
+
+  @override
+  String get recite_again_short => 'إعادة';
+
+  @override
+  String recite_range_again(Object from, Object to) {
+    return 'إعادة تسميع $from–$to';
+  }
+
+  @override
+  String get recite_results => 'النتائج';
+
+  @override
+  String recite_passage_ayah(Object ayah, Object surah) {
+    return '$surah، الآية $ayah';
+  }
+
+  @override
+  String recite_passage_ayahs(Object from, Object surah, Object to) {
+    return '$surah، الآيات $from–$to';
+  }
+
+  @override
+  String recite_ayah(Object ayah) {
+    return 'الآية $ayah';
+  }
+
+  @override
+  String get recite_check_page => 'قد يخطئ الهاتف. تحقّق من صفحة المصحف.';
+
+  @override
+  String get recite_no_mistakes => 'لم يُعثر على أخطاء';
+
+  @override
+  String get recite_all_fixed => 'صُحّحت كل الأخطاء';
+
+  @override
+  String recite_to_fix(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count خطأ للتصحيح',
+      many: '$count خطأ للتصحيح',
+      few: '$count أخطاء للتصحيح',
+      two: 'خطآن للتصحيح',
+      one: 'خطأ واحد للتصحيح',
+      zero: 'لا أخطاء للتصحيح',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String recite_fixed_and_left(Object fixed, Object left) {
+    return 'صُحّح $fixed، وبقي $left';
+  }
+
+  @override
+  String get recite_fix_all => 'صحّحها واحدًا تلو الآخر';
+
+  @override
+  String get recite_fix_next => 'الخطأ التالي';
+
+  @override
+  String recite_mistake_of(Object count, Object number) {
+    return 'الخطأ $number من $count';
+  }
+
+  @override
+  String get recite_tap_and_recite => 'اضغط، ثم اتلُ هذا المقطع';
+
+  @override
+  String get recite_not_yet => 'ليست مطابقة بعد. استمع، ثم حاول مرة أخرى.';
+
+  @override
+  String get recite_right => 'صحيح، أحسنت';
+
+  @override
+  String recite_words_recited(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'تلوت $count كلمة',
+      many: 'تلوت $count كلمة',
+      few: 'تلوت $count كلمات',
+      two: 'تلوت كلمتين',
+      one: 'تلوت كلمة واحدة',
+      zero: 'لم تُسمَّع أي كلمة',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String recite_words_shown(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count كلمة ظهرت للمساعدة',
+      many: '$count كلمة ظهرت للمساعدة',
+      few: '$count كلمات ظهرت للمساعدة',
+      two: 'كلمتان ظهرتا للمساعدة',
+      one: 'كلمة واحدة ظهرت للمساعدة',
+      zero: 'لم تظهر أي كلمة للمساعدة',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String recite_count_mistakes(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count خطأ',
+      many: '$count خطأ',
+      few: '$count أخطاء',
+      two: 'خطآن',
+      one: 'خطأ واحد',
+      zero: 'لا أخطاء',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String recite_count_unclear(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count كلمة غير واضحة',
+      many: '$count كلمة غير واضحة',
+      few: '$count كلمات غير واضحة',
+      two: 'كلمتان غير واضحتين',
+      one: 'كلمة واحدة غير واضحة',
+      zero: 'لا كلمات غير واضحة',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String recite_count_skipped(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count مقطع متروك',
+      many: '$count مقطعًا متروكًا',
+      few: '$count مقاطع متروكة',
+      two: 'مقطعان متروكان',
+      one: 'مقطع واحد متروك',
+      zero: 'لا مقاطع متروكة',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get recite_corrected => 'ثم جاءت تلاوتك صحيحة.';
+
+  @override
+  String get recite_listen_from_ayah => 'استمع من هذه الآية';
+
+  @override
+  String get recite_slip_letter => 'سُمع حرف مختلف هنا.';
+
+  @override
+  String get recite_slip_vowel => 'سُمعت حركة مختلفة هنا.';
+
+  @override
+  String get recite_slip_missing_shadda => 'لم تُسمع الشدّة هنا.';
+
+  @override
+  String get recite_slip_added_shadda => 'سُمعت شدّة غير موجودة في النص.';
+
+  @override
+  String get recite_slip_other => 'سُمع شيء مختلف هنا.';
+
+  @override
+  String recite_word_not_heard(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'لم تُسمع هذه الكلمات.',
+      many: 'لم تُسمع هذه الكلمات.',
+      few: 'لم تُسمع هذه الكلمات.',
+      two: 'لم تُسمع هاتان الكلمتان.',
+      one: 'لم تُسمع هذه الكلمة.',
+      zero: 'لم تُسمع هذه الكلمات.',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get recite_extra => 'سُمع شيء زائد بعد هذه الكلمة.';
+
+  @override
+  String get recite_unclear => 'لم يكن هذا واضحًا. أعد التلاوة من فضلك.';
+
+  @override
+  String get recite_part_skipped => 'تم تخطّي هذا المقطع.';
+
+  @override
+  String get recite_choose_ayah => 'اختر آية';
+
+  @override
+  String get recite_search_ayah => 'رقم الآية أو كلمات منها';
 }
