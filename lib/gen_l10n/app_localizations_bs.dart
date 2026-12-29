@@ -5720,4 +5720,405 @@ class AppLocalizationsBs extends AppLocalizations {
   @override
   String get sure_remove_mushaf =>
       'Jeste li sigurni da želite ukloniti ovaj Mushaf?';
+
+  @override
+  String get recite_from_memory => 'Učenje napamet';
+
+  @override
+  String get recite_from_memory_here => 'Učite napamet odavde';
+
+  @override
+  String get recite_short => 'Učite';
+
+  @override
+  String get recite_new => 'Novo';
+
+  @override
+  String get recite_about => 'Telefon vas sluša i označava vaše greške.';
+
+  @override
+  String get recite_about_short => 'Telefon označava vaše greške';
+
+  @override
+  String get recite_hafs_only => 'Zasad sluša samo rivajet Hafs';
+
+  @override
+  String get recite_make_card_small => 'Smanji ovu karticu';
+
+  @override
+  String get recite_page_hidden => 'Stranica je skrivena';
+
+  @override
+  String get recite_page_hidden_text =>
+      'Svaka riječ se pojavi kada je proučite.';
+
+  @override
+  String get recite_marks => 'Greške se označavaju';
+
+  @override
+  String get recite_marks_text =>
+      'Pogrešne, izostavljene i suvišne riječi, na stranici.';
+
+  @override
+  String get recite_privacy => 'Vaš glas ostaje na telefonu';
+
+  @override
+  String get recite_privacy_text =>
+      'Radi bez interneta. Vaš glas se nikada ne pohranjuje.';
+
+  @override
+  String get recite_can_be_wrong =>
+      'Za vježbu. Telefon može pogriješiti, ne zamjenjuje učitelja i ne provjerava tedžvid.';
+
+  @override
+  String recite_download_size(Object size) {
+    return 'Preuzmi ($size MB)';
+  }
+
+  @override
+  String get recite_download_may_close =>
+      'Možete ovo zatvoriti. Preuzimanje se nastavlja.';
+
+  @override
+  String get recite_choose_start => 'Odaberite odakle početi';
+
+  @override
+  String get recite_start => 'Počnite učiti';
+
+  @override
+  String get recite_download_failed =>
+      'Preuzimanje nije uspjelo. Provjerite internet i pokušajte ponovo.';
+
+  @override
+  String get recite_remove_download => 'Ukloni preuzeto';
+
+  @override
+  String get recite_from_ayah => 'Od ajeta';
+
+  @override
+  String get recite_not_in_warsh => 'Rivajet Warsh se još ne može provjeriti';
+
+  @override
+  String get recite_words_differ => 'Neke riječi su drugačije u rivajetu Hafs:';
+
+  @override
+  String get recite_why_hafs_only =>
+      'U rivajetu Warsh telefon bi ispravne riječi označio kao greške. Zato sluša samo Hafs.';
+
+  @override
+  String get recite_choose_hafs => 'Odaberite mushaf Hafs';
+
+  @override
+  String get recite_microphone_off => 'Mikrofon je isključen';
+
+  @override
+  String get recite_no_permission =>
+      'Dozvolite mikrofon za MAWAQIT u postavkama telefona. Vaš glas ostaje na telefonu.';
+
+  @override
+  String get recite_too_slow => 'Ovaj telefon je prespor da prati vaše učenje.';
+
+  @override
+  String get recite_preparing => 'Priprema…';
+
+  @override
+  String get recite_listening => 'Slušam vas';
+
+  @override
+  String get recite_now => 'Učite sada';
+
+  @override
+  String get recite_take_your_time => 'Samo polahko';
+
+  @override
+  String get recite_plays_ayah => 'Poslušajte…';
+
+  @override
+  String get recite_plays_ayah_text => 'Zatim ste vi na redu';
+
+  @override
+  String get recite_astray => 'Čujem nešto drugo';
+
+  @override
+  String recite_not_this_ayah(Object ayah) {
+    return 'Ovo nije ajet $ayah';
+  }
+
+  @override
+  String recite_ayah_differs(Object ayah) {
+    return 'Ajet $ayah se nastavlja drugačije';
+  }
+
+  @override
+  String get recite_need_help => 'Treba li mala pomoć?';
+
+  @override
+  String get recite_listen => 'Poslušaj';
+
+  @override
+  String get recite_go_back => 'Vrati se na to';
+
+  @override
+  String get recite_go_on => 'Nastavi';
+
+  @override
+  String get recite_skipped_words => 'Preskočili ste neke riječi';
+
+  @override
+  String recite_skipped_ayah(Object ayah) {
+    return 'Preskočili ste ajet $ayah';
+  }
+
+  @override
+  String recite_skipped_ayahs(Object from, Object to) {
+    return 'Preskočili ste ajete $from–$to';
+  }
+
+  @override
+  String get recite_not_heard => 'Još vas ne čujem';
+
+  @override
+  String get recite_not_heard_text => 'Ovo se zatvara kada vas čujem.';
+
+  @override
+  String get recite_not_heard_tip_closer => 'Držite telefon bliže sebi';
+
+  @override
+  String get recite_not_heard_tip_hand => 'Ne prekrivajte mikrofon rukom';
+
+  @override
+  String get recite_hide => 'Sakrij';
+
+  @override
+  String get recite_stopped => 'Više ne slušam';
+
+  @override
+  String get recite_stopped_text => 'Drugi zvuk je zauzeo mikrofon.';
+
+  @override
+  String get recite_still_there => 'Jeste li još tu?';
+
+  @override
+  String get recite_still_there_text => 'Nakon minute tišine više ne slušam.';
+
+  @override
+  String recite_you_were_here(Object ayah) {
+    return 'Bili ste ovdje, u ajetu $ayah';
+  }
+
+  @override
+  String get recite_finish_here => 'Završi ovdje';
+
+  @override
+  String get recite_vibration => 'Vibracija';
+
+  @override
+  String get recite_vibration_text => 'Nakon svakog ajeta i kod greške';
+
+  @override
+  String recite_go_on_from(Object ayah) {
+    return 'Nastavite od ajeta $ayah';
+  }
+
+  @override
+  String recite_your_recitation(Object surah) {
+    return 'Vaše učenje: sura $surah';
+  }
+
+  @override
+  String get recite_finishing => 'Trenutak…';
+
+  @override
+  String get recite_finished => 'Završeno';
+
+  @override
+  String get recite_show_word => 'Prikaži riječ';
+
+  @override
+  String get recite_finish => 'Završi';
+
+  @override
+  String get recite_again => 'Učite ponovo';
+
+  @override
+  String get recite_again_short => 'Ponovo';
+
+  @override
+  String recite_range_again(Object from, Object to) {
+    return 'Učite $from–$to ponovo';
+  }
+
+  @override
+  String get recite_results => 'Rezultati';
+
+  @override
+  String recite_passage_ayah(Object ayah, Object surah) {
+    return '$surah, ajet $ayah';
+  }
+
+  @override
+  String recite_passage_ayahs(Object from, Object surah, Object to) {
+    return '$surah, ajeti $from–$to';
+  }
+
+  @override
+  String recite_ayah(Object ayah) {
+    return 'Ajet $ayah';
+  }
+
+  @override
+  String get recite_check_page =>
+      'Telefon može pogriješiti. Provjerite na stranici.';
+
+  @override
+  String get recite_no_mistakes => 'Nema pronađenih grešaka';
+
+  @override
+  String get recite_all_fixed => 'Sve je ispravljeno';
+
+  @override
+  String recite_to_fix(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count za ispraviti',
+      few: '$count za ispraviti',
+      one: '$count za ispraviti',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String recite_fixed_and_left(Object fixed, Object left) {
+    return 'Ispravljeno: $fixed, preostalo: $left';
+  }
+
+  @override
+  String get recite_fix_all => 'Ispravite ih jednu po jednu';
+
+  @override
+  String get recite_fix_next => 'Sljedeća greška';
+
+  @override
+  String recite_mistake_of(Object count, Object number) {
+    return 'Greška $number od $count';
+  }
+
+  @override
+  String get recite_tap_and_recite => 'Dodirnite, pa proučite ovaj dio';
+
+  @override
+  String get recite_not_yet =>
+      'Još nije isto. Poslušajte, pa pokušajte ponovo.';
+
+  @override
+  String get recite_right => 'Tačno, bravo';
+
+  @override
+  String recite_words_recited(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count riječi proučeno',
+      few: '$count riječi proučene',
+      one: '$count riječ proučena',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String recite_words_shown(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count riječi prikazano kao pomoć',
+      few: '$count riječi prikazane kao pomoć',
+      one: '$count riječ prikazana kao pomoć',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String recite_count_mistakes(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count grešaka',
+      few: '$count greške',
+      one: '$count greška',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String recite_count_unclear(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count nejasnih riječi',
+      few: '$count nejasne riječi',
+      one: '$count nejasna riječ',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String recite_count_skipped(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count preskočenih dijelova',
+      few: '$count preskočena dijela',
+      one: '$count preskočen dio',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get recite_corrected => 'Zatim ste proučili ispravno.';
+
+  @override
+  String get recite_listen_from_ayah => 'Slušajte od ovog ajeta';
+
+  @override
+  String get recite_slip_letter => 'Jedan harf je ovdje zvučao drugačije.';
+
+  @override
+  String get recite_slip_vowel => 'Jedan vokal je ovdje zvučao drugačije.';
+
+  @override
+  String get recite_slip_missing_shadda => 'Tešdid se ovdje nije čuo.';
+
+  @override
+  String get recite_slip_added_shadda => 'Čuo se tešdid kojeg nema u tekstu.';
+
+  @override
+  String get recite_slip_other => 'Ovdje se čulo nešto drugačije.';
+
+  @override
+  String recite_word_not_heard(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'Ove riječi se nisu čule.',
+      few: 'Ove riječi se nisu čule.',
+      one: 'Ova riječ se nije čula.',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get recite_extra => 'Nakon ove riječi čulo se nešto suvišno.';
+
+  @override
+  String get recite_unclear => 'Ovo nije bilo jasno. Molimo proučite ponovo.';
+
+  @override
+  String get recite_part_skipped => 'Ovaj dio je preskočen.';
+
+  @override
+  String get recite_choose_ayah => 'Odaberite ajet';
+
+  @override
+  String get recite_search_ayah => 'Broj ajeta ili riječi';
 }

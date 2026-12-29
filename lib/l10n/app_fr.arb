@@ -4865,5 +4865,405 @@
     "sure_remove_mushaf": "Êtes-vous sûr de vouloir supprimer ce Mushaf ?",
     "@sure_remove_mushaf": {
         "description": "Question before a downloaded mushaf is removed from the phone. The name of the mushaf follows in brackets."
+    },
+    "recite_from_memory": "Réciter de mémoire",
+    "@recite_from_memory": {
+        "description": "Name of the feature (tasmee' / تسميع): the user recites the Quran from memory, the phone listens and marks mistakes. Title of the card, the sheet and the menu item."
+    },
+    "recite_from_memory_here": "Réciter de mémoire à partir d’ici",
+    "@recite_from_memory_here": {
+        "description": "Recite from memory: action in the menu of an ayah; starts at that ayah."
+    },
+    "recite_short": "Réciter",
+    "@recite_short": {
+        "description": "Recite from memory: very short button label (verb). Keep it to one word if possible."
+    },
+    "recite_new": "Nouveau",
+    "@recite_new": {
+        "description": "Recite from memory: small badge on a new feature."
+    },
+    "recite_about": "Votre téléphone vous écoute et signale vos erreurs.",
+    "@recite_about": {
+        "description": "Recite from memory: one sentence that explains the feature."
+    },
+    "recite_about_short": "Votre téléphone signale vos erreurs",
+    "@recite_about_short": {
+        "description": "Recite from memory: short explanation on the small card, one line, no full stop."
+    },
+    "recite_hafs_only": "Écoute en Hafs uniquement pour l’instant",
+    "@recite_hafs_only": {
+        "description": "Recite from memory: the phone only checks the Hafs rewaya (riwayah) so far."
+    },
+    "recite_make_card_small": "Réduire cette carte",
+    "@recite_make_card_small": {
+        "description": "Recite from memory: screen reader label of the button that folds the card."
+    },
+    "recite_page_hidden": "La page est masquée",
+    "@recite_page_hidden": {
+        "description": "Recite from memory, introduction: title. The words of the Quran page are not visible at first."
+    },
+    "recite_page_hidden_text": "Chaque mot apparaît quand vous le récitez.",
+    "@recite_page_hidden_text": {
+        "description": "Recite from memory, introduction: text under recite_page_hidden."
+    },
+    "recite_marks": "Les erreurs sont signalées",
+    "@recite_marks": {
+        "description": "Recite from memory, introduction: title."
+    },
+    "recite_marks_text": "Mots erronés, oubliés ou ajoutés, sur la page.",
+    "@recite_marks_text": {
+        "description": "Recite from memory, introduction: text under recite_marks. Which mistakes are marked."
+    },
+    "recite_privacy": "Votre voix reste sur votre téléphone",
+    "@recite_privacy": {
+        "description": "Recite from memory, introduction: title about privacy."
+    },
+    "recite_privacy_text": "Fonctionne hors ligne. Votre voix n’est jamais enregistrée.",
+    "@recite_privacy_text": {
+        "description": "Recite from memory, introduction: text under recite_privacy."
+    },
+    "recite_can_be_wrong": "Pour s’entraîner. Le téléphone peut se tromper, ne remplace pas un enseignant et ne vérifie pas le tajwid.",
+    "@recite_can_be_wrong": {
+        "description": "Recite from memory, introduction: important note. 'It' is the phone's check."
+    },
+    "recite_download_size": "Télécharger ({size} Mo)",
+    "@recite_download_size": {
+        "description": "Recite from memory: button that downloads what is needed for the check. {size} is a number, e.g. 40."
+    },
+    "recite_download_may_close": "Vous pouvez fermer. Le téléchargement continue.",
+    "@recite_download_may_close": {
+        "description": "Recite from memory: shown in the sheet during the download."
+    },
+    "recite_choose_start": "Choisir où commencer",
+    "@recite_choose_start": {
+        "description": "Recite from memory: button that leads to the choice of surah and ayah."
+    },
+    "recite_start": "Commencer à réciter",
+    "@recite_start": {
+        "description": "Recite from memory: main button."
+    },
+    "recite_download_failed": "Le téléchargement a échoué. Vérifiez votre connexion internet et réessayez.",
+    "@recite_download_failed": {
+        "description": "Recite from memory: error message."
+    },
+    "recite_remove_download": "Supprimer le téléchargement",
+    "@recite_remove_download": {
+        "description": "Recite from memory, settings: button that deletes the downloaded file to free space."
+    },
+    "recite_from_ayah": "À partir du verset",
+    "@recite_from_ayah": {
+        "description": "Recite from memory: where the recitation starts. {ayah} is the chosen ayah, {count} the number of ayahs of the surah, e.g. From ayah 3 of 14."
+    },
+    "recite_not_in_warsh": "Le téléphone ne vérifie pas encore Warsh",
+    "@recite_not_in_warsh": {
+        "description": "Recite from memory: title for users whose mushaf is Warsh. Warsh is the name of a rewaya."
+    },
+    "recite_words_differ": "Certains mots sont différents en Hafs :",
+    "@recite_words_differ": {
+        "description": "Recite from memory, Warsh users: heading above an example of a word in Warsh and in Hafs."
+    },
+    "recite_why_hafs_only": "En Warsh, le téléphone signalerait des mots corrects comme des erreurs. Il écoute donc uniquement en Hafs.",
+    "@recite_why_hafs_only": {
+        "description": "Recite from memory, Warsh users: explanation."
+    },
+    "recite_choose_hafs": "Choisir un mushaf Hafs",
+    "@recite_choose_hafs": {
+        "description": "Recite from memory, Warsh users: button that opens the list of mushafs."
+    },
+    "recite_microphone_off": "Le microphone est désactivé",
+    "@recite_microphone_off": {
+        "description": "Recite from memory: title when the app may not use the microphone."
+    },
+    "recite_no_permission": "Autorisez le microphone pour MAWAQIT dans les réglages de votre téléphone. Votre voix reste sur le téléphone.",
+    "@recite_no_permission": {
+        "description": "Recite from memory: text under recite_microphone_off."
+    },
+    "recite_too_slow": "Ce téléphone est trop lent pour suivre votre récitation.",
+    "@recite_too_slow": {
+        "description": "Recite from memory: message when the check had to stop."
+    },
+    "recite_preparing": "Préparation…",
+    "@recite_preparing": {
+        "description": "Recite from memory, bar: before the phone listens."
+    },
+    "recite_listening": "Je vous écoute",
+    "@recite_listening": {
+        "description": "Recite from memory, bar: the phone listens to the user's recitation. The phone speaks in the first person."
+    },
+    "recite_now": "Récitez maintenant",
+    "@recite_now": {
+        "description": "Recite from memory, bar: the phone is ready, the user should begin."
+    },
+    "recite_take_your_time": "Prenez votre temps",
+    "@recite_take_your_time": {
+        "description": "Recite from memory, bar: friendly words when the user is silent because they forgot the next word."
+    },
+    "recite_plays_ayah": "Écoutez…",
+    "@recite_plays_ayah": {
+        "description": "Recite from memory, bar: a reciter plays the ayah and the user should listen."
+    },
+    "recite_plays_ayah_text": "Ensuite, ce sera à vous",
+    "@recite_plays_ayah_text": {
+        "description": "Recite from memory, bar: under recite_plays_ayah."
+    },
+    "recite_astray": "J’ai entendu autre chose",
+    "@recite_astray": {
+        "description": "Recite from memory, bar: the user recited something other than the ayah that was due. The phone speaks in the first person."
+    },
+    "recite_not_this_ayah": "Ce n’est pas le verset {ayah}",
+    "@recite_not_this_ayah": {
+        "description": "Recite from memory, help bubble: the user began another ayah than the one that was due. {ayah} is its number."
+    },
+    "recite_ayah_differs": "Le verset {ayah} continue autrement",
+    "@recite_ayah_differs": {
+        "description": "Recite from memory, help bubble: the user began the right ayah but went on with other words. {ayah} is its number."
+    },
+    "recite_need_help": "Besoin d’un peu d’aide ?",
+    "@recite_need_help": {
+        "description": "Recite from memory, help bubble: title when the user is silent for some seconds."
+    },
+    "recite_listen": "Écouter",
+    "@recite_listen": {
+        "description": "Recite from memory: short button that plays the ayah (verb)."
+    },
+    "recite_go_back": "Y revenir",
+    "@recite_go_back": {
+        "description": "Recite from memory, help bubble under 'You skipped ayah 5': go back to what was skipped and recite it."
+    },
+    "recite_go_on": "Continuer",
+    "@recite_go_on": {
+        "description": "Recite from memory, help bubble under 'You skipped ayah 5': go on reciting without going back."
+    },
+    "recite_skipped_words": "Vous avez sauté des mots",
+    "@recite_skipped_words": {
+        "description": "Recite from memory, help bubble."
+    },
+    "recite_skipped_ayah": "Vous avez sauté le verset {ayah}",
+    "@recite_skipped_ayah": {
+        "description": "Recite from memory, help bubble. {ayah} is the number of the ayah."
+    },
+    "recite_skipped_ayahs": "Vous avez sauté les versets {from}–{to}",
+    "@recite_skipped_ayahs": {
+        "description": "Recite from memory, help bubble. Several ayahs, e.g. You skipped ayahs 5–8."
+    },
+    "recite_not_heard": "Je ne vous entends pas encore",
+    "@recite_not_heard": {
+        "description": "Recite from memory: the phone listens but hears no voice. First person."
+    },
+    "recite_not_heard_text": "Ce message se ferme dès que je vous entends.",
+    "@recite_not_heard_text": {
+        "description": "Recite from memory: under recite_not_heard. 'This' is the message itself."
+    },
+    "recite_not_heard_tip_closer": "Rapprochez le téléphone de vous",
+    "@recite_not_heard_tip_closer": {
+        "description": "Recite from memory: tip when no voice is heard."
+    },
+    "recite_not_heard_tip_hand": "Ne couvrez pas le microphone avec la main",
+    "@recite_not_heard_tip_hand": {
+        "description": "Recite from memory: tip when no voice is heard. The hand must not cover the microphone."
+    },
+    "recite_hide": "Masquer",
+    "@recite_hide": {
+        "description": "Recite from memory: button that hides the message 'I cannot hear you yet'."
+    },
+    "recite_stopped": "J’ai arrêté d’écouter",
+    "@recite_stopped": {
+        "description": "Recite from memory: title when the phone stopped by itself. First person."
+    },
+    "recite_stopped_text": "Un autre son a pris le microphone.",
+    "@recite_stopped_text": {
+        "description": "Recite from memory: under recite_stopped. For example a phone call or the adhan."
+    },
+    "recite_still_there": "Êtes-vous toujours là ?",
+    "@recite_still_there": {
+        "description": "Recite from memory: title after a minute of silence."
+    },
+    "recite_still_there_text": "Je me suis arrêté après une minute de silence.",
+    "@recite_still_there_text": {
+        "description": "Recite from memory: under recite_still_there. First person: the phone stopped listening."
+    },
+    "recite_you_were_here": "Vous étiez ici, au verset {ayah}",
+    "@recite_you_were_here": {
+        "description": "Recite from memory: above the last words the user recited, after listening stopped. {ayah} is a number."
+    },
+    "recite_finish_here": "Terminer ici",
+    "@recite_finish_here": {
+        "description": "Recite from memory: button that ends the recitation and shows the results."
+    },
+    "recite_vibration": "Vibration",
+    "@recite_vibration": {
+        "description": "Recite from memory: on/off switch."
+    },
+    "recite_vibration_text": "Après chaque verset et en cas d’erreur",
+    "@recite_vibration_text": {
+        "description": "Recite from memory: under recite_vibration, when the phone vibrates."
+    },
+    "recite_go_on_from": "Reprendre au verset {ayah}",
+    "@recite_go_on_from": {
+        "description": "Recite from memory, card: go on where the last recitation ended. {ayah} is a number."
+    },
+    "recite_your_recitation": "Votre récitation de {surah}",
+    "@recite_your_recitation": {
+        "description": "Recite from memory, card: under recite_go_on_from. {surah} is the name of the surah."
+    },
+    "recite_finishing": "Un instant…",
+    "@recite_finishing": {
+        "description": "Recite from memory, bar: the results are being prepared."
+    },
+    "recite_finished": "Terminé",
+    "@recite_finished": {
+        "description": "Recite from memory, bar: the recitation has ended."
+    },
+    "recite_show_word": "Voir le mot",
+    "@recite_show_word": {
+        "description": "Recite from memory: button that shows the next hidden word as a hint. Keep it short."
+    },
+    "recite_finish": "Terminer",
+    "@recite_finish": {
+        "description": "Recite from memory: button that ends the recitation (verb). Keep it short."
+    },
+    "recite_again": "Réciter à nouveau",
+    "@recite_again": {
+        "description": "Recite from memory: button."
+    },
+    "recite_again_short": "Encore",
+    "@recite_again_short": {
+        "description": "Recite from memory: very short button label, recite the same part again."
+    },
+    "recite_range_again": "Réciter à nouveau {from}–{to}",
+    "@recite_range_again": {
+        "description": "Recite from memory, results: button. {from} and {to} are ayah numbers, e.g. Recite 1–5 again."
+    },
+    "recite_results": "Résultats",
+    "@recite_results": {
+        "description": "Recite from memory: title of the results of a recitation."
+    },
+    "recite_passage_ayah": "{surah}, verset {ayah}",
+    "@recite_passage_ayah": {
+        "description": "Recite from memory: what was recited, e.g. Al-Mulk, ayah 3."
+    },
+    "recite_passage_ayahs": "{surah}, versets {from}–{to}",
+    "@recite_passage_ayahs": {
+        "description": "Recite from memory: what was recited, e.g. Al-Mulk, ayahs 1–5."
+    },
+    "recite_ayah": "Verset {ayah}",
+    "@recite_ayah": {
+        "description": "Recite from memory, results: the ayah of a mistake. {ayah} is a number."
+    },
+    "recite_check_page": "Le téléphone peut se tromper. Vérifiez avec la page.",
+    "@recite_check_page": {
+        "description": "Recite from memory, results: note. 'The page' is the page of the mushaf."
+    },
+    "recite_no_mistakes": "Aucune erreur trouvée",
+    "@recite_no_mistakes": {
+        "description": "Recite from memory, results."
+    },
+    "recite_all_fixed": "Tout est corrigé",
+    "@recite_all_fixed": {
+        "description": "Recite from memory, results: the user recited every marked part again, correctly."
+    },
+    "recite_to_fix": "{count, plural, one{{count} à corriger} other{{count} à corriger}}",
+    "@recite_to_fix": {
+        "description": "Recite from memory, results: number of mistakes the user can still recite again."
+    },
+    "recite_fixed_and_left": "Corrigées : {fixed}, à corriger : {left}",
+    "@recite_fixed_and_left": {
+        "description": "Recite from memory, results: progress, e.g. 2 fixed, 3 to go. Both are numbers of mistakes."
+    },
+    "recite_fix_all": "Les corriger une par une",
+    "@recite_fix_all": {
+        "description": "Recite from memory, results: button. The user recites each marked part again. 'Them' are the mistakes."
+    },
+    "recite_fix_next": "Erreur suivante",
+    "@recite_fix_next": {
+        "description": "Recite from memory: button that goes to the next mistake."
+    },
+    "recite_mistake_of": "Erreur {number} sur {count}",
+    "@recite_mistake_of": {
+        "description": "Recite from memory: title while fixing mistakes, e.g. Mistake 2 of 5."
+    },
+    "recite_tap_and_recite": "Appuyez, puis récitez ce passage",
+    "@recite_tap_and_recite": {
+        "description": "Recite from memory: under the microphone button while fixing a mistake."
+    },
+    "recite_not_yet": "Pas encore tout à fait. Écoutez, puis réessayez.",
+    "@recite_not_yet": {
+        "description": "Recite from memory: the part was recited again but is still not right. Friendly tone."
+    },
+    "recite_right": "C’est juste, bravo",
+    "@recite_right": {
+        "description": "Recite from memory: the part was recited correctly."
+    },
+    "recite_words_recited": "{count, plural, one{{count} mot récité} other{{count} mots récités}}",
+    "@recite_words_recited": {
+        "description": "Recite from memory, results."
+    },
+    "recite_words_shown": "{count, plural, one{{count} mot affiché comme indice} other{{count} mots affichés comme indices}}",
+    "@recite_words_shown": {
+        "description": "Recite from memory, results: how many words the user asked the phone to show."
+    },
+    "recite_count_mistakes": "{count, plural, one{{count} erreur} other{{count} erreurs}}",
+    "@recite_count_mistakes": {
+        "description": "Recite from memory, results: read by screen readers."
+    },
+    "recite_count_unclear": "{count, plural, one{{count} mot pas clair} other{{count} mots pas clairs}}",
+    "@recite_count_unclear": {
+        "description": "Recite from memory, results: number of words the phone could not hear clearly. Read by screen readers."
+    },
+    "recite_count_skipped": "{count, plural, one{{count} passage sauté} other{{count} passages sautés}}",
+    "@recite_count_skipped": {
+        "description": "Recite from memory, results: read by screen readers."
+    },
+    "recite_corrected": "Ensuite, vous l’avez bien récité.",
+    "@recite_corrected": {
+        "description": "Recite from memory, results: added to a mistake that the user corrected."
+    },
+    "recite_listen_from_ayah": "Écouter à partir de ce verset",
+    "@recite_listen_from_ayah": {
+        "description": "Recite from memory: button that plays a reciter from this ayah on."
+    },
+    "recite_slip_letter": "Une lettre semblait différente ici.",
+    "@recite_slip_letter": {
+        "description": "Recite from memory: explains a mistake. Careful wording, as the phone can be wrong."
+    },
+    "recite_slip_vowel": "Une voyelle semblait différente ici.",
+    "@recite_slip_vowel": {
+        "description": "Recite from memory: explains a mistake. Vowel = haraka or long vowel."
+    },
+    "recite_slip_missing_shadda": "La chadda n’a pas été entendue ici.",
+    "@recite_slip_missing_shadda": {
+        "description": "Recite from memory: explains a mistake. Shadda = the sign of a doubled letter."
+    },
+    "recite_slip_added_shadda": "Une chadda qui n’est pas dans le texte a été entendue.",
+    "@recite_slip_added_shadda": {
+        "description": "Recite from memory: explains a mistake. Shadda = the sign of a doubled letter."
+    },
+    "recite_slip_other": "Quelque chose de différent a été entendu ici.",
+    "@recite_slip_other": {
+        "description": "Recite from memory: explains a mistake."
+    },
+    "recite_word_not_heard": "{count, plural, one{Ce mot n’a pas été entendu.} other{Ces mots n’ont pas été entendus.}}",
+    "@recite_word_not_heard": {
+        "description": "Recite from memory: explains a mistake, words were left out. The number itself is not shown."
+    },
+    "recite_extra": "Quelque chose en trop a été entendu après ce mot.",
+    "@recite_extra": {
+        "description": "Recite from memory: explains a mistake."
+    },
+    "recite_unclear": "Ce n’était pas clair. Veuillez le réciter à nouveau.",
+    "@recite_unclear": {
+        "description": "Recite from memory: the phone could not hear this word clearly."
+    },
+    "recite_part_skipped": "Ce passage a été sauté.",
+    "@recite_part_skipped": {
+        "description": "Recite from memory: explains a mark on words the user skipped."
+    },
+    "recite_choose_ayah": "Choisir un verset",
+    "@recite_choose_ayah": {
+        "description": "Recite from memory: title of the list of the ayahs of a surah; the recitation starts at the chosen one."
+    },
+    "recite_search_ayah": "Numéro ou mots du verset",
+    "@recite_search_ayah": {
+        "description": "Recite from memory: hint in the search field above the list of ayahs. The user types the number of an ayah, or some of its Arabic words."
     }
 }

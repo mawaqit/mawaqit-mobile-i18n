@@ -5660,4 +5660,397 @@ class AppLocalizationsPa extends AppLocalizations {
   @override
   String get sure_remove_mushaf =>
       'Are you sure you want to remove this Mushaf?';
+
+  @override
+  String get recite_from_memory => 'Recite from memory';
+
+  @override
+  String get recite_from_memory_here => 'Recite from memory from here';
+
+  @override
+  String get recite_short => 'Recite';
+
+  @override
+  String get recite_new => 'New';
+
+  @override
+  String get recite_about => 'Your phone listens and marks your mistakes.';
+
+  @override
+  String get recite_about_short => 'Your phone marks your mistakes';
+
+  @override
+  String get recite_hafs_only => 'Listens in Hafs only for now';
+
+  @override
+  String get recite_make_card_small => 'Make this card small';
+
+  @override
+  String get recite_page_hidden => 'The page is hidden';
+
+  @override
+  String get recite_page_hidden_text => 'Each word appears when you recite it.';
+
+  @override
+  String get recite_marks => 'Mistakes are marked';
+
+  @override
+  String get recite_marks_text => 'Wrong, missed and extra words, on the page.';
+
+  @override
+  String get recite_privacy => 'Your voice stays on your phone';
+
+  @override
+  String get recite_privacy_text =>
+      'It works offline. Your voice is never saved.';
+
+  @override
+  String get recite_can_be_wrong =>
+      'For practice. It can be wrong, does not replace a teacher, and does not check tajweed.';
+
+  @override
+  String recite_download_size(Object size) {
+    return 'Download ($size MB)';
+  }
+
+  @override
+  String get recite_download_may_close =>
+      'You can close this. The download goes on.';
+
+  @override
+  String get recite_choose_start => 'Choose where to start';
+
+  @override
+  String get recite_start => 'Start reciting';
+
+  @override
+  String get recite_download_failed =>
+      'The download did not work. Check your internet and try again.';
+
+  @override
+  String get recite_remove_download => 'Remove the download';
+
+  @override
+  String get recite_from_ayah => 'From ayah';
+
+  @override
+  String get recite_not_in_warsh => 'It cannot check Warsh yet';
+
+  @override
+  String get recite_words_differ => 'Some words are different in Hafs:';
+
+  @override
+  String get recite_why_hafs_only =>
+      'In Warsh, the phone would mark correct words as mistakes. So it listens in Hafs only.';
+
+  @override
+  String get recite_choose_hafs => 'Choose a Hafs mushaf';
+
+  @override
+  String get recite_microphone_off => 'The microphone is off';
+
+  @override
+  String get recite_no_permission =>
+      'Allow the microphone for MAWAQIT in the settings of your phone. Your voice stays on the phone.';
+
+  @override
+  String get recite_too_slow =>
+      'This phone is too slow to follow your recitation.';
+
+  @override
+  String get recite_preparing => 'Getting ready…';
+
+  @override
+  String get recite_listening => 'I am listening';
+
+  @override
+  String get recite_now => 'Recite now';
+
+  @override
+  String get recite_take_your_time => 'Take your time';
+
+  @override
+  String get recite_plays_ayah => 'Listen…';
+
+  @override
+  String get recite_plays_ayah_text => 'Then it is your turn';
+
+  @override
+  String get recite_astray => 'I heard something else';
+
+  @override
+  String recite_not_this_ayah(Object ayah) {
+    return 'This is not ayah $ayah';
+  }
+
+  @override
+  String recite_ayah_differs(Object ayah) {
+    return 'Ayah $ayah goes on differently';
+  }
+
+  @override
+  String get recite_need_help => 'Need a little help?';
+
+  @override
+  String get recite_listen => 'Listen';
+
+  @override
+  String get recite_go_back => 'Go back to it';
+
+  @override
+  String get recite_go_on => 'Go on';
+
+  @override
+  String get recite_skipped_words => 'You skipped some words';
+
+  @override
+  String recite_skipped_ayah(Object ayah) {
+    return 'You skipped ayah $ayah';
+  }
+
+  @override
+  String recite_skipped_ayahs(Object from, Object to) {
+    return 'You skipped ayahs $from–$to';
+  }
+
+  @override
+  String get recite_not_heard => 'I cannot hear you yet';
+
+  @override
+  String get recite_not_heard_text => 'This closes when I hear you.';
+
+  @override
+  String get recite_not_heard_tip_closer => 'Hold the phone closer to you';
+
+  @override
+  String get recite_not_heard_tip_hand => 'Keep your hand off the microphone';
+
+  @override
+  String get recite_hide => 'Hide';
+
+  @override
+  String get recite_stopped => 'I stopped listening';
+
+  @override
+  String get recite_stopped_text => 'Another sound took the microphone.';
+
+  @override
+  String get recite_still_there => 'Are you still there?';
+
+  @override
+  String get recite_still_there_text => 'I stopped after a minute of silence.';
+
+  @override
+  String recite_you_were_here(Object ayah) {
+    return 'You were here, in ayah $ayah';
+  }
+
+  @override
+  String get recite_finish_here => 'Finish here';
+
+  @override
+  String get recite_vibration => 'Vibration';
+
+  @override
+  String get recite_vibration_text => 'After every ayah, and at a mistake';
+
+  @override
+  String recite_go_on_from(Object ayah) {
+    return 'Go on from ayah $ayah';
+  }
+
+  @override
+  String recite_your_recitation(Object surah) {
+    return 'Your recitation of $surah';
+  }
+
+  @override
+  String get recite_finishing => 'One moment…';
+
+  @override
+  String get recite_finished => 'Finished';
+
+  @override
+  String get recite_show_word => 'Show word';
+
+  @override
+  String get recite_finish => 'Finish';
+
+  @override
+  String get recite_again => 'Recite again';
+
+  @override
+  String get recite_again_short => 'Again';
+
+  @override
+  String recite_range_again(Object from, Object to) {
+    return 'Recite $from–$to again';
+  }
+
+  @override
+  String get recite_results => 'Results';
+
+  @override
+  String recite_passage_ayah(Object ayah, Object surah) {
+    return '$surah, ayah $ayah';
+  }
+
+  @override
+  String recite_passage_ayahs(Object from, Object surah, Object to) {
+    return '$surah, ayahs $from–$to';
+  }
+
+  @override
+  String recite_ayah(Object ayah) {
+    return 'Ayah $ayah';
+  }
+
+  @override
+  String get recite_check_page =>
+      'The phone can be wrong. Check with the page.';
+
+  @override
+  String get recite_no_mistakes => 'No mistakes found';
+
+  @override
+  String get recite_all_fixed => 'All fixed';
+
+  @override
+  String recite_to_fix(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count to fix',
+      one: '$count to fix',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String recite_fixed_and_left(Object fixed, Object left) {
+    return '$fixed fixed, $left to go';
+  }
+
+  @override
+  String get recite_fix_all => 'Fix them one by one';
+
+  @override
+  String get recite_fix_next => 'Next mistake';
+
+  @override
+  String recite_mistake_of(Object count, Object number) {
+    return 'Mistake $number of $count';
+  }
+
+  @override
+  String get recite_tap_and_recite => 'Tap, then recite this part';
+
+  @override
+  String get recite_not_yet => 'Not the same yet. Listen, then try again.';
+
+  @override
+  String get recite_right => 'Right, well done';
+
+  @override
+  String recite_words_recited(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count words recited',
+      one: '$count word recited',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String recite_words_shown(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count words shown as a hint',
+      one: '$count word shown as a hint',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String recite_count_mistakes(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count mistakes',
+      one: '$count mistake',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String recite_count_unclear(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count not clear',
+      one: '$count not clear',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String recite_count_skipped(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count skipped parts',
+      one: '$count skipped part',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get recite_corrected => 'Then you recited it right.';
+
+  @override
+  String get recite_listen_from_ayah => 'Listen from this ayah';
+
+  @override
+  String get recite_slip_letter => 'A letter sounded different here.';
+
+  @override
+  String get recite_slip_vowel => 'A vowel sounded different here.';
+
+  @override
+  String get recite_slip_missing_shadda => 'The shadda was not heard here.';
+
+  @override
+  String get recite_slip_added_shadda =>
+      'A shadda was heard that is not in the text.';
+
+  @override
+  String get recite_slip_other => 'Something different was heard here.';
+
+  @override
+  String recite_word_not_heard(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'These words were not heard.',
+      one: 'This word was not heard.',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get recite_extra => 'Something extra was heard after this word.';
+
+  @override
+  String get recite_unclear => 'This was not clear. Please recite it again.';
+
+  @override
+  String get recite_part_skipped => 'This part was skipped.';
+
+  @override
+  String get recite_choose_ayah => 'Choose an ayah';
+
+  @override
+  String get recite_search_ayah => 'Ayah number or words';
 }

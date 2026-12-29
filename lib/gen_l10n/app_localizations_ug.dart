@@ -5670,4 +5670,401 @@ class AppLocalizationsUg extends AppLocalizations {
 
   @override
   String get sure_remove_mushaf => 'بۇ مۇسھەفنى راستتىنلا چىقىرىۋېتەمسىز؟';
+
+  @override
+  String get recite_from_memory => 'يادقا ئوقۇش';
+
+  @override
+  String get recite_from_memory_here => 'مۇشۇ يەردىن يادقا ئوقۇش';
+
+  @override
+  String get recite_short => 'ئوقۇش';
+
+  @override
+  String get recite_new => 'يېڭى';
+
+  @override
+  String get recite_about =>
+      'تېلېفونىڭىز ئاڭلاپ، خاتالىقلىرىڭىزغا بەلگە قويىدۇ.';
+
+  @override
+  String get recite_about_short => 'تېلېفون خاتالىقىڭىزغا بەلگە قويىدۇ';
+
+  @override
+  String get recite_hafs_only => 'ھازىرچە پەقەت ھەفس رىۋايىتىدە ئاڭلايدۇ';
+
+  @override
+  String get recite_make_card_small => 'بۇ كارتىنى كىچىكلىتىش';
+
+  @override
+  String get recite_page_hidden => 'بەت يوشۇرۇلغان';
+
+  @override
+  String get recite_page_hidden_text => 'ھەر بىر سۆز سىز ئوقۇغاندا كۆرۈنىدۇ.';
+
+  @override
+  String get recite_marks => 'خاتالىقلارغا بەلگە قويۇلىدۇ';
+
+  @override
+  String get recite_marks_text =>
+      'خاتا، چۈشۈپ قالغان ۋە ئارتۇق سۆزلەر، بەتنىڭ ئۆزىدە.';
+
+  @override
+  String get recite_privacy => 'ئاۋازىڭىز تېلېفونىڭىزدا قالىدۇ';
+
+  @override
+  String get recite_privacy_text =>
+      'تورسىز ئىشلەيدۇ. ئاۋازىڭىز ھەرگىز ساقلانمايدۇ.';
+
+  @override
+  String get recite_can_be_wrong =>
+      'مەشىق ئۈچۈن. خاتالىشىشى مۇمكىن، ئۇستازنىڭ ئورنىنى باسالمايدۇ ۋە تەجۋىدنى تەكشۈرمەيدۇ.';
+
+  @override
+  String recite_download_size(Object size) {
+    return 'چۈشۈرۈش ($size MB)';
+  }
+
+  @override
+  String get recite_download_may_close =>
+      'بۇنى تاقىسىڭىز بولىدۇ. چۈشۈرۈش داۋاملىشىدۇ.';
+
+  @override
+  String get recite_choose_start => 'باشلىنىش ئورنىنى تاللاش';
+
+  @override
+  String get recite_start => 'ئوقۇشنى باشلاش';
+
+  @override
+  String get recite_download_failed =>
+      'چۈشۈرەلمىدى. تورىڭىزنى تەكشۈرۈپ، قايتا سىناڭ.';
+
+  @override
+  String get recite_remove_download => 'چۈشۈرۈلگەننى ئۆچۈرۈش';
+
+  @override
+  String get recite_from_ayah => 'باشلىنىدىغان ئايەت';
+
+  @override
+  String get recite_not_in_warsh => 'ۋەرش رىۋايىتىنى تېخى تەكشۈرەلمەيدۇ';
+
+  @override
+  String get recite_words_differ => 'ھەفس رىۋايىتىدە بەزى سۆزلەر پەرقلىنىدۇ:';
+
+  @override
+  String get recite_why_hafs_only =>
+      'ۋەرش رىۋايىتىدە تېلېفون توغرا سۆزلەرنىمۇ خاتا دەپ بەلگىلەپ قويىدۇ. شۇڭا پەقەت ھەفس رىۋايىتىدە ئاڭلايدۇ.';
+
+  @override
+  String get recite_choose_hafs => 'ھەفس مۇسھەفىنى تاللاش';
+
+  @override
+  String get recite_microphone_off => 'مىكروفون تاقاق';
+
+  @override
+  String get recite_no_permission =>
+      'تېلېفونىڭىزنىڭ تەڭشىكىدە مەۋاقىت ئۈچۈن مىكروفونغا رۇخسەت بېرىڭ. ئاۋازىڭىز تېلېفوندا قالىدۇ.';
+
+  @override
+  String get recite_too_slow =>
+      'بۇ تېلېفون بەك ئاستا، ئوقۇشىڭىزغا يېتىشەلمەيدۇ.';
+
+  @override
+  String get recite_preparing => 'تەييارلىنىۋاتىدۇ…';
+
+  @override
+  String get recite_listening => 'ئاڭلاۋاتىمەن';
+
+  @override
+  String get recite_now => 'ئەمدى ئوقۇڭ';
+
+  @override
+  String get recite_take_your_time => 'ئالدىرىماڭ';
+
+  @override
+  String get recite_plays_ayah => 'ئاڭلاڭ…';
+
+  @override
+  String get recite_plays_ayah_text => 'ئاندىن نۆۋەت سىزگە كېلىدۇ';
+
+  @override
+  String get recite_astray => 'باشقا نەرسە ئاڭلىدىم';
+
+  @override
+  String recite_not_this_ayah(Object ayah) {
+    return 'بۇ $ayah-ئايەت ئەمەس';
+  }
+
+  @override
+  String recite_ayah_differs(Object ayah) {
+    return '$ayah-ئايەتنىڭ داۋامى باشقىچە';
+  }
+
+  @override
+  String get recite_need_help => 'ئازراق ياردەم كېرەكمۇ؟';
+
+  @override
+  String get recite_listen => 'ئاڭلاش';
+
+  @override
+  String get recite_go_back => 'شۇ يەرگە قايتىش';
+
+  @override
+  String get recite_go_on => 'داۋاملاشتۇرۇش';
+
+  @override
+  String get recite_skipped_words => 'بەزى سۆزلەرنى تاشلاپ كەتتىڭىز';
+
+  @override
+  String recite_skipped_ayah(Object ayah) {
+    return '$ayah-ئايەتنى تاشلاپ كەتتىڭىز';
+  }
+
+  @override
+  String recite_skipped_ayahs(Object from, Object to) {
+    return '$from–$to-ئايەتلەرنى تاشلاپ كەتتىڭىز';
+  }
+
+  @override
+  String get recite_not_heard => 'ئاۋازىڭىزنى تېخى ئاڭلىيالمىدىم';
+
+  @override
+  String get recite_not_heard_text =>
+      'ئاۋازىڭىزنى ئاڭلىسام، بۇ ئۇچۇر يېپىلىدۇ.';
+
+  @override
+  String get recite_not_heard_tip_closer =>
+      'تېلېفوننى ئۆزىڭىزگە يېقىنراق تۇتۇڭ';
+
+  @override
+  String get recite_not_heard_tip_hand => 'قولىڭىز مىكروفوننى توسۇپ قالمىسۇن';
+
+  @override
+  String get recite_hide => 'يوشۇرۇش';
+
+  @override
+  String get recite_stopped => 'ئاڭلاشنى توختاتتىم';
+
+  @override
+  String get recite_stopped_text => 'باشقا بىر ئاۋاز مىكروفوننى ئىگىلىۋالدى.';
+
+  @override
+  String get recite_still_there => 'يەنە بارمۇسىز؟';
+
+  @override
+  String get recite_still_there_text =>
+      'بىر مىنۇت جىمجىتلىقتىن كېيىن توختىدىم.';
+
+  @override
+  String recite_you_were_here(Object ayah) {
+    return 'مۇشۇ يەردە ئىدىڭىز، $ayah-ئايەتتە';
+  }
+
+  @override
+  String get recite_finish_here => 'مۇشۇ يەردە تاماملاش';
+
+  @override
+  String get recite_vibration => 'تىترەش';
+
+  @override
+  String get recite_vibration_text => 'ھەر ئايەتتىن كېيىن ۋە خاتالىق چىققاندا';
+
+  @override
+  String recite_go_on_from(Object ayah) {
+    return '$ayah-ئايەتتىن داۋاملاشتۇرۇش';
+  }
+
+  @override
+  String recite_your_recitation(Object surah) {
+    return 'سىزنىڭ تىلاۋىتىڭىز: $surah';
+  }
+
+  @override
+  String get recite_finishing => 'بىردەم ساقلاڭ…';
+
+  @override
+  String get recite_finished => 'تاماملاندى';
+
+  @override
+  String get recite_show_word => 'سۆزنى كۆرسىتىش';
+
+  @override
+  String get recite_finish => 'تاماملاش';
+
+  @override
+  String get recite_again => 'قايتا ئوقۇش';
+
+  @override
+  String get recite_again_short => 'قايتا';
+
+  @override
+  String recite_range_again(Object from, Object to) {
+    return '$from–$to نى قايتا ئوقۇش';
+  }
+
+  @override
+  String get recite_results => 'نەتىجىلەر';
+
+  @override
+  String recite_passage_ayah(Object ayah, Object surah) {
+    return '$surah، $ayah-ئايەت';
+  }
+
+  @override
+  String recite_passage_ayahs(Object from, Object surah, Object to) {
+    return '$surah، $from–$to-ئايەتلەر';
+  }
+
+  @override
+  String recite_ayah(Object ayah) {
+    return '$ayah-ئايەت';
+  }
+
+  @override
+  String get recite_check_page =>
+      'تېلېفون خاتالىشىشى مۇمكىن. مۇسھەف بېتىگە سېلىشتۇرۇڭ.';
+
+  @override
+  String get recite_no_mistakes => 'خاتالىق تېپىلمىدى';
+
+  @override
+  String get recite_all_fixed => 'ھەممىسى تۈزىتىلدى';
+
+  @override
+  String recite_to_fix(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'تۈزىتىدىغان $count خاتالىق',
+      one: 'تۈزىتىدىغان $count خاتالىق',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String recite_fixed_and_left(Object fixed, Object left) {
+    return '$fixed تۈزىتىلدى، $left قالدى';
+  }
+
+  @override
+  String get recite_fix_all => 'بىر-بىرلەپ تۈزىتىش';
+
+  @override
+  String get recite_fix_next => 'كېيىنكى خاتالىق';
+
+  @override
+  String recite_mistake_of(Object count, Object number) {
+    return '$count خاتالىقتىن $number-خاتالىق';
+  }
+
+  @override
+  String get recite_tap_and_recite => 'چېكىپ، بۇ قىسىمنى ئوقۇڭ';
+
+  @override
+  String get recite_not_yet => 'تېخى ئوخشاش بولمىدى. ئاڭلاپ، قايتا سىناڭ.';
+
+  @override
+  String get recite_right => 'توغرا، بارىكاللا';
+
+  @override
+  String recite_words_recited(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count سۆز ئوقۇلدى',
+      one: '$count سۆز ئوقۇلدى',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String recite_words_shown(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count سۆز ياردەم ئۈچۈن كۆرسىتىلدى',
+      one: '$count سۆز ياردەم ئۈچۈن كۆرسىتىلدى',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String recite_count_mistakes(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count خاتالىق',
+      one: '$count خاتالىق',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String recite_count_unclear(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count سۆز ئېنىق ئەمەس',
+      one: '$count سۆز ئېنىق ئەمەس',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String recite_count_skipped(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'تاشلاپ كېتىلگەن $count قىسىم',
+      one: 'تاشلاپ كېتىلگەن $count قىسىم',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get recite_corrected => 'كېيىن توغرا ئوقۇدىڭىز.';
+
+  @override
+  String get recite_listen_from_ayah => 'مۇشۇ ئايەتتىن ئاڭلاش';
+
+  @override
+  String get recite_slip_letter => 'بۇ يەردە بىر ھەرپ باشقىچە ئاڭلاندى.';
+
+  @override
+  String get recite_slip_vowel => 'بۇ يەردە بىر سوزۇق تاۋۇش باشقىچە ئاڭلاندى.';
+
+  @override
+  String get recite_slip_missing_shadda => 'بۇ يەردە شەددە ئاڭلانمىدى.';
+
+  @override
+  String get recite_slip_added_shadda => 'تېكىستتە يوق بىر شەددە ئاڭلاندى.';
+
+  @override
+  String get recite_slip_other => 'بۇ يەردە باشقىچە نەرسە ئاڭلاندى.';
+
+  @override
+  String recite_word_not_heard(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'بۇ سۆزلەر ئاڭلانمىدى.',
+      one: 'بۇ سۆز ئاڭلانمىدى.',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get recite_extra => 'بۇ سۆزدىن كېيىن ئارتۇق نەرسە ئاڭلاندى.';
+
+  @override
+  String get recite_unclear => 'بۇ ئېنىق ئاڭلانمىدى. قايتا ئوقۇڭ.';
+
+  @override
+  String get recite_part_skipped => 'بۇ قىسىم تاشلاپ كېتىلدى.';
+
+  @override
+  String get recite_choose_ayah => 'ئايەت تاللاش';
+
+  @override
+  String get recite_search_ayah => 'ئايەت نومۇرى ياكى سۆزلىرى';
 }
