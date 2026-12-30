@@ -824,7 +824,7 @@
     "download_failed": "การดาวน์โหลดล้มเหลว",
     "download_pages": "ดาวน์โหลดหน้า",
     "notification": "การแจ้งเตือน",
-    "notification_not_supported_below_7": "You could not receive Adhan or prayer times notifications as your device uses Android 7 or lower.",
+    "notification_not_supported_below_7": "You can't receive Adhan or prayer notifications because your phone runs Android 7 or older.",
     "battery_optimization": "การปรับแต่งแบตเตอรี่",
     "battery_optimization_subtitle": "เพื่อรับการแจ้งเตือนละหมาดอย่างต่อเนื่อง คุณต้องปิดการปรับแต่งแบตเตอรี่สำหรับ MAWAQIT",
     "allow": "อนุญาต",
@@ -2437,7 +2437,7 @@
     "@onb_done_finish_error": {
         "description": "Onboarding redesign (phase 5): All Set snackbar when finishing onboarding fails; Bismillah can be tapped again."
     },
-    "wt_layout_choices": "Choose your layout: 360, grid or list.",
+    "wt_layout_choices": "Choose your layout: 360, grid, list or calm.",
     "@wt_layout_choices": {
         "description": "Feature walkthrough, session 2, part 2: tooltip over the 360 / grid / list buttons in the side layout panel. Reuses the term \"Layout\" (key layout)."
     },
@@ -3687,7 +3687,7 @@
     "@layout_360": {
         "description": "Home view menu: the name of the 360 dial layout, listed with Grid and List (keys grid, list). Keep the number 360; write it in your language's usual digits."
     },
-    "edit_home": "Edit Home",
+    "edit_home": "Customize Home",
     "@edit_home": {
         "description": "Home view menu item, under 360 / Grid / List: opens the sheet where the user chooses what the Home screen shows. Keep it short, like a menu item."
     },
@@ -4738,7 +4738,7 @@
     "@calm": {
         "description": "Name of a Home layout, next to 360, Grid and List: a quiet view with one circle in the middle. One short word."
     },
-    "calm_center_circle": "Center circle",
+    "calm_center_circle": "Circle style",
     "@calm_center_circle": {
         "description": "Calm layout: title of the sheet where the user picks the circle in the middle of the screen."
     },
