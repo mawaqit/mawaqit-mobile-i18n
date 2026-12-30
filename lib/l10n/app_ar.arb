@@ -20,7 +20,7 @@
         "description": "_",
         "type": "text"
     },
-    "bottomNavbar_settings": "إعدادات",
+    "bottomNavbar_settings": "الإعدادات",
     "@bottomNavbar_settings": {
         "description": "_",
         "type": "text"
@@ -71,10 +71,10 @@
         "type": "text"
     },
     "settings_PrayerNotifications": "إشعارات الصلاة",
-    "settings_PrayerPreNotifications": "إشعارات قبل الصلاة",
-    "settings_ShuruqPreNotifications": "إشعارات قبل الشروق",
+    "settings_PrayerPreNotifications": "تذكير قبل الصلاة",
+    "settings_ShuruqPreNotifications": "تذكير قبل الشروق",
     "settings_Calculations": "طريقة الحساب",
-    "settings_RateOurApp": "قيم تطبيقنا",
+    "settings_RateOurApp": "قيّم التطبيق",
     "@settings_RateOurApp": {
         "description": "_",
         "type": "text"
@@ -94,12 +94,12 @@
         "description": "_",
         "type": "text"
     },
-    "settings_Credits": "الاعتمادات",
+    "settings_Credits": "شكر وتقدير",
     "@settings_Credits": {
         "description": "_",
         "type": "text"
     },
-    "settings_AboutUs": "معلومات عنا",
+    "settings_AboutUs": "من نحن",
     "@settings_AboutUs": {
         "description": "_",
         "type": "text"
@@ -272,7 +272,7 @@
     "remove_this_mosque": "إزالة هذا المسجد",
     "services": "خدمات",
     "share": "شارك",
-    "itinerary": "اذهب",
+    "itinerary": "الاتجاهات",
     "call": "اتصل",
     "dnd": "عدم الإزعاج",
     "battery_optimize": "تحسين البطارية",
@@ -341,7 +341,7 @@
         "description": "_",
         "type": "text"
     },
-    "announcement_Type_FlashInfo": "رسالة الفلاش",
+    "announcement_Type_FlashInfo": "رسالة من المسجد",
     "@announcement_Type_FlashInfo": {
         "description": "_",
         "type": "text"
@@ -366,7 +366,7 @@
         "description": "_",
         "type": "text"
     },
-    "mosque_Website": "الموقع إلكتروني",
+    "mosque_Website": "الموقع الإلكتروني",
     "@mosque_Website": {
         "description": "_",
         "type": "text"
@@ -381,7 +381,7 @@
         "description": "_",
         "type": "text"
     },
-    "mosque_Email": "البريد إلكتروني",
+    "mosque_Email": "البريد الإلكتروني",
     "@mosque_Email": {
         "description": "_",
         "type": "text"
@@ -606,7 +606,7 @@
         "description": "_",
         "type": "text"
     },
-    "ok": "نعم",
+    "ok": "حسنًا",
     "@ok": {
         "description": "_",
         "type": "text"
@@ -691,7 +691,7 @@
         "description": "_",
         "type": "text"
     },
-    "calendar_download_permission_refused": "رفض إذن التحميل بالتأكيد، يرجى السماح للتحميل",
+    "calendar_download_permission_refused": "لم يُسمح بالتنزيل. فعّل الإذن من إعدادات الهاتف",
     "@calendar_download_permission_refused": {
         "description": "_",
         "type": "text"
@@ -809,8 +809,8 @@
     "calculation_prayer_custom_angle": "زاوية مخصصة لـ",
     "error_download_quran_failed": "مشكله في تحميل القران",
     "downloading_quran": "...جاري تحميل القرآن",
-    "processing": "...يتم المعالجة",
-    "copied_to_clipboard": "النسخ الى الحافظة",
+    "processing": "جارٍ المعالجة...",
+    "copied_to_clipboard": "تم النسخ",
     "download_quran_popup_title": "اللمسات الأخيرة",
     "download_quran_popup_downloading_1": "نحن بحاجة إلى تنزيل صفحات القرآن، وسيستغرق ذلك بضع ثوانٍ فقط. سنستخدم بيانات هاتفك المحمول، قم بالتبديل إلى الواي فاي إذا لزم الأمر",
     "download_quran_popup_downloading_2": "نحن نقوم بتحضير القرآن خصيصًا لك، يُرجى الانتظار بضع ثوانٍ من فضلك",
@@ -824,7 +824,7 @@
     "download_failed": "فشل التحميل",
     "download_pages": "تحميل الصفحات",
     "notification": "إشعار",
-    "notification_not_supported_below_7": "لم تتمكن من تلقي إخطارات بأوقات الفناء أو الصلاة لأن جهازك يستخدم أندرويد 7 أو أقل.",
+    "notification_not_supported_below_7": "لا يمكنك تلقي إشعارات الأذان أو أوقات الصلاة لأن جهازك يعمل بنظام أندرويد 7 أو أقدم",
     "battery_optimization": "تحسين البطارية",
     "battery_optimization_subtitle": "لاستلام إشعارات الصلاة بشكل دقيق، يجب إطفاء \"تحسين البطارية\" لبرنامج مواقيت",
     "allow": "موافق",
@@ -835,7 +835,7 @@
     "disable": "اغلق",
     "do_not_show_again": "لا تُظهر الرسالة مرة آخرى",
     "force_notification_title": "مواقيت مفعل لضمان تشغيل إشعارات الصلاة في الوقت الصحيح.",
-    "force_notification_body": "إِنَّ الصَّلَاةَ كَانَتْ عَلَى الْمُؤْمِنِينَ كِتَابًا مَّوْقُوتًا النّساء(103)",
+    "force_notification_body": "إِنَّ الصَّلَاةَ كَانَتْ عَلَى الْمُؤْمِنِينَ كِتَابًا مَّوْقُوتًا (النساء: 103)",
     "force_notification_dialog1_body": "من خلال تمكين هذا الخيار، سيظل التطبيق نشطًا لضمان تشغيل إشعارات الصلاة في الوقت الصحيح دون تأخير. سيكون تطبيق مواقيت نشطا فقط لهذا الغرض، ويمكنك إيقاف هذا الخيار في أي وقت من الإعدادات.",
     "force_notification_dialog2_body": "بعد تمكين 'فرض الإشعارات'، قم بالتمرير لأسفل في علبة الإشعارات، حيث ترى هذا الإشعار هناك",
     "notification_debugging": "تصحيح الإخطار",
@@ -872,14 +872,14 @@
     "news": "الأخبار",
     "calendar": "التقويم",
     "system": "نظام",
-    "change_mosque_order": "اسحب وافلت المساجد لتغيير الترتيب ولتعيين المسجد الرئيسي",
+    "change_mosque_order": "اسحب المسجد لتغيير ترتيبه. الأول هو مسجدك الرئيسي.",
     "remove": "إزالة",
     "save": "حفظ",
     "main_mosque": "المسجد الرئيسي",
     "mosques": "المساجد",
-    "no_news": "لا يوجد اخبار من المسجد",
+    "no_news": "لا توجد أخبار من المسجد",
     "mawaqit_notification": "إشعارات مواقيت",
-    "no_mawaqit_notification": "لا يوجد إشعارات من مواقيت",
+    "no_mawaqit_notification": "لا توجد إشعارات من مواقيت",
     "meccan": "مكية",
     "medinan": "مدنية",
     "montada_islamic_foundation": "مؤسسة المنتدى الإسلامي",
@@ -944,7 +944,7 @@
     "@set_notification_for_all_parayer": {
         "description": "-> set_notification_for_all_parayer_"
     },
-    "powered_by_mawaqit": "مدعوم من مواقيت",
+    "powered_by_mawaqit": "بواسطة مواقيت",
     "@powered_by_mawaqit": {
         "description": "-> powered_by_mawaqit_"
     },
@@ -968,7 +968,7 @@
     "@download_in_progress": {
         "description": "-> download_in_progress"
     },
-    "highlight_next_prayer_after_Iqama": "تحديد الصلاة التالية بعد الإقامة",
+    "highlight_next_prayer_after_Iqama": "إبراز الصلاة التالية بعد الإقامة",
     "helmi_nasr": "د. حلمي نصر",
     "settings_language_pt": "البرتغالية",
     "al_zikr": "الذكر",
@@ -978,7 +978,7 @@
     "@device_audio_not_found": {
         "description": "-> device_audio_not_found"
     },
-    "device_media": "وسائط الجهاز",
+    "device_media": "ملفاتي الصوتية",
     "@device_media": {
         "description": "-> device_media"
     },
@@ -1022,7 +1022,7 @@
     "draw_info": "سحب واحد كل شهر. يمكنك إضافة تذكرة جديدة كل 24 ساعة لزيادة فرصك في الفوز!",
     "enter_valid_email": "أدخل بريدًا إلكترونيًا صالحًا",
     "please_enter_email": "يرجى إدخال بريد إلكتروني",
-    "select_device_audo_for_ios_propmpt": "حدد ملف صوتي، وسنقوم بتحويله إلى تنسيق متوافق مع نظام التشغيل iOS بينما نقطعه إلى 30 ثانية بسبب قيود منصة iOS.",
+    "select_device_audo_for_ios_propmpt": "اختر ملفًا صوتيًا، وسنحوّله إلى صيغة تناسب iOS ونقصّه إلى 30 ثانية، وهو الحد الذي يسمح به iOS.",
     "@select_device_audo_for_ios_propmpt": {
         "description": "-> select_device_audo_for_ios_propmpt"
     },
@@ -1034,7 +1034,7 @@
     },
     "notified_boost": "احصل على إشعارات بآخر التحديثات حول مشاريع مواقيت Boost.",
     "contact_us_boost": "لإدراج مشروعك هنا، تواصل معنا على",
-    "prayer_times_set_by_mosque": "يتم تعيين أوقات الصلاة من قبل المسجد، وليس من قبل مواقيت",
+    "prayer_times_set_by_mosque": "المسجد هو من يحدد أوقات الصلاة وجميع المعلومات هنا، وليس مواقيت",
     "@prayer_times_set_by_mosque": {
         "description": "-> prayer_times_set_by_mosque"
     },
@@ -1160,7 +1160,7 @@
     "@three_sixty_setting": {
         "description": "-> three_sixty_setting"
     },
-    "behavior": "نمط الفتح",
+    "behavior": "الصلاة المفتوحة على الدائرة",
     "@behavior": {
         "description": "-> behavior"
     },
@@ -1168,7 +1168,7 @@
     "@next_prayer_open": {
         "description": "-> next_prayer_open"
     },
-    "all_prayer_closed": "إغلاق الكل",
+    "all_prayer_closed": "الكل مغلق",
     "@all_prayer_closed": {
         "description": "-> all_prayer_closed"
     },
@@ -1219,7 +1219,7 @@
     "calendar_access_required": "يلزم الوصول إلى التقويم لعرض أحداثك.",
     "calendar_allow_access_button": "السماح بالوصول إلى التقويم",
     "calendar_loading": "جاري تحميل التقويمات…",
-    "calendar_select_for_mawaqit": "اختر التقويم الذي تريد عرضه على مواقيت 360",
+    "calendar_select_for_mawaqit": "اختر التقويمات التي تريد عرضها على مواقيت 360",
     "calendar_enable_all": "تفعيل الكل",
     "calendar_disable_all": "تعطيل الكل",
     "calendar_other_calendars": "تقويمات أخرى",
@@ -1271,7 +1271,7 @@
     "tajwid_rules": "أحكام التجويد",
     "examples": "أمثلة",
     "real_time_weather": "الطقس في الوقت الحقيقي\n",
-    "layout": "أنماط",
+    "layout": "طريقة العرض",
     "list": "قائمة",
     "grid": "شبكة",
     "real_time_weather_needs_internet": "يتطلب الاتصال بالانترنت لتحديث حالة الطقس",
@@ -1337,7 +1337,7 @@
     "ayah_number_exceeds_max": "رقم الآية يتجاوز الحد الأقصى لهذه السورة",
     "update_page": "تحديث الصفحة",
     "enter_ayah_num": "أدخل رقم الآية",
-    "help": "مساعدة",
+    "help": "المساعدة",
     "@help": {
         "description": "-> help"
     },
@@ -1572,7 +1572,7 @@
     "location_permission_required": "إذن الموقع مطلوب",
     "semantic_previous_month": "الشهر السابق",
     "semantic_next_month": "الشهر التالي",
-    "semantic_view_image": "عرض الصوره",
+    "semantic_view_image": "عرض الصورة",
     "access_location_details": "لعرض الطقس المحلي بدقة، واتجاه القبلة، ومعلومات المساجد بناءً على موقعك الحالي، يحتاج MAWAQIT إلى الوصول إلى موقعك. لقد رفضت هذا الإذن سابقًا.",
     "location_off": "الموقع متوقف",
     "semantic_pre_notification_time": "وقت الإشعار المسبق",
@@ -2437,7 +2437,7 @@
     "@onb_done_finish_error": {
         "description": "Onboarding redesign (phase 5): All Set snackbar when finishing onboarding fails; Bismillah can be tapped again."
     },
-    "wt_layout_choices": "اختر النمط: 360 أو شبكة أو قائمة.",
+    "wt_layout_choices": "اختر طريقة العرض: 360 أو شبكة أو قائمة أو هادئ.",
     "@wt_layout_choices": {
         "description": "Feature walkthrough, session 2, part 2: tooltip over the 360 / grid / list buttons in the side layout panel. Reuses the term \"Layout\" (key layout)."
     },
@@ -3687,7 +3687,7 @@
     "@layout_360": {
         "description": "Home view menu: the name of the 360 dial layout, listed with Grid and List (keys grid, list). Keep the number 360; write it in your language's usual digits."
     },
-    "edit_home": "تعديل الرئيسية",
+    "edit_home": "تخصيص الشاشة الرئيسية",
     "@edit_home": {
         "description": "Home view menu item, under 360 / Grid / List: opens the sheet where the user chooses what the Home screen shows. Keep it short, like a menu item."
     },
@@ -4322,7 +4322,7 @@
     "@undo": {
         "description": "My mosques: button in the message after a mosque is removed; puts it back. Short."
     },
-    "make_main": "اجعله الرئيسي",
+    "make_main": "تعيين كمسجد رئيسي",
     "@make_main": {
         "description": "My mosques: button that makes the selected mosque the main mosque (the one whose prayer alerts, widget and Live Activity the app uses). Short button label."
     },
@@ -4738,7 +4738,7 @@
     "@calm": {
         "description": "Name of a Home layout, next to 360, Grid and List: a quiet view with one circle in the middle. One short word."
     },
-    "calm_center_circle": "الدائرة الوسطى",
+    "calm_center_circle": "شكل الدائرة",
     "@calm_center_circle": {
         "description": "Calm layout: title of the sheet where the user picks the circle in the middle of the screen."
     },
