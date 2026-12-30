@@ -71,8 +71,8 @@
         "type": "text"
     },
     "settings_PrayerNotifications": "Notifications de prière",
-    "settings_PrayerPreNotifications": "Notification avant prière",
-    "settings_ShuruqPreNotifications": "Notification avant Shuruq",
+    "settings_PrayerPreNotifications": "Rappel avant la prière",
+    "settings_ShuruqPreNotifications": "Rappel avant le Chourouk",
     "settings_Calculations": "Méthode de calcul",
     "settings_RateOurApp": "Évaluer l'application",
     "@settings_RateOurApp": {
@@ -269,11 +269,11 @@
     "remove_this_city": "Supprimer cette ville",
     "add_this_city": "Ajouter cette ville",
     "add_this_mosque": "Ajouter cette mosquée",
-    "remove_this_mosque": "Supprimer cette mosquée",
-    "services": "Prestations de service",
+    "remove_this_mosque": "Retirer cette mosquée",
+    "services": "Services",
     "share": "Partager",
     "itinerary": "Itinéraire",
-    "call": "Appel",
+    "call": "Appeler",
     "dnd": "Ne pas déranger",
     "battery_optimize": "Optimisation de la batterie",
     "power_saver": "Économiseur d'énergie",
@@ -341,7 +341,7 @@
         "description": "_",
         "type": "text"
     },
-    "announcement_Type_FlashInfo": "Flash Info",
+    "announcement_Type_FlashInfo": "Message de la mosquée",
     "@announcement_Type_FlashInfo": {
         "description": "_",
         "type": "text"
@@ -835,7 +835,7 @@
     "disable": "DÉSACTIVÉ",
     "do_not_show_again": "Ne le montre plus",
     "force_notification_title": "MAWAQIT est actif pour garantir que les notifications de prière sont déclenchées au bon moment.",
-    "force_notification_body": "En vérité, la prière est enjointe aux croyants à heures fixes. Nis(103)",
+    "force_notification_body": "En vérité, la prière est enjointe aux croyants à heures fixes. (An-Nisa 4:103)",
     "force_notification_dialog1_body": "En activant cette option, l'application restera active pour garantir que les notifications de prière soient déclenchées au bon moment et sans délai. L'application MAWAQIT sera active uniquement à cette fin et vous pourrez désactiver cette option à tout moment à partir des paramètres.",
     "force_notification_dialog2_body": "Après avoir activé «Forcer les notifications», faites glisser votre doigt vers le bas de la barre de notification. Vous y verrez cette notification.",
     "notification_debugging": "Débogage des notifications",
@@ -869,10 +869,10 @@
     "default_": "Par défaut",
     "muazzin": "Muazzin",
     "information": "Information",
-    "news": "Actualité",
+    "news": "Actualités",
     "calendar": "Calendrier",
     "system": "Systèm",
-    "change_mosque_order": "Faites glisser et déposer les mosquées pour changer l'ordre et définir la mosquée principale",
+    "change_mosque_order": "Faites glisser une mosquée pour changer l’ordre. La première est votre mosquée principale.",
     "remove": "Retirer",
     "save": "Enregistrer",
     "main_mosque": "Mosquée principale",
@@ -978,7 +978,7 @@
     "@device_audio_not_found": {
         "description": "-> device_audio_not_found"
     },
-    "device_media": "Média de l'appareil",
+    "device_media": "Mes fichiers audio",
     "@device_media": {
         "description": "-> device_media"
     },
@@ -1034,7 +1034,7 @@
     },
     "notified_boost": "Recevez des notifications sur les dernières mises à jour des projets MAWAQIT Boost.",
     "contact_us_boost": "Pour répertorier votre projet ici, contactez-nous à",
-    "prayer_times_set_by_mosque": "Les temps de prière sont fixés par la mosquée, pas par MAWAQIT",
+    "prayer_times_set_by_mosque": "Les horaires de prière et toutes les informations ici sont fixés par la mosquée, pas par MAWAQIT",
     "@prayer_times_set_by_mosque": {
         "description": "-> prayer_times_set_by_mosque"
     },
@@ -1160,7 +1160,7 @@
     "@three_sixty_setting": {
         "description": "-> three_sixty_setting"
     },
-    "behavior": "Comportement",
+    "behavior": "Prière ouverte sur le cercle",
     "@behavior": {
         "description": "-> behavior"
     },
@@ -1168,7 +1168,7 @@
     "@next_prayer_open": {
         "description": "-> next_prayer_open"
     },
-    "all_prayer_closed": "Tous fermés",
+    "all_prayer_closed": "Toutes fermées",
     "@all_prayer_closed": {
         "description": "-> all_prayer_closed"
     },
@@ -2437,7 +2437,7 @@
     "@onb_done_finish_error": {
         "description": "Onboarding redesign (phase 5): All Set snackbar when finishing onboarding fails; Bismillah can be tapped again."
     },
-    "wt_layout_choices": "Choisissez votre disposition : 360, grille ou liste.",
+    "wt_layout_choices": "Choisissez votre disposition : 360, grille, liste ou calme.",
     "@wt_layout_choices": {
         "description": "Feature walkthrough, session 2, part 2: tooltip over the 360 / grid / list buttons in the side layout panel. Reuses the term \"Layout\" (key layout)."
     },
@@ -3687,7 +3687,7 @@
     "@layout_360": {
         "description": "Home view menu: the name of the 360 dial layout, listed with Grid and List (keys grid, list). Keep the number 360; write it in your language's usual digits."
     },
-    "edit_home": "Modifier l’accueil",
+    "edit_home": "Personnaliser l’accueil",
     "@edit_home": {
         "description": "Home view menu item, under 360 / Grid / List: opens the sheet where the user chooses what the Home screen shows. Keep it short, like a menu item."
     },
@@ -4738,7 +4738,7 @@
     "@calm": {
         "description": "Name of a Home layout, next to 360, Grid and List: a quiet view with one circle in the middle. One short word."
     },
-    "calm_center_circle": "Cercle central",
+    "calm_center_circle": "Style du cercle",
     "@calm_center_circle": {
         "description": "Calm layout: title of the sheet where the user picks the circle in the middle of the screen."
     },
