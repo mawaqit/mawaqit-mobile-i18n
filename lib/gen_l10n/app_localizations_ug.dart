@@ -349,7 +349,7 @@ class AppLocalizationsUg extends AppLocalizations {
   String get share => 'ھەمبەھىر';
 
   @override
-  String get itinerary => 'ساياھەت';
+  String get itinerary => 'يول كۆرسىتىش';
 
   @override
   String get call => 'چاقىر';
@@ -6079,71 +6079,70 @@ class AppLocalizationsUg extends AppLocalizations {
   }
 
   @override
-  String get search_page_title => 'Find a mosque';
+  String get search_page_title => 'مەسچىت تېپىڭ';
 
   @override
-  String get onb_mosque_title => 'Choose Your Mosque';
+  String get onb_mosque_title => 'مەسچىتىڭىزنى تاللاڭ';
 
   @override
-  String get search_nearest => 'Nearest to you';
+  String get search_nearest => 'سىزگە ئەڭ يېقىن';
 
   @override
   String search_others_in_city(String city) {
-    return 'Other mosques in $city';
+    return 'باشقا مەسچىتلەر: $city';
   }
 
   @override
-  String get search_others_nearby => 'Other mosques nearby';
+  String get search_others_nearby => 'يېقىن ئەتراپتىكى باشقا مەسچىتلەر';
 
   @override
-  String get search_map => 'Map';
+  String get search_map => 'خەرىتە';
 
   @override
-  String get search_find_on_map => 'Find a mosque on the map';
+  String get search_find_on_map => 'خەرىتىدىن مەسچىت تېپىڭ';
 
   @override
   String search_for_query(String query) {
-    return 'Search for “$query”';
+    return '«$query» نى ئىزدەش';
   }
 
   @override
   String get search_type_hint =>
-      'Type a mosque name, city or postcode, then tap Search.';
+      'مەسچىت نامى، شەھەر ياكى پوچتا نومۇرىنى كىرگۈزۈپ، ئاندىن «ئىزدە» نى چېكىڭ.';
 
   @override
   String get search_no_results_hint =>
-      'Try another name, or search for a city.';
+      'باشقا نامنى سىناپ بېقىڭ ياكى شەھەر ئىزدەڭ.';
 
   @override
-  String get search_offline_body =>
-      'Connect to the internet to search for mosques.';
+  String get search_offline_body => 'مەسچىت ئىزدەش ئۈچۈن تورغا ئۇلىنىڭ.';
 
   @override
-  String get search_err_title => 'Couldn’t load mosques';
+  String get search_err_title => 'مەسچىتلەرنى يۈكلىگىلى بولمىدى';
 
   @override
-  String get search_slow => 'Still looking. Your connection is slow.';
+  String get search_slow => 'تېخىچە ئىزدەۋاتىدۇ. تورىڭىز ئاستا.';
 
   @override
-  String get search_more_mosques => 'More mosques';
+  String get search_more_mosques => 'تېخىمۇ كۆپ مەسچىت';
 
   @override
-  String get search_mosques_further => 'Mosques further away';
+  String get search_mosques_further => 'يىراقراقتىكى مەسچىتلەر';
 
   @override
-  String get search_calculated_times => 'Calculated times';
+  String get search_calculated_times => 'ھېسابلانغان ۋاقىت';
 
   @override
-  String get onb_mosque_none_title => 'No Mosques Near You';
+  String get onb_mosque_none_title => 'يېقىنىڭىزدا مەسچىت يوق';
 
   @override
   String onb_mosque_none_body(String city) {
-    return 'We’ll use prayer times calculated for $city.';
+    return '$city ئۈچۈن ھېسابلانغان ناماز ۋاقىتلىرىنى ئىشلىتىمىز.';
   }
 
   @override
   String onb_mosque_continue_city(String city) {
-    return 'Continue with $city';
+    return '$city بىلەن داۋاملاشتۇرۇش';
   }
 
   @override
@@ -6151,18 +6150,19 @@ class AppLocalizationsUg extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'Show $count mosques',
-      one: 'Show $count mosque',
+      other: '$count مەسچىتنى كۆرسىتىش',
+      one: '$count مەسچىتنى كۆرسىتىش',
     );
     return '$_temp0';
   }
 
   @override
-  String get search_filter_more => 'All services';
+  String get search_filter_more => 'بارلىق مۇلازىمەتلەر';
 
   @override
-  String get search_filter_none => 'No mosques here match your filters.';
+  String get search_filter_none =>
+      'بۇ يەردە سۈزگۈچىڭىزگە ماس كېلىدىغان مەسچىت يوق.';
 
   @override
-  String get search_filter_clear => 'Clear filters';
+  String get search_filter_clear => 'سۈزگۈچلەرنى تازىلاش';
 }

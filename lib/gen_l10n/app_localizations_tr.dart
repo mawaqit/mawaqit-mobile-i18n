@@ -6060,71 +6060,69 @@ class AppLocalizationsTr extends AppLocalizations {
   }
 
   @override
-  String get search_page_title => 'Find a mosque';
+  String get search_page_title => 'Cami bul';
 
   @override
-  String get onb_mosque_title => 'Choose Your Mosque';
+  String get onb_mosque_title => 'Camini seç';
 
   @override
-  String get search_nearest => 'Nearest to you';
+  String get search_nearest => 'Sana en yakın';
 
   @override
   String search_others_in_city(String city) {
-    return 'Other mosques in $city';
+    return 'Diğer camiler: $city';
   }
 
   @override
-  String get search_others_nearby => 'Other mosques nearby';
+  String get search_others_nearby => 'Yakındaki diğer camiler';
 
   @override
-  String get search_map => 'Map';
+  String get search_map => 'Harita';
 
   @override
-  String get search_find_on_map => 'Find a mosque on the map';
+  String get search_find_on_map => 'Haritada cami bul';
 
   @override
   String search_for_query(String query) {
-    return 'Search for “$query”';
+    return '“$query” için ara';
   }
 
   @override
   String get search_type_hint =>
-      'Type a mosque name, city or postcode, then tap Search.';
+      'Cami adı, şehir veya posta kodu yaz, sonra Ara’ya dokun.';
 
   @override
-  String get search_no_results_hint =>
-      'Try another name, or search for a city.';
+  String get search_no_results_hint => 'Başka bir ad dene veya bir şehir ara.';
 
   @override
-  String get search_offline_body =>
-      'Connect to the internet to search for mosques.';
+  String get search_offline_body => 'Cami aramak için internete bağlan.';
 
   @override
-  String get search_err_title => 'Couldn’t load mosques';
+  String get search_err_title => 'Camiler yüklenemedi';
 
   @override
-  String get search_slow => 'Still looking. Your connection is slow.';
+  String get search_slow => 'Hâlâ aranıyor. Bağlantın yavaş.';
 
   @override
-  String get search_more_mosques => 'More mosques';
+  String get search_more_mosques => 'Daha fazla cami';
 
   @override
-  String get search_mosques_further => 'Mosques further away';
+  String get search_mosques_further => 'Daha uzaktaki camiler';
 
   @override
-  String get search_calculated_times => 'Calculated times';
+  String get search_calculated_times => 'Hesaplanan vakitler';
 
   @override
-  String get onb_mosque_none_title => 'No Mosques Near You';
+  String get onb_mosque_none_title => 'Yakınında cami yok';
 
   @override
   String onb_mosque_none_body(String city) {
-    return 'We’ll use prayer times calculated for $city.';
+    return '$city için hesaplanan namaz vakitlerini kullanacağız.';
   }
 
   @override
   String onb_mosque_continue_city(String city) {
-    return 'Continue with $city';
+    return '$city ile devam et';
   }
 
   @override
@@ -6132,18 +6130,19 @@ class AppLocalizationsTr extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'Show $count mosques',
-      one: 'Show $count mosque',
+      other: '$count camiyi göster',
+      one: '$count camiyi göster',
     );
     return '$_temp0';
   }
 
   @override
-  String get search_filter_more => 'All services';
+  String get search_filter_more => 'Tüm hizmetler';
 
   @override
-  String get search_filter_none => 'No mosques here match your filters.';
+  String get search_filter_none =>
+      'Buradaki hiçbir cami filtrelerinle eşleşmiyor.';
 
   @override
-  String get search_filter_clear => 'Clear filters';
+  String get search_filter_clear => 'Filtreleri temizle';
 }

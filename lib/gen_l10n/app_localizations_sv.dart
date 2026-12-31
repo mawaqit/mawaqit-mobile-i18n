@@ -6067,71 +6067,71 @@ class AppLocalizationsSv extends AppLocalizations {
   }
 
   @override
-  String get search_page_title => 'Find a mosque';
+  String get search_page_title => 'Hitta en moské';
 
   @override
-  String get onb_mosque_title => 'Choose Your Mosque';
+  String get onb_mosque_title => 'Välj din moské';
 
   @override
-  String get search_nearest => 'Nearest to you';
+  String get search_nearest => 'Närmast dig';
 
   @override
   String search_others_in_city(String city) {
-    return 'Other mosques in $city';
+    return 'Andra moskéer i $city';
   }
 
   @override
-  String get search_others_nearby => 'Other mosques nearby';
+  String get search_others_nearby => 'Andra moskéer i närheten';
 
   @override
-  String get search_map => 'Map';
+  String get search_map => 'Karta';
 
   @override
-  String get search_find_on_map => 'Find a mosque on the map';
+  String get search_find_on_map => 'Hitta en moské på kartan';
 
   @override
   String search_for_query(String query) {
-    return 'Search for “$query”';
+    return 'Sök efter ”$query”';
   }
 
   @override
   String get search_type_hint =>
-      'Type a mosque name, city or postcode, then tap Search.';
+      'Skriv namnet på en moské, en stad eller ett postnummer och tryck sedan på Sök.';
 
   @override
   String get search_no_results_hint =>
-      'Try another name, or search for a city.';
+      'Prova ett annat namn eller sök efter en stad.';
 
   @override
   String get search_offline_body =>
-      'Connect to the internet to search for mosques.';
+      'Anslut till internet för att söka efter moskéer.';
 
   @override
-  String get search_err_title => 'Couldn’t load mosques';
+  String get search_err_title => 'Det gick inte att läsa in moskéer';
 
   @override
-  String get search_slow => 'Still looking. Your connection is slow.';
+  String get search_slow => 'Söker fortfarande. Din anslutning är långsam.';
 
   @override
-  String get search_more_mosques => 'More mosques';
+  String get search_more_mosques => 'Fler moskéer';
 
   @override
-  String get search_mosques_further => 'Mosques further away';
+  String get search_mosques_further => 'Moskéer längre bort';
 
   @override
-  String get search_calculated_times => 'Calculated times';
+  String get search_calculated_times => 'Beräknade tider';
 
   @override
-  String get onb_mosque_none_title => 'No Mosques Near You';
+  String get onb_mosque_none_title => 'Inga moskéer nära dig';
 
   @override
   String onb_mosque_none_body(String city) {
-    return 'We’ll use prayer times calculated for $city.';
+    return 'Vi använder bönetider som är beräknade för $city.';
   }
 
   @override
   String onb_mosque_continue_city(String city) {
-    return 'Continue with $city';
+    return 'Fortsätt med $city';
   }
 
   @override
@@ -6139,18 +6139,18 @@ class AppLocalizationsSv extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'Show $count mosques',
-      one: 'Show $count mosque',
+      other: 'Visa $count moskéer',
+      one: 'Visa $count moské',
     );
     return '$_temp0';
   }
 
   @override
-  String get search_filter_more => 'All services';
+  String get search_filter_more => 'Alla tjänster';
 
   @override
-  String get search_filter_none => 'No mosques here match your filters.';
+  String get search_filter_none => 'Ingen moské här matchar dina filter.';
 
   @override
-  String get search_filter_clear => 'Clear filters';
+  String get search_filter_clear => 'Rensa filter';
 }

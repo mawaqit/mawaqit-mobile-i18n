@@ -5273,5 +5273,127 @@
     "recite_slip_vowel_as": "Provjerite vokal ovdje: treba biti {letter}. Zvučao je kao {heard}.",
     "@recite_slip_vowel_as": {
         "description": "Recite from memory: explains a mistake. Vowel = haraka. {letter} = the Arabic letter with its haraka as in the text, {heard} = the same letter with the haraka that was heard. Say \"sounded like\", never \"you said\": the phone can be wrong."
+    },
+    "search_page_title": "Pronađi džamiju",
+    "@search_page_title": {
+        "description": "Mosque search: title at the top of the search page opened from Home. Screen readers also read it when the search sheet opens."
+    },
+    "onb_mosque_title": "Odaberi svoju džamiju",
+    "@onb_mosque_title": {
+        "description": "Onboarding: title of the mosque step. Same style as onb_location_title and onb_notif_title."
+    },
+    "search_nearest": "Najbliža tebi",
+    "@search_nearest": {
+        "description": "Mosque search: heading over the card of the one mosque nearest to the user."
+    },
+    "search_others_in_city": "Ostale džamije: {city}",
+    "@search_others_in_city": {
+        "description": "Mosque search: heading over the list of the other mosques, below the nearest one. {city} = the city the user is in.",
+        "placeholders": {
+            "city": {
+                "type": "String",
+                "example": "Lyon"
+            }
+        }
+    },
+    "search_others_nearby": "Ostale džamije u blizini",
+    "@search_others_nearby": {
+        "description": "Mosque search: same heading as search_others_in_city, when the city is not known."
+    },
+    "search_map": "Mapa",
+    "@search_map": {
+        "description": "Mosque search: button that switches from the list to the map. The other side of the switch is \"List\". A noun."
+    },
+    "search_find_on_map": "Pronađi džamiju na mapi",
+    "@search_find_on_map": {
+        "description": "Mosque search: heading over a map, and screen reader label of the button that opens the map full screen."
+    },
+    "search_for_query": "Traži „{query}“",
+    "@search_for_query": {
+        "description": "Mosque search: first row of the suggestions while typing; a tap runs the search. {query} = what the user typed. Use the quotation marks of your language.",
+        "placeholders": {
+            "query": {
+                "type": "String",
+                "example": "Al-Noor"
+            }
+        }
+    },
+    "search_type_hint": "Upiši naziv džamije, grad ili poštanski broj, pa dodirni Pretraga.",
+    "@search_type_hint": {
+        "description": "Mosque search: hint before anything was searched. \"Search\" is the search key on the phone keyboard."
+    },
+    "search_no_results_hint": "Pokušaj s drugim nazivom ili potraži grad.",
+    "@search_no_results_hint": {
+        "description": "Mosque search: second line under the message that no mosque was found for the typed text."
+    },
+    "search_offline_body": "Poveži se na internet da tražiš džamije.",
+    "@search_offline_body": {
+        "description": "Mosque search: second line under \"No internet connection\"."
+    },
+    "search_err_title": "Učitavanje džamija nije uspjelo",
+    "@search_err_title": {
+        "description": "Mosque search: title when the phone is online but the search failed. Below it: \"Something went wrong. Try again.\""
+    },
+    "search_slow": "Još tražimo. Tvoja veza je spora.",
+    "@search_slow": {
+        "description": "Mosque search: shown while loading, when the search takes longer than usual."
+    },
+    "search_more_mosques": "Više džamija",
+    "@search_more_mosques": {
+        "description": "Mosque search: heading over a list of further mosques, which can be anywhere. No number."
+    },
+    "search_mosques_further": "Udaljenije džamije",
+    "@search_mosques_further": {
+        "description": "Onboarding, when no mosque is near the user: heading over the mosques that are further away."
+    },
+    "search_calculated_times": "Izračunata vremena",
+    "@search_calculated_times": {
+        "description": "Mosque search: second line on the card of a city. Its prayer times are calculated, not set by a mosque."
+    },
+    "onb_mosque_none_title": "Nema džamija u tvojoj blizini",
+    "@onb_mosque_none_title": {
+        "description": "Onboarding and mosque search: title when there is no mosque near the user. Same style as onb_mosque_title."
+    },
+    "onb_mosque_none_body": "Koristit ćemo namaska vremena izračunata za mjesto {city}.",
+    "@onb_mosque_none_body": {
+        "description": "Onboarding: text under onb_mosque_none_title. {city} = the city the user is in.",
+        "placeholders": {
+            "city": {
+                "type": "String",
+                "example": "Lyon"
+            }
+        }
+    },
+    "onb_mosque_continue_city": "Nastavi: {city}",
+    "@onb_mosque_continue_city": {
+        "description": "Onboarding, when no mosque is near: Continue button. Goes on with the calculated prayer times of {city}.",
+        "placeholders": {
+            "city": {
+                "type": "String",
+                "example": "Lyon"
+            }
+        }
+    },
+    "search_filter_show": "{count, plural, one{Prikaži {count} džamiju} few{Prikaži {count} džamije} other{Prikaži {count} džamija}}",
+    "@search_filter_show": {
+        "description": "Mosque search, services filter: main button. Closes the filter and shows the mosques that match (ICU plural; {count} can be 0).",
+        "placeholders": {
+            "count": {
+                "type": "int",
+                "example": "5"
+            }
+        }
+    },
+    "search_filter_more": "Sve usluge",
+    "@search_filter_more": {
+        "description": "Mosque search: last button in the row of filters. Opens the list of all mosque services (parking, women’s area, ...)."
+    },
+    "search_filter_none": "Nijedna džamija ovdje ne odgovara tvojim filterima.",
+    "@search_filter_none": {
+        "description": "Mosque search: shown when no mosque in the list has all the chosen services."
+    },
+    "search_filter_clear": "Očisti filtere",
+    "@search_filter_clear": {
+        "description": "Mosque search: button that turns all the filters off. A verb."
     }
 }

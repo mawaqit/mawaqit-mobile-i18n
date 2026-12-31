@@ -6133,71 +6133,70 @@ class AppLocalizationsBs extends AppLocalizations {
   }
 
   @override
-  String get search_page_title => 'Find a mosque';
+  String get search_page_title => 'Pronađi džamiju';
 
   @override
-  String get onb_mosque_title => 'Choose Your Mosque';
+  String get onb_mosque_title => 'Odaberi svoju džamiju';
 
   @override
-  String get search_nearest => 'Nearest to you';
+  String get search_nearest => 'Najbliža tebi';
 
   @override
   String search_others_in_city(String city) {
-    return 'Other mosques in $city';
+    return 'Ostale džamije: $city';
   }
 
   @override
-  String get search_others_nearby => 'Other mosques nearby';
+  String get search_others_nearby => 'Ostale džamije u blizini';
 
   @override
-  String get search_map => 'Map';
+  String get search_map => 'Mapa';
 
   @override
-  String get search_find_on_map => 'Find a mosque on the map';
+  String get search_find_on_map => 'Pronađi džamiju na mapi';
 
   @override
   String search_for_query(String query) {
-    return 'Search for “$query”';
+    return 'Traži „$query“';
   }
 
   @override
   String get search_type_hint =>
-      'Type a mosque name, city or postcode, then tap Search.';
+      'Upiši naziv džamije, grad ili poštanski broj, pa dodirni Pretraga.';
 
   @override
   String get search_no_results_hint =>
-      'Try another name, or search for a city.';
+      'Pokušaj s drugim nazivom ili potraži grad.';
 
   @override
-  String get search_offline_body =>
-      'Connect to the internet to search for mosques.';
+  String get search_offline_body => 'Poveži se na internet da tražiš džamije.';
 
   @override
-  String get search_err_title => 'Couldn’t load mosques';
+  String get search_err_title => 'Učitavanje džamija nije uspjelo';
 
   @override
-  String get search_slow => 'Still looking. Your connection is slow.';
+  String get search_slow => 'Još tražimo. Tvoja veza je spora.';
 
   @override
-  String get search_more_mosques => 'More mosques';
+  String get search_more_mosques => 'Više džamija';
 
   @override
-  String get search_mosques_further => 'Mosques further away';
+  String get search_mosques_further => 'Udaljenije džamije';
 
   @override
-  String get search_calculated_times => 'Calculated times';
+  String get search_calculated_times => 'Izračunata vremena';
 
   @override
-  String get onb_mosque_none_title => 'No Mosques Near You';
+  String get onb_mosque_none_title => 'Nema džamija u tvojoj blizini';
 
   @override
   String onb_mosque_none_body(String city) {
-    return 'We’ll use prayer times calculated for $city.';
+    return 'Koristit ćemo namaska vremena izračunata za mjesto $city.';
   }
 
   @override
   String onb_mosque_continue_city(String city) {
-    return 'Continue with $city';
+    return 'Nastavi: $city';
   }
 
   @override
@@ -6205,18 +6204,20 @@ class AppLocalizationsBs extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'Show $count mosques',
-      one: 'Show $count mosque',
+      other: 'Prikaži $count džamija',
+      few: 'Prikaži $count džamije',
+      one: 'Prikaži $count džamiju',
     );
     return '$_temp0';
   }
 
   @override
-  String get search_filter_more => 'All services';
+  String get search_filter_more => 'Sve usluge';
 
   @override
-  String get search_filter_none => 'No mosques here match your filters.';
+  String get search_filter_none =>
+      'Nijedna džamija ovdje ne odgovara tvojim filterima.';
 
   @override
-  String get search_filter_clear => 'Clear filters';
+  String get search_filter_clear => 'Očisti filtere';
 }

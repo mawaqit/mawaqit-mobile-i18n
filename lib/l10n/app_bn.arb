@@ -5273,5 +5273,127 @@
     "recite_slip_vowel_as": "এখানে হরকতটি দেখে নিন: এটি {letter}। এটি {heard}-এর মতো শোনা গেছে।",
     "@recite_slip_vowel_as": {
         "description": "Recite from memory: explains a mistake. Vowel = haraka. {letter} = the Arabic letter with its haraka as in the text, {heard} = the same letter with the haraka that was heard. Say \"sounded like\", never \"you said\": the phone can be wrong."
+    },
+    "search_page_title": "একটি মসজিদ খুঁজুন",
+    "@search_page_title": {
+        "description": "Mosque search: title at the top of the search page opened from Home. Screen readers also read it when the search sheet opens."
+    },
+    "onb_mosque_title": "আপনার মসজিদ বেছে নিন",
+    "@onb_mosque_title": {
+        "description": "Onboarding: title of the mosque step. Same style as onb_location_title and onb_notif_title."
+    },
+    "search_nearest": "আপনার সবচেয়ে কাছে",
+    "@search_nearest": {
+        "description": "Mosque search: heading over the card of the one mosque nearest to the user."
+    },
+    "search_others_in_city": "{city}-এর অন্যান্য মসজিদ",
+    "@search_others_in_city": {
+        "description": "Mosque search: heading over the list of the other mosques, below the nearest one. {city} = the city the user is in.",
+        "placeholders": {
+            "city": {
+                "type": "String",
+                "example": "Lyon"
+            }
+        }
+    },
+    "search_others_nearby": "কাছাকাছি অন্যান্য মসজিদ",
+    "@search_others_nearby": {
+        "description": "Mosque search: same heading as search_others_in_city, when the city is not known."
+    },
+    "search_map": "মানচিত্র",
+    "@search_map": {
+        "description": "Mosque search: button that switches from the list to the map. The other side of the switch is \"List\". A noun."
+    },
+    "search_find_on_map": "মানচিত্রে মসজিদ খুঁজুন",
+    "@search_find_on_map": {
+        "description": "Mosque search: heading over a map, and screen reader label of the button that opens the map full screen."
+    },
+    "search_for_query": "“{query}” খুঁজুন",
+    "@search_for_query": {
+        "description": "Mosque search: first row of the suggestions while typing; a tap runs the search. {query} = what the user typed. Use the quotation marks of your language.",
+        "placeholders": {
+            "query": {
+                "type": "String",
+                "example": "Al-Noor"
+            }
+        }
+    },
+    "search_type_hint": "মসজিদের নাম, শহর বা পোস্টকোড লিখুন, তারপর অনুসন্ধান চাপুন।",
+    "@search_type_hint": {
+        "description": "Mosque search: hint before anything was searched. \"Search\" is the search key on the phone keyboard."
+    },
+    "search_no_results_hint": "অন্য নাম দিয়ে চেষ্টা করুন, অথবা একটি শহর খুঁজুন।",
+    "@search_no_results_hint": {
+        "description": "Mosque search: second line under the message that no mosque was found for the typed text."
+    },
+    "search_offline_body": "মসজিদ খুঁজতে ইন্টারনেটে সংযুক্ত হোন।",
+    "@search_offline_body": {
+        "description": "Mosque search: second line under \"No internet connection\"."
+    },
+    "search_err_title": "মসজিদ লোড করা যায়নি",
+    "@search_err_title": {
+        "description": "Mosque search: title when the phone is online but the search failed. Below it: \"Something went wrong. Try again.\""
+    },
+    "search_slow": "এখনও খোঁজা হচ্ছে। আপনার সংযোগ ধীর।",
+    "@search_slow": {
+        "description": "Mosque search: shown while loading, when the search takes longer than usual."
+    },
+    "search_more_mosques": "আরও মসজিদ",
+    "@search_more_mosques": {
+        "description": "Mosque search: heading over a list of further mosques, which can be anywhere. No number."
+    },
+    "search_mosques_further": "আরও দূরের মসজিদ",
+    "@search_mosques_further": {
+        "description": "Onboarding, when no mosque is near the user: heading over the mosques that are further away."
+    },
+    "search_calculated_times": "হিসাবকৃত সময়",
+    "@search_calculated_times": {
+        "description": "Mosque search: second line on the card of a city. Its prayer times are calculated, not set by a mosque."
+    },
+    "onb_mosque_none_title": "আপনার কাছাকাছি কোনো মসজিদ নেই",
+    "@onb_mosque_none_title": {
+        "description": "Onboarding and mosque search: title when there is no mosque near the user. Same style as onb_mosque_title."
+    },
+    "onb_mosque_none_body": "আমরা {city}-এর জন্য হিসাব করা নামাজের সময় ব্যবহার করব।",
+    "@onb_mosque_none_body": {
+        "description": "Onboarding: text under onb_mosque_none_title. {city} = the city the user is in.",
+        "placeholders": {
+            "city": {
+                "type": "String",
+                "example": "Lyon"
+            }
+        }
+    },
+    "onb_mosque_continue_city": "{city} দিয়ে চালিয়ে যান",
+    "@onb_mosque_continue_city": {
+        "description": "Onboarding, when no mosque is near: Continue button. Goes on with the calculated prayer times of {city}.",
+        "placeholders": {
+            "city": {
+                "type": "String",
+                "example": "Lyon"
+            }
+        }
+    },
+    "search_filter_show": "{count, plural, one{{count}টি মসজিদ দেখুন} other{{count}টি মসজিদ দেখুন}}",
+    "@search_filter_show": {
+        "description": "Mosque search, services filter: main button. Closes the filter and shows the mosques that match (ICU plural; {count} can be 0).",
+        "placeholders": {
+            "count": {
+                "type": "int",
+                "example": "5"
+            }
+        }
+    },
+    "search_filter_more": "সব সেবা",
+    "@search_filter_more": {
+        "description": "Mosque search: last button in the row of filters. Opens the list of all mosque services (parking, women’s area, ...)."
+    },
+    "search_filter_none": "এখানে কোনো মসজিদ আপনার ফিল্টারের সাথে মেলে না।",
+    "@search_filter_none": {
+        "description": "Mosque search: shown when no mosque in the list has all the chosen services."
+    },
+    "search_filter_clear": "ফিল্টার মুছুন",
+    "@search_filter_clear": {
+        "description": "Mosque search: button that turns all the filters off. A verb."
     }
 }

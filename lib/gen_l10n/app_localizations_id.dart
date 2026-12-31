@@ -6049,71 +6049,70 @@ class AppLocalizationsId extends AppLocalizations {
   }
 
   @override
-  String get search_page_title => 'Find a mosque';
+  String get search_page_title => 'Cari masjid';
 
   @override
-  String get onb_mosque_title => 'Choose Your Mosque';
+  String get onb_mosque_title => 'Pilih masjidmu';
 
   @override
-  String get search_nearest => 'Nearest to you';
+  String get search_nearest => 'Terdekat denganmu';
 
   @override
   String search_others_in_city(String city) {
-    return 'Other mosques in $city';
+    return 'Masjid lain di $city';
   }
 
   @override
-  String get search_others_nearby => 'Other mosques nearby';
+  String get search_others_nearby => 'Masjid lain di sekitar';
 
   @override
-  String get search_map => 'Map';
+  String get search_map => 'Peta';
 
   @override
-  String get search_find_on_map => 'Find a mosque on the map';
+  String get search_find_on_map => 'Cari masjid di peta';
 
   @override
   String search_for_query(String query) {
-    return 'Search for “$query”';
+    return 'Cari “$query”';
   }
 
   @override
   String get search_type_hint =>
-      'Type a mosque name, city or postcode, then tap Search.';
+      'Ketik nama masjid, kota, atau kode pos, lalu ketuk Cari.';
 
   @override
-  String get search_no_results_hint =>
-      'Try another name, or search for a city.';
+  String get search_no_results_hint => 'Coba nama lain, atau cari kota.';
 
   @override
   String get search_offline_body =>
-      'Connect to the internet to search for mosques.';
+      'Sambungkan ke internet untuk mencari masjid.';
 
   @override
-  String get search_err_title => 'Couldn’t load mosques';
+  String get search_err_title => 'Gagal memuat masjid';
 
   @override
-  String get search_slow => 'Still looking. Your connection is slow.';
+  String get search_slow => 'Masih mencari. Koneksimu lambat.';
 
   @override
-  String get search_more_mosques => 'More mosques';
+  String get search_more_mosques => 'Masjid lainnya';
 
   @override
-  String get search_mosques_further => 'Mosques further away';
+  String get search_mosques_further => 'Masjid yang lebih jauh';
 
   @override
-  String get search_calculated_times => 'Calculated times';
+  String get search_calculated_times => 'Waktu hasil perhitungan';
 
   @override
-  String get onb_mosque_none_title => 'No Mosques Near You';
+  String get onb_mosque_none_title => 'Tidak ada masjid di dekatmu';
 
   @override
   String onb_mosque_none_body(String city) {
-    return 'We’ll use prayer times calculated for $city.';
+    return 'Kami akan memakai waktu salat hasil perhitungan untuk $city.';
   }
 
   @override
   String onb_mosque_continue_city(String city) {
-    return 'Continue with $city';
+    return 'Lanjutkan dengan $city';
   }
 
   @override
@@ -6121,18 +6120,18 @@ class AppLocalizationsId extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'Show $count mosques',
-      one: 'Show $count mosque',
+      other: 'Tampilkan $count masjid',
     );
     return '$_temp0';
   }
 
   @override
-  String get search_filter_more => 'All services';
+  String get search_filter_more => 'Semua layanan';
 
   @override
-  String get search_filter_none => 'No mosques here match your filters.';
+  String get search_filter_none =>
+      'Tidak ada masjid di sini yang cocok dengan filtermu.';
 
   @override
-  String get search_filter_clear => 'Clear filters';
+  String get search_filter_clear => 'Hapus filter';
 }
