@@ -1,5 +1,5 @@
 {
-    "@@locale": "ur",
+    "@@locale": "ur-PK",
     "bottomNavbar_mawaqit": "مواقیت",
     "@bottomNavbar_mawaqit": {
         "description": "_",
@@ -272,7 +272,7 @@
     "remove_this_mosque": "اس مسجد کو ہٹا دو",
     "services": "خدمات",
     "share": "بانٹیں",
-    "itinerary": "سفر نامہ",
+    "itinerary": "راستہ",
     "call": "کال کریں۔",
     "dnd": "پریشان نہ کرو",
     "battery_optimize": "بیٹری کی اصلاح",
