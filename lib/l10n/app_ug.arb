@@ -5318,7 +5318,7 @@
             }
         }
     },
-    "search_type_hint": "مەسچىت نامى، شەھەر ياكى پوچتا نومۇرىنى كىرگۈزۈپ، ئاندىن «ئىزدە» نى چېكىڭ.",
+    "search_type_hint": "مەسچىت نامى، شەھەر ياكى پوچتا نومۇرىنى كىرگۈزۈڭ.",
     "@search_type_hint": {
         "description": "Mosque search: hint before anything was searched. \"Search\" is the search key on the phone keyboard."
     },
