@@ -348,7 +348,7 @@ class AppLocalizationsBn extends AppLocalizations {
   String get share => 'শেয়ার করুন';
 
   @override
-  String get itinerary => 'ভ্রমণসূচী';
+  String get itinerary => 'দিকনির্দেশনা';
 
   @override
   String get call => 'কল';

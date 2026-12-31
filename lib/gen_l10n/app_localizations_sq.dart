@@ -352,7 +352,7 @@ class AppLocalizationsSq extends AppLocalizations {
   String get share => 'Shpërndaj';
 
   @override
-  String get itinerary => 'Harta';
+  String get itinerary => 'Udhëzime';
 
   @override
   String get call => 'Thirrni';
@@ -2687,7 +2687,7 @@ class AppLocalizationsSq extends AppLocalizations {
   String get admin_sessionExpired => 'Sesioni juaj ka skaduar.';
 
   @override
-  String get admin_myMosques => 'Xhamitë që administroj';
+  String get admin_myMosques => 'Xhamitë e mia';
 
   @override
   String get admin_logOut => 'Dilni nga llogaria';

@@ -354,7 +354,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get share => 'Compartir';
 
   @override
-  String get itinerary => 'Itinerario';
+  String get itinerary => 'Cómo llegar';
 
   @override
   String get call => 'Llamar';
