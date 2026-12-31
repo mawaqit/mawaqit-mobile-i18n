@@ -71,8 +71,8 @@
         "type": "text"
     },
     "settings_PrayerNotifications": "Prayer Notifications",
-    "settings_PrayerPreNotifications": "Pre-Prayer notification",
-    "settings_ShuruqPreNotifications": "Pre-Shuruq notification",
+    "settings_PrayerPreNotifications": "Reminder before prayer",
+    "settings_ShuruqPreNotifications": "Reminder before sunrise",
     "settings_Calculations": "Calculations",
     "settings_RateOurApp": "Rate our app",
     "@settings_RateOurApp": {
@@ -272,7 +272,7 @@
     "remove_this_mosque": "Remove this mosque",
     "services": "Services",
     "share": "Share",
-    "itinerary": "Itinerary",
+    "itinerary": "Directions",
     "call": "Call",
     "dnd": "Do Not Disturb",
     "battery_optimize": "Battery Optimization",
@@ -341,7 +341,7 @@
         "description": "_",
         "type": "text"
     },
-    "announcement_Type_FlashInfo": "Flash Info",
+    "announcement_Type_FlashInfo": "Message from the mosque",
     "@announcement_Type_FlashInfo": {
         "description": "_",
         "type": "text"
@@ -691,7 +691,7 @@
         "description": "_",
         "type": "text"
     },
-    "calendar_download_permission_refused": "Download permission refused definitely, please allow download",
+    "calendar_download_permission_refused": "Download not allowed. Turn on the permission in your phone settings.",
     "@calendar_download_permission_refused": {
         "description": "_",
         "type": "text"
@@ -810,7 +810,7 @@
     "error_download_quran_failed": "Failed to download Quran",
     "downloading_quran": "Downloading Quran...",
     "processing": "Processing...",
-    "copied_to_clipboard": "Copied to your clipboard !",
+    "copied_to_clipboard": "Copied",
     "download_quran_popup_title": "Last touch ups",
     "download_quran_popup_downloading_1": "We need to download the pages of the Quran, it will only take a few seconds. We will use your mobile data, switch to Wi-Fi if needed.",
     "download_quran_popup_downloading_2": "We are preparing the Qur’an just for you, please wait a few seconds!",
@@ -824,7 +824,7 @@
     "download_failed": "Download Failed",
     "download_pages": "Download the pages",
     "notification": "Notification",
-    "notification_not_supported_below_7": "You could not receive Adhan or prayer times notifications as your device uses Android 7 or lower.",
+    "notification_not_supported_below_7": "You can't receive Adhan or prayer notifications because your phone runs Android 7 or older.",
     "battery_optimization": "Battery optimization",
     "battery_optimization_subtitle": "To receive prayer notifications seamlessly, you must turn off battery optimization for MAWAQIT.",
     "allow": "Allow",
@@ -835,7 +835,7 @@
     "disable": "OFF",
     "do_not_show_again": "Don't show it again",
     "force_notification_title": "MAWAQIT is active to ensure the prayer notifications are triggered at the correct time.",
-    "force_notification_body": "Verily, the prayer is enjoined on the believers at fixed hours. Nisa(103)",
+    "force_notification_body": "Verily, the prayer is enjoined on the believers at fixed hours. (An-Nisa 4:103)",
     "force_notification_dialog1_body": "By enabling this option, the application will stay active to ensure the prayer notifications are triggered at the correct time without delay.The MAWAQIT Application will be active only for that purpose, and you can turn off that option anytime from the settings.",
     "force_notification_dialog2_body": "After enabling the 'Force Notifications' swipe down the notification tray you see this notification there",
     "notification_debugging": "Notification Debugging",
@@ -872,7 +872,7 @@
     "news": "News",
     "calendar": "Calendar",
     "system": "System",
-    "change_mosque_order": "Drag and drop mosques to change order and to set the main mosque",
+    "change_mosque_order": "Drag a mosque to change the order. The first one is your main mosque.",
     "remove": "Remove",
     "save": "Save",
     "main_mosque": "Main mosque",
@@ -978,7 +978,7 @@
     "@device_audio_not_found": {
         "description": "-> device_audio_not_found"
     },
-    "device_media": "Device Media",
+    "device_media": "My audio files",
     "@device_media": {
         "description": "-> device_media"
     },
@@ -1160,7 +1160,7 @@
     "@three_sixty_setting": {
         "description": "-> three_sixty_setting"
     },
-    "behavior": "Behavior",
+    "behavior": "Open on the circle",
     "@behavior": {
         "description": "-> behavior"
     },
@@ -2437,7 +2437,7 @@
     "@onb_done_finish_error": {
         "description": "Onboarding redesign (phase 5): All Set snackbar when finishing onboarding fails; Bismillah can be tapped again."
     },
-    "wt_layout_choices": "Choose your layout: 360, grid or list.",
+    "wt_layout_choices": "Choose your layout: 360, grid, list or calm.",
     "@wt_layout_choices": {
         "description": "Feature walkthrough, session 2, part 2: tooltip over the 360 / grid / list buttons in the side layout panel. Reuses the term \"Layout\" (key layout)."
     },
@@ -3687,7 +3687,7 @@
     "@layout_360": {
         "description": "Home view menu: the name of the 360 dial layout, listed with Grid and List (keys grid, list). Keep the number 360; write it in your language's usual digits."
     },
-    "edit_home": "Edit Home",
+    "edit_home": "Customize Home",
     "@edit_home": {
         "description": "Home view menu item, under 360 / Grid / List: opens the sheet where the user chooses what the Home screen shows. Keep it short, like a menu item."
     },
@@ -4738,7 +4738,7 @@
     "@calm": {
         "description": "Name of a Home layout, next to 360, Grid and List: a quiet view with one circle in the middle. One short word."
     },
-    "calm_center_circle": "Center circle",
+    "calm_center_circle": "Circle style",
     "@calm_center_circle": {
         "description": "Calm layout: title of the sheet where the user picks the circle in the middle of the screen."
     },
@@ -5265,5 +5265,13 @@
     "recite_search_ayah": "Ayah number or words",
     "@recite_search_ayah": {
         "description": "Recite from memory: hint in the search field above the list of ayahs. The user types the number of an ayah, or some of its Arabic words."
+    },
+    "recite_slip_letter_as": "Check the letter {letter} here. It sounded like {heard}.",
+    "@recite_slip_letter_as": {
+        "description": "Recite from memory: explains a mistake. {letter} = the Arabic letter of the text, {heard} = the Arabic letter that was heard instead. Say \"sounded like\", never \"you said\": the phone can be wrong."
+    },
+    "recite_slip_vowel_as": "Check the vowel here: it is {letter}. It sounded like {heard}.",
+    "@recite_slip_vowel_as": {
+        "description": "Recite from memory: explains a mistake. Vowel = haraka. {letter} = the Arabic letter with its haraka as in the text, {heard} = the same letter with the haraka that was heard. Say \"sounded like\", never \"you said\": the phone can be wrong."
     }
 }

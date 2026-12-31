@@ -6048,4 +6048,14 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get recite_search_ayah => 'Ayet numarası veya kelimeler';
+
+  @override
+  String recite_slip_letter_as(Object heard, Object letter) {
+    return 'Buradaki $letter harfini kontrol edin. $heard gibi duyuldu.';
+  }
+
+  @override
+  String recite_slip_vowel_as(Object heard, Object letter) {
+    return 'Buradaki harekeyi kontrol edin: $letter olmalı. $heard gibi duyuldu.';
+  }
 }

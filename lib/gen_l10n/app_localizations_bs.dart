@@ -6121,4 +6121,14 @@ class AppLocalizationsBs extends AppLocalizations {
 
   @override
   String get recite_search_ayah => 'Broj ajeta ili riječi';
+
+  @override
+  String recite_slip_letter_as(Object heard, Object letter) {
+    return 'Provjerite harf $letter ovdje. Zvučao je kao $heard.';
+  }
+
+  @override
+  String recite_slip_vowel_as(Object heard, Object letter) {
+    return 'Provjerite vokal ovdje: treba biti $letter. Zvučao je kao $heard.';
+  }
 }

@@ -6060,4 +6060,14 @@ class AppLocalizationsBn extends AppLocalizations {
 
   @override
   String get recite_search_ayah => 'আয়াত নম্বর বা শব্দ';
+
+  @override
+  String recite_slip_letter_as(Object heard, Object letter) {
+    return 'এখানে $letter হরফটি দেখে নিন। এটি $heard-এর মতো শোনা গেছে।';
+  }
+
+  @override
+  String recite_slip_vowel_as(Object heard, Object letter) {
+    return 'এখানে হরকতটি দেখে নিন: এটি $letter। এটি $heard-এর মতো শোনা গেছে।';
+  }
 }

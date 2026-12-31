@@ -5265,5 +5265,13 @@
     "recite_search_ayah": "ژمارەی ئایەت یان وشەکانی",
     "@recite_search_ayah": {
         "description": "Recite from memory: hint in the search field above the list of ayahs. The user types the number of an ayah, or some of its Arabic words."
+    },
+    "recite_slip_letter_as": "لێرەدا سەیری پیتی «{letter}» بکە. وەک «{heard}» بیسترا.",
+    "@recite_slip_letter_as": {
+        "description": "Recite from memory: explains a mistake. {letter} = the Arabic letter of the text, {heard} = the Arabic letter that was heard instead. Say \"sounded like\", never \"you said\": the phone can be wrong."
+    },
+    "recite_slip_vowel_as": "لێرەدا سەیری بزوێنەکە بکە: «{letter}»ە. وەک «{heard}» بیسترا.",
+    "@recite_slip_vowel_as": {
+        "description": "Recite from memory: explains a mistake. Vowel = haraka. {letter} = the Arabic letter with its haraka as in the text, {heard} = the same letter with the haraka that was heard. Say \"sounded like\", never \"you said\": the phone can be wrong."
     }
 }

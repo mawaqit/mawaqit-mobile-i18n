@@ -6163,4 +6163,14 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get recite_search_ayah => 'Номер аята или слова';
+
+  @override
+  String recite_slip_letter_as(Object heard, Object letter) {
+    return 'Проверьте здесь букву $letter. Она прозвучала как $heard.';
+  }
+
+  @override
+  String recite_slip_vowel_as(Object heard, Object letter) {
+    return 'Проверьте здесь гласный: должно быть $letter. Прозвучало как $heard.';
+  }
 }

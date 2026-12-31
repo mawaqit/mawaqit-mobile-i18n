@@ -6111,4 +6111,14 @@ class AppLocalizationsSq extends AppLocalizations {
 
   @override
   String get recite_search_ayah => 'Numri i ajetit ose fjalë';
+
+  @override
+  String recite_slip_letter_as(Object heard, Object letter) {
+    return 'Kontrolloni shkronjën $letter këtu. Tingëlloi si $heard.';
+  }
+
+  @override
+  String recite_slip_vowel_as(Object heard, Object letter) {
+    return 'Kontrolloni zanoren këtu: është $letter. Tingëlloi si $heard.';
+  }
 }

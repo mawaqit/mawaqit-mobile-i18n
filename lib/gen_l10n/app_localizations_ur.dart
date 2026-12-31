@@ -6054,4 +6054,14 @@ class AppLocalizationsUr extends AppLocalizations {
 
   @override
   String get recite_search_ayah => 'آیت نمبر یا الفاظ';
+
+  @override
+  String recite_slip_letter_as(Object heard, Object letter) {
+    return 'یہاں حرف «$letter» دیکھیں۔ یہ «$heard» جیسا سنائی دیا۔';
+  }
+
+  @override
+  String recite_slip_vowel_as(Object heard, Object letter) {
+    return 'یہاں حرکت دیکھیں: یہ «$letter» ہے۔ یہ «$heard» جیسی سنائی دی۔';
+  }
 }

@@ -54,10 +54,10 @@ class AppLocalizationsFr extends AppLocalizations {
   String get settings_PrayerNotifications => 'Notifications de prière';
 
   @override
-  String get settings_PrayerPreNotifications => 'Notification avant prière';
+  String get settings_PrayerPreNotifications => 'Rappel avant la prière';
 
   @override
-  String get settings_ShuruqPreNotifications => 'Notification avant Shuruq';
+  String get settings_ShuruqPreNotifications => 'Rappel avant le Chourouk';
 
   @override
   String get settings_Calculations => 'Méthode de calcul';
@@ -345,10 +345,10 @@ class AppLocalizationsFr extends AppLocalizations {
   String get add_this_mosque => 'Ajouter cette mosquée';
 
   @override
-  String get remove_this_mosque => 'Supprimer cette mosquée';
+  String get remove_this_mosque => 'Retirer cette mosquée';
 
   @override
-  String get services => 'Prestations de service';
+  String get services => 'Services';
 
   @override
   String get share => 'Partager';
@@ -357,7 +357,7 @@ class AppLocalizationsFr extends AppLocalizations {
   String get itinerary => 'Itinéraire';
 
   @override
-  String get call => 'Appel';
+  String get call => 'Appeler';
 
   @override
   String get dnd => 'Ne pas déranger';
@@ -435,7 +435,7 @@ class AppLocalizationsFr extends AppLocalizations {
   String get announcement_Type_Video => 'Vidéo';
 
   @override
-  String get announcement_Type_FlashInfo => 'Flash Info';
+  String get announcement_Type_FlashInfo => 'Message de la mosquée';
 
   @override
   String get mosque_DonateText1 => 'DONNEZ';
@@ -1070,7 +1070,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get force_notification_body =>
-      'En vérité, la prière est enjointe aux croyants à heures fixes. Nis(103)';
+      'En vérité, la prière est enjointe aux croyants à heures fixes. (An-Nisa 4:103)';
 
   @override
   String get force_notification_dialog1_body =>
@@ -1186,7 +1186,7 @@ class AppLocalizationsFr extends AppLocalizations {
   String get information => 'Information';
 
   @override
-  String get news => 'Actualité';
+  String get news => 'Actualités';
 
   @override
   String get calendar => 'Calendrier';
@@ -1196,7 +1196,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get change_mosque_order =>
-      'Faites glisser et déposer les mosquées pour changer l\'ordre et définir la mosquée principale';
+      'Faites glisser une mosquée pour changer l’ordre. La première est votre mosquée principale.';
 
   @override
   String get remove => 'Retirer';
@@ -1427,7 +1427,7 @@ class AppLocalizationsFr extends AppLocalizations {
   String get device_audio_not_found => 'Appareil audio introuvable';
 
   @override
-  String get device_media => 'Média de l\'appareil';
+  String get device_media => 'Mes fichiers audio';
 
   @override
   String get add_new_audio => 'Ajouter un nouveau fichier audio';
@@ -1537,7 +1537,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get prayer_times_set_by_mosque =>
-      'Les temps de prière sont fixés par la mosquée, pas par MAWAQIT';
+      'Les horaires de prière et toutes les informations ici sont fixés par la mosquée, pas par MAWAQIT';
 
   @override
   String get hasan_nahi => 'Hasan Nahi';
@@ -1797,13 +1797,13 @@ class AppLocalizationsFr extends AppLocalizations {
   String get three_sixty_setting => 'Réglages 360';
 
   @override
-  String get behavior => 'Comportement';
+  String get behavior => 'Prière ouverte sur le cercle';
 
   @override
   String get next_prayer_open => 'Prochaine prière';
 
   @override
-  String get all_prayer_closed => 'Tous fermés';
+  String get all_prayer_closed => 'Toutes fermées';
 
   @override
   String get recomended_next_prayer =>
@@ -3753,7 +3753,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get wt_layout_choices =>
-      'Choisissez votre disposition : 360, grille ou liste.';
+      'Choisissez votre disposition : 360, grille, liste ou calme.';
 
   @override
   String get wt_adhan_bell =>
@@ -4674,7 +4674,7 @@ class AppLocalizationsFr extends AppLocalizations {
   String get layout_360 => '360°';
 
   @override
-  String get edit_home => 'Modifier l’accueil';
+  String get edit_home => 'Personnaliser l’accueil';
 
   @override
   String azkar_repeat_position(int current, int total) {
@@ -5644,7 +5644,7 @@ class AppLocalizationsFr extends AppLocalizations {
   String get calm => 'Calme';
 
   @override
-  String get calm_center_circle => 'Cercle central';
+  String get calm_center_circle => 'Style du cercle';
 
   @override
   String get calm_only_countdown => 'Afficher seulement le compte à rebours';
@@ -6148,4 +6148,14 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get recite_search_ayah => 'Numéro ou mots du verset';
+
+  @override
+  String recite_slip_letter_as(Object heard, Object letter) {
+    return 'Vérifiez la lettre $letter ici. Elle ressemblait à $heard.';
+  }
+
+  @override
+  String recite_slip_vowel_as(Object heard, Object letter) {
+    return 'Vérifiez la voyelle ici : c’est $letter. Elle ressemblait à $heard.';
+  }
 }

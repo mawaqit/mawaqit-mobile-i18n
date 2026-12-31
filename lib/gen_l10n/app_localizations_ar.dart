@@ -21,7 +21,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get bottomNavbar_search => 'بحث';
 
   @override
-  String get bottomNavbar_settings => 'إعدادات';
+  String get bottomNavbar_settings => 'الإعدادات';
 
   @override
   String get settings_ThemeAuto => 'تلقائي';
@@ -54,16 +54,16 @@ class AppLocalizationsAr extends AppLocalizations {
   String get settings_PrayerNotifications => 'إشعارات الصلاة';
 
   @override
-  String get settings_PrayerPreNotifications => 'إشعارات قبل الصلاة';
+  String get settings_PrayerPreNotifications => 'تذكير قبل الصلاة';
 
   @override
-  String get settings_ShuruqPreNotifications => 'إشعارات قبل الشروق';
+  String get settings_ShuruqPreNotifications => 'تذكير قبل الشروق';
 
   @override
   String get settings_Calculations => 'طريقة الحساب';
 
   @override
-  String get settings_RateOurApp => 'قيم تطبيقنا';
+  String get settings_RateOurApp => 'قيّم التطبيق';
 
   @override
   String get settings_WhatsNew => 'ما هو الجديد ؟';
@@ -87,10 +87,10 @@ class AppLocalizationsAr extends AppLocalizations {
   String get settings_CheckForUpdates => 'تحقق من وجود تحديثات';
 
   @override
-  String get settings_Credits => 'الاعتمادات';
+  String get settings_Credits => 'شكر وتقدير';
 
   @override
-  String get settings_AboutUs => 'معلومات عنا';
+  String get settings_AboutUs => 'من نحن';
 
   @override
   String get settings_language_ar => 'العربية';
@@ -347,7 +347,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get share => 'شارك';
 
   @override
-  String get itinerary => 'اذهب';
+  String get itinerary => 'الاتجاهات';
 
   @override
   String get call => 'اتصل';
@@ -425,7 +425,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get announcement_Type_Video => 'فيديو';
 
   @override
-  String get announcement_Type_FlashInfo => 'رسالة الفلاش';
+  String get announcement_Type_FlashInfo => 'رسالة من المسجد';
 
   @override
   String get mosque_DonateText1 => 'تبرع';
@@ -440,7 +440,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get mosque_PrayerTimes => 'أوقات الصلاة';
 
   @override
-  String get mosque_Website => 'الموقع إلكتروني';
+  String get mosque_Website => 'الموقع الإلكتروني';
 
   @override
   String get mosque_Address => 'العنوان';
@@ -449,7 +449,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get mosque_Phone => 'الهاتف';
 
   @override
-  String get mosque_Email => 'البريد إلكتروني';
+  String get mosque_Email => 'البريد الإلكتروني';
 
   @override
   String get mosque_ByMawaqit => 'صنع مواقيت https://mawaqit.net';
@@ -594,7 +594,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get done => 'تم';
 
   @override
-  String get ok => 'نعم';
+  String get ok => 'حسنًا';
 
   @override
   String get km => 'كم';
@@ -652,7 +652,7 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get calendar_download_permission_refused =>
-      'رفض إذن التحميل بالتأكيد، يرجى السماح للتحميل';
+      'لم يُسمح بالتنزيل. فعّل الإذن من إعدادات الهاتف';
 
   @override
   String get calendar_downloading => 'يتم الآن تنزيل التقويم...';
@@ -956,10 +956,10 @@ class AppLocalizationsAr extends AppLocalizations {
   String get downloading_quran => '...جاري تحميل القرآن';
 
   @override
-  String get processing => '...يتم المعالجة';
+  String get processing => 'جارٍ المعالجة...';
 
   @override
-  String get copied_to_clipboard => 'النسخ الى الحافظة';
+  String get copied_to_clipboard => 'تم النسخ';
 
   @override
   String get download_quran_popup_title => 'اللمسات الأخيرة';
@@ -1007,7 +1007,7 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get notification_not_supported_below_7 =>
-      'لم تتمكن من تلقي إخطارات بأوقات الفناء أو الصلاة لأن جهازك يستخدم أندرويد 7 أو أقل.';
+      'لا يمكنك تلقي إشعارات الأذان أو أوقات الصلاة لأن جهازك يعمل بنظام أندرويد 7 أو أقدم';
 
   @override
   String get battery_optimization => 'تحسين البطارية';
@@ -1044,7 +1044,7 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get force_notification_body =>
-      'إِنَّ الصَّلَاةَ كَانَتْ عَلَى الْمُؤْمِنِينَ كِتَابًا مَّوْقُوتًا النّساء(103)';
+      'إِنَّ الصَّلَاةَ كَانَتْ عَلَى الْمُؤْمِنِينَ كِتَابًا مَّوْقُوتًا (النساء: 103)';
 
   @override
   String get force_notification_dialog1_body =>
@@ -1162,7 +1162,7 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get change_mosque_order =>
-      'اسحب وافلت المساجد لتغيير الترتيب ولتعيين المسجد الرئيسي';
+      'اسحب المسجد لتغيير ترتيبه. الأول هو مسجدك الرئيسي.';
 
   @override
   String get remove => 'إزالة';
@@ -1177,13 +1177,13 @@ class AppLocalizationsAr extends AppLocalizations {
   String get mosques => 'المساجد';
 
   @override
-  String get no_news => 'لا يوجد اخبار من المسجد';
+  String get no_news => 'لا توجد أخبار من المسجد';
 
   @override
   String get mawaqit_notification => 'إشعارات مواقيت';
 
   @override
-  String get no_mawaqit_notification => 'لا يوجد إشعارات من مواقيت';
+  String get no_mawaqit_notification => 'لا توجد إشعارات من مواقيت';
 
   @override
   String get meccan => 'مكية';
@@ -1339,7 +1339,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get set_notification_for_all_parayer => 'تعيين هذا لكل الصلوات';
 
   @override
-  String get powered_by_mawaqit => 'مدعوم من مواقيت';
+  String get powered_by_mawaqit => 'بواسطة مواقيت';
 
   @override
   String get adjust_hijri_date => 'ضبط التاريخ الهجري';
@@ -1367,7 +1367,7 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get highlight_next_prayer_after_Iqama =>
-      'تحديد الصلاة التالية بعد الإقامة';
+      'إبراز الصلاة التالية بعد الإقامة';
 
   @override
   String get helmi_nasr => 'د. حلمي نصر';
@@ -1388,7 +1388,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get device_audio_not_found => 'لم يتم العثور على صوت الجهاز';
 
   @override
-  String get device_media => 'وسائط الجهاز';
+  String get device_media => 'ملفاتي الصوتية';
 
   @override
   String get add_new_audio => 'إضافة ملف صوتي جديد';
@@ -1475,7 +1475,7 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get select_device_audo_for_ios_propmpt =>
-      'حدد ملف صوتي، وسنقوم بتحويله إلى تنسيق متوافق مع نظام التشغيل iOS بينما نقطعه إلى 30 ثانية بسبب قيود منصة iOS.';
+      'اختر ملفًا صوتيًا، وسنحوّله إلى صيغة تناسب iOS ونقصّه إلى 30 ثانية، وهو الحد الذي يسمح به iOS.';
 
   @override
   String get confirm_deletion => 'تأكيد الحذف';
@@ -1495,7 +1495,7 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get prayer_times_set_by_mosque =>
-      'يتم تعيين أوقات الصلاة من قبل المسجد، وليس من قبل مواقيت';
+      'المسجد هو من يحدد أوقات الصلاة وجميع المعلومات هنا، وليس مواقيت';
 
   @override
   String get hasan_nahi => 'حسن ناهي';
@@ -1753,13 +1753,13 @@ class AppLocalizationsAr extends AppLocalizations {
   String get three_sixty_setting => 'إعدادات مواقيت 360';
 
   @override
-  String get behavior => 'نمط الفتح';
+  String get behavior => 'الصلاة المفتوحة على الدائرة';
 
   @override
   String get next_prayer_open => 'الصلاة التالية';
 
   @override
-  String get all_prayer_closed => 'إغلاق الكل';
+  String get all_prayer_closed => 'الكل مغلق';
 
   @override
   String get recomended_next_prayer => 'موصى به: الصلاة التالية فقط';
@@ -1833,7 +1833,7 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get calendar_select_for_mawaqit =>
-      'اختر التقويم الذي تريد عرضه على مواقيت 360';
+      'اختر التقويمات التي تريد عرضها على مواقيت 360';
 
   @override
   String get calendar_enable_all => 'تفعيل الكل';
@@ -1931,7 +1931,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get real_time_weather => 'الطقس في الوقت الحقيقي\n';
 
   @override
-  String get layout => 'أنماط';
+  String get layout => 'طريقة العرض';
 
   @override
   String get list => 'قائمة';
@@ -2109,7 +2109,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get enter_ayah_num => 'أدخل رقم الآية';
 
   @override
-  String get help => 'مساعدة';
+  String get help => 'المساعدة';
 
   @override
   String get sofian_s_siregar => 'صوفيان س. سيريجار';
@@ -2469,7 +2469,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get semantic_next_month => 'الشهر التالي';
 
   @override
-  String get semantic_view_image => 'عرض الصوره';
+  String get semantic_view_image => 'عرض الصورة';
 
   @override
   String get access_location_details =>
@@ -3669,7 +3669,8 @@ class AppLocalizationsAr extends AppLocalizations {
   String get onb_done_finish_error => 'حدث خطأ ما. حاول مرة أخرى.';
 
   @override
-  String get wt_layout_choices => 'اختر النمط: 360 أو شبكة أو قائمة.';
+  String get wt_layout_choices =>
+      'اختر طريقة العرض: 360 أو شبكة أو قائمة أو هادئ.';
 
   @override
   String get wt_adhan_bell => 'اضغط على الجرس لاختيار الأذان لهذه الصلاة.';
@@ -4596,7 +4597,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get layout_360 => '360';
 
   @override
-  String get edit_home => 'تعديل الرئيسية';
+  String get edit_home => 'تخصيص الشاشة الرئيسية';
 
   @override
   String azkar_repeat_position(int current, int total) {
@@ -5158,7 +5159,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get undo => 'تراجع';
 
   @override
-  String get make_main => 'اجعله الرئيسي';
+  String get make_main => 'تعيين كمسجد رئيسي';
 
   @override
   String get make_main_confirm_title => 'جعله مسجدك الرئيسي؟';
@@ -5619,7 +5620,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get calm => 'هادئ';
 
   @override
-  String get calm_center_circle => 'الدائرة الوسطى';
+  String get calm_center_circle => 'شكل الدائرة';
 
   @override
   String get calm_only_countdown => 'إظهار العد التنازلي فقط';
@@ -6134,4 +6135,14 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get recite_search_ayah => 'رقم الآية أو كلمات منها';
+
+  @override
+  String recite_slip_letter_as(Object heard, Object letter) {
+    return 'راجع حرف «$letter» هنا، فقد سُمع كأنه «$heard».';
+  }
+
+  @override
+  String recite_slip_vowel_as(Object heard, Object letter) {
+    return 'راجع الحركة هنا: هي «$letter»، وقد سُمعت كأنها «$heard».';
+  }
 }
