@@ -5318,7 +5318,7 @@
             }
         }
     },
-    "search_type_hint": "Scrivi il nome di una moschea, una città o un CAP, poi tocca Cerca.",
+    "search_type_hint": "Scrivi il nome di una moschea, una città o un CAP.",
     "@search_type_hint": {
         "description": "Mosque search: hint before anything was searched. \"Search\" is the search key on the phone keyboard."
     },
