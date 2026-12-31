@@ -6067,4 +6067,14 @@ class AppLocalizationsUg extends AppLocalizations {
 
   @override
   String get recite_search_ayah => 'ئايەت نومۇرى ياكى سۆزلىرى';
+
+  @override
+  String recite_slip_letter_as(Object heard, Object letter) {
+    return 'بۇ يەردىكى «$letter» ھەرپىنى تەكشۈرۈڭ. «$heard» دەك ئاڭلاندى.';
+  }
+
+  @override
+  String recite_slip_vowel_as(Object heard, Object letter) {
+    return 'بۇ يەردىكى سوزۇق تاۋۇشنى تەكشۈرۈڭ: «$letter» بولىدۇ. «$heard» دەك ئاڭلاندى.';
+  }
 }

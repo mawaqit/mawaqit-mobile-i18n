@@ -6115,4 +6115,14 @@ class AppLocalizationsIt extends AppLocalizations {
 
   @override
   String get recite_search_ayah => 'Numero o parole del versetto';
+
+  @override
+  String recite_slip_letter_as(Object heard, Object letter) {
+    return 'Controlla la lettera $letter qui. Suonava come $heard.';
+  }
+
+  @override
+  String recite_slip_vowel_as(Object heard, Object letter) {
+    return 'Controlla la vocale qui: è $letter. Suonava come $heard.';
+  }
 }

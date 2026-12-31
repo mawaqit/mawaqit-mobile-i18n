@@ -6093,4 +6093,14 @@ class AppLocalizationsNl extends AppLocalizations {
 
   @override
   String get recite_search_ayah => 'Versnummer of woorden';
+
+  @override
+  String recite_slip_letter_as(Object heard, Object letter) {
+    return 'Controleer hier de letter $letter. Die klonk als $heard.';
+  }
+
+  @override
+  String recite_slip_vowel_as(Object heard, Object letter) {
+    return 'Controleer hier de klinker: het is $letter. Het klonk als $heard.';
+  }
 }

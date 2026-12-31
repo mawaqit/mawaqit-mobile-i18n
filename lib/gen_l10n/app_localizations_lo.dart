@@ -54,10 +54,10 @@ class AppLocalizationsLo extends AppLocalizations {
   String get settings_PrayerNotifications => 'Prayer Notifications';
 
   @override
-  String get settings_PrayerPreNotifications => 'Pre-Prayer notification';
+  String get settings_PrayerPreNotifications => 'Reminder before prayer';
 
   @override
-  String get settings_ShuruqPreNotifications => 'Pre-Shuruq notification';
+  String get settings_ShuruqPreNotifications => 'Reminder before sunrise';
 
   @override
   String get settings_Calculations => 'Calculations';
@@ -347,7 +347,7 @@ class AppLocalizationsLo extends AppLocalizations {
   String get share => 'Share';
 
   @override
-  String get itinerary => 'Itinerary';
+  String get itinerary => 'Directions';
 
   @override
   String get call => 'Call';
@@ -426,7 +426,7 @@ class AppLocalizationsLo extends AppLocalizations {
   String get announcement_Type_Video => 'Video';
 
   @override
-  String get announcement_Type_FlashInfo => 'Flash Info';
+  String get announcement_Type_FlashInfo => 'Message from the mosque';
 
   @override
   String get mosque_DonateText1 => 'DONATE';
@@ -655,7 +655,7 @@ class AppLocalizationsLo extends AppLocalizations {
 
   @override
   String get calendar_download_permission_refused =>
-      'Download permission refused definitely, please allow download';
+      'Download not allowed. Turn on the permission in your phone settings.';
 
   @override
   String get calendar_downloading => 'Downloading calendar...';
@@ -973,7 +973,7 @@ class AppLocalizationsLo extends AppLocalizations {
   String get processing => 'Processing...';
 
   @override
-  String get copied_to_clipboard => 'Copied to your clipboard !';
+  String get copied_to_clipboard => 'Copied';
 
   @override
   String get download_quran_popup_title => 'Last touch ups';
@@ -1021,7 +1021,7 @@ class AppLocalizationsLo extends AppLocalizations {
 
   @override
   String get notification_not_supported_below_7 =>
-      'You could not receive Adhan or prayer times notifications as your device uses Android 7 or lower.';
+      'You can\'t receive Adhan or prayer notifications because your phone runs Android 7 or older.';
 
   @override
   String get battery_optimization => 'Battery optimization';
@@ -1058,7 +1058,7 @@ class AppLocalizationsLo extends AppLocalizations {
 
   @override
   String get force_notification_body =>
-      'Verily, the prayer is enjoined on the believers at fixed hours. Nisa(103)';
+      'Verily, the prayer is enjoined on the believers at fixed hours. (An-Nisa 4:103)';
 
   @override
   String get force_notification_dialog1_body =>
@@ -1180,7 +1180,7 @@ class AppLocalizationsLo extends AppLocalizations {
 
   @override
   String get change_mosque_order =>
-      'Drag and drop mosques to change order and to set the main mosque';
+      'Drag a mosque to change the order. The first one is your main mosque.';
 
   @override
   String get remove => 'Remove';
@@ -1408,7 +1408,7 @@ class AppLocalizationsLo extends AppLocalizations {
   String get device_audio_not_found => 'Device audio not found';
 
   @override
-  String get device_media => 'Device Media';
+  String get device_media => 'My audio files';
 
   @override
   String get add_new_audio => 'Add a new audio file';
@@ -1775,7 +1775,7 @@ class AppLocalizationsLo extends AppLocalizations {
   String get three_sixty_setting => '360 Settings';
 
   @override
-  String get behavior => 'Behavior';
+  String get behavior => 'Open on the circle';
 
   @override
   String get next_prayer_open => 'Next prayer';
@@ -3696,7 +3696,8 @@ class AppLocalizationsLo extends AppLocalizations {
   String get onb_done_finish_error => 'Something went wrong. Try again.';
 
   @override
-  String get wt_layout_choices => 'Choose your layout: 360, grid or list.';
+  String get wt_layout_choices =>
+      'Choose your layout: 360, grid, list or calm.';
 
   @override
   String get wt_adhan_bell =>
@@ -4610,7 +4611,7 @@ class AppLocalizationsLo extends AppLocalizations {
   String get layout_360 => '360';
 
   @override
-  String get edit_home => 'Edit Home';
+  String get edit_home => 'Customize Home';
 
   @override
   String azkar_repeat_position(int current, int total) {
@@ -5560,7 +5561,7 @@ class AppLocalizationsLo extends AppLocalizations {
   String get calm => 'Calm';
 
   @override
-  String get calm_center_circle => 'Center circle';
+  String get calm_center_circle => 'Circle style';
 
   @override
   String get calm_only_countdown => 'Show only the countdown';
@@ -6051,4 +6052,14 @@ class AppLocalizationsLo extends AppLocalizations {
 
   @override
   String get recite_search_ayah => 'Ayah number or words';
+
+  @override
+  String recite_slip_letter_as(Object heard, Object letter) {
+    return 'Check the letter $letter here. It sounded like $heard.';
+  }
+
+  @override
+  String recite_slip_vowel_as(Object heard, Object letter) {
+    return 'Check the vowel here: it is $letter. It sounded like $heard.';
+  }
 }

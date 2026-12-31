@@ -1021,7 +1021,7 @@ class AppLocalizationsFi extends AppLocalizations {
 
   @override
   String get notification_not_supported_below_7 =>
-      'You could not receive Adhan or prayer times notifications as your device uses Android 7 or lower.';
+      'You can\'t receive Adhan or prayer notifications because your phone runs Android 7 or older.';
 
   @override
   String get battery_optimization => 'Battery optimization';
@@ -3700,7 +3700,8 @@ class AppLocalizationsFi extends AppLocalizations {
   String get onb_done_finish_error => 'Something went wrong. Try again.';
 
   @override
-  String get wt_layout_choices => 'Choose your layout: 360, grid or list.';
+  String get wt_layout_choices =>
+      'Choose your layout: 360, grid, list or calm.';
 
   @override
   String get wt_adhan_bell =>
@@ -4614,7 +4615,7 @@ class AppLocalizationsFi extends AppLocalizations {
   String get layout_360 => '360';
 
   @override
-  String get edit_home => 'Edit Home';
+  String get edit_home => 'Customize Home';
 
   @override
   String azkar_repeat_position(int current, int total) {
@@ -5564,7 +5565,7 @@ class AppLocalizationsFi extends AppLocalizations {
   String get calm => 'Calm';
 
   @override
-  String get calm_center_circle => 'Center circle';
+  String get calm_center_circle => 'Circle style';
 
   @override
   String get calm_only_countdown => 'Show only the countdown';
@@ -6055,4 +6056,14 @@ class AppLocalizationsFi extends AppLocalizations {
 
   @override
   String get recite_search_ayah => 'Ayah number or words';
+
+  @override
+  String recite_slip_letter_as(Object heard, Object letter) {
+    return 'Check the letter $letter here. It sounded like $heard.';
+  }
+
+  @override
+  String recite_slip_vowel_as(Object heard, Object letter) {
+    return 'Check the vowel here: it is $letter. It sounded like $heard.';
+  }
 }

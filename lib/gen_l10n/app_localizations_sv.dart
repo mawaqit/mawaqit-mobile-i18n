@@ -6055,4 +6055,14 @@ class AppLocalizationsSv extends AppLocalizations {
 
   @override
   String get recite_search_ayah => 'Versnummer eller ord';
+
+  @override
+  String recite_slip_letter_as(Object heard, Object letter) {
+    return 'Kontrollera bokstaven $letter här. Den lät som $heard.';
+  }
+
+  @override
+  String recite_slip_vowel_as(Object heard, Object letter) {
+    return 'Kontrollera vokalen här: det är $letter. Det lät som $heard.';
+  }
 }

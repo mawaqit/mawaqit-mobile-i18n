@@ -260,13 +260,13 @@ abstract class AppLocalizations {
   /// No description provided for @settings_PrayerPreNotifications.
   ///
   /// In en, this message translates to:
-  /// **'Pre-Prayer notification'**
+  /// **'Reminder before prayer'**
   String get settings_PrayerPreNotifications;
 
   /// No description provided for @settings_ShuruqPreNotifications.
   ///
   /// In en, this message translates to:
-  /// **'Pre-Shuruq notification'**
+  /// **'Reminder before sunrise'**
   String get settings_ShuruqPreNotifications;
 
   /// No description provided for @settings_Calculations.
@@ -818,7 +818,7 @@ abstract class AppLocalizations {
   /// No description provided for @itinerary.
   ///
   /// In en, this message translates to:
-  /// **'Itinerary'**
+  /// **'Directions'**
   String get itinerary;
 
   /// No description provided for @call.
@@ -968,7 +968,7 @@ abstract class AppLocalizations {
   /// _
   ///
   /// In en, this message translates to:
-  /// **'Flash Info'**
+  /// **'Message from the mosque'**
   String get announcement_Type_FlashInfo;
 
   /// _
@@ -1388,7 +1388,7 @@ abstract class AppLocalizations {
   /// _
   ///
   /// In en, this message translates to:
-  /// **'Download permission refused definitely, please allow download'**
+  /// **'Download not allowed. Turn on the permission in your phone settings.'**
   String get calendar_download_permission_refused;
 
   /// _
@@ -1982,7 +1982,7 @@ abstract class AppLocalizations {
   /// No description provided for @copied_to_clipboard.
   ///
   /// In en, this message translates to:
-  /// **'Copied to your clipboard !'**
+  /// **'Copied'**
   String get copied_to_clipboard;
 
   /// No description provided for @download_quran_popup_title.
@@ -2066,7 +2066,7 @@ abstract class AppLocalizations {
   /// No description provided for @notification_not_supported_below_7.
   ///
   /// In en, this message translates to:
-  /// **'You could not receive Adhan or prayer times notifications as your device uses Android 7 or lower.'**
+  /// **'You can\'t receive Adhan or prayer notifications because your phone runs Android 7 or older.'**
   String get notification_not_supported_below_7;
 
   /// No description provided for @battery_optimization.
@@ -2132,7 +2132,7 @@ abstract class AppLocalizations {
   /// No description provided for @force_notification_body.
   ///
   /// In en, this message translates to:
-  /// **'Verily, the prayer is enjoined on the believers at fixed hours. Nisa(103)'**
+  /// **'Verily, the prayer is enjoined on the believers at fixed hours. (An-Nisa 4:103)'**
   String get force_notification_body;
 
   /// No description provided for @force_notification_dialog1_body.
@@ -2354,7 +2354,7 @@ abstract class AppLocalizations {
   /// No description provided for @change_mosque_order.
   ///
   /// In en, this message translates to:
-  /// **'Drag and drop mosques to change order and to set the main mosque'**
+  /// **'Drag a mosque to change the order. The first one is your main mosque.'**
   String get change_mosque_order;
 
   /// No description provided for @remove.
@@ -2792,7 +2792,7 @@ abstract class AppLocalizations {
   /// -> device_media
   ///
   /// In en, this message translates to:
-  /// **'Device Media'**
+  /// **'My audio files'**
   String get device_media;
 
   /// -> add_new_audio
@@ -3491,7 +3491,7 @@ abstract class AppLocalizations {
   /// -> behavior
   ///
   /// In en, this message translates to:
-  /// **'Behavior'**
+  /// **'Open on the circle'**
   String get behavior;
 
   /// -> next_prayer_open
@@ -6950,7 +6950,7 @@ abstract class AppLocalizations {
   /// Feature walkthrough, session 2, part 2: tooltip over the 360 / grid / list buttons in the side layout panel. Reuses the term "Layout" (key layout).
   ///
   /// In en, this message translates to:
-  /// **'Choose your layout: 360, grid or list.'**
+  /// **'Choose your layout: 360, grid, list or calm.'**
   String get wt_layout_choices;
 
   /// Feature walkthrough, session 3, part 1: tooltip on the bell of the next prayer on Home. "This prayer" is the highlighted one. The bell opens the sheet where the Adhan is chosen.
@@ -8594,7 +8594,7 @@ abstract class AppLocalizations {
   /// Home view menu item, under 360 / Grid / List: opens the sheet where the user chooses what the Home screen shows. Keep it short, like a menu item.
   ///
   /// In en, this message translates to:
-  /// **'Edit Home'**
+  /// **'Customize Home'**
   String get edit_home;
 
   /// Lock screen / notification subtitle while a zikr repeats, e.g. 'Repeat 2 of 3 · Zikr 6 of 13'. {current} = the recitation playing now, {total} = how many times the zikr is said. "Repeat" is a noun here (repetition), not the button verb.
@@ -9926,7 +9926,7 @@ abstract class AppLocalizations {
   /// Calm layout: title of the sheet where the user picks the circle in the middle of the screen.
   ///
   /// In en, this message translates to:
-  /// **'Center circle'**
+  /// **'Circle style'**
   String get calm_center_circle;
 
   /// Calm layout, screen reader hint: a tap on the circle hides everything except the countdown.
@@ -10714,6 +10714,18 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Ayah number or words'**
   String get recite_search_ayah;
+
+  /// Recite from memory: explains a mistake. {letter} = the Arabic letter of the text, {heard} = the Arabic letter that was heard instead. Say "sounded like", never "you said": the phone can be wrong.
+  ///
+  /// In en, this message translates to:
+  /// **'Check the letter {letter} here. It sounded like {heard}.'**
+  String recite_slip_letter_as(Object heard, Object letter);
+
+  /// Recite from memory: explains a mistake. Vowel = haraka. {letter} = the Arabic letter with its haraka as in the text, {heard} = the same letter with the haraka that was heard. Say "sounded like", never "you said": the phone can be wrong.
+  ///
+  /// In en, this message translates to:
+  /// **'Check the vowel here: it is {letter}. It sounded like {heard}.'**
+  String recite_slip_vowel_as(Object heard, Object letter);
 }
 
 class _AppLocalizationsDelegate

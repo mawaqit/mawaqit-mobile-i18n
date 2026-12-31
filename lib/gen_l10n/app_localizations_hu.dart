@@ -6084,4 +6084,14 @@ class AppLocalizationsHu extends AppLocalizations {
 
   @override
   String get recite_search_ayah => 'Ája száma vagy szavai';
+
+  @override
+  String recite_slip_letter_as(Object heard, Object letter) {
+    return 'Ellenőrizze itt ezt a betűt: $letter. Így hangzott: $heard.';
+  }
+
+  @override
+  String recite_slip_vowel_as(Object heard, Object letter) {
+    return 'Ellenőrizze itt a magánhangzót: $letter. Így hangzott: $heard.';
+  }
 }

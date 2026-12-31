@@ -6073,4 +6073,14 @@ class AppLocalizationsKu extends AppLocalizations {
 
   @override
   String get recite_search_ayah => 'ژمارەی ئایەت یان وشەکانی';
+
+  @override
+  String recite_slip_letter_as(Object heard, Object letter) {
+    return 'لێرەدا سەیری پیتی «$letter» بکە. وەک «$heard» بیسترا.';
+  }
+
+  @override
+  String recite_slip_vowel_as(Object heard, Object letter) {
+    return 'لێرەدا سەیری بزوێنەکە بکە: «$letter»ە. وەک «$heard» بیسترا.';
+  }
 }

@@ -6037,4 +6037,14 @@ class AppLocalizationsId extends AppLocalizations {
 
   @override
   String get recite_search_ayah => 'Nomor ayat atau kata';
+
+  @override
+  String recite_slip_letter_as(Object heard, Object letter) {
+    return 'Periksa huruf $letter di sini. Terdengar seperti $heard.';
+  }
+
+  @override
+  String recite_slip_vowel_as(Object heard, Object letter) {
+    return 'Periksa harakat di sini: seharusnya $letter. Terdengar seperti $heard.';
+  }
 }
