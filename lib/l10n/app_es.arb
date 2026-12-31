@@ -1,5 +1,5 @@
 {
-    "@@locale": "es",
+    "@@locale": "es-ES",
     "bottomNavbar_mawaqit": "MAWAQIT",
     "@bottomNavbar_mawaqit": {
         "description": "_",
@@ -272,7 +272,7 @@
     "remove_this_mosque": "Eliminar esta mezquita",
     "services": "Servicios",
     "share": "Compartir",
-    "itinerary": "Itinerario",
+    "itinerary": "Cómo llegar",
     "call": "Llamar",
     "dnd": "No molestar",
     "battery_optimize": "Optimización de la batería",
