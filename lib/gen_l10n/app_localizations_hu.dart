@@ -6096,71 +6096,71 @@ class AppLocalizationsHu extends AppLocalizations {
   }
 
   @override
-  String get search_page_title => 'Find a mosque';
+  String get search_page_title => 'Mecset keresése';
 
   @override
-  String get onb_mosque_title => 'Choose Your Mosque';
+  String get onb_mosque_title => 'Válaszd ki a mecsetedet';
 
   @override
-  String get search_nearest => 'Nearest to you';
+  String get search_nearest => 'Hozzád legközelebb';
 
   @override
   String search_others_in_city(String city) {
-    return 'Other mosques in $city';
+    return 'További mecsetek: $city';
   }
 
   @override
-  String get search_others_nearby => 'Other mosques nearby';
+  String get search_others_nearby => 'További mecsetek a közelben';
 
   @override
-  String get search_map => 'Map';
+  String get search_map => 'Térkép';
 
   @override
-  String get search_find_on_map => 'Find a mosque on the map';
+  String get search_find_on_map => 'Mecset keresése a térképen';
 
   @override
   String search_for_query(String query) {
-    return 'Search for “$query”';
+    return 'Keresés: „$query”';
   }
 
   @override
   String get search_type_hint =>
-      'Type a mosque name, city or postcode, then tap Search.';
+      'Írd be egy mecset nevét, egy várost vagy irányítószámot, majd koppints a Keresés gombra.';
 
   @override
   String get search_no_results_hint =>
-      'Try another name, or search for a city.';
+      'Próbálj másik nevet, vagy keress egy várost.';
 
   @override
   String get search_offline_body =>
-      'Connect to the internet to search for mosques.';
+      'A mecsetek kereséséhez csatlakozz az internethez.';
 
   @override
-  String get search_err_title => 'Couldn’t load mosques';
+  String get search_err_title => 'Nem sikerült betölteni a mecseteket';
 
   @override
-  String get search_slow => 'Still looking. Your connection is slow.';
+  String get search_slow => 'Még keresünk. Lassú a kapcsolatod.';
 
   @override
-  String get search_more_mosques => 'More mosques';
+  String get search_more_mosques => 'További mecsetek';
 
   @override
-  String get search_mosques_further => 'Mosques further away';
+  String get search_mosques_further => 'Távolabbi mecsetek';
 
   @override
-  String get search_calculated_times => 'Calculated times';
+  String get search_calculated_times => 'Számított időpontok';
 
   @override
-  String get onb_mosque_none_title => 'No Mosques Near You';
+  String get onb_mosque_none_title => 'Nincs mecset a közeledben';
 
   @override
   String onb_mosque_none_body(String city) {
-    return 'We’ll use prayer times calculated for $city.';
+    return 'A következő helyre számított imaidőket használjuk: $city.';
   }
 
   @override
   String onb_mosque_continue_city(String city) {
-    return 'Continue with $city';
+    return 'Folytatás: $city';
   }
 
   @override
@@ -6168,18 +6168,19 @@ class AppLocalizationsHu extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'Show $count mosques',
-      one: 'Show $count mosque',
+      other: '$count mecset megjelenítése',
+      one: '$count mecset megjelenítése',
     );
     return '$_temp0';
   }
 
   @override
-  String get search_filter_more => 'All services';
+  String get search_filter_more => 'Minden szolgáltatás';
 
   @override
-  String get search_filter_none => 'No mosques here match your filters.';
+  String get search_filter_none =>
+      'Itt egyetlen mecset sem felel meg a szűrőidnek.';
 
   @override
-  String get search_filter_clear => 'Clear filters';
+  String get search_filter_clear => 'Szűrők törlése';
 }

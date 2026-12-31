@@ -6159,71 +6159,71 @@ class AppLocalizationsPl extends AppLocalizations {
   }
 
   @override
-  String get search_page_title => 'Find a mosque';
+  String get search_page_title => 'Znajdź meczet';
 
   @override
-  String get onb_mosque_title => 'Choose Your Mosque';
+  String get onb_mosque_title => 'Wybierz swój meczet';
 
   @override
-  String get search_nearest => 'Nearest to you';
+  String get search_nearest => 'Najbliżej ciebie';
 
   @override
   String search_others_in_city(String city) {
-    return 'Other mosques in $city';
+    return 'Inne meczety: $city';
   }
 
   @override
-  String get search_others_nearby => 'Other mosques nearby';
+  String get search_others_nearby => 'Inne meczety w pobliżu';
 
   @override
-  String get search_map => 'Map';
+  String get search_map => 'Mapa';
 
   @override
-  String get search_find_on_map => 'Find a mosque on the map';
+  String get search_find_on_map => 'Znajdź meczet na mapie';
 
   @override
   String search_for_query(String query) {
-    return 'Search for “$query”';
+    return 'Szukaj „$query”';
   }
 
   @override
   String get search_type_hint =>
-      'Type a mosque name, city or postcode, then tap Search.';
+      'Wpisz nazwę meczetu, miasto lub kod pocztowy, a potem dotknij Szukaj.';
 
   @override
   String get search_no_results_hint =>
-      'Try another name, or search for a city.';
+      'Spróbuj innej nazwy lub wyszukaj miasto.';
 
   @override
   String get search_offline_body =>
-      'Connect to the internet to search for mosques.';
+      'Połącz się z internetem, aby szukać meczetów.';
 
   @override
-  String get search_err_title => 'Couldn’t load mosques';
+  String get search_err_title => 'Nie udało się wczytać meczetów';
 
   @override
-  String get search_slow => 'Still looking. Your connection is slow.';
+  String get search_slow => 'Wciąż szukamy. Twoje połączenie jest wolne.';
 
   @override
-  String get search_more_mosques => 'More mosques';
+  String get search_more_mosques => 'Więcej meczetów';
 
   @override
-  String get search_mosques_further => 'Mosques further away';
+  String get search_mosques_further => 'Dalsze meczety';
 
   @override
-  String get search_calculated_times => 'Calculated times';
+  String get search_calculated_times => 'Obliczone czasy';
 
   @override
-  String get onb_mosque_none_title => 'No Mosques Near You';
+  String get onb_mosque_none_title => 'Brak meczetów w pobliżu';
 
   @override
   String onb_mosque_none_body(String city) {
-    return 'We’ll use prayer times calculated for $city.';
+    return 'Użyjemy czasów modlitwy obliczonych dla miejscowości $city.';
   }
 
   @override
   String onb_mosque_continue_city(String city) {
-    return 'Continue with $city';
+    return 'Kontynuuj: $city';
   }
 
   @override
@@ -6231,18 +6231,21 @@ class AppLocalizationsPl extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'Show $count mosques',
-      one: 'Show $count mosque',
+      other: 'Pokaż $count meczetu',
+      many: 'Pokaż $count meczetów',
+      few: 'Pokaż $count meczety',
+      one: 'Pokaż $count meczet',
     );
     return '$_temp0';
   }
 
   @override
-  String get search_filter_more => 'All services';
+  String get search_filter_more => 'Wszystkie usługi';
 
   @override
-  String get search_filter_none => 'No mosques here match your filters.';
+  String get search_filter_none =>
+      'Żaden meczet tutaj nie pasuje do twoich filtrów.';
 
   @override
-  String get search_filter_clear => 'Clear filters';
+  String get search_filter_clear => 'Wyczyść filtry';
 }

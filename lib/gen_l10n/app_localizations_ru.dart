@@ -6175,71 +6175,71 @@ class AppLocalizationsRu extends AppLocalizations {
   }
 
   @override
-  String get search_page_title => 'Find a mosque';
+  String get search_page_title => 'Найти мечеть';
 
   @override
-  String get onb_mosque_title => 'Choose Your Mosque';
+  String get onb_mosque_title => 'Выберите свою мечеть';
 
   @override
-  String get search_nearest => 'Nearest to you';
+  String get search_nearest => 'Ближайшая к вам';
 
   @override
   String search_others_in_city(String city) {
-    return 'Other mosques in $city';
+    return 'Другие мечети: $city';
   }
 
   @override
-  String get search_others_nearby => 'Other mosques nearby';
+  String get search_others_nearby => 'Другие мечети рядом';
 
   @override
-  String get search_map => 'Map';
+  String get search_map => 'Карта';
 
   @override
-  String get search_find_on_map => 'Find a mosque on the map';
+  String get search_find_on_map => 'Найти мечеть на карте';
 
   @override
   String search_for_query(String query) {
-    return 'Search for “$query”';
+    return 'Искать «$query»';
   }
 
   @override
   String get search_type_hint =>
-      'Type a mosque name, city or postcode, then tap Search.';
+      'Введите название мечети, город или почтовый индекс и нажмите «Поиск».';
 
   @override
   String get search_no_results_hint =>
-      'Try another name, or search for a city.';
+      'Попробуйте другое название или найдите город.';
 
   @override
   String get search_offline_body =>
-      'Connect to the internet to search for mosques.';
+      'Подключитесь к интернету, чтобы искать мечети.';
 
   @override
-  String get search_err_title => 'Couldn’t load mosques';
+  String get search_err_title => 'Не удалось загрузить мечети';
 
   @override
-  String get search_slow => 'Still looking. Your connection is slow.';
+  String get search_slow => 'Всё ещё ищем. У вас медленное соединение.';
 
   @override
-  String get search_more_mosques => 'More mosques';
+  String get search_more_mosques => 'Ещё мечети';
 
   @override
-  String get search_mosques_further => 'Mosques further away';
+  String get search_mosques_further => 'Более далёкие мечети';
 
   @override
-  String get search_calculated_times => 'Calculated times';
+  String get search_calculated_times => 'Расчётное время';
 
   @override
-  String get onb_mosque_none_title => 'No Mosques Near You';
+  String get onb_mosque_none_title => 'Рядом с вами нет мечетей';
 
   @override
   String onb_mosque_none_body(String city) {
-    return 'We’ll use prayer times calculated for $city.';
+    return 'Будем использовать время молитв, рассчитанное для города $city.';
   }
 
   @override
   String onb_mosque_continue_city(String city) {
-    return 'Continue with $city';
+    return 'Продолжить: $city';
   }
 
   @override
@@ -6247,18 +6247,21 @@ class AppLocalizationsRu extends AppLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'Show $count mosques',
-      one: 'Show $count mosque',
+      other: 'Показать $count мечети',
+      many: 'Показать $count мечетей',
+      few: 'Показать $count мечети',
+      one: 'Показать $count мечеть',
     );
     return '$_temp0';
   }
 
   @override
-  String get search_filter_more => 'All services';
+  String get search_filter_more => 'Все услуги';
 
   @override
-  String get search_filter_none => 'No mosques here match your filters.';
+  String get search_filter_none =>
+      'Здесь нет мечетей, подходящих под ваши фильтры.';
 
   @override
-  String get search_filter_clear => 'Clear filters';
+  String get search_filter_clear => 'Сбросить фильтры';
 }
