@@ -1,5 +1,5 @@
 {
-    "@@locale": "ku",
+    "@@locale": "ckb",
     "bottomNavbar_mawaqit": "مەواقیت",
     "@bottomNavbar_mawaqit": {
         "description": "_",
@@ -5395,5 +5395,41 @@
     "search_filter_clear": "فلتەرەکان بسڕەوە",
     "@search_filter_clear": {
         "description": "Mosque search: button that turns all the filters off. A verb."
+    },
+    "flow": "ڕەوان",
+    "@flow": {
+        "description": "Name of a Home layout, next to 360, Grid, List and Calm: everything in one vertical scroll. One short word."
+    },
+    "flow_week": "هەفتە",
+    "@flow_week": {
+        "description": "Flow layout: calendar button, week view. One short word."
+    },
+    "flow_about": "دەربارەی {name}",
+    "@flow_about": {
+        "description": "Flow layout: heading above the mosque's information. {name} = the mosque's name."
+    },
+    "flow_latest_news": "نوێترین هەواڵەکانی مزگەوت",
+    "@flow_latest_news": {
+        "description": "Flow layout: heading above the mosque's news."
+    },
+    "flow_my_location": "شوێنی من",
+    "@flow_my_location": {
+        "description": "Flow layout: heading of the information section when prayer times are for the user's location, not a mosque."
+    },
+    "flow_plan_prayers": "پلان بۆ نوێژەکانت دابنێ",
+    "@flow_plan_prayers": {
+        "description": "Flow layout: heading above the prayer calendar."
+    },
+    "flow_show_all_news": "پیشاندانی هەموو هەواڵەکان ({count})",
+    "@flow_show_all_news": {
+        "description": "Flow layout: button that opens the full news list. {count} = the number of news items."
+    },
+    "flow_donate": "هاوکاری مزگەوت بکە",
+    "@flow_donate": {
+        "description": "Flow layout: button that opens the mosque's donation page."
+    },
+    "flow_month": "مانگ",
+    "@flow_month": {
+        "description": "Flow layout: calendar button, month view. One short word."
     }
 }

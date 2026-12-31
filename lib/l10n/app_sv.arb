@@ -1,5 +1,5 @@
 {
-    "@@locale": "sv",
+    "@@locale": "sv-SE",
     "bottomNavbar_mawaqit": "MAWAQIT",
     "@bottomNavbar_mawaqit": {
         "description": "_",
@@ -5395,5 +5395,41 @@
     "search_filter_clear": "Rensa filter",
     "@search_filter_clear": {
         "description": "Mosque search: button that turns all the filters off. A verb."
+    },
+    "flow": "Flow",
+    "@flow": {
+        "description": "Name of a Home layout, next to 360, Grid, List and Calm: everything in one vertical scroll. One short word."
+    },
+    "flow_week": "Vecka",
+    "@flow_week": {
+        "description": "Flow layout: calendar button, week view. One short word."
+    },
+    "flow_about": "Om {name}",
+    "@flow_about": {
+        "description": "Flow layout: heading above the mosque's information. {name} = the mosque's name."
+    },
+    "flow_latest_news": "Senaste nytt från moskén",
+    "@flow_latest_news": {
+        "description": "Flow layout: heading above the mosque's news."
+    },
+    "flow_my_location": "Min plats",
+    "@flow_my_location": {
+        "description": "Flow layout: heading of the information section when prayer times are for the user's location, not a mosque."
+    },
+    "flow_plan_prayers": "Planera dina böner",
+    "@flow_plan_prayers": {
+        "description": "Flow layout: heading above the prayer calendar."
+    },
+    "flow_show_all_news": "Visa alla nyheter ({count})",
+    "@flow_show_all_news": {
+        "description": "Flow layout: button that opens the full news list. {count} = the number of news items."
+    },
+    "flow_donate": "Donera till moskén",
+    "@flow_donate": {
+        "description": "Flow layout: button that opens the mosque's donation page."
+    },
+    "flow_month": "Månad",
+    "@flow_month": {
+        "description": "Flow layout: calendar button, month view. One short word."
     }
 }

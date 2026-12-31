@@ -5395,5 +5395,41 @@
     "search_filter_clear": "Clear filters",
     "@search_filter_clear": {
         "description": "Mosque search: button that turns all the filters off. A verb."
+    },
+    "flow": "Поток",
+    "@flow": {
+        "description": "Name of a Home layout, next to 360, Grid, List and Calm: everything in one vertical scroll. One short word."
+    },
+    "flow_week": "Седмица",
+    "@flow_week": {
+        "description": "Flow layout: calendar button, week view. One short word."
+    },
+    "flow_about": "За {name}",
+    "@flow_about": {
+        "description": "Flow layout: heading above the mosque's information. {name} = the mosque's name."
+    },
+    "flow_latest_news": "Последно от джамията",
+    "@flow_latest_news": {
+        "description": "Flow layout: heading above the mosque's news."
+    },
+    "flow_my_location": "Моето местоположение",
+    "@flow_my_location": {
+        "description": "Flow layout: heading of the information section when prayer times are for the user's location, not a mosque."
+    },
+    "flow_plan_prayers": "Планирайте молитвите си",
+    "@flow_plan_prayers": {
+        "description": "Flow layout: heading above the prayer calendar."
+    },
+    "flow_show_all_news": "Покажи всички новини ({count})",
+    "@flow_show_all_news": {
+        "description": "Flow layout: button that opens the full news list. {count} = the number of news items."
+    },
+    "flow_donate": "Дарете на джамията",
+    "@flow_donate": {
+        "description": "Flow layout: button that opens the mosque's donation page."
+    },
+    "flow_month": "Месец",
+    "@flow_month": {
+        "description": "Flow layout: calendar button, month view. One short word."
     }
 }

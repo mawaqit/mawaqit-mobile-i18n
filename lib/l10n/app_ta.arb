@@ -5395,5 +5395,41 @@
     "search_filter_clear": "Clear filters",
     "@search_filter_clear": {
         "description": "Mosque search: button that turns all the filters off. A verb."
+    },
+    "flow": "ஓட்டம்",
+    "@flow": {
+        "description": "Name of a Home layout, next to 360, Grid, List and Calm: everything in one vertical scroll. One short word."
+    },
+    "flow_week": "வாரம்",
+    "@flow_week": {
+        "description": "Flow layout: calendar button, week view. One short word."
+    },
+    "flow_about": "{name} பற்றி",
+    "@flow_about": {
+        "description": "Flow layout: heading above the mosque's information. {name} = the mosque's name."
+    },
+    "flow_latest_news": "பள்ளிவாசலின் சமீபத்திய செய்திகள்",
+    "@flow_latest_news": {
+        "description": "Flow layout: heading above the mosque's news."
+    },
+    "flow_my_location": "எனது இருப்பிடம்",
+    "@flow_my_location": {
+        "description": "Flow layout: heading of the information section when prayer times are for the user's location, not a mosque."
+    },
+    "flow_plan_prayers": "உங்கள் தொழுகைகளைத் திட்டமிடுங்கள்",
+    "@flow_plan_prayers": {
+        "description": "Flow layout: heading above the prayer calendar."
+    },
+    "flow_show_all_news": "எல்லா செய்திகளையும் காட்டு ({count})",
+    "@flow_show_all_news": {
+        "description": "Flow layout: button that opens the full news list. {count} = the number of news items."
+    },
+    "flow_donate": "பள்ளிவாசலுக்கு நன்கொடை அளியுங்கள்",
+    "@flow_donate": {
+        "description": "Flow layout: button that opens the mosque's donation page."
+    },
+    "flow_month": "மாதம்",
+    "@flow_month": {
+        "description": "Flow layout: calendar button, month view. One short word."
     }
 }
