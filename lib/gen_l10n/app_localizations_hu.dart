@@ -6125,7 +6125,7 @@ class AppLocalizationsHu extends AppLocalizations {
 
   @override
   String get search_type_hint =>
-      'Írd be egy mecset nevét, egy várost vagy irányítószámot, majd koppints a Keresés gombra.';
+      'Írd be egy mecset nevét, egy várost vagy irányítószámot.';
 
   @override
   String get search_no_results_hint =>

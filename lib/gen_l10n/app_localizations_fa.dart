@@ -6079,8 +6079,7 @@ class AppLocalizationsFa extends AppLocalizations {
   }
 
   @override
-  String get search_type_hint =>
-      'نام مسجد، شهر یا کد پستی را بنویسید و سپس «جستجو» را بزنید.';
+  String get search_type_hint => 'نام مسجد، شهر یا کد پستی را بنویسید.';
 
   @override
   String get search_no_results_hint =>

@@ -6100,8 +6100,7 @@ class AppLocalizationsBn extends AppLocalizations {
   }
 
   @override
-  String get search_type_hint =>
-      'মসজিদের নাম, শহর বা পোস্টকোড লিখুন, তারপর অনুসন্ধান চাপুন।';
+  String get search_type_hint => 'মসজিদের নাম, শহর বা পোস্টকোড লিখুন।';
 
   @override
   String get search_no_results_hint =>

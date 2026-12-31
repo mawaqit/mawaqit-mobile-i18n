@@ -6077,8 +6077,7 @@ class AppLocalizationsId extends AppLocalizations {
   }
 
   @override
-  String get search_type_hint =>
-      'Ketik nama masjid, kota, atau kode pos, lalu ketuk Cari.';
+  String get search_type_hint => 'Ketik nama masjid, kota, atau kode pos.';
 
   @override
   String get search_no_results_hint => 'Coba nama lain, atau cari kota.';

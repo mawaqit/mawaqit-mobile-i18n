@@ -1296,8 +1296,7 @@ class AppLocalizationsDe extends AppLocalizations {
   String get listen_to_quran => 'HÖREN SIE DEN KORAN';
 
   @override
-  String get search_hint_text =>
-      'Suchen Sie nach einer Moschee oder einer Stadt';
+  String get search_hint_text => 'Moschee oder Stadt suchen';
 
   @override
   String get downloading => 'Herunterladen';
@@ -6170,7 +6169,7 @@ class AppLocalizationsDe extends AppLocalizations {
 
   @override
   String get search_type_hint =>
-      'Gib den Namen einer Moschee, eine Stadt oder eine Postleitzahl ein und tippe auf „Suchen“.';
+      'Gib den Namen einer Moschee, eine Stadt oder eine Postleitzahl ein.';
 
   @override
   String get search_no_results_hint =>

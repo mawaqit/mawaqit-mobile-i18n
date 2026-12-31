@@ -6152,7 +6152,7 @@ class AppLocalizationsSq extends AppLocalizations {
 
   @override
   String get search_type_hint =>
-      'Shkruaj emrin e një xhamie, një qytet ose kod postar, pastaj prek Kërko.';
+      'Shkruaj emrin e një xhamie, një qytet ose kod postar.';
 
   @override
   String get search_no_results_hint =>

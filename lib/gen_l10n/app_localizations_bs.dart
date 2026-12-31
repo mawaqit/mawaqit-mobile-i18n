@@ -6162,7 +6162,7 @@ class AppLocalizationsBs extends AppLocalizations {
 
   @override
   String get search_type_hint =>
-      'Upiši naziv džamije, grad ili poštanski broj, pa dodirni Pretraga.';
+      'Upiši naziv džamije, grad ili poštanski broj.';
 
   @override
   String get search_no_results_hint =>

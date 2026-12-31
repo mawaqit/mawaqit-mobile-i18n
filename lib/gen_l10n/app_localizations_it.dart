@@ -6156,7 +6156,7 @@ class AppLocalizationsIt extends AppLocalizations {
 
   @override
   String get search_type_hint =>
-      'Scrivi il nome di una moschea, una città o un CAP, poi tocca Cerca.';
+      'Scrivi il nome di una moschea, una città o un CAP.';
 
   @override
   String get search_no_results_hint =>

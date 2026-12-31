@@ -6096,7 +6096,7 @@ class AppLocalizationsSv extends AppLocalizations {
 
   @override
   String get search_type_hint =>
-      'Skriv namnet på en moské, en stad eller ett postnummer och tryck sedan på Sök.';
+      'Skriv namnet på en moské, en stad eller ett postnummer.';
 
   @override
   String get search_no_results_hint =>

@@ -6146,7 +6146,7 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get search_type_hint =>
-      'Escreva o nome de uma mesquita, uma cidade ou um código postal e toque em Pesquisar.';
+      'Escreva o nome de uma mesquita, uma cidade ou um código postal.';
 
   @override
   String get search_no_results_hint =>

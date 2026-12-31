@@ -6204,7 +6204,7 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get search_type_hint =>
-      'Введите название мечети, город или почтовый индекс и нажмите «Поиск».';
+      'Введите название мечети, город или почтовый индекс.';
 
   @override
   String get search_no_results_hint =>
