@@ -5318,7 +5318,7 @@
             }
         }
     },
-    "search_type_hint": "Shkruaj emrin e një xhamie, një qytet ose kod postar, pastaj prek Kërko.",
+    "search_type_hint": "Shkruaj emrin e një xhamie, një qytet ose kod postar.",
     "@search_type_hint": {
         "description": "Mosque search: hint before anything was searched. \"Search\" is the search key on the phone keyboard."
     },
