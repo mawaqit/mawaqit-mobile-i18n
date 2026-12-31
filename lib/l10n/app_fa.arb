@@ -5318,7 +5318,7 @@
             }
         }
     },
-    "search_type_hint": "نام مسجد، شهر یا کد پستی را بنویسید و سپس «جستجو» را بزنید.",
+    "search_type_hint": "نام مسجد، شهر یا کد پستی را بنویسید.",
     "@search_type_hint": {
         "description": "Mosque search: hint before anything was searched. \"Search\" is the search key on the phone keyboard."
     },
