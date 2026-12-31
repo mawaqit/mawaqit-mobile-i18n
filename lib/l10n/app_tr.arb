@@ -5265,5 +5265,13 @@
     "recite_search_ayah": "Ayet numarası veya kelimeler",
     "@recite_search_ayah": {
         "description": "Recite from memory: hint in the search field above the list of ayahs. The user types the number of an ayah, or some of its Arabic words."
+    },
+    "recite_slip_letter_as": "Buradaki {letter} harfini kontrol edin. {heard} gibi duyuldu.",
+    "@recite_slip_letter_as": {
+        "description": "Recite from memory: explains a mistake. {letter} = the Arabic letter of the text, {heard} = the Arabic letter that was heard instead. Say \"sounded like\", never \"you said\": the phone can be wrong."
+    },
+    "recite_slip_vowel_as": "Buradaki harekeyi kontrol edin: {letter} olmalı. {heard} gibi duyuldu.",
+    "@recite_slip_vowel_as": {
+        "description": "Recite from memory: explains a mistake. Vowel = haraka. {letter} = the Arabic letter with its haraka as in the text, {heard} = the same letter with the haraka that was heard. Say \"sounded like\", never \"you said\": the phone can be wrong."
     }
 }
