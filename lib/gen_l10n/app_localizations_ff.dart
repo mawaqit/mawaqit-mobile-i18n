@@ -6152,4 +6152,35 @@ class AppLocalizationsFf extends AppLocalizations {
 
   @override
   String get search_filter_clear => 'Clear filters';
+
+  @override
+  String get flow => 'Flow';
+
+  @override
+  String get flow_week => 'Yontere';
+
+  @override
+  String flow_about(Object name) {
+    return 'Baɗte $name';
+  }
+
+  @override
+  String get flow_latest_news => 'Kabaruuji kesi jamaa';
+
+  @override
+  String get flow_my_location => 'Nokkuure am';
+
+  @override
+  String get flow_plan_prayers => 'Eɓɓu juulɗeele maa';
+
+  @override
+  String flow_show_all_news(Object count) {
+    return 'Hollu kabaruuji fof ($count)';
+  }
+
+  @override
+  String get flow_donate => 'Tottu jamaa dokkal';
+
+  @override
+  String get flow_month => 'Lewru';
 }

@@ -6151,4 +6151,35 @@ class AppLocalizationsSi extends AppLocalizations {
 
   @override
   String get search_filter_clear => 'Clear filters';
+
+  @override
+  String get flow => 'ගලායාම';
+
+  @override
+  String get flow_week => 'සතිය';
+
+  @override
+  String flow_about(Object name) {
+    return '$name ගැන';
+  }
+
+  @override
+  String get flow_latest_news => 'පල්ලියේ නවතම පුවත්';
+
+  @override
+  String get flow_my_location => 'මගේ ස්ථානය';
+
+  @override
+  String get flow_plan_prayers => 'ඔබේ සලාත් සැලසුම් කරන්න';
+
+  @override
+  String flow_show_all_news(Object count) {
+    return 'සියලු පුවත් පෙන්වන්න ($count)';
+  }
+
+  @override
+  String get flow_donate => 'පල්ලියට පරිත්‍යාග කරන්න';
+
+  @override
+  String get flow_month => 'මාසය';
 }

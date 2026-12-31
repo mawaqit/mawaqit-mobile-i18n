@@ -6183,4 +6183,35 @@ class AppLocalizationsHu extends AppLocalizations {
 
   @override
   String get search_filter_clear => 'Szűrők törlése';
+
+  @override
+  String get flow => 'Flow';
+
+  @override
+  String get flow_week => 'Hét';
+
+  @override
+  String flow_about(Object name) {
+    return 'Információ: $name';
+  }
+
+  @override
+  String get flow_latest_news => 'A mecset legfrissebb hírei';
+
+  @override
+  String get flow_my_location => 'Saját helyzetem';
+
+  @override
+  String get flow_plan_prayers => 'Tervezd meg az imáidat';
+
+  @override
+  String flow_show_all_news(Object count) {
+    return 'Összes hír megjelenítése ($count)';
+  }
+
+  @override
+  String get flow_donate => 'Adományozz a mecsetnek';
+
+  @override
+  String get flow_month => 'Hónap';
 }

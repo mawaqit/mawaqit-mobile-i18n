@@ -6137,6 +6137,37 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get search_filter_clear => 'پاک کردن فیلترها';
+
+  @override
+  String get flow => 'روان';
+
+  @override
+  String get flow_week => 'هفته';
+
+  @override
+  String flow_about(Object name) {
+    return 'درباره $name';
+  }
+
+  @override
+  String get flow_latest_news => 'تازه‌ترین اخبار مسجد';
+
+  @override
+  String get flow_my_location => 'موقعیت من';
+
+  @override
+  String get flow_plan_prayers => 'برای نمازهایتان برنامه‌ریزی کنید';
+
+  @override
+  String flow_show_all_news(Object count) {
+    return 'نمایش همه اخبار ($count)';
+  }
+
+  @override
+  String get flow_donate => 'کمک مالی به مسجد';
+
+  @override
+  String get flow_month => 'ماه';
 }
 
 /// The translations for Persian, as used in Afghanistan (`fa_AF`).
@@ -12284,4 +12315,35 @@ class AppLocalizationsFaAf extends AppLocalizationsFa {
 
   @override
   String get search_filter_clear => 'Clear filters';
+
+  @override
+  String get flow => 'روان';
+
+  @override
+  String get flow_week => 'هفته';
+
+  @override
+  String flow_about(Object name) {
+    return 'درباره $name';
+  }
+
+  @override
+  String get flow_latest_news => 'تازه‌ترین اخبار مسجد';
+
+  @override
+  String get flow_my_location => 'موقعیت من';
+
+  @override
+  String get flow_plan_prayers => 'برای نمازهای‌تان برنامه‌ریزی کنید';
+
+  @override
+  String flow_show_all_news(Object count) {
+    return 'نمایش همه اخبار ($count)';
+  }
+
+  @override
+  String get flow_donate => 'کمک مالی به مسجد';
+
+  @override
+  String get flow_month => 'ماه';
 }

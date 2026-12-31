@@ -6154,4 +6154,35 @@ class AppLocalizationsFi extends AppLocalizations {
 
   @override
   String get search_filter_clear => 'Clear filters';
+
+  @override
+  String get flow => 'Flow';
+
+  @override
+  String get flow_week => 'Viikko';
+
+  @override
+  String flow_about(Object name) {
+    return 'Tietoa: $name';
+  }
+
+  @override
+  String get flow_latest_news => 'Moskeijan uusimmat uutiset';
+
+  @override
+  String get flow_my_location => 'Oma sijainti';
+
+  @override
+  String get flow_plan_prayers => 'Suunnittele rukouksesi';
+
+  @override
+  String flow_show_all_news(Object count) {
+    return 'Näytä kaikki uutiset ($count)';
+  }
+
+  @override
+  String get flow_donate => 'Lahjoita moskeijalle';
+
+  @override
+  String get flow_month => 'Kuukausi';
 }

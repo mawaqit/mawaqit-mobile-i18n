@@ -6153,4 +6153,35 @@ class AppLocalizationsAz extends AppLocalizations {
 
   @override
   String get search_filter_clear => 'Clear filters';
+
+  @override
+  String get flow => 'Flow';
+
+  @override
+  String get flow_week => 'Həftə';
+
+  @override
+  String flow_about(Object name) {
+    return '$name haqqında';
+  }
+
+  @override
+  String get flow_latest_news => 'Məsciddən son xəbərlər';
+
+  @override
+  String get flow_my_location => 'Məkanım';
+
+  @override
+  String get flow_plan_prayers => 'Namazlarınızı planlaşdırın';
+
+  @override
+  String flow_show_all_news(Object count) {
+    return 'Bütün xəbərləri göstər ($count)';
+  }
+
+  @override
+  String get flow_donate => 'Məscidə ianə edin';
+
+  @override
+  String get flow_month => 'Ay';
 }

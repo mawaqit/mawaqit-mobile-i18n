@@ -6191,4 +6191,35 @@ class AppLocalizationsNl extends AppLocalizations {
 
   @override
   String get search_filter_clear => 'Filters wissen';
+
+  @override
+  String get flow => 'Flow';
+
+  @override
+  String get flow_week => 'Week';
+
+  @override
+  String flow_about(Object name) {
+    return 'Over $name';
+  }
+
+  @override
+  String get flow_latest_news => 'Het laatste nieuws van de moskee';
+
+  @override
+  String get flow_my_location => 'Mijn locatie';
+
+  @override
+  String get flow_plan_prayers => 'Plan je gebeden';
+
+  @override
+  String flow_show_all_news(Object count) {
+    return 'Alle berichten tonen ($count)';
+  }
+
+  @override
+  String get flow_donate => 'Doneer aan de moskee';
+
+  @override
+  String get flow_month => 'Maand';
 }

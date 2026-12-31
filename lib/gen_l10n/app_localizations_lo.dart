@@ -6150,4 +6150,35 @@ class AppLocalizationsLo extends AppLocalizations {
 
   @override
   String get search_filter_clear => 'Clear filters';
+
+  @override
+  String get flow => 'ໂຟລ';
+
+  @override
+  String get flow_week => 'ອາທິດ';
+
+  @override
+  String flow_about(Object name) {
+    return 'ກ່ຽວກັບ $name';
+  }
+
+  @override
+  String get flow_latest_news => 'ຂ່າວລ່າສຸດຈາກມັດສະຍິດ';
+
+  @override
+  String get flow_my_location => 'ຕຳແໜ່ງຂອງຂ້ອຍ';
+
+  @override
+  String get flow_plan_prayers => 'ວາງແຜນການລະໝາດຂອງທ່ານ';
+
+  @override
+  String flow_show_all_news(Object count) {
+    return 'ສະແດງຂ່າວທັງໝົດ ($count)';
+  }
+
+  @override
+  String get flow_donate => 'ບໍລິຈາກໃຫ້ມັດສະຍິດ';
+
+  @override
+  String get flow_month => 'ເດືອນ';
 }

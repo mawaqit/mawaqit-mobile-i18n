@@ -6134,4 +6134,35 @@ class AppLocalizationsId extends AppLocalizations {
 
   @override
   String get search_filter_clear => 'Hapus filter';
+
+  @override
+  String get flow => 'Flow';
+
+  @override
+  String get flow_week => 'Minggu';
+
+  @override
+  String flow_about(Object name) {
+    return 'Tentang $name';
+  }
+
+  @override
+  String get flow_latest_news => 'Kabar terbaru dari masjid';
+
+  @override
+  String get flow_my_location => 'Lokasi saya';
+
+  @override
+  String get flow_plan_prayers => 'Rencanakan sholat Anda';
+
+  @override
+  String flow_show_all_news(Object count) {
+    return 'Tampilkan semua berita ($count)';
+  }
+
+  @override
+  String get flow_donate => 'Donasi ke masjid';
+
+  @override
+  String get flow_month => 'Bulan';
 }

@@ -6157,4 +6157,35 @@ class AppLocalizationsTa extends AppLocalizations {
 
   @override
   String get search_filter_clear => 'Clear filters';
+
+  @override
+  String get flow => 'ஓட்டம்';
+
+  @override
+  String get flow_week => 'வாரம்';
+
+  @override
+  String flow_about(Object name) {
+    return '$name பற்றி';
+  }
+
+  @override
+  String get flow_latest_news => 'பள்ளிவாசலின் சமீபத்திய செய்திகள்';
+
+  @override
+  String get flow_my_location => 'எனது இருப்பிடம்';
+
+  @override
+  String get flow_plan_prayers => 'உங்கள் தொழுகைகளைத் திட்டமிடுங்கள்';
+
+  @override
+  String flow_show_all_news(Object count) {
+    return 'எல்லா செய்திகளையும் காட்டு ($count)';
+  }
+
+  @override
+  String get flow_donate => 'பள்ளிவாசலுக்கு நன்கொடை அளியுங்கள்';
+
+  @override
+  String get flow_month => 'மாதம்';
 }

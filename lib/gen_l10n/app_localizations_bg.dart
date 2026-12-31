@@ -6160,4 +6160,35 @@ class AppLocalizationsBg extends AppLocalizations {
 
   @override
   String get search_filter_clear => 'Clear filters';
+
+  @override
+  String get flow => 'Поток';
+
+  @override
+  String get flow_week => 'Седмица';
+
+  @override
+  String flow_about(Object name) {
+    return 'За $name';
+  }
+
+  @override
+  String get flow_latest_news => 'Последно от джамията';
+
+  @override
+  String get flow_my_location => 'Моето местоположение';
+
+  @override
+  String get flow_plan_prayers => 'Планирайте молитвите си';
+
+  @override
+  String flow_show_all_news(Object count) {
+    return 'Покажи всички новини ($count)';
+  }
+
+  @override
+  String get flow_donate => 'Дарете на джамията';
+
+  @override
+  String get flow_month => 'Месец';
 }

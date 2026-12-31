@@ -6165,4 +6165,35 @@ class AppLocalizationsUg extends AppLocalizations {
 
   @override
   String get search_filter_clear => 'سۈزگۈچلەرنى تازىلاش';
+
+  @override
+  String get flow => 'ئېقىن';
+
+  @override
+  String get flow_week => 'ھەپتە';
+
+  @override
+  String flow_about(Object name) {
+    return '$name ھەققىدە';
+  }
+
+  @override
+  String get flow_latest_news => 'مەسچىتنىڭ ئەڭ يېڭى خەۋەرلىرى';
+
+  @override
+  String get flow_my_location => 'مېنىڭ ئورنۇم';
+
+  @override
+  String get flow_plan_prayers => 'نامازلىرىڭىزنى پىلانلاڭ';
+
+  @override
+  String flow_show_all_news(Object count) {
+    return 'بارلىق خەۋەرلەرنى كۆرسىتىش ($count)';
+  }
+
+  @override
+  String get flow_donate => 'مەسچىتكە ئىئانە قىلىڭ';
+
+  @override
+  String get flow_month => 'ئاي';
 }
