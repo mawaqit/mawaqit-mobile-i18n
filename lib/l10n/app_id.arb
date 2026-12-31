@@ -5318,7 +5318,7 @@
             }
         }
     },
-    "search_type_hint": "Ketik nama masjid, kota, atau kode pos, lalu ketuk Cari.",
+    "search_type_hint": "Ketik nama masjid, kota, atau kode pos.",
     "@search_type_hint": {
         "description": "Mosque search: hint before anything was searched. \"Search\" is the search key on the phone keyboard."
     },
