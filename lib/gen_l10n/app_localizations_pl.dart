@@ -349,7 +349,7 @@ class AppLocalizationsPl extends AppLocalizations {
   String get share => 'Udział';
 
   @override
-  String get itinerary => 'Plan podróży';
+  String get itinerary => 'Wskazówki dojazdu';
 
   @override
   String get call => 'Dzwonić';

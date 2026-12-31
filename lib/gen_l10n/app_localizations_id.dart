@@ -349,7 +349,7 @@ class AppLocalizationsId extends AppLocalizations {
   String get share => 'Membagikan';
 
   @override
-  String get itinerary => 'Rencana perjalanan';
+  String get itinerary => 'Petunjuk arah';
 
   @override
   String get call => 'Panggilan';

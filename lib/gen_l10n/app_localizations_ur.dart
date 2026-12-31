@@ -349,7 +349,7 @@ class AppLocalizationsUr extends AppLocalizations {
   String get share => 'بانٹیں';
 
   @override
-  String get itinerary => 'سفر نامہ';
+  String get itinerary => 'راستہ';
 
   @override
   String get call => 'کال کریں۔';

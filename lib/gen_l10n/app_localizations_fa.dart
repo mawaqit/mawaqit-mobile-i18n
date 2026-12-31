@@ -348,7 +348,7 @@ class AppLocalizationsFa extends AppLocalizations {
   String get share => 'اشتراک گذاشتن';
 
   @override
-  String get itinerary => 'برنامه سفر';
+  String get itinerary => 'مسیریابی';
 
   @override
   String get call => 'تماس بگیرید';

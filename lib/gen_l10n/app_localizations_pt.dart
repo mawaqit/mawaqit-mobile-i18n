@@ -311,7 +311,7 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get no_mosque_in_selected_area =>
-      'Não foi possível encontrar uma mesquita próxima';
+      'Não foi possível encontrar mesquitas na área selecionada';
 
   @override
   String get no_mosque_with => 'Não encontrei nenhuma mesquita com';
@@ -351,7 +351,7 @@ class AppLocalizationsPt extends AppLocalizations {
   String get share => 'Compartilhar';
 
   @override
-  String get itinerary => 'Itinerário';
+  String get itinerary => 'Como chegar';
 
   @override
   String get call => 'Ligar';

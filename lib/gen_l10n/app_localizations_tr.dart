@@ -347,7 +347,7 @@ class AppLocalizationsTr extends AppLocalizations {
   String get share => 'Paylaşmak';
 
   @override
-  String get itinerary => 'Seyahat Programı';
+  String get itinerary => 'Yol tarifi';
 
   @override
   String get call => 'Arama';

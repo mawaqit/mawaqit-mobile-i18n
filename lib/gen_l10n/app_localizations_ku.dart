@@ -348,7 +348,7 @@ class AppLocalizationsKu extends AppLocalizations {
   String get share => 'هاوبەشکردن';
 
   @override
-  String get itinerary => 'ریا گەڕێ';
+  String get itinerary => 'ڕێنیشاندان';
 
   @override
   String get call => 'پەیوەندیکردن';

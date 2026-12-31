@@ -353,7 +353,7 @@ class AppLocalizationsIt extends AppLocalizations {
   String get share => 'Condividi';
 
   @override
-  String get itinerary => 'Itinerario';
+  String get itinerary => 'Indicazioni';
 
   @override
   String get call => 'Chiama';
