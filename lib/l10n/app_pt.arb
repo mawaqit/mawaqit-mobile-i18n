@@ -1,5 +1,5 @@
 {
-    "@@locale": "pt",
+    "@@locale": "pt-PT",
     "bottomNavbar_mawaqit": "MAWAQIT",
     "@bottomNavbar_mawaqit": {
         "description": "_",
@@ -259,7 +259,7 @@
     "no_internet_connection": "Sem conexão",
     "try_again": "Tente novamente",
     "virtual_mosque": "Mesquita Virtual",
-    "no_mosque_in_selected_area": "Não foi possível encontrar uma mesquita próxima",
+    "no_mosque_in_selected_area": "Não foi possível encontrar mesquitas na área selecionada",
     "no_mosque_with": "Não encontrei nenhuma mesquita com",
     "retry": "Tentar Novamente",
     "search_here": "Pesquisa aqui",
@@ -272,7 +272,7 @@
     "remove_this_mosque": "Remover esta mesquita",
     "services": "Serviços",
     "share": "Compartilhar",
-    "itinerary": "Itinerário",
+    "itinerary": "Como chegar",
     "call": "Ligar",
     "dnd": "Não Incomodar",
     "battery_optimize": "Otimização da bateria",
