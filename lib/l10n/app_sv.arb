@@ -1,5 +1,5 @@
 {
-    "@@locale": "sv",
+    "@@locale": "sv-SE",
     "bottomNavbar_mawaqit": "MAWAQIT",
     "@bottomNavbar_mawaqit": {
         "description": "_",
@@ -5318,7 +5318,7 @@
             }
         }
     },
-    "search_type_hint": "Skriv namnet på en moské, en stad eller ett postnummer och tryck sedan på Sök.",
+    "search_type_hint": "Skriv namnet på en moské, en stad eller ett postnummer.",
     "@search_type_hint": {
         "description": "Mosque search: hint before anything was searched. \"Search\" is the search key on the phone keyboard."
     },
