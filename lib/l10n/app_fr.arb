@@ -906,7 +906,7 @@
     "search_for_surah": "Rechercher une sourate",
     "search_for_fav_recitator": "Rechercher un récitant favori",
     "listen_to_quran": "ÉCOUTER LE CORAN",
-    "search_hint_text": "Recherchez une mosquée ou une ville",
+    "search_hint_text": "Mosquée ou ville",
     "downloading": "Téléchargement",
     "cant_download_more_than_3": "Impossible de télécharger plus de 3 en même temps.",
     "boost": "Booster",
@@ -1466,7 +1466,7 @@
     "semantic_use_current_location": "Utiliser la position actuelle",
     "semantic_collapse_mosque_list": "Réduire la liste des mosquées",
     "semantic_expand_mosque_list": "Développer la liste des mosquées",
-    "added": "Créé",
+    "added": "Ajoutée",
     "not_added": "Pas ajouté",
     "semantic_navigate_to_mosque": "Naviguer vers la mosquée",
     "semantic_decrease_pre_notification": "Réduire le temps de pré-notification",
@@ -5318,7 +5318,7 @@
             }
         }
     },
-    "search_type_hint": "Saisissez le nom d’une mosquée, une ville ou un code postal, puis touchez Rechercher.",
+    "search_type_hint": "Saisissez le nom d’une mosquée, une ville ou un code postal.",
     "@search_type_hint": {
         "description": "Mosque search: hint before anything was searched. \"Search\" is the search key on the phone keyboard."
     },
