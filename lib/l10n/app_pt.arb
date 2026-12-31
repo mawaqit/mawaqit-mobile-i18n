@@ -1,5 +1,5 @@
 {
-    "@@locale": "pt",
+    "@@locale": "pt-PT",
     "bottomNavbar_mawaqit": "MAWAQIT",
     "@bottomNavbar_mawaqit": {
         "description": "_",
@@ -5318,7 +5318,7 @@
             }
         }
     },
-    "search_type_hint": "Escreva o nome de uma mesquita, uma cidade ou um código postal e toque em Pesquisar.",
+    "search_type_hint": "Escreva o nome de uma mesquita, uma cidade ou um código postal.",
     "@search_type_hint": {
         "description": "Mosque search: hint before anything was searched. \"Search\" is the search key on the phone keyboard."
     },
