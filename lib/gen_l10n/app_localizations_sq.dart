@@ -6209,4 +6209,35 @@ class AppLocalizationsSq extends AppLocalizations {
 
   @override
   String get search_filter_clear => 'Pastro filtrat';
+
+  @override
+  String get flow => 'Flow';
+
+  @override
+  String get flow_week => 'Java';
+
+  @override
+  String flow_about(Object name) {
+    return 'Rreth $name';
+  }
+
+  @override
+  String get flow_latest_news => 'Të rejat nga xhamia';
+
+  @override
+  String get flow_my_location => 'Vendndodhja ime';
+
+  @override
+  String get flow_plan_prayers => 'Planifikoni namazet tuaja';
+
+  @override
+  String flow_show_all_news(Object count) {
+    return 'Shfaq të gjitha njoftimet ($count)';
+  }
+
+  @override
+  String get flow_donate => 'Dhuroni për xhaminë';
+
+  @override
+  String get flow_month => 'Muaji';
 }

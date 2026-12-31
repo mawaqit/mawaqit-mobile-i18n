@@ -6152,4 +6152,35 @@ class AppLocalizationsPs extends AppLocalizations {
 
   @override
   String get search_filter_clear => 'Clear filters';
+
+  @override
+  String get flow => 'روان';
+
+  @override
+  String get flow_week => 'اونۍ';
+
+  @override
+  String flow_about(Object name) {
+    return 'د $name په اړه';
+  }
+
+  @override
+  String get flow_latest_news => 'د جومات تازه خبرونه';
+
+  @override
+  String get flow_my_location => 'زما موقعیت';
+
+  @override
+  String get flow_plan_prayers => 'د خپلو لمونځونو پلان جوړ کړئ';
+
+  @override
+  String flow_show_all_news(Object count) {
+    return 'ټول خبرونه وښایئ ($count)';
+  }
+
+  @override
+  String get flow_donate => 'جومات ته مرسته وکړئ';
+
+  @override
+  String get flow_month => 'میاشت';
 }

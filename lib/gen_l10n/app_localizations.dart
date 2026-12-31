@@ -10864,6 +10864,60 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Clear filters'**
   String get search_filter_clear;
+
+  /// Name of a Home layout, next to 360, Grid, List and Calm: everything in one vertical scroll. One short word.
+  ///
+  /// In en, this message translates to:
+  /// **'Flow'**
+  String get flow;
+
+  /// Flow layout: calendar button, week view. One short word.
+  ///
+  /// In en, this message translates to:
+  /// **'Week'**
+  String get flow_week;
+
+  /// Flow layout: heading above the mosque's information. {name} = the mosque's name.
+  ///
+  /// In en, this message translates to:
+  /// **'About {name}'**
+  String flow_about(Object name);
+
+  /// Flow layout: heading above the mosque's news.
+  ///
+  /// In en, this message translates to:
+  /// **'Latest from the mosque'**
+  String get flow_latest_news;
+
+  /// Flow layout: heading of the information section when prayer times are for the user's location, not a mosque.
+  ///
+  /// In en, this message translates to:
+  /// **'My location'**
+  String get flow_my_location;
+
+  /// Flow layout: heading above the prayer calendar.
+  ///
+  /// In en, this message translates to:
+  /// **'Plan your prayers'**
+  String get flow_plan_prayers;
+
+  /// Flow layout: button that opens the full news list. {count} = the number of news items.
+  ///
+  /// In en, this message translates to:
+  /// **'Show all news ({count})'**
+  String flow_show_all_news(Object count);
+
+  /// Flow layout: button that opens the mosque's donation page.
+  ///
+  /// In en, this message translates to:
+  /// **'Donate to mosque'**
+  String get flow_donate;
+
+  /// Flow layout: calendar button, month view. One short word.
+  ///
+  /// In en, this message translates to:
+  /// **'Month'**
+  String get flow_month;
 }
 
 class _AppLocalizationsDelegate

@@ -6142,4 +6142,35 @@ class AppLocalizationsTh extends AppLocalizations {
 
   @override
   String get search_filter_clear => 'Clear filters';
+
+  @override
+  String get flow => 'โฟลว์';
+
+  @override
+  String get flow_week => 'สัปดาห์';
+
+  @override
+  String flow_about(Object name) {
+    return 'เกี่ยวกับ $name';
+  }
+
+  @override
+  String get flow_latest_news => 'ข่าวล่าสุดจากมัสยิด';
+
+  @override
+  String get flow_my_location => 'ตำแหน่งของฉัน';
+
+  @override
+  String get flow_plan_prayers => 'วางแผนการละหมาดของคุณ';
+
+  @override
+  String flow_show_all_news(Object count) {
+    return 'แสดงข่าวทั้งหมด ($count)';
+  }
+
+  @override
+  String get flow_donate => 'บริจาคให้มัสยิด';
+
+  @override
+  String get flow_month => 'เดือน';
 }

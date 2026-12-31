@@ -6152,4 +6152,35 @@ class AppLocalizationsMs extends AppLocalizations {
 
   @override
   String get search_filter_clear => 'Clear filters';
+
+  @override
+  String get flow => 'Flow';
+
+  @override
+  String get flow_week => 'Minggu';
+
+  @override
+  String flow_about(Object name) {
+    return 'Perihal $name';
+  }
+
+  @override
+  String get flow_latest_news => 'Berita terkini dari masjid';
+
+  @override
+  String get flow_my_location => 'Lokasi saya';
+
+  @override
+  String get flow_plan_prayers => 'Rancang solat anda';
+
+  @override
+  String flow_show_all_news(Object count) {
+    return 'Tunjukkan semua berita ($count)';
+  }
+
+  @override
+  String get flow_donate => 'Derma kepada masjid';
+
+  @override
+  String get flow_month => 'Bulan';
 }

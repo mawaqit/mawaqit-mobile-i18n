@@ -6152,4 +6152,35 @@ class AppLocalizationsBm extends AppLocalizations {
 
   @override
   String get search_filter_clear => 'Clear filters';
+
+  @override
+  String get flow => 'Flow';
+
+  @override
+  String get flow_week => 'Dɔgɔkun';
+
+  @override
+  String flow_about(Object name) {
+    return '$name kan';
+  }
+
+  @override
+  String get flow_latest_news => 'Misiri kibaru kuraw';
+
+  @override
+  String get flow_my_location => 'N ka yɔrɔ';
+
+  @override
+  String get flow_plan_prayers => 'I ka seliw labɛn';
+
+  @override
+  String flow_show_all_news(Object count) {
+    return 'Kibaruw bɛɛ jira ($count)';
+  }
+
+  @override
+  String get flow_donate => 'Misiri dɛmɛ';
+
+  @override
+  String get flow_month => 'Kalo';
 }

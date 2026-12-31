@@ -6153,4 +6153,35 @@ class AppLocalizationsUr extends AppLocalizations {
 
   @override
   String get search_filter_clear => 'فلٹرز صاف کریں';
+
+  @override
+  String get flow => 'رواں';
+
+  @override
+  String get flow_week => 'ہفتہ';
+
+  @override
+  String flow_about(Object name) {
+    return '$name کے بارے میں';
+  }
+
+  @override
+  String get flow_latest_news => 'مسجد کی تازہ خبریں';
+
+  @override
+  String get flow_my_location => 'میرا مقام';
+
+  @override
+  String get flow_plan_prayers => 'اپنی نمازوں کی منصوبہ بندی کریں';
+
+  @override
+  String flow_show_all_news(Object count) {
+    return 'تمام خبریں دکھائیں ($count)';
+  }
+
+  @override
+  String get flow_donate => 'مسجد کو عطیہ کریں';
+
+  @override
+  String get flow_month => 'مہینہ';
 }

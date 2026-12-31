@@ -6172,4 +6172,35 @@ class AppLocalizationsKu extends AppLocalizations {
 
   @override
   String get search_filter_clear => 'فلتەرەکان بسڕەوە';
+
+  @override
+  String get flow => 'ڕەوان';
+
+  @override
+  String get flow_week => 'هەفتە';
+
+  @override
+  String flow_about(Object name) {
+    return 'دەربارەی $name';
+  }
+
+  @override
+  String get flow_latest_news => 'نوێترین هەواڵەکانی مزگەوت';
+
+  @override
+  String get flow_my_location => 'شوێنی من';
+
+  @override
+  String get flow_plan_prayers => 'پلان بۆ نوێژەکانت دابنێ';
+
+  @override
+  String flow_show_all_news(Object count) {
+    return 'پیشاندانی هەموو هەواڵەکان ($count)';
+  }
+
+  @override
+  String get flow_donate => 'هاوکاری مزگەوت بکە';
+
+  @override
+  String get flow_month => 'مانگ';
 }

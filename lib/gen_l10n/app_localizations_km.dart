@@ -6153,4 +6153,35 @@ class AppLocalizationsKm extends AppLocalizations {
 
   @override
   String get search_filter_clear => 'Clear filters';
+
+  @override
+  String get flow => 'លំហូរ';
+
+  @override
+  String get flow_week => 'សប្ដាហ៍';
+
+  @override
+  String flow_about(Object name) {
+    return 'អំពី $name';
+  }
+
+  @override
+  String get flow_latest_news => 'ព័ត៌មានថ្មីៗពីម៉ាស្ជិទ';
+
+  @override
+  String get flow_my_location => 'ទីតាំងរបស់ខ្ញុំ';
+
+  @override
+  String get flow_plan_prayers => 'រៀបចំផែនការសឡាតរបស់អ្នក';
+
+  @override
+  String flow_show_all_news(Object count) {
+    return 'បង្ហាញព័ត៌មានទាំងអស់ ($count)';
+  }
+
+  @override
+  String get flow_donate => 'បរិច្ចាគដល់ម៉ាស្ជិទ';
+
+  @override
+  String get flow_month => 'ខែ';
 }

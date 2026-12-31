@@ -6264,4 +6264,35 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get search_filter_clear => 'Сбросить фильтры';
+
+  @override
+  String get flow => 'Поток';
+
+  @override
+  String get flow_week => 'Неделя';
+
+  @override
+  String flow_about(Object name) {
+    return 'О мечети: $name';
+  }
+
+  @override
+  String get flow_latest_news => 'Последние новости мечети';
+
+  @override
+  String get flow_my_location => 'Моё местоположение';
+
+  @override
+  String get flow_plan_prayers => 'Планируйте свои молитвы';
+
+  @override
+  String flow_show_all_news(Object count) {
+    return 'Показать все новости ($count)';
+  }
+
+  @override
+  String get flow_donate => 'Поддержать мечеть';
+
+  @override
+  String get flow_month => 'Месяц';
 }

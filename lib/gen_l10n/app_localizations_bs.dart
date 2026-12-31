@@ -6220,4 +6220,35 @@ class AppLocalizationsBs extends AppLocalizations {
 
   @override
   String get search_filter_clear => 'Očisti filtere';
+
+  @override
+  String get flow => 'Flow';
+
+  @override
+  String get flow_week => 'Sedmica';
+
+  @override
+  String flow_about(Object name) {
+    return 'O džamiji: $name';
+  }
+
+  @override
+  String get flow_latest_news => 'Najnovije iz džamije';
+
+  @override
+  String get flow_my_location => 'Moja lokacija';
+
+  @override
+  String get flow_plan_prayers => 'Isplanirajte svoje namaze';
+
+  @override
+  String flow_show_all_news(Object count) {
+    return 'Prikaži sve objave ($count)';
+  }
+
+  @override
+  String get flow_donate => 'Udijelite za džamiju';
+
+  @override
+  String get flow_month => 'Mjesec';
 }

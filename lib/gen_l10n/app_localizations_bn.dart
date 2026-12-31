@@ -6158,4 +6158,35 @@ class AppLocalizationsBn extends AppLocalizations {
 
   @override
   String get search_filter_clear => 'ফিল্টার মুছুন';
+
+  @override
+  String get flow => 'প্রবাহ';
+
+  @override
+  String get flow_week => 'সপ্তাহ';
+
+  @override
+  String flow_about(Object name) {
+    return '$name সম্পর্কে';
+  }
+
+  @override
+  String get flow_latest_news => 'মসজিদের সর্বশেষ সংবাদ';
+
+  @override
+  String get flow_my_location => 'আমার অবস্থান';
+
+  @override
+  String get flow_plan_prayers => 'আপনার নামাজের পরিকল্পনা করুন';
+
+  @override
+  String flow_show_all_news(Object count) {
+    return 'সব সংবাদ দেখুন ($count)';
+  }
+
+  @override
+  String get flow_donate => 'মসজিদে দান করুন';
+
+  @override
+  String get flow_month => 'মাস';
 }

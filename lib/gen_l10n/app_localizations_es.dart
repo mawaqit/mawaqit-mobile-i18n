@@ -6210,4 +6210,35 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get search_filter_clear => 'Borrar filtros';
+
+  @override
+  String get flow => 'Flow';
+
+  @override
+  String get flow_week => 'Semana';
+
+  @override
+  String flow_about(Object name) {
+    return 'Acerca de $name';
+  }
+
+  @override
+  String get flow_latest_news => 'Lo último de la mezquita';
+
+  @override
+  String get flow_my_location => 'Mi ubicación';
+
+  @override
+  String get flow_plan_prayers => 'Planifica tus oraciones';
+
+  @override
+  String flow_show_all_news(Object count) {
+    return 'Ver todas las noticias ($count)';
+  }
+
+  @override
+  String get flow_donate => 'Donar a la mezquita';
+
+  @override
+  String get flow_month => 'Mes';
 }

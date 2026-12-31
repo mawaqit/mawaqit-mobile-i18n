@@ -6145,4 +6145,35 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get search_filter_clear => 'Filtreleri temizle';
+
+  @override
+  String get flow => 'Flow';
+
+  @override
+  String get flow_week => 'Hafta';
+
+  @override
+  String flow_about(Object name) {
+    return '$name hakkında';
+  }
+
+  @override
+  String get flow_latest_news => 'Camiden son haberler';
+
+  @override
+  String get flow_my_location => 'Konumum';
+
+  @override
+  String get flow_plan_prayers => 'Namazlarınızı planlayın';
+
+  @override
+  String flow_show_all_news(Object count) {
+    return 'Tüm haberleri göster ($count)';
+  }
+
+  @override
+  String get flow_donate => 'Camiye bağış yapın';
+
+  @override
+  String get flow_month => 'Ay';
 }
