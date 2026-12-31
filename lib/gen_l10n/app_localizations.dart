@@ -10726,6 +10726,144 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Check the vowel here: it is {letter}. It sounded like {heard}.'**
   String recite_slip_vowel_as(Object heard, Object letter);
+
+  /// Mosque search: title at the top of the search page opened from Home. Screen readers also read it when the search sheet opens.
+  ///
+  /// In en, this message translates to:
+  /// **'Find a mosque'**
+  String get search_page_title;
+
+  /// Onboarding: title of the mosque step. Same style as onb_location_title and onb_notif_title.
+  ///
+  /// In en, this message translates to:
+  /// **'Choose Your Mosque'**
+  String get onb_mosque_title;
+
+  /// Mosque search: heading over the card of the one mosque nearest to the user.
+  ///
+  /// In en, this message translates to:
+  /// **'Nearest to you'**
+  String get search_nearest;
+
+  /// Mosque search: heading over the list of the other mosques, below the nearest one. {city} = the city the user is in.
+  ///
+  /// In en, this message translates to:
+  /// **'Other mosques in {city}'**
+  String search_others_in_city(String city);
+
+  /// Mosque search: same heading as search_others_in_city, when the city is not known.
+  ///
+  /// In en, this message translates to:
+  /// **'Other mosques nearby'**
+  String get search_others_nearby;
+
+  /// Mosque search: button that switches from the list to the map. The other side of the switch is "List". A noun.
+  ///
+  /// In en, this message translates to:
+  /// **'Map'**
+  String get search_map;
+
+  /// Mosque search: heading over a map, and screen reader label of the button that opens the map full screen.
+  ///
+  /// In en, this message translates to:
+  /// **'Find a mosque on the map'**
+  String get search_find_on_map;
+
+  /// Mosque search: first row of the suggestions while typing; a tap runs the search. {query} = what the user typed. Use the quotation marks of your language.
+  ///
+  /// In en, this message translates to:
+  /// **'Search for “{query}”'**
+  String search_for_query(String query);
+
+  /// Mosque search: hint before anything was searched. "Search" is the search key on the phone keyboard.
+  ///
+  /// In en, this message translates to:
+  /// **'Type a mosque name, city or postcode, then tap Search.'**
+  String get search_type_hint;
+
+  /// Mosque search: second line under the message that no mosque was found for the typed text.
+  ///
+  /// In en, this message translates to:
+  /// **'Try another name, or search for a city.'**
+  String get search_no_results_hint;
+
+  /// Mosque search: second line under "No internet connection".
+  ///
+  /// In en, this message translates to:
+  /// **'Connect to the internet to search for mosques.'**
+  String get search_offline_body;
+
+  /// Mosque search: title when the phone is online but the search failed. Below it: "Something went wrong. Try again."
+  ///
+  /// In en, this message translates to:
+  /// **'Couldn’t load mosques'**
+  String get search_err_title;
+
+  /// Mosque search: shown while loading, when the search takes longer than usual.
+  ///
+  /// In en, this message translates to:
+  /// **'Still looking. Your connection is slow.'**
+  String get search_slow;
+
+  /// Mosque search: heading over a list of further mosques, which can be anywhere. No number.
+  ///
+  /// In en, this message translates to:
+  /// **'More mosques'**
+  String get search_more_mosques;
+
+  /// Onboarding, when no mosque is near the user: heading over the mosques that are further away.
+  ///
+  /// In en, this message translates to:
+  /// **'Mosques further away'**
+  String get search_mosques_further;
+
+  /// Mosque search: second line on the card of a city. Its prayer times are calculated, not set by a mosque.
+  ///
+  /// In en, this message translates to:
+  /// **'Calculated times'**
+  String get search_calculated_times;
+
+  /// Onboarding and mosque search: title when there is no mosque near the user. Same style as onb_mosque_title.
+  ///
+  /// In en, this message translates to:
+  /// **'No Mosques Near You'**
+  String get onb_mosque_none_title;
+
+  /// Onboarding: text under onb_mosque_none_title. {city} = the city the user is in.
+  ///
+  /// In en, this message translates to:
+  /// **'We’ll use prayer times calculated for {city}.'**
+  String onb_mosque_none_body(String city);
+
+  /// Onboarding, when no mosque is near: Continue button. Goes on with the calculated prayer times of {city}.
+  ///
+  /// In en, this message translates to:
+  /// **'Continue with {city}'**
+  String onb_mosque_continue_city(String city);
+
+  /// Mosque search, services filter: main button. Closes the filter and shows the mosques that match (ICU plural; {count} can be 0).
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, one{Show {count} mosque} other{Show {count} mosques}}'**
+  String search_filter_show(int count);
+
+  /// Mosque search: last button in the row of filters. Opens the list of all mosque services (parking, women’s area, ...).
+  ///
+  /// In en, this message translates to:
+  /// **'All services'**
+  String get search_filter_more;
+
+  /// Mosque search: shown when no mosque in the list has all the chosen services.
+  ///
+  /// In en, this message translates to:
+  /// **'No mosques here match your filters.'**
+  String get search_filter_none;
+
+  /// Mosque search: button that turns all the filters off. A verb.
+  ///
+  /// In en, this message translates to:
+  /// **'Clear filters'**
+  String get search_filter_clear;
 }
 
 class _AppLocalizationsDelegate

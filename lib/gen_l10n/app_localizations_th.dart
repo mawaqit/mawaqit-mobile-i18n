@@ -6054,4 +6054,92 @@ class AppLocalizationsTh extends AppLocalizations {
   String recite_slip_vowel_as(Object heard, Object letter) {
     return 'Check the vowel here: it is $letter. It sounded like $heard.';
   }
+
+  @override
+  String get search_page_title => 'Find a mosque';
+
+  @override
+  String get onb_mosque_title => 'Choose Your Mosque';
+
+  @override
+  String get search_nearest => 'Nearest to you';
+
+  @override
+  String search_others_in_city(String city) {
+    return 'Other mosques in $city';
+  }
+
+  @override
+  String get search_others_nearby => 'Other mosques nearby';
+
+  @override
+  String get search_map => 'Map';
+
+  @override
+  String get search_find_on_map => 'Find a mosque on the map';
+
+  @override
+  String search_for_query(String query) {
+    return 'Search for “$query”';
+  }
+
+  @override
+  String get search_type_hint =>
+      'Type a mosque name, city or postcode, then tap Search.';
+
+  @override
+  String get search_no_results_hint =>
+      'Try another name, or search for a city.';
+
+  @override
+  String get search_offline_body =>
+      'Connect to the internet to search for mosques.';
+
+  @override
+  String get search_err_title => 'Couldn’t load mosques';
+
+  @override
+  String get search_slow => 'Still looking. Your connection is slow.';
+
+  @override
+  String get search_more_mosques => 'More mosques';
+
+  @override
+  String get search_mosques_further => 'Mosques further away';
+
+  @override
+  String get search_calculated_times => 'Calculated times';
+
+  @override
+  String get onb_mosque_none_title => 'No Mosques Near You';
+
+  @override
+  String onb_mosque_none_body(String city) {
+    return 'We’ll use prayer times calculated for $city.';
+  }
+
+  @override
+  String onb_mosque_continue_city(String city) {
+    return 'Continue with $city';
+  }
+
+  @override
+  String search_filter_show(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'Show $count mosques',
+      one: 'Show $count mosque',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get search_filter_more => 'All services';
+
+  @override
+  String get search_filter_none => 'No mosques here match your filters.';
+
+  @override
+  String get search_filter_clear => 'Clear filters';
 }
