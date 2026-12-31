@@ -6088,8 +6088,7 @@ class AppLocalizationsTr extends AppLocalizations {
   }
 
   @override
-  String get search_type_hint =>
-      'Cami adı, şehir veya posta kodu yaz, sonra Ara’ya dokun.';
+  String get search_type_hint => 'Cami adı, şehir veya posta kodu yaz.';
 
   @override
   String get search_no_results_hint => 'Başka bir ad dene veya bir şehir ara.';

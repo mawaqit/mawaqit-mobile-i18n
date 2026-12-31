@@ -6113,8 +6113,7 @@ class AppLocalizationsKu extends AppLocalizations {
   }
 
   @override
-  String get search_type_hint =>
-      'ناوی مزگەوت، شار یان کۆدی پۆستە بنووسە، پاشان گەڕان دابگرە.';
+  String get search_type_hint => 'ناوی مزگەوت، شار یان کۆدی پۆستە بنووسە.';
 
   @override
   String get search_no_results_hint =>

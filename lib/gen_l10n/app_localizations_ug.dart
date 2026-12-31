@@ -6108,7 +6108,7 @@ class AppLocalizationsUg extends AppLocalizations {
 
   @override
   String get search_type_hint =>
-      'مەسچىت نامى، شەھەر ياكى پوچتا نومۇرىنى كىرگۈزۈپ، ئاندىن «ئىزدە» نى چېكىڭ.';
+      'مەسچىت نامى، شەھەر ياكى پوچتا نومۇرىنى كىرگۈزۈڭ.';
 
   @override
   String get search_no_results_hint =>

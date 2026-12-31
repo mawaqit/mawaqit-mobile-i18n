@@ -6134,7 +6134,7 @@ class AppLocalizationsNl extends AppLocalizations {
 
   @override
   String get search_type_hint =>
-      'Typ de naam van een moskee, een stad of een postcode en tik op Zoeken.';
+      'Typ de naam van een moskee, een stad of een postcode.';
 
   @override
   String get search_no_results_hint =>

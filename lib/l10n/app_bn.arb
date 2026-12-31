@@ -5318,7 +5318,7 @@
             }
         }
     },
-    "search_type_hint": "মসজিদের নাম, শহর বা পোস্টকোড লিখুন, তারপর অনুসন্ধান চাপুন।",
+    "search_type_hint": "মসজিদের নাম, শহর বা পোস্টকোড লিখুন।",
     "@search_type_hint": {
         "description": "Mosque search: hint before anything was searched. \"Search\" is the search key on the phone keyboard."
     },

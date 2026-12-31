@@ -4878,7 +4878,7 @@ abstract class AppLocalizations {
   /// No description provided for @location_off.
   ///
   /// In en, this message translates to:
-  /// **'Location Off'**
+  /// **'Location off'**
   String get location_off;
 
   /// -> semantic_pre_notification_time
@@ -10778,7 +10778,7 @@ abstract class AppLocalizations {
   /// Mosque search: hint before anything was searched. "Search" is the search key on the phone keyboard.
   ///
   /// In en, this message translates to:
-  /// **'Type a mosque name, city or postcode, then tap Search.'**
+  /// **'Type a mosque name, city or postcode.'**
   String get search_type_hint;
 
   /// Mosque search: second line under the message that no mosque was found for the typed text.
@@ -10826,7 +10826,7 @@ abstract class AppLocalizations {
   /// Onboarding and mosque search: title when there is no mosque near the user. Same style as onb_mosque_title.
   ///
   /// In en, this message translates to:
-  /// **'No Mosques Near You'**
+  /// **'No mosques near you'**
   String get onb_mosque_none_title;
 
   /// Onboarding: text under onb_mosque_none_title. {city} = the city the user is in.

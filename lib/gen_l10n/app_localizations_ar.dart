@@ -2261,7 +2261,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get semantic_expand_mosque_list => 'توسيع قائمة المساجد';
 
   @override
-  String get added => 'تمت أضافته';
+  String get added => 'تمت الإضافة';
 
   @override
   String get not_added => 'لم تتم إضافته';
@@ -6175,8 +6175,7 @@ class AppLocalizationsAr extends AppLocalizations {
   }
 
   @override
-  String get search_type_hint =>
-      'اكتب اسم مسجد أو مدينة أو رمزًا بريديًا، ثم اضغط على «بحث».';
+  String get search_type_hint => 'اكتب اسم مسجد أو مدينة أو رمزًا بريديًا.';
 
   @override
   String get search_no_results_hint => 'جرّب اسمًا آخر، أو ابحث عن مدينة.';

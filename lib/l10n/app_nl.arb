@@ -5318,7 +5318,7 @@
             }
         }
     },
-    "search_type_hint": "Typ de naam van een moskee, een stad of een postcode en tik op Zoeken.",
+    "search_type_hint": "Typ de naam van een moskee, een stad of een postcode.",
     "@search_type_hint": {
         "description": "Mosque search: hint before anything was searched. \"Search\" is the search key on the phone keyboard."
     },

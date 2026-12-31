@@ -5318,7 +5318,7 @@
             }
         }
     },
-    "search_type_hint": "Upiši naziv džamije, grad ili poštanski broj, pa dodirni Pretraga.",
+    "search_type_hint": "Upiši naziv džamije, grad ili poštanski broj.",
     "@search_type_hint": {
         "description": "Mosque search: hint before anything was searched. \"Search\" is the search key on the phone keyboard."
     },

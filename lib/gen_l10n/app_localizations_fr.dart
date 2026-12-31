@@ -1298,7 +1298,7 @@ class AppLocalizationsFr extends AppLocalizations {
   String get listen_to_quran => 'ÉCOUTER LE CORAN';
 
   @override
-  String get search_hint_text => 'Recherchez une mosquée ou une ville';
+  String get search_hint_text => 'Mosquée ou ville';
 
   @override
   String get downloading => 'Téléchargement';
@@ -2319,7 +2319,7 @@ class AppLocalizationsFr extends AppLocalizations {
   String get semantic_expand_mosque_list => 'Développer la liste des mosquées';
 
   @override
-  String get added => 'Créé';
+  String get added => 'Ajoutée';
 
   @override
   String get not_added => 'Pas ajouté';
@@ -6189,7 +6189,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get search_type_hint =>
-      'Saisissez le nom d’une mosquée, une ville ou un code postal, puis touchez Rechercher.';
+      'Saisissez le nom d’une mosquée, une ville ou un code postal.';
 
   @override
   String get search_no_results_hint =>

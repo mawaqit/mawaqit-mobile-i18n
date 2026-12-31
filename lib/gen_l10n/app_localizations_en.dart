@@ -2505,7 +2505,7 @@ class AppLocalizationsEn extends AppLocalizations {
       'To show you accurate local weather, Qibla direction, and mosque information based on your current position, MAWAQIT needs to access your location. You previously denied this permission.';
 
   @override
-  String get location_off => 'Location Off';
+  String get location_off => 'Location off';
 
   @override
   String get semantic_pre_notification_time => 'pre-notification time';
@@ -6094,8 +6094,7 @@ class AppLocalizationsEn extends AppLocalizations {
   }
 
   @override
-  String get search_type_hint =>
-      'Type a mosque name, city or postcode, then tap Search.';
+  String get search_type_hint => 'Type a mosque name, city or postcode.';
 
   @override
   String get search_no_results_hint =>
@@ -6121,7 +6120,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get search_calculated_times => 'Calculated times';
 
   @override
-  String get onb_mosque_none_title => 'No Mosques Near You';
+  String get onb_mosque_none_title => 'No mosques near you';
 
   @override
   String onb_mosque_none_body(String city) {

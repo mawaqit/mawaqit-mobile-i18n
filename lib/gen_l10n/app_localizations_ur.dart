@@ -6094,8 +6094,7 @@ class AppLocalizationsUr extends AppLocalizations {
   }
 
   @override
-  String get search_type_hint =>
-      'مسجد کا نام، شہر یا پوسٹ کوڈ لکھیں، پھر “تلاش کریں” دبائیں۔';
+  String get search_type_hint => 'مسجد کا نام، شہر یا پوسٹ کوڈ لکھیں۔';
 
   @override
   String get search_no_results_hint =>

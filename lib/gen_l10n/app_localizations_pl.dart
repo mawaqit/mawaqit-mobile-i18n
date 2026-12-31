@@ -6188,7 +6188,7 @@ class AppLocalizationsPl extends AppLocalizations {
 
   @override
   String get search_type_hint =>
-      'Wpisz nazwę meczetu, miasto lub kod pocztowy, a potem dotknij Szukaj.';
+      'Wpisz nazwę meczetu, miasto lub kod pocztowy.';
 
   @override
   String get search_no_results_hint =>
