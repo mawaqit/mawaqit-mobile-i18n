@@ -1574,7 +1574,7 @@
     "semantic_next_month": "Nächster Monat",
     "semantic_view_image": "Bild anzeigen",
     "access_location_details": "Um Ihnen genaue lokale Wetterdaten, die Qibla-Richtung und Moschee-Informationen basierend auf Ihrem aktuellen Standort anzuzeigen, benötigt MAWAQIT Zugriff auf Ihren Standort. Sie haben diese Berechtigung zuvor verweigert.",
-    "location_off": "Standort deaktiviert",
+    "location_off": "Location off",
     "semantic_pre_notification_time": "Vorbenachrichtigungszeit",
     "@semantic_pre_notification_time": {
         "description": "-> semantic_pre_notification_time"
@@ -5318,7 +5318,7 @@
             }
         }
     },
-    "search_type_hint": "Gib den Namen einer Moschee, eine Stadt oder eine Postleitzahl ein.",
+    "search_type_hint": "Type a mosque name, city or postcode.",
     "@search_type_hint": {
         "description": "Mosque search: hint before anything was searched. \"Search\" is the search key on the phone keyboard."
     },
@@ -5350,7 +5350,7 @@
     "@search_calculated_times": {
         "description": "Mosque search: second line on the card of a city. Its prayer times are calculated, not set by a mosque."
     },
-    "onb_mosque_none_title": "Keine Moscheen in deiner Nähe",
+    "onb_mosque_none_title": "No mosques near you",
     "@onb_mosque_none_title": {
         "description": "Onboarding and mosque search: title when there is no mosque near the user. Same style as onb_mosque_title."
     },

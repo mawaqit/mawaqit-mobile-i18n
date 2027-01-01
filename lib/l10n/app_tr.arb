@@ -1574,7 +1574,7 @@
     "semantic_next_month": "Sonraki ay",
     "semantic_view_image": "Görseli görüntüle",
     "access_location_details": "Mevcut konumunuza göre doğru yerel hava durumu, kıble yönü ve cami bilgilerini göstermek için MAWAQIT konumunuza erişim gerektirir. Bu izni daha önce reddettiniz.",
-    "location_off": "Konum kapalı",
+    "location_off": "Location off",
     "semantic_pre_notification_time": "ön bildirim süresi",
     "@semantic_pre_notification_time": {
         "description": "-> semantic_pre_notification_time"
@@ -5318,7 +5318,7 @@
             }
         }
     },
-    "search_type_hint": "Cami adı, şehir veya posta kodu yaz.",
+    "search_type_hint": "Type a mosque name, city or postcode.",
     "@search_type_hint": {
         "description": "Mosque search: hint before anything was searched. \"Search\" is the search key on the phone keyboard."
     },
@@ -5350,7 +5350,7 @@
     "@search_calculated_times": {
         "description": "Mosque search: second line on the card of a city. Its prayer times are calculated, not set by a mosque."
     },
-    "onb_mosque_none_title": "Yakınında cami yok",
+    "onb_mosque_none_title": "No mosques near you",
     "@onb_mosque_none_title": {
         "description": "Onboarding and mosque search: title when there is no mosque near the user. Same style as onb_mosque_title."
     },
