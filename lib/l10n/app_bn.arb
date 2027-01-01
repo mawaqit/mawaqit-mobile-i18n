@@ -1574,7 +1574,7 @@
     "semantic_next_month": "পরবর্তী মাস",
     "semantic_view_image": "ছবি দেখুন",
     "access_location_details": "আপনার বর্তমান অবস্থানের ভিত্তিতে সঠিক স্থানীয় আবহাওয়া, কিবলার দিক এবং মসজিদের তথ্য দেখানোর জন্য MAWAQIT আপনার অবস্থানে অ্যাক্সেস প্রয়োজন। আপনি পূর্বে এই অনুমতিটি প্রত্যাখ্যান করেছেন।",
-    "location_off": "অবস্থান বন্ধ",
+    "location_off": "Location off",
     "semantic_pre_notification_time": "পূর্ব-নোটিফিকেশন সময়",
     "@semantic_pre_notification_time": {
         "description": "-> semantic_pre_notification_time"
@@ -5318,7 +5318,7 @@
             }
         }
     },
-    "search_type_hint": "মসজিদের নাম, শহর বা পোস্টকোড লিখুন।",
+    "search_type_hint": "Type a mosque name, city or postcode.",
     "@search_type_hint": {
         "description": "Mosque search: hint before anything was searched. \"Search\" is the search key on the phone keyboard."
     },
@@ -5350,7 +5350,7 @@
     "@search_calculated_times": {
         "description": "Mosque search: second line on the card of a city. Its prayer times are calculated, not set by a mosque."
     },
-    "onb_mosque_none_title": "আপনার কাছাকাছি কোনো মসজিদ নেই",
+    "onb_mosque_none_title": "No mosques near you",
     "@onb_mosque_none_title": {
         "description": "Onboarding and mosque search: title when there is no mosque near the user. Same style as onb_mosque_title."
     },
