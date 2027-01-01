@@ -1,5 +1,5 @@
 {
-    "@@locale": "si",
+    "@@locale": "si-LK",
     "bottomNavbar_mawaqit": "MAWAQIT",
     "@bottomNavbar_mawaqit": {
         "description": "_",
@@ -1574,7 +1574,7 @@
     "semantic_next_month": "Next month",
     "semantic_view_image": "View image",
     "access_location_details": "ඔබගේ වත්මන් ස්ථානය මත පදනම්ව නිවැරදි දේශීය කාලගුණය, කිබ්ලා දිශාව සහ මස්ජිද් තොරතුරු පෙන්වීමට MAWAQIT ඔබගේ ස්ථානයට ප්‍රවේශය අවශ්‍ය වේ. ඔබ පෙර මෙම අවසරය ප්‍රතික්ෂේප කර ඇත.",
-    "location_off": "ස්ථානය අක්‍රියයි",
+    "location_off": "Location off",
     "semantic_pre_notification_time": "pre-notification time",
     "@semantic_pre_notification_time": {
         "description": "-> semantic_pre_notification_time"
@@ -5318,7 +5318,7 @@
             }
         }
     },
-    "search_type_hint": "Type a mosque name, city or postcode, then tap Search.",
+    "search_type_hint": "Type a mosque name, city or postcode.",
     "@search_type_hint": {
         "description": "Mosque search: hint before anything was searched. \"Search\" is the search key on the phone keyboard."
     },
@@ -5350,7 +5350,7 @@
     "@search_calculated_times": {
         "description": "Mosque search: second line on the card of a city. Its prayer times are calculated, not set by a mosque."
     },
-    "onb_mosque_none_title": "No Mosques Near You",
+    "onb_mosque_none_title": "No mosques near you",
     "@onb_mosque_none_title": {
         "description": "Onboarding and mosque search: title when there is no mosque near the user. Same style as onb_mosque_title."
     },
