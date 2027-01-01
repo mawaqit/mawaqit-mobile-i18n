@@ -1,5 +1,5 @@
 {
-    "@@locale": "sv",
+    "@@locale": "sv-SE",
     "bottomNavbar_mawaqit": "MAWAQIT",
     "@bottomNavbar_mawaqit": {
         "description": "_",
@@ -1574,7 +1574,7 @@
     "semantic_next_month": "Nästa månad",
     "semantic_view_image": "Visa bild",
     "access_location_details": "MAWAQIT behöver åtkomst till din plats för att kunna visa korrekt lokalt väder, Qibla-riktning och information om moskéer baserat på din nuvarande position. Du har tidigare nekat denna åtkomst.",
-    "location_off": "Platstjänsten är avstängd",
+    "location_off": "Platstjänster är avstängd ",
     "semantic_pre_notification_time": "förvarningstid",
     "@semantic_pre_notification_time": {
         "description": "-> semantic_pre_notification_time"
@@ -4954,7 +4954,7 @@
     "@recite_from_ayah": {
         "description": "Recite from memory: where the recitation starts. {ayah} is the chosen ayah, {count} the number of ayahs of the surah, e.g. From ayah 3 of 14."
     },
-    "recite_not_in_warsh": "Warsh kan inte kontrolleras än",
+    "recite_not_in_warsh": "Vers kan inte kontrolleras än",
     "@recite_not_in_warsh": {
         "description": "Recite from memory: title for users whose mushaf is Warsh. Warsh is the name of a rewaya."
     },
@@ -4994,7 +4994,7 @@
     "@recite_now": {
         "description": "Recite from memory, bar: the phone is ready, the user should begin."
     },
-    "recite_take_your_time": "Ta den tid du behöver",
+    "recite_take_your_time": "Ta din tid ",
     "@recite_take_your_time": {
         "description": "Recite from memory, bar: friendly words when the user is silent because they forgot the next word."
     },
@@ -5058,7 +5058,7 @@
     "@recite_not_heard_tip_closer": {
         "description": "Recite from memory: tip when no voice is heard."
     },
-    "recite_not_heard_tip_hand": "Håll inte handen för mikrofonen",
+    "recite_not_heard_tip_hand": "Ta bort din hand från mikrofonen ",
     "@recite_not_heard_tip_hand": {
         "description": "Recite from memory: tip when no voice is heard. The hand must not cover the microphone."
     },
@@ -5158,7 +5158,7 @@
     "@recite_no_mistakes": {
         "description": "Recite from memory, results."
     },
-    "recite_all_fixed": "Allt är rättat",
+    "recite_all_fixed": "Allt åtgärdat\n",
     "@recite_all_fixed": {
         "description": "Recite from memory, results: the user recited every marked part again, correctly."
     },
@@ -5170,7 +5170,7 @@
     "@recite_fixed_and_left": {
         "description": "Recite from memory, results: progress, e.g. 2 fixed, 3 to go. Both are numbers of mistakes."
     },
-    "recite_fix_all": "Rätta dem ett i taget",
+    "recite_fix_all": "Åtgärda dem en i taget\n",
     "@recite_fix_all": {
         "description": "Recite from memory, results: button. The user recites each marked part again. 'Them' are the mistakes."
     },
@@ -5318,7 +5318,7 @@
             }
         }
     },
-    "search_type_hint": "Skriv namnet på en moské, en stad eller ett postnummer.",
+    "search_type_hint": "Skriv ett moskénamn, stad eller postnummer.\n",
     "@search_type_hint": {
         "description": "Mosque search: hint before anything was searched. \"Search\" is the search key on the phone keyboard."
     },
@@ -5350,7 +5350,7 @@
     "@search_calculated_times": {
         "description": "Mosque search: second line on the card of a city. Its prayer times are calculated, not set by a mosque."
     },
-    "onb_mosque_none_title": "Inga moskéer nära dig",
+    "onb_mosque_none_title": "Inga moskéer nära dig\n",
     "@onb_mosque_none_title": {
         "description": "Onboarding and mosque search: title when there is no mosque near the user. Same style as onb_mosque_title."
     },
@@ -5396,7 +5396,7 @@
     "@search_filter_clear": {
         "description": "Mosque search: button that turns all the filters off. A verb."
     },
-    "flow": "Flow",
+    "flow": "Flöde\n",
     "@flow": {
         "description": "Name of a Home layout, next to 360, Grid, List and Calm: everything in one vertical scroll. One short word."
     },
