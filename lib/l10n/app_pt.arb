@@ -1,5 +1,5 @@
 {
-    "@@locale": "pt",
+    "@@locale": "pt-PT",
     "bottomNavbar_mawaqit": "MAWAQIT",
     "@bottomNavbar_mawaqit": {
         "description": "_",
@@ -1574,7 +1574,7 @@
     "semantic_next_month": "Próximo mês",
     "semantic_view_image": "Ver imagem",
     "access_location_details": "Para mostrar o clima local preciso, a direção da Qibla e informações sobre mesquitas com base na sua localização atual, o MAWAQIT precisa acessar sua localização. Você negou essa permissão anteriormente.",
-    "location_off": "Localização desativada",
+    "location_off": "Location off",
     "semantic_pre_notification_time": "tempo de pré-notificação",
     "@semantic_pre_notification_time": {
         "description": "-> semantic_pre_notification_time"
@@ -5318,7 +5318,7 @@
             }
         }
     },
-    "search_type_hint": "Escreva o nome de uma mesquita, uma cidade ou um código postal.",
+    "search_type_hint": "Type a mosque name, city or postcode.",
     "@search_type_hint": {
         "description": "Mosque search: hint before anything was searched. \"Search\" is the search key on the phone keyboard."
     },
@@ -5350,7 +5350,7 @@
     "@search_calculated_times": {
         "description": "Mosque search: second line on the card of a city. Its prayer times are calculated, not set by a mosque."
     },
-    "onb_mosque_none_title": "Nenhuma mesquita perto de si",
+    "onb_mosque_none_title": "No mosques near you",
     "@onb_mosque_none_title": {
         "description": "Onboarding and mosque search: title when there is no mosque near the user. Same style as onb_mosque_title."
     },
